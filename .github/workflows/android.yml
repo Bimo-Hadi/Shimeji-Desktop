@@ -12,6 +12,36 @@ jobs:
       - name: Bangun
         run: |
           set +e; mkdir -p /tmp/hasil; (cd android && ./bangun.sh) > /tmp/hasil/bangun.txt 2>&1; echo "kode $?" >> /tmp/hasil/bangun.txt; tail -40 /tmp/hasil/bangun.txt; cp android/keluar/*.apk /tmp/hasil/ 2>/dev/null; true
+      - uses: actions/upload-artifact@v4
+        with: {name: apk, path: /tmp/hasil, retention-days: 1}
       - name: Simpan hasil
         run: |
           set +e; cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil bangun" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-hasil; true
+  coba:
+    needs: bangun
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {api: 31, w: 540, h: 1200, d: 210, nama: hp12}
+          - {api: 33, w: 800, h: 1280, d: 170, nama: tab13}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: apk, path: android/keluar}
+      - name: Emulator
+        env: {API: "${{ matrix.api }}", NAMA: "${{ matrix.nama }}"}
+        run: |
+          set +e; mkdir -p /tmp/hasil; ls -la android/keluar; [ -f android/keluar/rona-uji.apk ] || exit 0
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules >/dev/null; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm; sleep 1; ls -la /dev/kvm
+          S=$ANDROID_HOME; export PATH=$S/platform-tools:$S/emulator:$S/cmdline-tools/latest/bin:$PATH; I="system-images;android-$API;google_apis;x86_64"; (yes | sdkmanager --install emulator platform-tools "$I") > /tmp/hasil/sdk.txt 2>&1; tail -2 /tmp/hasil/sdk.txt
+          echo no | avdmanager create avd -n hp -k "$I" -d pixel_5 --force; echo "hw.ramSize=3072" >> ~/.android/avd/hp.avd/config.ini; echo "hw.keyboard=no" >> ~/.android/avd/hp.avd/config.ini
+          nohup emulator -avd hp -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -accel on > /tmp/hasil/emulator.txt 2>&1 &
+          timeout 300 adb wait-for-device; for i in $(seq 1 100); do [ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done; adb shell getprop ro.build.version.release; sleep 12; adb shell input keyevent 82; adb shell wm dismiss-keyguard
+          chmod +x android/uji-hp/jalan.sh; timeout 900 android/uji-hp/jalan.sh /tmp/hasil/$NAMA ${{ matrix.w }} ${{ matrix.h }} ${{ matrix.d }}; ls -la /tmp/hasil/$NAMA; adb emu kill; true
+      - name: Simpan hasil
+        if: always()
+        run: |
+          set +e; cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil ${{ matrix.nama }}" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-hasil-${{ matrix.nama }}; true

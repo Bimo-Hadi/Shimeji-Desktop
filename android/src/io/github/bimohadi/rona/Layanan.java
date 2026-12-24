@@ -82,7 +82,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         terang = new Penerang(); IntentFilter f = new IntentFilter(Intent.ACTION_SCREEN_OFF); f.addAction(Intent.ACTION_SCREEN_ON); f.addAction(Intent.ACTION_USER_PRESENT); f.addAction(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED); f.addAction(Intent.ACTION_TIMEZONE_CHANGED); f.addAction(Intent.ACTION_TIME_CHANGED); registerReceiver(terang, f);
         Inti.siapkan(getAssets()); zona(); layarMati = !getSystemService(PowerManager.class).isInteractive(); terkunci = getSystemService(KeyguardManager.class).isKeyguardLocked();
         if (!izin(this)) { sebabGagal = null; h.post(this::stopSelf); return; }
-        p = new Panggung(this); hemat(); p.mulai(this::atur); intip(); h.postDelayed(rutin, 60000);
+        p = new Panggung(this); if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) uji(); hemat(); p.mulai(this::atur); intip(); h.postDelayed(rutin, 60000);
     }
 
     @Override public int onStartCommand(Intent i, int f, int id) {
@@ -98,6 +98,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         segarkan(); if (!s.aktif() && !pulang) tutupSemua(); Ubin.perbarui(this); kabarkan(); return START_STICKY;
     }
 
+    // alat uji hanya ada di APK percobaan, tidak ikut di APK yang dibagikan
+    private void uji() { try { Class.forName("io.github.bimohadi.rona.Uji").getMethod("pasang", Layanan.class, Panggung.class).invoke(null, this, p); } catch (ReflectiveOperationException e) { android.util.Log.i("Rona", "tanpa alat uji"); } }
     private void tutupSemua() { berakhir = true; segarkan(); h.postDelayed(this::stopSelf, 120); }
 
     @Override public void onDestroy() {

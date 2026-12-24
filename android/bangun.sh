@@ -14,8 +14,10 @@ for a in $ABI; do
    for f in inti android; do $T/$P-clang $F -Wall -Wno-unused-function -Wno-unused-parameter -DPLUTOVG_BUILD_STATIC -I$T3/quickjs -I$T3/plutovg/include -c jni/$f.c -o $O/$f.o & done; wait
    $T/$P-clang -shared -Wl,--gc-sections -Wl,-z,max-page-size=16384 -Wl,--no-undefined -Wl,-soname,librona.so $O/*.o -o bangunan/isi/lib/$a/librona.so -lEGL -lGLESv3 -landroid -llog -lm; $T/llvm-strip --strip-unneeded bangunan/isi/lib/$a/librona.so) &
 done; wait; ls -la bangunan/isi/lib/*/
-"$BT/aapt2" compile --dir res -o bangunan/res.zip; "$BT/aapt2" link -o bangunan/dasar.apk -I "$PF/android.jar" --manifest AndroidManifest.xml --java bangunan/gen -A rakit bangunan/res.zip --auto-add-overlay
-javac -nowarn -encoding UTF-8 -source 8 -target 8 -bootclasspath "$PF/android.jar" -Xlint:-options -d bangunan/kelas $(find bangunan/gen src -name '*.java')
-"$BT/d8" --release --min-api 26 --lib "$PF/android.jar" --output bangunan/isi $(find bangunan/kelas -name '*.class')
-cp bangunan/dasar.apk bangunan/semua.apk; (cd bangunan/isi && zip -q -X -r ../semua.apk classes.dex lib); "$BT/zipalign" -f -p 4 bangunan/semua.apk keluar/rona-polos.apk
-K=bangunan/uji.jks; keytool -genkeypair -keystore $K -storepass ronauji -keypass ronauji -alias uji -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=Rona uji" >/dev/null 2>&1; "$BT/apksigner" sign --ks $K --ks-pass pass:ronauji --out keluar/rona-uji.apk keluar/rona-polos.apk; "$BT/apksigner" verify --print-certs keluar/rona-uji.apk | head -2; ls -la keluar
+"$BT/aapt2" compile --dir res -o bangunan/res.zip
+# $1 = nama, $2 = sumber tambahan, sisanya = pilihan aapt2
+rangkai() { local n=$1 x=$2; shift 2; rm -rf bangunan/$n; mkdir -p bangunan/$n/{kelas,gen}; "$BT/aapt2" link -o bangunan/$n/dasar.apk -I "$PF/android.jar" --manifest AndroidManifest.xml --java bangunan/$n/gen -A rakit bangunan/res.zip --auto-add-overlay "$@"
+  javac -nowarn -encoding UTF-8 -source 8 -target 8 -bootclasspath "$PF/android.jar" -classpath "$BT/core-lambda-stubs.jar" -Xlint:-options -d bangunan/$n/kelas $(find bangunan/$n/gen src $x -name '*.java')
+  "$BT/d8" --release --min-api 26 --lib "$PF/android.jar" --output bangunan/$n $(find bangunan/$n/kelas -name '*.class'); cp bangunan/$n/dasar.apk bangunan/$n/semua.apk; (cd bangunan/$n && zip -q -X ../$n/semua.apk classes.dex); (cd bangunan/isi && zip -q -X -r ../$n/semua.apk lib); "$BT/zipalign" -f -p 4 bangunan/$n/semua.apk keluar/$n.apk; }
+rangkai rona-polos ""; [ -d uji-hp ] && rangkai rona-uji uji-hp --debug-mode || cp keluar/rona-polos.apk keluar/rona-uji.apk
+K=bangunan/uji.jks; keytool -genkeypair -keystore $K -storepass ronauji -keypass ronauji -alias uji -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=Rona uji" >/dev/null 2>&1; "$BT/apksigner" sign --ks $K --ks-pass pass:ronauji keluar/rona-uji.apk; "$BT/apksigner" verify --print-certs keluar/rona-uji.apk | head -2; ls -la keluar
