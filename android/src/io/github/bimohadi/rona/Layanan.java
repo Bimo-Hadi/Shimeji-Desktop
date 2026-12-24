@@ -504,7 +504,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private int volume() { return getSystemService(android.media.AudioManager.class).getStreamVolume(android.media.AudioManager.STREAM_MUSIC); }
     private String keluhan(int k) { switch (k) {
         case Gemini.KUNCI: return s.t("Kunci Gemini-nya ditolak Google. Cek lagi di halaman pengaturanku ya.", "Google rejected the Gemini key. Please check it on my settings page.");
-        case Gemini.JARINGAN: return s.t("Sudah kucoba tiga kali, tapi sambungan ke Google putus terus. Coba lagi sebentar lagi ya.", "I tried three times, but the connection to Google keeps dropping. Please try again in a moment.");
+        case Gemini.JARINGAN: return s.t("Sudah kucoba beberapa kali, tapi sambungan ke Google putus terus. Coba lagi sebentar lagi ya.", "I tried a few times, but the connection to Google keeps dropping. Please try again in a moment.");
         case Gemini.MATI: return s.t("HP-mu lagi nggak ada internet. Tanpa internet aku masih bisa bikin pengingat, setel musik, sama lihat jam dan jadwal.", "Your phone has no internet right now. Without it I can still set reminders, play music, and tell you the time and your schedule.");
         case Gemini.JATAH: return s.t("Jatah gratis Gemini hari ini habis. Besok siang penuh lagi.", "Today's free Gemini quota is used up. It refills tomorrow.");
         case Gemini.DITOLAK: return s.t("Yang itu nggak bisa dijawab Gemini. Coba tanya yang lain ya.", "Gemini could not answer that one. Try asking something else.");

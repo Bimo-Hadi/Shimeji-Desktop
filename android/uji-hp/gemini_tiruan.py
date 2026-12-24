@@ -57,7 +57,7 @@ class H(BaseHTTPRequestHandler):
         if self.path.startswith(REPO): return self.github(self.headers.get('X-HTTP-Method-Override', 'POST'))
         n = int(self.headers.get('Content-Length', 0)); b = json.loads(self.rfile.read(n)); m = self.path.split('models/')[1].split(':')[0]; cara = self.path.split(':')[-1].split('?')[0]; mode = KEADAAN['mode']; g = b.get('generationConfig', {}); k = self.headers.get('x-goog-api-key', '')
         def catat(x): LOG.write('POST %s %s %d byte | %s\n' % (m, cara, n, x))
-        if KEADAAN['gagal'] > 0: KEADAAN['gagal'] -= 1; catat('SAMBUNGAN DIPUTUS'); self.connection.close(); return
+        if KEADAAN['gagal'] > 0: KEADAAN['gagal'] -= 1; catat('SAMBUNGAN DIPUTUS'); self.close_connection = True; self.connection.shutdown(2); return
         if 'salah' in k: catat('kunci salah'); return self.kirim(*galat(400, 'INVALID_ARGUMENT', 'API key not valid.', [{'reason': 'API_KEY_INVALID'}]))
         if 'tts' in m and 'multiSpeakerVoiceConfig' in g.get('speechConfig', {}):
             v = g['speechConfig']['multiSpeakerVoiceConfig']['speakerVoiceConfigs']; q = b['contents'][0]['parts']; benar = g.get('responseModalities') == ['AUDIO'] and len(v) == 2 and [x['speaker'] for x in v] == [x['speech_metadata']['speaker'] for x in q] and all('voiceName' in x['voiceConfig']['prebuiltVoiceConfig'] and 'style' in y['speech_metadata'] for x, y in zip(v, q)); catat('REKAMAN dua suara %s, %r / %r, bentuk %s' % ([x['voiceConfig']['prebuiltVoiceConfig']['voiceName'] for x in v], q[0]['text'], q[1]['text'], 'BENAR' if benar else 'SALAH'))
