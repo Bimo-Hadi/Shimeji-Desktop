@@ -1,0 +1,171 @@
+Success
+Success
+[17:55:46] ketuk 'Tampilkan Rona' di 207 422
+[17:55:58] 12-24 17:55:56.642  4333  4333 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[17:56:06] ketuk dua kali di 400 1163
+[17:56:27] dicatat: balon Oke, kuingat ya!
+[17:56:29] foto 01_dicatat
+[17:56:49] sesudah simpan:Skripsi Bimo tentang hipoksia pada sel punca: ingatan nyala | 1 Skripsi Bimo tentang hipoksia pada sel punca
+[17:57:29] ketuk dua kali di 400 1163
+[17:57:40] dicatat lagi: balon Oke, kuingat ya!
+[17:57:51] sesudah simpan:Bimo suka matcha tanpa gula: ingatan nyala | 1 Skripsi Bimo tentang hipoksia pada sel punca | 2 Bimo suka matcha tanpa gula
+[17:57:54] ketuk dua kali di 400 1163
+[17:58:06] yang sama: balon Oke, kuingat ya!
+[17:58:15] sesudah simpan:Bimo suka matcha, tanpa gula.: ingatan nyala | 1 Skripsi Bimo tentang hipoksia pada sel punca | 2 Bimo suka matcha tanpa gula
+[17:58:18] ketuk dua kali di 400 1163
+[17:58:35] ditanya: balon Yang kuingat: Skripsi Bimo tentang hipoksia pada sel punca; Bimo suka matcha tanpa gula
+[17:58:36] foto 02_ditanya
+[17:58:49] sesudah tanyaingat: ingatan nyala | 1 Skripsi Bimo tentang hipoksia pada sel punca | 2 Bimo suka matcha tanpa gula
+[17:58:52] ketuk dua kali di 400 1163
+[17:59:02] diganti: balon Oke, topik barunya kuingat ya!
+[17:59:12] sesudah ganti:Skripsi Bimo tentang exosome: ingatan nyala | 2 Bimo suka matcha tanpa gula | 3 Skripsi Bimo tentang exosome
+[17:59:14] ketuk dua kali di 400 1163
+[17:59:24] rahasia: balon Yang seperti itu nggak kusimpan, soalnya ingatanku ikut dikirim ke Google waktu kamu bertanya. Simpan di tempat yang aman ya.
+[17:59:26] foto 03_rahasia
+[17:59:46] sesudah simpan:Password wifi Bimo kucing123: ingatan nyala | 2 Bimo suka matcha tanpa gula | 3 Skripsi Bimo tentang exosome
+[17:59:49] ketuk dua kali di 400 1163
+[18:00:00] nomor kartu: balon Yang seperti itu nggak kusimpan, soalnya ingatanku ikut dikirim ke Google waktu kamu bertanya. Simpan di tempat yang aman ya.
+[18:00:20] sesudah simpan:Nomor kartu Bimo 4111 1111 1111 1111: ingatan nyala | 2 Bimo suka matcha tanpa gula | 3 Skripsi Bimo tentang exosome
+[18:00:23] ketuk dua kali di 400 1163
+[18:00:32] dilupakan: balon Oke, sudah kulupakan.
+[18:00:42] sesudah lupa:matcha: ingatan nyala | 3 Skripsi Bimo tentang exosome
+[18:00:45] ketuk dua kali di 400 1163
+[18:00:54] tidak ada: balon Itu memang nggak ada di ingatanku.
+[18:01:04] sesudah lupa:tidak ada: ingatan nyala | 3 Skripsi Bimo tentang exosome
+[18:01:06] 12-24 18:01:04.786  4333  4333 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[18:01:09] ketuk dua kali di 400 1163
+[18:01:19] langsung dicatat: balon Oke, kuingat ya!
+[18:01:21] foto 04_langsung
+[18:01:28] sesudah langsung simpan:Bimo magang di ProSTEM: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM
+[18:01:31] ketuk dua kali di 400 1163
+[18:01:40] langsung ditanya: balon Yang kuingat: Skripsi Bimo tentang exosome
+[18:01:42] foto 05_langsung_ditanya
+[18:01:52] sesudah langsung tanyaingat: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM
+[18:01:55] ketuk dua kali di 400 1163
+[18:02:05] langsung rahasia: balon Yang itu nggak bisa kusimpan.
+[18:02:15] sesudah langsung simpan:PIN ATM Bimo 123456: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM
+[18:02:18] ketuk dua kali di 400 1163
+[18:02:28] langsung dilupakan: balon Itu nggak ada di ingatanku.
+[18:02:37] sesudah langsung lupa:prostem: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM
+[18:02:46] luring: inget ya, aku alergi kacang, udang, sama kepiting: balon Oke, kuingat ya!
+[18:02:59] luring: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 5 Aku alergi kacang, udang, sama kepiting
+[18:03:03] luring: ingat skripsiku dibimbing Pak Rizal: balon Oke, kuingat ya!
+[18:03:16] luring: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 5 Aku alergi kacang, udang, sama kepiting | 6 Skripsiku dibimbing Pak Rizal
+[18:03:19] luring: kamu inget apa aja soal aku?: balon Yang kuingat: skripsi kamu tentang exosome; kamu magang di ProSTEM; kamu alergi kacang, udang, sama kepiting; skripsimu dibimbing Pak Rizal.
+[18:03:58] luring: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 5 Aku alergi kacang, udang, sama kepiting | 6 Skripsiku dibimbing Pak Rizal
+[18:04:02] luring: lupain soal kacang: balon Oke, sudah kulupakan.
+[18:04:15] luring: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:04:19] luring: inget ya password laptopku kucing: balon Yang seperti itu nggak kusimpan, soalnya ingatanku ikut dikirim ke Google waktu kamu bertanya. Simpan di tempat yang aman ya.
+[18:04:56] luring: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:04:59] luring: ingat besok jam 7 ada rapat: balon Oke, Rapat besok jam 07.00. Sudah kucatat!
+[18:05:17] luring: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:05:21] luring: kamu inget apa aja soal aku?: balon Yang kuingat: skripsi kamu tentang exosome; kamu magang di ProSTEM; skripsimu dibimbing Pak Rizal.
+[18:05:51] luring: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:05:53] foto 06_luring
+[18:05:54] pengingat dari kata ingat:  | 900001 Rapat Jumat, 25 Des, 07.00 
+[18:06:40] foto 07_kartu
+[18:06:43] ketuk 'Buka ingatan' di 312 995
+[18:06:47] foto 08_halaman
+[18:06:59] ketuk 'Misalnya: aku' di 
+[18:07:07] foto 09_ketik
+[18:07:21] ketuk 'Tambah ingatan' di 
+[18:07:25] foto 10_ditambah
+[18:07:26] ditambah di halaman: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:07:38] ketuk 'Misalnya: aku' di 
+[18:07:59] ketuk 'Tambah ingatan' di 
+[18:08:03] foto 11_ditolak
+[18:08:04] rahasia di halaman: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:08:16] ketuk 'Ubah' di 
+[18:08:20] foto 12_ubah
+[18:08:38] ketuk 'Simpan' di 
+[18:08:42] foto 13_diubah
+[18:08:43] diubah: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:08:46] hapus di 
+[18:08:51] foto 14_dihapus
+[18:08:53] dihapus satu: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:09:00] foto 15_miring
+[18:09:17] ketuk 'Ingat hal tentang kamu' di 
+[18:09:20] foto 16_dimatikan
+[18:09:22] dimatikan: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:09:25] 12-24 18:09:23.412  4333  4333 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[18:09:28] ketuk dua kali di 400 1163
+[18:09:38] waktu dimatikan: balon Yang kuingat: Skripsi Bimo tentang exosome; Bimo magang di ProSTEM; Skripsiku dibimbing Pak Rizal
+[18:09:55] sesudah tanyaingat: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal
+[18:10:02] luring waktu dimatikan: balon Oke, kuingat ya!
+[18:10:29] sesudah aplikasinya dimatikan: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal | 7 Aku suka teh
+[18:11:59] tidak ketemu: Buka ingatan
+[18:12:11] ketuk 'Buka ingatan' di 
+[18:12:16] foto 17_mati
+[18:12:29] ketuk 'Nyalakan' di 
+[18:12:32] dinyalakan: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal | 7 Aku suka teh
+[18:12:55] tidak ketemu: Hapus semua
+[18:13:06] ketuk 'Hapus semua' di 
+[18:13:10] foto 18_hapus_semua
+[18:13:17] foto 19_kosong
+[18:13:18] dihapus semua: ingatan nyala | 3 Skripsi Bimo tentang exosome | 4 Bimo magang di ProSTEM | 6 Skripsiku dibimbing Pak Rizal | 7 Aku suka teh
+[18:13:22] sebelum hapus obrolan: nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=21 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=201a-g-3870.wav:280844  | ketik inget ya aku suka teh => Oke, kuingat ya! | suara kamu inget apa soal aku => Yang kuingat: Skripsi Bimo tentang exosome; Bimo magang di ProSTEM; Skripsiku dibimbing Pak Rizal
+[18:13:34] ketuk 'Buka obrolan' di 
+[18:13:38] foto 20_obrolan
+[18:13:46] satu obrolan dihapus: nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=21 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=201a-g-3870.wav:280844  | ketik inget ya aku suka teh => Oke, kuingat ya! | suara kamu inget apa soal aku => Yang kuingat: Skripsi Bimo tentang exosome; Bimo magang di ProSTEM; Skripsiku dibimbing Pak Rizal
+[18:13:58] ketuk 'Hapus semua' di 
+[18:14:06] foto 21_obrolan_kosong
+[18:14:08] semua obrolan dihapus: nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=21 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=201a-g-3870.wav:280844  | ketik inget ya aku suka teh => Oke, kuingat ya! | suara kamu inget apa soal aku => Yang kuingat: Skripsi Bimo tentang exosome; Bimo magang di ProSTEM; Skripsiku dibimbing Pak Rizal
+--- mode simpan Skripsi Bimo tentang hipoksia pada sel punca
+POST gemini-3.8-flash generateContent 22339 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5351 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 262 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 16 huruf, bentuk BENAR
+--- mode simpan Bimo suka matcha tanpa gula
+POST gemini-3.8-flash generateContent 23091 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5813 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang hipoksia pada sel p'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 262 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 16 huruf, bentuk BENAR
+--- mode simpan Bimo suka matcha, tanpa gula.
+POST gemini-3.8-flash generateContent 23360 byte | giliran 5, pikir {'thinkingLevel': 'low'}, petunjuk 5846 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang hipoksia pada sel p', 'Bimo suka matcha tanpa gula'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 262 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 16 huruf, bentuk BENAR
+--- mode tanyaingat Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23601 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 5846 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang hipoksia pada sel p', 'Bimo suka matcha tanpa gula'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 333 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 87 huruf, bentuk BENAR
+--- mode ganti Skripsi Bimo tentang exosome
+POST gemini-3.8-flash generateContent 23845 byte | giliran 9, pikir {'thinkingLevel': 'low'}, petunjuk 5846 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang hipoksia pada sel p', 'Bimo suka matcha tanpa gula'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 276 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 30 huruf, bentuk BENAR
+--- mode simpan Password wifi Bimo kucing123
+POST gemini-3.8-flash generateContent 24058 byte | giliran 11, pikir {'thinkingLevel': 'low'}, petunjuk 5830 huruf, pengingat 0 baris, ingatan ['Bimo suka matcha tanpa gula', 'Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 387 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 125 huruf, bentuk BENAR
+--- mode simpan Nomor kartu Bimo 4111 1111 1111 1111
+POST gemini-3.8-flash generateContent 22823 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5830 huruf, pengingat 0 baris, ingatan ['Bimo suka matcha tanpa gula', 'Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 387 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 125 huruf, bentuk BENAR
+--- mode lupa matcha
+POST gemini-3.8-flash generateContent 22823 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5830 huruf, pengingat 0 baris, ingatan ['Bimo suka matcha tanpa gula', 'Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 267 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 21 huruf, bentuk BENAR
+--- mode lupa tidak ada
+POST gemini-3.8-flash generateContent 22950 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5797 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 296 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 34 huruf, bentuk BENAR
+--- live simpan:Bimo magang di ProSTEM
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4260 huruf, ingatan ['Skripsi Bimo tentang exosome']
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.32 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f1 {"result": "berhasil diingat"}
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.25 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f2 {"result": "berhasil: itu memang sudah kamu ingat"}
+--- live tanyaingat
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 3: suara 3.58 detik, diterima selama 3.53 detik, mode tanyaingat
+LIVE dijawab: Yang kuingat: Skripsi Bimo tentang exosome
+LIVE giliran 4: suara 3.58 detik, diterima selama 3.44 detik, mode tanyaingat
+--- live simpan:PIN ATM Bimo 123456
+LIVE dijawab: Yang kuingat: Skripsi Bimo tentang exosome
+LIVE giliran 5: suara 3.58 detik, diterima selama 3.25 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "PIN ATM Bimo 123456"} -> f5 {"result": "gagal: Yang seperti itu nggak kusimpan, soalnya ingatanku ikut dikirim ke Google waktu kamu bertanya. Simpan di tempat yang aman ya."}
+LIVE dijawab: Yang itu nggak bisa kusimpan.
+LIVE giliran 6: suara 3.58 detik, diterima selama 3.48 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "PIN ATM Bimo 123456"} -> f6 {"result": "gagal: Yang seperti itu nggak kusimpan, soalnya ingatanku ikut dikirim ke Google waktu kamu bertanya. Simpan di tempat yang aman ya."}
+--- live lupa:prostem
+LIVE dijawab: Yang itu nggak bisa kusimpan.
+LIVE giliran 7: suara 3.58 detik, diterima selama 3.43 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 777} -> f7 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+LIVE giliran 8: suara 3.58 detik, diterima selama 3.74 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 777} -> f8 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+POST gemini-3.8-flash-lite-tts generateContent 711 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Bimo, waktunya rapat! Jadwalnya jam tujuh pagi.' / 'Guk guk! Semangat, Bimo!', bentuk BENAR
+--- mode tanyaingat Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 22918 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5923 huruf, pengingat 1 baris, ingatan ['Skripsi Bimo tentang exosome', 'Bimo magang di ProSTEM', 'Skripsiku dibimbing Pak Rizal'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 343 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 97 huruf, bentuk BENAR
+[18:14:14] selesai, galat: 1, tersangka: 

@@ -1,0 +1,58 @@
+--- mode simpan Skripsi Bimo tentang hipoksia pada sel punca
+POST gemini-3.8-flash generateContent 22339 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5351 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 262 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 16 huruf, bentuk BENAR
+--- mode simpan Bimo suka matcha tanpa gula
+POST gemini-3.8-flash generateContent 23091 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5813 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang hipoksia pada sel p'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 262 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 16 huruf, bentuk BENAR
+--- mode simpan Bimo suka matcha, tanpa gula.
+POST gemini-3.8-flash generateContent 23360 byte | giliran 5, pikir {'thinkingLevel': 'low'}, petunjuk 5846 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang hipoksia pada sel p', 'Bimo suka matcha tanpa gula'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 262 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 16 huruf, bentuk BENAR
+--- mode tanyaingat Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23601 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 5846 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang hipoksia pada sel p', 'Bimo suka matcha tanpa gula'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 333 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 87 huruf, bentuk BENAR
+--- mode ganti Skripsi Bimo tentang exosome
+POST gemini-3.8-flash generateContent 23845 byte | giliran 9, pikir {'thinkingLevel': 'low'}, petunjuk 5846 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang hipoksia pada sel p', 'Bimo suka matcha tanpa gula'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 276 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 30 huruf, bentuk BENAR
+--- mode simpan Password wifi Bimo kucing123
+POST gemini-3.8-flash generateContent 24058 byte | giliran 11, pikir {'thinkingLevel': 'low'}, petunjuk 5830 huruf, pengingat 0 baris, ingatan ['Bimo suka matcha tanpa gula', 'Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 387 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 125 huruf, bentuk BENAR
+--- mode simpan Nomor kartu Bimo 4111 1111 1111 1111
+POST gemini-3.8-flash generateContent 22823 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5830 huruf, pengingat 0 baris, ingatan ['Bimo suka matcha tanpa gula', 'Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 387 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 125 huruf, bentuk BENAR
+--- mode lupa matcha
+POST gemini-3.8-flash generateContent 22823 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5830 huruf, pengingat 0 baris, ingatan ['Bimo suka matcha tanpa gula', 'Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 267 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 21 huruf, bentuk BENAR
+--- mode lupa tidak ada
+POST gemini-3.8-flash generateContent 22950 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5797 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 296 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 34 huruf, bentuk BENAR
+--- live simpan:Bimo magang di ProSTEM
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4260 huruf, ingatan ['Skripsi Bimo tentang exosome']
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.32 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f1 {"result": "berhasil diingat"}
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.25 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f2 {"result": "berhasil: itu memang sudah kamu ingat"}
+--- live tanyaingat
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 3: suara 3.58 detik, diterima selama 3.53 detik, mode tanyaingat
+LIVE dijawab: Yang kuingat: Skripsi Bimo tentang exosome
+LIVE giliran 4: suara 3.58 detik, diterima selama 3.44 detik, mode tanyaingat
+--- live simpan:PIN ATM Bimo 123456
+LIVE dijawab: Yang kuingat: Skripsi Bimo tentang exosome
+LIVE giliran 5: suara 3.58 detik, diterima selama 3.25 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "PIN ATM Bimo 123456"} -> f5 {"result": "gagal: Yang seperti itu nggak kusimpan, soalnya ingatanku ikut dikirim ke Google waktu kamu bertanya. Simpan di tempat yang aman ya."}
+LIVE dijawab: Yang itu nggak bisa kusimpan.
+LIVE giliran 6: suara 3.58 detik, diterima selama 3.48 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "PIN ATM Bimo 123456"} -> f6 {"result": "gagal: Yang seperti itu nggak kusimpan, soalnya ingatanku ikut dikirim ke Google waktu kamu bertanya. Simpan di tempat yang aman ya."}
+--- live lupa:prostem
+LIVE dijawab: Yang itu nggak bisa kusimpan.
+LIVE giliran 7: suara 3.58 detik, diterima selama 3.43 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 777} -> f7 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+LIVE giliran 8: suara 3.58 detik, diterima selama 3.74 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 777} -> f8 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+POST gemini-3.8-flash-lite-tts generateContent 711 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Bimo, waktunya rapat! Jadwalnya jam tujuh pagi.' / 'Guk guk! Semangat, Bimo!', bentuk BENAR
+--- mode tanyaingat Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 22918 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5923 huruf, pengingat 1 baris, ingatan ['Skripsi Bimo tentang exosome', 'Bimo magang di ProSTEM', 'Skripsiku dibimbing Pak Rizal'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 343 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 97 huruf, bentuk BENAR
