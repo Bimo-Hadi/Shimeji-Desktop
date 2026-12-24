@@ -86,6 +86,7 @@ class H(BaseHTTPRequestHandler):
         if mode == 'dua': return kalau('DENGAR: ingatkan ganti medium tiap senin dan kamis jam dua siang\nSUASANA: senang\n**PENGINGAT:** Ganti medium sel | %s | 14:00 | tiap minggu\n**PENGINGAT:** Ganti medium sel | %s | 14:00 | tiap minggu\nHAPUS: -\nJAWAB: Beres! Tiap Senin dan Kamis jam dua siang kuingatkan ganti medium.' % (hari(s, 4), hari(s, 7)))
         if mode == 'pribadi': return kalau('DENGAR: ingatkan kontrol ke dokter gigi\nSUASANA: tenang\nPENGINGAT: Kontrol ke dokter gigi | %s | 16.30 | sekali | pribadi\nJAWAB: Kucatat ya, tiga hari lagi jam setengah lima sore. Yang ini kusimpan di HP ini saja.' % hari(s, 3))
         if mode == 'musik': return kalau('DENGAR: setelin musik buat belajar dua puluh lima menit\nSUASANA: semangat\nMUSIK: %s\nJAWAB: Siap, selamat belajar ya Bimo!' % KEADAAN['judul'])
+        if mode == 'tingkah': return kalau('DENGAR: jadi transparan dong\nSUASANA: senang\nTINGKAH: %s\nJAWAB: Oke, aku jadi bening ya!' % KEADAAN['judul'])
         if mode == 'nama': return kalau('DENGAR: namamu sekarang Mimi ya\nSUASANA: senang\nNAMA: rona | Mimi\nNAMA: bimo | Kak Bimo\nJAWAB: Asyik, mulai sekarang aku Mimi!')
         if mode == 'cari' and 'Potongan obrolan lama' not in s: return kalau('DENGAR: waktu itu aku nanya apa soal flow cytometry\nCARI: flow cytometry sel')
         if mode == 'cari': k = s.split('Potongan obrolan lama')[1].split('\n\n')[0]; LOG.write('OBROLAN LAMA ' + k[:300].replace('\n', ' / ') + '\n'); return kalau('DENGAR: waktu itu aku nanya apa soal flow cytometry\nSUASANA: senang\nJAWAB: %s' % ('Kamu minta dijelaskan flow cytometry, cara menghitung sel satu per satu.' if 'Flow cytometry itu' in k else 'Belum ketemu.'))
@@ -115,7 +116,7 @@ class H(BaseHTTPRequestHandler):
             if mode == 'cara' and any('behavior' in f for f in F): return tutup(1007, "Invalid JSON payload received. Unknown name \"behavior\" at 'setup.tools[0].function_declarations[0]': Cannot find field.")
             if mode == 'jatah': return tutup(1011, 'You exceeded your current quota, please check your plan and billing details.')
             if mode == 'diam': time.sleep(30); return
-            benar = s['model'] == 'models/gemini-3.8-live' and g.get('responseModalities') == ['AUDIO'] and 'voiceName' in g['speechConfig']['voiceConfig']['prebuiltVoiceConfig'] and s['realtimeInputConfig']['automaticActivityDetection']['disabled'] is True and 'inputAudioTranscription' in s and len(F) == 5 and 'key=' in self.path
+            benar = s['model'] == 'models/gemini-3.8-live' and g.get('responseModalities') == ['AUDIO'] and 'voiceName' in g['speechConfig']['voiceConfig']['prebuiltVoiceConfig'] and s['realtimeInputConfig']['automaticActivityDetection']['disabled'] is True and 'inputAudioTranscription' in s and len(F) == 6 and 'key=' in self.path
             L('tersambung, kunci %d huruf, bentuk %s, petunjuk %d huruf' % (len(self.path.split('key=')[1]), 'BENAR' if benar else 'SALAH ' + json.dumps(s)[:900], len(pet))); time.sleep(0.4); kirim({'setupComplete': {}}); pcm = b''; mulai = 0; giliran = 0
             def jawab(dengar, teks, detik=None):
                 if dengar: kirim({'serverContent': {'inputTranscription': {'text': dengar}}})
@@ -145,6 +146,7 @@ class H(BaseHTTPRequestHandler):
                 elif mode == 'lewat': h = tugas('catat_pengingat', {'judul': 'Rapat', 'tanggal': '2026-01-05', 'jam': '08.00'}); jawab('ingatkan aku tadi pagi', 'Waktunya sudah lewat, mau kuingatkan kapan?' if 'lewat' in h else 'SALAH')
                 elif mode == 'hapus': k = re.search(r'\[(\d+)\] ' + re.escape(judul), pet); h = tugas('hapus_pengingat', {'nomor': int(k[1]) if k else 77}); jawab('batalin ya', 'Oke, sudah kuhapus.' if h.startswith('berhasil') else 'Belum bisa kuhapus.')
                 elif mode == 'musik': h = tugas('setel_musik', {'musik': judul or 'fokus', 'menit': 25}); jawab('setelin musik buat belajar', 'Siap, selamat belajar ya!' if h.startswith('berhasil') else h)
+                elif mode == 'tingkah': h = tugas('lakukan', {'tingkah': judul or 'joget'}); jawab('joget dong', 'Siap, lihat aku ya!' if h.startswith('berhasil') else h)
                 elif mode == 'nama': h = tugas('ganti_nama', {'siapa': 'rona', 'nama': 'Mimi'}); jawab('namamu Mimi ya', 'Asyik, sekarang namaku Mimi!' if h.startswith('berhasil') else h)
                 elif mode == 'cari': h = tugas('cari_obrolan', {'kata': 'flow cytometry'}); jawab('dulu aku nanya apa', 'Kamu pernah minta dijelaskan flow cytometry.' if 'low cytometry' in h else 'Belum ketemu catatannya.')
                 elif mode == 'diamsaja': tugas('setel_musik', {'musik': 'santai'}); kirim({'serverContent': {'turnComplete': True}})

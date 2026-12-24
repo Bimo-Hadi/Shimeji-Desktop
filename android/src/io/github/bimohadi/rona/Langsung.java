@@ -93,6 +93,7 @@ final class Langsung {
             .put(satu("hapus_pengingat", "Menghapus atau membatalkan satu pengingat.", new JSONObject().put("nomor", isian("INTEGER", "nomor di dalam kurung siku dari daftar pengingat")), t, "nomor"))
             .put(satu("setel_musik", "Menyetel atau menghentikan musik.", new JSONObject().put("musik", isian("STRING", "joget, fokus, santai, tidur, berhenti, lanjut, jeda, berikut, sebelum, atau cari")).put("menit", isian("INTEGER", "lamanya, 0 kalau tidak disebut")).put("judul", isian("STRING", "judul lagu atau penyanyi, hanya untuk cari")), t, "musik"))
             .put(satu("ganti_nama", "Mengganti nama.", new JSONObject().put("siapa", isian("STRING", "rona, husky, boneka, atau bimo")).put("nama", isian("STRING", "nama barunya")), t, "siapa", "nama"))
+            .put(satu("lakukan", "Melakukan satu tingkah di layar HP Bimo.", new JSONObject().put("tingkah", isian("STRING", "salah satu dari: " + Gemini.TINGKAH)), t, "tingkah"))
             .put(satu("cari_obrolan", "Membuka catatan obrolan lama dengan Bimo di HP ini.", new JSONObject().put("kata", isian("STRING", "dua sampai lima kata kunci, atau tanggal YYYY-MM-DD")), t, "kata"));
     }
 
