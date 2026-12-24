@@ -244,8 +244,8 @@ static const struct { const char *n; JSCFunction *f; int a; } NF[] = {
 
 // ------------------------------------------------------------------ hidup dan matinya
 static int onInterrupt(JSContext *r, void *o) { return jsUntil > 0 && inti_jam() > jsUntil; }
-static int rusak = 0, gagal = 0; static double kapan[15]; static int kapanN = 0;
-static JSValue panggil(const char *fn, int n, JSValue *av) { JSValue g = JS_GetGlobalObject(cx), f = JS_GetPropertyStr(cx, g, fn); jsUntil = inti_jam() + (!strcmp(fn, "mulai") || !strcmp(fn, "regl") ? 40 : 3); /* menyiapkan kode gambar pertama kali bisa lama di HP */ JSValue r = JS_Call(cx, f, g, n, av); jsUntil = 0; if (JS_IsException(r)) { report(fn); gagal = 1; r = JS_UNDEFINED; } for (int i = 0; i < n; i++) JS_FreeValue(cx, av[i]); JS_FreeValue(cx, f); JS_FreeValue(cx, g); return r; }
+static int rusak = 0, gagal = 0, awal = 0; static double kapan[15]; static int kapanN = 0;
+static JSValue panggil(const char *fn, int n, JSValue *av) { JSValue g = JS_GetGlobalObject(cx), f = JS_GetPropertyStr(cx, g, fn); if (!strcmp(fn, "mulai") || !strcmp(fn, "regl")) awal = 60; else if (awal > 0 && !strcmp(fn, "frame")) awal--; jsUntil = inti_jam() + (awal == 60 ? 40 : awal > 0 ? 15 : 3); /* menyiapkan kode gambar pertama kali, juga gambar-gambar pertamanya, bisa lama di HP */ JSValue r = JS_Call(cx, f, g, n, av); jsUntil = 0; if (JS_IsException(r)) { report(fn); gagal = 1; r = JS_UNDEFINED; } for (int i = 0; i < n; i++) JS_FreeValue(cx, av[i]); JS_FreeValue(cx, f); JS_FreeValue(cx, g); return r; }
 // setelah galat: pulihkan otak Rona. Kalau berulang terus dalam waktu singkat, inti_rusak() memberi tahu pemanggil supaya semuanya dimulai ulang.
 static void periksa(void) { if (!gagal) return; gagal = 0; double now = inti_jam(), old = kapan[kapanN % 15]; kapan[kapanN % 15] = now; kapanN++; inti_pulih++; if (kapanN % 4 == 0) JS_RunGC(rt); JS_FreeValue(cx, panggil("pulih", 0, NULL)); if (gagal || (kapanN > 15 && now - old < 10)) { gagal = 0; rusak = 1; } }
 int inti_rusak(void) { return rusak; }
