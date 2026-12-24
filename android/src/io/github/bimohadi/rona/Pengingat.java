@@ -36,12 +36,14 @@ import org.json.JSONObject;
 final class Pengingat {
     static final String REPO = "Bimo-Hadi/Shimeji-Desktop", API = "https://api.github.com/repos/" + REPO + "/issues?state=open&per_page=100&creator=Bimo-Hadi", ISU = "https://github.com/" + REPO + "/issues", HALAMAN = "https://bimo-hadi.github.io/Shimeji-Desktop/";
     static final String ALARM = "io.github.bimohadi.rona.ALARM", SUDAH = "io.github.bimohadi.rona.SUDAH", NANTI = "io.github.bimohadi.rona.NANTI", GESER = "io.github.bimohadi.rona.GESER";
+    /** nomor pengingat yang hanya ada di HP ini dimulai dari sini, jauh di atas nomor issue */
+    static final int LOKAL = 900001;
     private static final int KERJA = 7;
     private static final ExecutorService antre = Executors.newSingleThreadExecutor(r -> { Thread t = new Thread(r, "Pengingat"); t.setPriority(Thread.MIN_PRIORITY); return t; });
     private static final Handler utama = new Handler(Looper.getMainLooper());
 
     /** satu baris daftar */
-    static final class Isi { int id; String judul, waktu, lengkap, ulang, url; boolean lewat, sudah; }
+    static final class Isi { int id; String judul, waktu, lengkap, ulang, url; boolean lewat, sudah; boolean diHp() { return id >= LOKAL; } }
     static volatile List<Isi> daftar = new ArrayList<>();
     static volatile boolean terbaca, sedang;
     /** 0 = baik, 1 = tidak tersambung, 2 = dibatasi GitHub, 3 = repo tidak terbaca */
@@ -64,15 +66,15 @@ final class Pengingat {
 
     static void segar(Context c0, Runnable selesai) {
         final Context c = c0.getApplicationContext(); if (sedang) { if (selesai != null) utama.post(selesai); return; } sedang = true;
-        antre.execute(() -> { try { baca(c); hitungDi(c, false); } catch (RuntimeException e) { Log.w("Rona", "pengingat", e); } finally { sedang = false; utama.post(() -> { Layanan.kabarkan(); if (selesai != null) selesai.run(); }); } });
+        antre.execute(() -> { try { baca(c); kirimTertunda(c); hitungDi(c, false); } catch (RuntimeException e) { Log.w("Rona", "pengingat", e); } finally { sedang = false; utama.post(() -> { Layanan.kabarkan(); if (selesai != null) selesai.run(); }); } });
     }
 
     private static void baca(Context c) {
         Setelan s = new Setelan(c); HttpURLConnection k = null;
         try {
-            k = (HttpURLConnection) new URL(API).openConnection(); k.setConnectTimeout(9000); k.setReadTimeout(12000); k.setRequestProperty("Accept", "application/vnd.github+json"); k.setRequestProperty("User-Agent", "Rona-Shimeji-Desktop"); String et = s.isi("etag", ""); if (!et.isEmpty() && !s.isi("kabar", "").isEmpty()) k.setRequestProperty("If-None-Match", et);
-            int kode = k.getResponseCode(); if (kode == 200) { ByteArrayOutputStream o = new ByteArrayOutputStream(); byte[] b = new byte[16384]; try (InputStream i = k.getInputStream()) { int n; while ((n = i.read(b)) > 0) { o.write(b, 0, n); if (o.size() > 4 << 20) throw new IOException("terlalu besar"); } } String t = o.toString("UTF-8"); String r = ringkas(t); boolean beda = !r.equals(s.isi("kabar", "")); s.tulis("kabar", r); String e = k.getHeaderField("ETag"); s.tulis("etag", e == null ? "" : e); if (beda) utama.post(() -> { if (Layanan.ini != null) Layanan.ini.kabarBaru(r); }); }
-            galat = kode == 200 || kode == 304 ? 0 : kode == 403 || kode == 429 ? 2 : kode == 404 ? 3 : 1; if (galat == 0) s.waktu("kabarWaktu", System.currentTimeMillis()); else s.waktu("kabarWaktu", System.currentTimeMillis() - 10 * 60000L);
+            k = (HttpURLConnection) new URL(API).openConnection(); k.setConnectTimeout(9000); k.setReadTimeout(12000); k.setRequestProperty("Accept", "application/vnd.github+json"); k.setRequestProperty("User-Agent", "Rona-Shimeji-Desktop"); String izin = Kunci.baca(s, Kunci.GITHUB); if (!izin.isEmpty()) k.setRequestProperty("Authorization", "Bearer " + izin); String et = s.isi("etag", ""); if (!et.isEmpty() && !s.isi("kabar", "").isEmpty()) k.setRequestProperty("If-None-Match", et);
+            int kode = k.getResponseCode(); if (kode == 200) { ByteArrayOutputStream o = new ByteArrayOutputStream(); byte[] b = new byte[16384]; try (InputStream i = k.getInputStream()) { int n; while ((n = i.read(b)) > 0) { o.write(b, 0, n); if (o.size() > 4 << 20) throw new IOException("terlalu besar"); } } String t = o.toString("UTF-8"); String r = ringkas(t); boolean beda = !r.equals(s.isi("kabar", "")); s.tulis("kabar", r); String e = k.getHeaderField("ETag"); s.tulis("etag", e == null ? "" : e); if (beda) kabarkan(s); }
+            if (kode == 401 && !izin.isEmpty()) { Kunci.simpan(s, Kunci.GITHUB, ""); Log.w("Rona", "izin GitHub sudah tidak berlaku"); } galat = kode == 200 || kode == 304 ? 0 : kode == 403 || kode == 429 ? 2 : kode == 404 ? 3 : 1; if (galat == 0) s.waktu("kabarWaktu", System.currentTimeMillis()); else s.waktu("kabarWaktu", System.currentTimeMillis() - 10 * 60000L);
         } catch (IOException | JSONException e) { galat = 1; Log.i("Rona", "GitHub belum terbaca: " + e); } finally { if (k != null) k.disconnect(); }
     }
 
@@ -83,12 +85,44 @@ final class Pengingat {
         return o.toString();
     }
 
+    /** yang dari GitHub ditambah yang hanya ada di HP ini */
+    static String semua(Setelan s) {
+        String a = s.isi("kabar", ""), b = s.isi("lokal", "[]"); if (b.equals("[]")) return a; try { JSONArray o = a.isEmpty() ? new JSONArray() : new JSONArray(a), l = new JSONArray(b); for (int i = 0; i < l.length(); i++) o.put(l.getJSONObject(i)); return o.toString(); } catch (JSONException e) { Log.w("Rona", "catatan di HP", e); return a; }
+    }
+    private static void kabarkan(Setelan s) { final String t = semua(s); utama.post(() -> { if (Layanan.ini != null && !t.isEmpty()) Layanan.ini.kabarBaru(t); }); }
+
+    // ------------------------------------------------------------------ menambah dan menutup
+    interface Hasil { void selesai(boolean diGithub); }
+    /** disimpan di GitHub kalau izinnya ada. Kalau tidak ada atau internetnya mati, disimpan di HP ini dan tetap berbunyi */
+    static void tambah(Context c0, final String judul, final String tanggal, final String jam, final String ulang, final boolean hanyaHp, final Hasil h) {
+        final Context c = c0.getApplicationContext(); antre.execute(() -> { Setelan s = new Setelan(c); boolean ada = Kunci.github(s) && !hanyaHp, jadi = false; try { String isi = isian(tanggal, jam, ulang); jadi = ada && kirimSatu(s, judul, isi); if (!jadi) { JSONArray l = new JSONArray(s.isi("lokal", "[]")); int n = LOKAL; for (int i = 0; i < l.length(); i++) n = Math.max(n, l.getJSONObject(i).getInt("number") + 1); l.put(new JSONObject().put("number", n).put("title", judul).put("body", isi).put("state", "open").put("created_at", "").put("html_url", "").put("user", new JSONObject().put("login", "Bimo-Hadi")).put("kirim", ada ? 1 : 0)); s.tulis("lokal", l.toString()); } } catch (JSONException e) { Log.w("Rona", "tambah", e); } kabarkan(s); hitungDi(c, false); final boolean q = jadi; utama.post(() -> { Layanan.kabarkan(); if (h != null) h.selesai(q); }); });
+    }
+    private static String isian(String tanggal, String jam, String ulang) { return "Tanggal: " + tanggal + "\nJam: " + jam + "\nUlangi: " + ulang + "\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan."; }
+
+    private static int galatIzin; /** 0 = baik, 401 = izinnya salah, 403 atau 404 = izinnya kurang */
+    static int galatIzin() { return galatIzin; }
+    private static JSONObject github(Setelan s, String cara, String jalur, JSONObject badan) throws IOException, JSONException {
+        HttpURLConnection k = (HttpURLConnection) new URL(dasar + jalur).openConnection(); try { k.setConnectTimeout(9000); k.setReadTimeout(15000); if (cara.equals("PATCH")) { try { k.setRequestMethod("PATCH"); } catch (java.net.ProtocolException e) { k.setRequestMethod("POST"); k.setRequestProperty("X-HTTP-Method-Override", "PATCH"); } } else k.setRequestMethod(cara); k.setRequestProperty("Authorization", "Bearer " + Kunci.baca(s, Kunci.GITHUB)); k.setRequestProperty("Accept", "application/vnd.github+json"); k.setRequestProperty("X-GitHub-Api-Version", "2022-11-28"); k.setRequestProperty("User-Agent", "Rona-Shimeji-Desktop"); if (badan != null) { byte[] b = badan.toString().getBytes(StandardCharsets.UTF_8); k.setDoOutput(true); k.setRequestProperty("Content-Type", "application/json; charset=utf-8"); k.setFixedLengthStreamingMode(b.length); k.getOutputStream().write(b); k.getOutputStream().close(); }
+            int kode = k.getResponseCode(); galatIzin = kode < 300 ? 0 : kode; if (kode >= 300) { Log.w("Rona", "GitHub menolak: " + kode); return null; } ByteArrayOutputStream o = new ByteArrayOutputStream(); byte[] q = new byte[8192]; int n; try (InputStream i = k.getInputStream()) { while ((n = i.read(q)) > 0) o.write(q, 0, n); } return new JSONObject(o.toString("UTF-8")); } finally { k.disconnect(); }
+    }
+    static String dasar = "https://api.github.com/repos/" + REPO;
+    private static boolean kirimSatu(Setelan s, String judul, String isi) { try { JSONObject o = github(s, "POST", "/issues", new JSONObject().put("title", judul).put("body", isi).put("labels", new JSONArray().put("pengingat"))); if (o == null) return false; JSONArray a = new JSONArray(s.isi("kabar", "[]").isEmpty() ? "[]" : s.isi("kabar", "[]")), r = new JSONArray(ringkas(new JSONArray().put(o).toString())); if (r.length() > 0) a.put(r.getJSONObject(0)); s.tulis("kabar", a.toString()); s.tulis("etag", ""); return true; } catch (IOException | JSONException e) { Log.i("Rona", "belum terkirim ke GitHub: " + e); return false; } }
+    /** yang tadi belum terkirim karena internetnya mati, dikirim menyusul */
+    private static void kirimTertunda(Context c) { Setelan s = new Setelan(c); if (!Kunci.github(s) || galat != 0) return; try { JSONArray l = new JSONArray(s.isi("lokal", "[]")), sisa = new JSONArray(); boolean ubah = false; for (int i = 0; i < l.length(); i++) { JSONObject o = l.getJSONObject(i); if (o.optInt("kirim") == 1 && kirimSatu(s, o.getString("title"), o.getString("body"))) ubah = true; else sisa.put(o); } if (ubah) { s.tulis("lokal", sisa.toString()); kabarkan(s); } } catch (JSONException e) { Log.w("Rona", "kirim", e); } }
+
+    /** selesai atau dibatalkan. false = harus ditutup sendiri di GitHub, karena izinnya belum ada */
+    static void tutup(Context c0, final int id, final Hasil h) {
+        final Context c = c0.getApplicationContext(); antre.execute(() -> { Setelan s = new Setelan(c); boolean jadi = false; String mana = id >= LOKAL ? "lokal" : "kabar"; try { if (id >= LOKAL || Kunci.github(s) && github(s, "PATCH", "/issues/" + id, new JSONObject().put("state", "closed")) != null) { JSONArray a = new JSONArray(s.isi(mana, "[]")), o = new JSONArray(); for (int i = 0; i < a.length(); i++) if (a.getJSONObject(i).getInt("number") != id) o.put(a.getJSONObject(i)); s.tulis(mana, o.toString()); s.tulis("etag", ""); jadi = true; for (android.service.notification.StatusBarNotification q : c.getSystemService(NotificationManager.class).getActiveNotifications()) if (q.getTag() != null && q.getTag().startsWith(id + "@")) c.getSystemService(NotificationManager.class).cancel(q.getTag(), q.getId()); } } catch (IOException | JSONException e) { Log.i("Rona", "belum bisa ditutup: " + e); } if (jadi) { kabarkan(s); hitungDi(c, false); } final boolean q = jadi; utama.post(() -> { Layanan.kabarkan(); if (h != null) h.selesai(q); }); });
+    }
+    /** mencoba izin GitHub yang baru ditempel */
+    static void cobaIzin(Context c0, final Gemini.Kode h) { final Setelan s = new Setelan(c0.getApplicationContext()); antre.execute(() -> { int k; try { k = github(s, "GET", "", null) != null ? Gemini.BAIK : galatIzin == 401 ? Gemini.KUNCI : Gemini.GANGGUAN; } catch (IOException | JSONException e) { k = Gemini.JARINGAN; } final int q = k; utama.post(() -> h.selesai(q, "")); }); }
+
     // ------------------------------------------------------------------ menghitung jadwal
     static void hitung(Context c0, boolean alarm) { final Context c = c0.getApplicationContext(); antre.execute(() -> { try { hitungDi(c, alarm); } catch (RuntimeException e) { Log.w("Rona", "jadwal", e); } utama.post(Layanan::kabarkan); }); }
     static void hitungSekarang(Context c, boolean alarm) { hitungDi(c.getApplicationContext(), alarm); utama.post(Layanan::kabarkan); }
 
     private static synchronized void hitungDi(Context c, boolean alarm) {
-        Setelan s = new Setelan(c); String kabar = s.isi("kabar", ""); if (kabar.isEmpty()) { terbaca = false; daftar = new ArrayList<>(); return; }
+        Setelan s = new Setelan(c); String kabar = semua(s); if (kabar.isEmpty()) { terbaca = false; daftar = new ArrayList<>(); return; }
         try {
             Inti.siapkan(c.getAssets()); double now = kini(); JSONObject seen = new JSONObject(s.isi("lihat", "{}")); JSONObject q = new JSONObject().put("kabar", kabar).put("now", now).put("ok", new JSONArray(s.isi("ok", "[]"))).put("lihat", seen).put("en", s.inggris());
             String t = Inti.s(Inti.jadwal(Inti.b(q.toString()))); if (t == null) return; JSONObject r = new JSONObject(t); if (r.has("galat")) return;
@@ -142,7 +176,7 @@ final class Pengingat {
 
     /** alamat formulir GitHub yang sudah terisi, sama dengan yang dibuat halaman webnya */
     static Uri alamat(String judul, String tanggal, String jam, String ulang) {
-        String isi = "Tanggal: " + tanggal + "\nJam: " + jam + "\nUlangi: " + ulang + "\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan.";
+        String isi = isian(tanggal, jam, ulang);
         return Uri.parse(ISU + "/new").buildUpon().appendQueryParameter("labels", "pengingat").appendQueryParameter("title", judul).appendQueryParameter("body", isi).build();
     }
 }

@@ -11,25 +11,31 @@ import javax.crypto.KeyGenerator;
 import javax.crypto.SecretKey;
 import javax.crypto.spec.GCMParameterSpec;
 
-/** Kunci Gemini milik Bimo. Disimpan terenkripsi di HP ini saja; kunci enkripsinya dijaga Android dan tidak bisa disalin keluar. */
+/** Kunci Gemini dan izin GitHub milik Bimo. Disimpan terenkripsi di HP ini saja; kunci enkripsinya dijaga Android dan tidak bisa disalin keluar. */
 final class Kunci {
-    private static final String NAMA = "rona-gemini", ISI = "kunciGemini";
-    private static String cadangan;
+    static final String GEMINI = "kunciGemini", GITHUB = "kunciGithub"; private static final String NAMA = "rona-gemini";
+    private static final java.util.Map<String, String> cadangan = new java.util.HashMap<>();
     private Kunci() { }
 
-    static synchronized String baca(Setelan s) {
-        if (cadangan != null) return cadangan; String t = s.isi(ISI, ""); if (t.isEmpty()) return cadangan = "";
-        try { if (t.startsWith("p:")) return cadangan = new String(Base64.decode(t.substring(2), Base64.NO_WRAP), StandardCharsets.UTF_8); byte[] b = Base64.decode(t, Base64.NO_WRAP); Cipher c = Cipher.getInstance("AES/GCM/NoPadding"); c.init(Cipher.DECRYPT_MODE, rahasia(), new GCMParameterSpec(128, b, 0, 12)); return cadangan = new String(c.doFinal(b, 12, b.length - 12), StandardCharsets.UTF_8); }
-        catch (Exception e) { Log.w("Rona", "kunci tidak terbaca, perlu ditempel lagi: " + e.getClass().getSimpleName()); return cadangan = ""; }
+    static String baca(Setelan s) { return baca(s, GEMINI); }
+    static synchronized String baca(Setelan s, String mana) {
+        String ada = cadangan.get(mana); if (ada != null) return ada; ada = buka(s.isi(mana, "")); cadangan.put(mana, ada); return ada;
+    }
+    private static String buka(String t) {
+        if (t.isEmpty()) return "";
+        try { if (t.startsWith("p:")) return new String(Base64.decode(t.substring(2), Base64.NO_WRAP), StandardCharsets.UTF_8); byte[] b = Base64.decode(t, Base64.NO_WRAP); Cipher c = Cipher.getInstance("AES/GCM/NoPadding"); c.init(Cipher.DECRYPT_MODE, rahasia(), new GCMParameterSpec(128, b, 0, 12)); return new String(c.doFinal(b, 12, b.length - 12), StandardCharsets.UTF_8); }
+        catch (Exception e) { Log.w("Rona", "kunci tidak terbaca, perlu ditempel lagi: " + e.getClass().getSimpleName()); return ""; }
     }
 
-    static synchronized void simpan(Setelan s, String kunci) {
-        cadangan = kunci; if (kunci.isEmpty()) { s.tulis(ISI, ""); return; } byte[] isi = kunci.getBytes(StandardCharsets.UTF_8);
-        try { Cipher c = Cipher.getInstance("AES/GCM/NoPadding"); c.init(Cipher.ENCRYPT_MODE, rahasia()); byte[] iv = c.getIV(), k = c.doFinal(isi), o = new byte[12 + k.length]; System.arraycopy(iv, 0, o, 0, 12); System.arraycopy(k, 0, o, 12, k.length); s.tulis(ISI, Base64.encodeToString(o, Base64.NO_WRAP)); }
-        catch (Exception e) { Log.w("Rona", "penyimpan kunci HP tidak bisa dipakai: " + e.getClass().getSimpleName()); s.tulis(ISI, "p:" + Base64.encodeToString(isi, Base64.NO_WRAP)); } // tetap hanya bisa dibaca aplikasi ini
+    static void simpan(Setelan s, String kunci) { simpan(s, GEMINI, kunci); }
+    static synchronized void simpan(Setelan s, String mana, String kunci) {
+        cadangan.put(mana, kunci); if (kunci.isEmpty()) { s.tulis(mana, ""); return; } byte[] isi = kunci.getBytes(StandardCharsets.UTF_8);
+        try { Cipher c = Cipher.getInstance("AES/GCM/NoPadding"); c.init(Cipher.ENCRYPT_MODE, rahasia()); byte[] iv = c.getIV(), k = c.doFinal(isi), o = new byte[12 + k.length]; System.arraycopy(iv, 0, o, 0, 12); System.arraycopy(k, 0, o, 12, k.length); s.tulis(mana, Base64.encodeToString(o, Base64.NO_WRAP)); }
+        catch (Exception e) { Log.w("Rona", "penyimpan kunci HP tidak bisa dipakai: " + e.getClass().getSimpleName()); s.tulis(mana, "p:" + Base64.encodeToString(isi, Base64.NO_WRAP)); } // tetap hanya bisa dibaca aplikasi ini
     }
 
     static boolean ada(Setelan s) { return !baca(s).isEmpty(); }
+    static boolean github(Setelan s) { return !baca(s, GITHUB).isEmpty(); }
 
     private static SecretKey rahasia() throws Exception {
         KeyStore k = KeyStore.getInstance("AndroidKeyStore"); k.load(null); if (k.containsAlias(NAMA)) return (SecretKey) k.getKey(NAMA, null);

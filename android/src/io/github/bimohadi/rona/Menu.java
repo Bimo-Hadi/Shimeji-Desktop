@@ -51,6 +51,11 @@ final class Menu {
             else if (t <= aman.height() && badan.right + sela + w <= aman.right) { x = badan.right + sela; y = datar; muat = true; }
             if (muat) { kolom = n; lebar = w; tinggi = t; break; }
         }
+        // tidak ada yang muat utuh: dipakai tempat kosong yang paling luas dan menunya bisa digulir. Menutupi Rona hanya kalau dia hampir sebesar layar
+        if (!muat) {
+            int[][] r = {{aman.left, aman.top, aman.right, badan.top - sela}, {aman.left, badan.bottom + sela, aman.right, aman.bottom}, {aman.left, aman.top, badan.left - sela, aman.bottom}, {badan.right + sela, aman.top, aman.right, aman.bottom}}; long luas = 0;
+            for (int i = 0; i < 4; i++) { int w = r[i][2] - r[i][0], t = r[i][3] - r[i][1], n = 0; for (int q : new int[]{6, 4, 3, 2}) if (g.dp(q * 128 + 28 + 2 * TEPI) <= w) { n = q; break; } if (n == 0 && w >= Math.min(g.dp(280), aman.width())) n = 2; if (n == 0 || t < g.dp(190)) continue; int lw = Math.min(g.dp(n * 128 + 28 + 2 * TEPI), w), lt = Math.min(g.dp(((ISI.length + n - 1) / n) * 51 + 124 + 2 * TEPI), t); if ((long) lw * lt <= luas) continue; luas = (long) lw * lt; kolom = n; lebar = lw; tinggi = lt; x = Math.min(Math.max(badan.centerX() - lw / 2, r[i][0]), r[i][2] - lw); y = i == 0 ? r[i][3] - lt : i == 1 ? r[i][1] : Math.min(Math.max(badan.centerY() - lt / 2, r[i][1]), r[i][3] - lt); muat = true; }
+        }
         if (!muat) { kolom = pilihan[0]; lebar = Math.min(g.dp(kolom * 128 + 28 + 2 * TEPI), aman.width()); tinggi = Math.min(g.dp(((ISI.length + kolom - 1) / kolom) * 51 + 124 + 2 * TEPI), aman.height()); x = Math.min(Math.max(badan.centerX() - lebar / 2, aman.left), aman.right - lebar); y = Math.max(Math.min(badan.top - sela - tinggi, aman.bottom - tinggi), aman.top); }
 
         LinearLayout k = g.tegak(); k.setPadding(g.dp(12), g.dp(12), g.dp(12), g.dp(12)); k.setBackground(g.kotak(Gaya.PUTIH, 24, Gaya.GARIS)); k.setElevation(g.dp(5)); k.setClipToOutline(true);
@@ -61,7 +66,7 @@ final class Menu {
         ScrollView gulir = new ScrollView(c); gulir.setVerticalScrollBarEnabled(false); gulir.setClipToPadding(false); int tepi = g.dp(TEPI); gulir.setPadding(tepi, tepi, tepi, tepi); gulir.addView(k);
         akar = new FrameLayout(c) { @Override public boolean dispatchTouchEvent(MotionEvent e) { if (e.getActionMasked() == MotionEvent.ACTION_OUTSIDE) { tutup(); return true; } return super.dispatchTouchEvent(e); } }; akar.addView(gulir);
         // tulisan yang lebih besar (pengaturan huruf HP) bisa membuat tombolnya lebih tinggi dari perkiraan
-        gulir.measure(View.MeasureSpec.makeMeasureSpec(lebar, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED)); int nyata = Math.min(gulir.getMeasuredHeight(), aman.height()); if (y + tinggi <= badan.top) y += tinggi - nyata; tinggi = nyata; y = Math.max(Math.min(y, aman.bottom - tinggi), aman.top);
+        gulir.measure(View.MeasureSpec.makeMeasureSpec(lebar, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED)); int nyata = gulir.getMeasuredHeight(); if (y + tinggi <= badan.top) { nyata = Math.min(nyata, badan.top - sela - aman.top); y = badan.top - sela - nyata; } else if (y >= badan.bottom) nyata = Math.min(nyata, aman.bottom - y); tinggi = Math.min(nyata, aman.height()); y = Math.max(Math.min(y, aman.bottom - tinggi), aman.top);
 
         WindowManager.LayoutParams p = new WindowManager.LayoutParams(lebar, tinggi, x, y, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, Jendela.BENDERA, PixelFormat.TRANSLUCENT); Jendela.dasar(p); p.setTitle("Rona menu");
         k.setAlpha(0); k.setScaleX(.92f); k.setScaleY(.92f); k.setPivotX(Math.min(Math.max(badan.centerX() - x, 0), lebar)); k.setPivotY(Math.min(Math.max(badan.centerY() - y, 0), tinggi));

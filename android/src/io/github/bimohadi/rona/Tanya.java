@@ -40,8 +40,10 @@ public final class Tanya extends Activity {
     @Override protected void onResume() { super.onResume(); mulai(); }
     @Override protected void onPause() { super.onPause(); if (d != null) { d.batal(); d = null; if (!terkirim && !isChangingConfigurations()) finish(); } }
     @Override protected void onStop() { super.onStop(); if (!isChangingConfigurations()) finish(); }
-    @Override protected void onDestroy() { if (ini == this) ini = null; if (d != null) d.batal(); if (Layanan.ini != null) { Layanan.ini.alas(0); if (!terkirim && isFinishing()) Layanan.ini.batalTanya(); } super.onDestroy(); }
-    @Override public void finish() { super.finish(); overridePendingTransition(0, 0); }
+    @Override protected void onDestroy() { beres(); super.onDestroy(); }
+    @Override public void finish() { beres(); super.finish(); overridePendingTransition(0, 0); }
+    /** langsung dibereskan begitu kartunya ditutup, tidak menunggu Android membuang halamannya */
+    private boolean sudahBeres; private void beres() { if (sudahBeres) return; sudahBeres = true; if (ini == this) ini = null; if (d != null) { d.batal(); d = null; } if (Layanan.ini != null) { Layanan.ini.alas(0); if (!terkirim) Layanan.ini.batalTanya(); } }
 
     private String t(String id, String en) { return s.t(id, en); }
     private String tolakan() { return t("Mikrofonnya belum diizinkan, jadi ketik saja.", "The microphone is not allowed, so just type."); }
