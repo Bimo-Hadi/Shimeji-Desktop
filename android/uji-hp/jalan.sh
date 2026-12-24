@@ -72,7 +72,7 @@ skenario_dasar() {
   js "coba(JSON.stringify({judul:'Seminar proposal skripsi',isi:'Tanggal: 2026-12-28\nJam: 09.00'}))"; sleep 6; foto 26_miring_papan; a shell settings put system user_rotation 1; a shell am start -n $P/.Utama >/dev/null; sleep 9; foto 27_miring_halaman; a shell input swipe $((H*5/100)) $((W*80/100)) $((H*5/100)) $((W*20/100)) 400; sleep 2; foto 28_miring_halaman2
   a shell settings put system user_rotation 3; sleep 7; foto 29_miring_balik; a shell settings put system user_rotation 0; sleep 7; foto 30_tegak_lagi
   # semua perintah menu
-  a shell input keyevent 3; for n in 1 12 17 3 11 13 16 4 15 10 5 7 7 18 6 6 8 8 14 14 19 19 9 2; do a shell am broadcast -a rona.uji --ei suruh $n >/dev/null; sleep 3; done; foto 31_perintah; log "sesudah semua perintah: $(a logcat -d -s RonaUji | grep 'fps |' | tail -1 | cut -c34-)"
+  a shell input keyevent 3; for n in 1 12 17 3 11 13 16 4 15 10 5 7 7 18 6 6 8 8 14 14 19 19 9 96 90 92 92 95 95 2; do a shell am broadcast -a rona.uji --ei suruh $n >/dev/null; sleep 3; done; foto 31_perintah; log "sesudah semua perintah: $(a logcat -d -s RonaUji | grep 'fps |' | tail -1 | cut -c34-)"
   # layar mati lalu hidup
   a shell input keyevent 26; sleep 5; a shell input keyevent 26; sleep 1; a shell wm dismiss-keyguard; sleep 4; foto 32_bangun; log "bangun: $(jendela | grep -c 'Rona [0-5]')"
   # bahasa Inggris
@@ -102,6 +102,9 @@ keadaan() { a shell am broadcast -n $P/.UjiTerima --ez keadaan true >/dev/null; 
 tulisan() { a shell am broadcast -n $P/.UjiTerima --es tulis "$(printf '%s' "$1" | base64 -w0)" >/dev/null; }
 balon() { log "$1: balon $(tanya "brain.bubble&&brain.bubble.L?brain.bubble.L.join(' '):brain.bubble?brain.bubble.s:''")"; }
 dua() { local x; x=$(badan 0 0.9); a shell "(input tap $x &); sleep 0.12; input tap $x"; log "ketuk dua kali di $x"; }
+# menekan tombol di menu Rona dengan jari sungguhan (letaknya ditanyakan ke aplikasinya)
+tekan() { local x; a shell am broadcast -n $P/.UjiTerima --es letak "'$1'" >/dev/null; sleep 0.9; x=$(a logcat -d -s RonaUji | grep -o 'letak [0-9]* [0-9]* .*' | tail -1 | tr -d '\r'); log "tekan '$1': $x"; x=$(echo "$x" | awk '{print $2,$3}'); [ -n "$x" ] && a shell input tap $x; }
+layanan_hantu() { a shell am broadcast -a rona.uji --ei suruh 95 >/dev/null; sleep ${1:-2}; }
 isi_daftar() { a shell am broadcast -n $P/.UjiTerima --ez daftar true >/dev/null; sleep 1; log "$1: $(hasil | sed 's/.*daftar//' | cut -c1-600)"; }
 segarkan() { a shell am broadcast -n $P/.UjiTerima --ez segar true >/dev/null; sleep ${1:-2.5}; }
 # bertanya ke Gemini
@@ -161,14 +164,14 @@ skenario_langsung() {
   # 7. tanpa internet
   a shell am broadcast -n $P/.UjiTerima --es musik berhenti >/dev/null; a shell svc wifi disable; a shell svc data disable; sleep 4; log "jaringan: $(a shell dumpsys connectivity | grep -m1 -o 'Active default network: .*')"; for q in "ingatkan aku besok jam 7 pagi olahraga" "jadwalku apa aja" "setel musik fokus" "stop musik" "jelaskan ELISA"; do catat jawab; tulisan "$q"; tunggu jawab 20; sleep 0.8; balon "luring: $q"; selesai_bicara; sleep 2; done; foto 18_tanpa_internet; isi_daftar "luring"; keadaan "luring"; catat dengar jawab; dua; sleep 6; foto 19_dengar_tanpa_internet
   # 8. halaman obrolan
-  a shell svc wifi enable; a shell svc data enable; a shell input keyevent 3; a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Buka obrolan" 14; foto 20_kartu_tanya; ketuk "Buka obrolan"; sleep 3; foto 21_obrolan; ketuk "Cari di semua"; sleep 1; a shell input text "flow"; sleep 2; foto 22_cari; a shell input keyevent 4; sleep 1; ketuk "Hapus"; sleep 1; foto 23_yakin; ketuk "Yakin?"; sleep 2; keadaan "satu dihapus"; ketuk "Hapus semua"; sleep 2; foto 24_hapus_semua; ketuk "Hapus semua"; sleep 2; foto 25_kosong; keadaan "dihapus semua"; cat $O/gemini.txt | cut -c1-420 >> $O/urut.txt; tutup; }
+  a shell svc wifi enable; a shell svc data enable; a shell input keyevent 3; a shell am broadcast -a rona.uji --ei suruh 50 >/dev/null; sleep 3; a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Buka obrolan" 14; foto 20_kartu_tanya; ketuk "Buka obrolan"; sleep 3; foto 21_obrolan; ketuk "Cari di semua"; sleep 1.5; a shell input text "flow"; sleep 2.5; foto 22_cari; a shell input keyevent 4; sleep 1.5; ketuk "Hapus"; sleep 1; foto 23_yakin; ketuk "Yakin?"; sleep 2; keadaan "satu dihapus"; ketuk "Hapus semua"; sleep 2; foto 24_hapus_semua; ketuk "Hapus semua"; sleep 2; foto 25_kosong; keadaan "dihapus semua"; cat $O/gemini.txt | cut -c1-420 >> $O/urut.txt; tutup; }
 
 # musik, nama, dan pengingat yang diucapkan
 skenario_musik() {
   server 3; siapkan; tampilkan; pasang abcdefghijklmnopqrstuvwx; a shell input keyevent 3; a shell am broadcast -n $P/.UjiTerima --ez ukurmusik true >/dev/null; sleep 22; a logcat -d -s RonaUji | grep -o "ukur .*" | tee -a $O/urut.txt
   for m in joget fokus santai tidur; do a shell am broadcast -n $P/.UjiTerima --es musik $m >/dev/null; sleep 5; (T=30 a shell screenrecord --time-limit 9 --bit-rate 16000000 /sdcard/m_$m.mp4 &); sleep 10; foto 01_$m; log "$m: $(tanya brain.act.n) irama $(tanya 'JSON.stringify(brain.irama())')"; keadaan $m; a pull /sdcard/m_$m.mp4 $O/m_$m.mp4 >/dev/null 2>&1; done
-  a shell input keyevent 26; sleep 20; keadaan "layar mati"; a shell dumpsys power | grep -i "rona:" | head -3 | tee -a $O/urut.txt; a shell input keyevent 26; sleep 1; a shell wm dismiss-keyguard; sleep 5; a shell cmd statusbar expand-notifications; sleep 3; foto 02_notifikasi; ketuk "Berhenti"; sleep 3; a shell cmd statusbar collapse; keadaan "dihentikan dari notifikasi"
-  diam 0.5 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 03_menu; log "menu $(jendela | grep menu)"; ketuk "Musik santai"; sleep 4; foto 04_dari_menu; keadaan "dari menu"; diam 0.5 1; a shell am broadcast -a rona.uji --ez menu true >/dev/null; sleep 2.5; foto 05_menu_menyala; ketuk "Musik santai"; sleep 3; keadaan "ditekan lagi"; a shell am broadcast -a rona.uji --ei suruh 12 >/dev/null; sleep 6; foto 06_joget_viral; keadaan "joget viral"; sleep 26; keadaan "joget viral selesai"
+  a shell input keyevent 26; sleep 20; keadaan "layar mati"; a shell dumpsys power | grep -i "rona:" | head -3 | tee -a $O/urut.txt; a shell input keyevent 26; sleep 1; a shell wm dismiss-keyguard; sleep 5; a shell cmd statusbar expand-notifications; sleep 3; foto 02_notifikasi; a shell cmd statusbar collapse; sleep 1; a shell cmd media_session dispatch pause; sleep 2; keadaan "dijeda dari kontrol media"; a shell cmd media_session dispatch play; sleep 2; keadaan "dilanjutkan"; a shell cmd media_session dispatch stop; sleep 2; keadaan "dihentikan dari kontrol media"
+  diam 0.5 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 03_menu; log "menu $(jendela | grep menu)"; tekan "Musik santai"; sleep 4; foto 04_dari_menu; keadaan "dari menu"; diam 0.5 1; a shell am broadcast -a rona.uji --ez menu true >/dev/null; sleep 2.5; foto 05_menu_menyala; tekan "Musik santai"; sleep 3; keadaan "ditekan lagi"; a shell am broadcast -a rona.uji --ei suruh 12 >/dev/null; sleep 6; foto 06_joget_viral; keadaan "joget viral"; sleep 26; keadaan "joget viral selesai"
   # nama
   a shell am start -n $P/.Utama >/dev/null; sleep 4; foto 07_halaman; cari "Simpan nama" 16; foto 08_nama; ketuk "Simpan nama"; python3 - > /tmp/xy.txt <<'PY'
 import re
@@ -230,4 +233,33 @@ print('; '.join(o))"; }
   a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Tambah pengingat" 4; ketuk "Tambah pengingat"; sleep 1.5; cari "Misalnya" 3; ketuk "Misalnya"; sleep 3; foto 04_mengetik_di_halaman; log "mengetik di halamannya: $(jen)"; a shell input keyevent 3; sleep 5; foto 05_pulang; log "pulang sambil mengetik: $(jen)"; aplikasi polos tegak 5; diam 0.5 2; coba "padat sesudah pulang (harusnya 0)" 3
   # pergantian jendela direkam di latar polos, nanti dilihat apakah Rona pernah berkedip
   diam 0.2 1; (T=60 a shell screenrecord --time-limit 40 --bit-rate 24000000 /sdcard/g.mp4 &); sleep 1.5; for n in 17 5 18 12 3 17 14 6; do a shell am broadcast -a rona.uji --ei suruh $n >/dev/null; sleep 4.5; done; sleep 4; a pull /sdcard/g.mp4 $O/gerak.mp4 >/dev/null 2>&1; log "$(a logcat -d -s RonaUji | grep 'fps |' | tail -1 | cut -c34-300)"; tutup; }
+# mode transparan yang dipilih sendiri: selalu bening, semua sentuhan tembus, sampai dikembalikan
+skenario_bening() {
+  siapkan; tampilkan; aplikasi polos tegak 6; sampai() { a logcat -d -s RonaUji | grep -c SAMPAI; }; tolak() { a logcat -d | grep -c "Dropping untrusted touch"; }
+  jen() { a shell dumpsys window windows | tr -d '\r' | python3 -c "
+import re,sys
+o=[]
+for b in re.split(r'\n(?=  Window #)',sys.stdin.read()):
+    m=re.match(r'\s*Window #\d+ Window\{\S+ \S+ Rona (\d|menu)\}',b)
+    if m and 'mHasSurface=true' in b: o.append(m[1]+' alpha='+(re.search(r'alpha=([0-9.]+)',b) or ['','1'])[1]+(' tembus' if 'NOT_TOUCHABLE' in b.split('mAttrs')[1][:900] else ''))
+print('; '.join(o))"; }
+  coba() { local n=$2 s=$(sampai) t=$(tolak) i X; for i in $(seq 1 $n); do [ -n "$3" ] && [ $((i%3)) = 1 ] && a shell am broadcast -a rona.uji --ei suruh $(shuf -n1 -e 1 2 3 4 5 6 10 11 12 13 14 15 16 17 18) >/dev/null; X=$(badan 0 0.9); [ -n "$X" ] && a shell input tap $X; sleep 0.3; done; sleep 0.6; log "$1: sampai ke aplikasi lain $(( $(sampai)-s )) dari $n, ditahan Android $(( $(tolak)-t )) | $(jen)"; }
+  # 1. dinyalakan dari notifikasi
+  diam 0.5 2; coba "padat (harusnya 0)" 3; a shell cmd statusbar expand-notifications; sleep 3; foto 01_notifikasi; ketuk "Transparan"; sleep 2.5; foto 02_sesudah_ditekan; a shell cmd statusbar collapse; sleep 2.5; diam 0.5 2; foto 03_transparan; coba "transparan, diam" 6; coba "transparan, bergerak" 24 ya; foto 04_bergerak
+  diam 0.5 2; K0=$(tanya 'Math.round(brain.x)+","+Math.round(brain.y)'); X=$(badan 0 0.9); a shell input swipe $X $((W*2/10)) $((H*30/100)) 500; sleep 1.5; log "ditarik: dari $K0 ke $(tanya 'Math.round(brain.x)+","+Math.round(brain.y)') (harusnya tetap)"; X=$(badan 0 0.9); a shell input swipe $X $X 1200; sleep 1.5; log "ditekan lama: menu $(jendela | grep -c menu) (harusnya 0)"
+  # 2. menunya masih bisa dipakai dari notifikasi, lalu Rona tetap transparan sesudahnya
+  a shell cmd statusbar expand-notifications; sleep 3; ketuk "Menu"; sleep 1.5; a shell cmd statusbar collapse; sleep 2.5; foto 05_menu; log "menu: $(jen)"; T0=$(tanya 'Math.round(brain.scale*100)'); tekan "Perbesar"; sleep 1; tekan "Perbesar"; sleep 1.5; log "ukuran $T0% -> $(tanya 'Math.round(brain.scale*100)')%"; tekan "Gerakan acak"; sleep 3; log "sesudah menu: $(jen)"; coba "sesudah menu" 5
+  # 3. pengingat waktu transparan: notifikasinya bunyi, papannya kelihatan bening dan tidak menghalangi
+  hari() { a shell date +%F -d @$(( $(a shell date +%s | tr -d '\r') + ${1:-0} )) | tr -d '\r'; }; jam() { a shell date +%H.%M -d @$(( $(a shell date +%s | tr -d '\r') + $1 )) | tr -d '\r'; }; detik() { a shell date +%S | tr -d '\r' | sed 's/^0//'; }; while [ $(detik) -gt 25 ]; do sleep 2; done; J1=$(jam 60); kabar "Seminar proposal skripsi" "$(hari 60)" "$J1" Tidak; while [ "$(jam 0)" != "$J1" ]; do sleep 1; done; sleep 8; foto 06_pengingat; log "papan: $(tanya 'brain.act.n+" "+(brain.sign?1:0)'), notifikasi pengingat $(a shell dumpsys notification --noredact | tr -d '\r' | grep -A40 "pkg=$P" | grep -c 'Seminar proposal')"; coba "waktu papan pengingat" 5; sleep 12; foto 07_sesudah_pengingat
+  # 4. halaman: paling kelihatan (55%) dan paling samar (15%)
+  a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Seberapa kelihatan" 16; foto 08_halaman; read SX SY <<< "$(titik 'Seberapa kelihatan')"; geserke() { a shell input swipe $((W/2)) $((SY + 40*D/160)) $((W*$1/100)) $((SY + 40*D/160)) 500; sleep 1.5; }; geserke 97; foto 09_paling_jelas; aplikasi polos tegak 5; diam 0.5 2; coba "paling jelas, bergerak" 24 ya; foto 10_jelas; a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Seberapa kelihatan" 16; read SX SY <<< "$(titik 'Seberapa kelihatan')"; geserke 3; aplikasi polos tegak 5; diam 0.5 2; foto 11_samar; coba "paling samar" 5
+  # 5. layar diputar, layar mati lalu hidup: masih transparan
+  aplikasi polos miring 9; foto 12_miring; log "miring: $(jen)"; aplikasi polos tegak 9; a shell input keyevent 26; sleep 4; a shell input keyevent 26; sleep 1; a shell wm dismiss-keyguard; sleep 5; diam 0.5 2; coba "sesudah layar mati" 5
+  # 6. tanya lewat kartu waktu transparan
+  server 3; pasang abcdefghijklmnopqrstuvwx; a shell pm grant $P android.permission.RECORD_AUDIO; atur pendek; catat jawab; a shell am broadcast -n $P/.UjiTerima --es tulis "$(printf 'apa itu ELISA' | base64 -w0)" >/dev/null; tunggu jawab 30; sleep 1.5; foto 13_menjawab; coba "waktu menjawab" 4; selesai_bicara
+  # 7. dikembalikan dari notifikasi
+  a shell cmd statusbar expand-notifications; sleep 3; foto 14_notifikasi; ketuk "Bisa disentuh"; sleep 2; a shell cmd statusbar collapse; sleep 3; diam 0.5 2; foto 15_padat; coba "padat lagi (harusnya 0)" 3; diam 0.5 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2; foto 16_menu_lagi; log "ditekan lama: menu $(jendela | grep -c menu) (harusnya 1)"; a shell input tap 6 $((H/3)); sleep 1
+  # 8. asisten HP: tahan tombol home langsung bicara dengan Rona
+  a shell input keyevent 3; sleep 1; a shell cmd role add-role-holder android.app.role.ASSISTANT $P 0 2>&1 | tr -d '\r' | tee -a $O/urut.txt; sleep 3; log "asisten: $(a shell settings get secure assistant | tr -d '\r') peran: $(a shell cmd role get-role-holders android.app.role.ASSISTANT 2>/dev/null | tr -d '\r')"; atur pendek; catat dengar jawab; a shell input keyevent 219; tunggu dengar 20; foto 17_asisten; tunggu jawab 40; sleep 1; foto 18_asisten_jawab; balon "asisten"; selesai_bicara; a shell input keyevent 4; sleep 1
+  a shell am broadcast -a rona.uji --ei suruh 50 >/dev/null; sleep 4; catat dengar jawab; a shell input keyevent --longpress 3; sleep 1; tunggu dengar 20; foto 19_asisten_waktu_sembunyi; tunggu jawab 40; sleep 1; foto 20_jawab; a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "asisten HP ini" 14; foto 21_halaman_asisten; tutup; }
 skenario_$SK

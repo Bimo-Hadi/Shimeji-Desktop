@@ -28,11 +28,12 @@ final class Menu {
     boolean terbuka() { return terbuka; }
 
     // nomor perintah, tulisan Indonesia, Inggris, bit keadaan yang membuatnya menyala (0 = tidak ada)
+    static final int HANTU = 1 << 20;
     private static final Object[][] ISI = {
         {1, "Gerakan acak", "Random move", 0}, {12, "Joget viral", "Viral dance", 0}, {17, "Jelajah layar", "Explore", 0}, {3, "Percobaan lab", "Lab experiment", 0},
         {11, "Main boneka", "Puppet play", 0}, {13, "Main husky", "Husky play", 0}, {16, "Lempar bola", "Throw a ball", 0}, {4, "Kasih camilan", "Give a snack", 0},
         {15, "Kasih tulang", "Give a bone", 0}, {10, "Lihat jam", "Check the time", 0}, {5, "Kacamata lab", "Lab goggles", Setelan.KACAMATA}, {7, "Tidur", "Sleep", Setelan.TIDUR},
-        {18, "Pengingat terdekat", "Next reminder", 0}, {60, "Tambah pengingat", "Add a reminder", 0}, {70, "Pengaturan", "Settings", 0}, {50, "Sembunyikan", "Hide", 0},
+        {18, "Pengingat terdekat", "Next reminder", 0}, {60, "Tambah pengingat", "Add a reminder", 0}, {96, "Sebutkan jadwal", "Read my schedule", 0}, {95, "Transparan", "See-through", HANTU}, {70, "Pengaturan", "Settings", 0}, {50, "Sembunyikan", "Hide", 0},
     };
     private static final int TEPI = 10;
     /** tinggi bagian musik. Di menu yang sempit, tulisan Musik ada di atas tombolnya */

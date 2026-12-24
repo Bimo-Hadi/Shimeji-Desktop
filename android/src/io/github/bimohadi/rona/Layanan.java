@@ -48,7 +48,7 @@ import org.json.JSONObject;
 
 /** Rona yang melayang di atas aplikasi lain. */
 public final class Layanan extends Service implements Panggung.Pendengar, Jendela.Induk, DisplayManager.DisplayListener {
-    static final String TAMPIL = "tampil", SEMBUNYI = "sembunyi", TUTUP = "tutup", MENU = "menu", INGAT = "ingat", BUKA = "buka", TANYA = "tanya", MUSIK_BERHENTI = "musik-berhenti", MUSIK_JEDA = "musik-jeda";
+    static final String TAMPIL = "tampil", SEMBUNYI = "sembunyi", TUTUP = "tutup", MENU = "menu", INGAT = "ingat", BUKA = "buka", TANYA = "tanya", MUSIK_BERHENTI = "musik-berhenti", MUSIK_JEDA = "musik-jeda", HANTU = "hantu";
     static final String KANAL = "rona", KANAL_INGAT = "pengingat", KANAL_KERAS = "pengingat-keras", KANAL_MUSIK = "musik";
     /** yang sedang berjalan, atau null. Hanya dipakai di benang utama */
     static Layanan ini;
@@ -92,13 +92,14 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         terang = new Penerang(); IntentFilter f = new IntentFilter(Intent.ACTION_SCREEN_OFF); f.addAction(Intent.ACTION_SCREEN_ON); f.addAction(Intent.ACTION_USER_PRESENT); f.addAction(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED); f.addAction(Intent.ACTION_TIMEZONE_CHANGED); f.addAction(Intent.ACTION_TIME_CHANGED); registerReceiver(terang, f);
         Inti.siapkan(getAssets()); zona(); layarMati = !getSystemService(PowerManager.class).isInteractive(); terkunci = getSystemService(KeyguardManager.class).isKeyguardLocked(); if (terkunci) h.postDelayed(cekLagi, 700);
         if (!izin(this)) { sebabGagal = null; h.post(this::stopSelf); return; }
-        siapkanJendela(); p = new Panggung(this); if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) uji(); hemat(); p.mulai(this::atur); intip(); h.postDelayed(rutin, 60000); pantauLagu();
+        if (s.pilih("hantu")) { tembus = true; alfa = kadar(); } siapkanJendela(); p = new Panggung(this); if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) uji(); hemat(); p.mulai(this::atur); intip(); h.postDelayed(rutin, 60000); pantauLagu();
     }
 
     @Override public int onStartCommand(Intent i, int f, int id) {
         depan(); if (berakhir) { berakhir = false; h.removeCallbacks(tamat); } String a = i == null || i.getAction() == null ? TAMPIL : i.getAction();
         if (!izin(this)) { stopSelf(); return START_NOT_STICKY; }
         if (a.equals(MUSIK_BERHENTI) || a.equals(MUSIK_JEDA)) { if (musik != null) { if (a.equals(MUSIK_JEDA)) musik.tahan(Musik.JEDA, !musik.dijeda()); else musik.berhenti(); } if (!s.aktif() && !pulang) tutupSemua(); return START_STICKY; }
+        if (a.equals(HANTU)) { s.pilih("hantu", !s.pilih("hantu")); segarkanHantu(); if (!s.aktif() && !pulang) tutupSemua(); return START_STICKY; }
         switch (a) {
             case SEMBUNYI: s.aktif(false); pulang = false; if (musik != null) musik.berhenti(); break;
             case TUTUP: s.aktif(false); pulang = false; if (musik != null) musik.berhenti(); tutupSemua(); return START_NOT_STICKY;
@@ -130,8 +131,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
 
     private void depan() {
         PendingIntent u = PendingIntent.getActivity(this, 0, new Intent(this, Utama.class), PendingIntent.FLAG_IMMUTABLE); boolean t = s.aktif() || pulang;
-        Notification.Builder b = new Notification.Builder(this, KANAL).setSmallIcon(R.drawable.kecil).setColor(0xff2f72e6).setContentTitle(t ? s.t("Rona ada di layarmu", "Rona is on your screen") : s.t("Rona sedang sembunyi", "Rona is hiding")).setContentText(s.t("Tekan lama Rona untuk membuka menunya", "Press and hold Rona to open her menu")).setContentIntent(u).setOngoing(true).setShowWhen(false);
-        b.addAction(new Notification.Action.Builder(null, s.t("Menu", "Menu"), niat(MENU, 1)).build()); b.addAction(new Notification.Action.Builder(null, s.t("Sembunyikan", "Hide"), niat(SEMBUNYI, 2)).build());
+        Notification.Builder b = new Notification.Builder(this, KANAL).setSmallIcon(R.drawable.kecil).setColor(0xff2f72e6).setContentTitle(t ? s.t("Rona ada di layarmu", "Rona is on your screen") : s.t("Rona sedang sembunyi", "Rona is hiding")).setContentText(s.pilih("hantu") ? s.t("Mode transparan: semua sentuhan tembus ke aplikasi di belakangnya", "See-through mode: every touch goes to the app behind") : s.t("Tekan lama Rona untuk membuka menunya", "Press and hold Rona to open her menu")).setContentIntent(u).setOngoing(true).setShowWhen(false);
+        b.addAction(new Notification.Action.Builder(null, s.t("Menu", "Menu"), niat(MENU, 1)).build()); b.addAction(new Notification.Action.Builder(null, s.pilih("hantu") ? s.t("Bisa disentuh", "Touchable") : s.t("Transparan", "See-through"), niat(HANTU, 3)).build()); b.addAction(new Notification.Action.Builder(null, s.t("Sembunyikan", "Hide"), niat(SEMBUNYI, 2)).build());
         if (Build.VERSION.SDK_INT >= 31) b.setForegroundServiceBehavior(Notification.FOREGROUND_SERVICE_IMMEDIATE);
         try { if (Build.VERSION.SDK_INT >= 34) startForeground(1, b.build(), ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE); else startForeground(1, b.build()); } catch (RuntimeException e) { android.util.Log.w("Rona", "notifikasi layanan ditolak", e); }
     }
@@ -141,7 +142,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         boolean v = !berakhir && siap && sebabGagal == null && izin(this) && !layarMati && !terkunci && (s.aktif() || pulang) && !(layarPenuh && s.pilih("layarPenuh"));
         if (v == tampil || p == null) return; tampil = v;
         if (v) { kibor = 0; letakBerubah(); p.jalan(true); p.muncul(); kirimMusik(); h.removeCallbacks(cekKibor); h.post(cekKibor); } else { if (menu != null) menu.tutup(); if (layarMati || terkunci) p.jalan(false); else { p.sembunyi(); p.jalan(false); } }
-        if (v) h.postDelayed(cekPulang, 2500); else { diamkan(); tutupLangsung(); if (Tanya.ini != null) Tanya.ini.finish(); } kabarkan();
+        if (v) { h.postDelayed(this::tunjukkanIngat, 1100); h.postDelayed(cekPulang, 2500); } else { diamkan(); tutupLangsung(); if (Tanya.ini != null) Tanya.ini.finish(); } kabarkan();
     }
     boolean kelihatan() { return tampil; }
 
@@ -225,7 +226,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private final Runnable tunda = this::segarkan;
 
     // ------------------------------------------------------------------ permintaan dari benang gambar
-    @Override public void siap() { h.post(() -> { siap = true; sebabGagal = null; letakBerubah(); segarkan(); }); }
+    @Override public void siap() { h.post(() -> { siap = true; sebabGagal = null; if (alfa < 1 && p != null) p.angka("bening", alfa); letakBerubah(); segarkan(); }); }
     @Override public void gagal(String sebab) { h.post(() -> { sebabGagal = sebab == null ? "?" : sebab; s.tulis("galat", sebabGagal); segarkan(); kabarkan(); stopSelf(); }); }
     @Override public void buka(int i, int x, int y, int w, int t) { h.post(() -> { if (p == null || berakhir && !tampil) return; if (j[i] == null) j[i] = new Jendela(kj, wm, i, this); j[i].tembus(tembus, alfa); j[i].buka(x, y, w, t); }); }
     @Override public void tutup(int i) { h.post(() -> { if (j[i] != null) j[i].tutup(); else if (p != null) p.jendelaBebas(i); }); }
@@ -246,16 +247,20 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     @Override public void getar(int k) { h.post(() -> { Vibrator v = getSystemService(Vibrator.class); if (v == null || !v.hasVibrator()) return; try { v.vibrate(k == 2 ? VibrationEffect.createWaveform(new long[]{0, 90, 120, 90}, -1) : VibrationEffect.createOneShot(k == 1 ? 26 : 14, k == 1 ? 120 : 70)); } catch (RuntimeException e) { android.util.Log.w("Rona", e); } }); }
 
     // ------------------------------------------------------------------ mengucapkan pengingat
+    private Ucapan.Pendengar mulutnya() { return new Ucapan.Pendengar() {
+        @Override public void mulai(Ucapan.Isi i) { if (p != null) try { p.teks("ucapMulai", new JSONObject().put("r", i.tulis).put("h", i.h).toString()); } catch (JSONException e) { android.util.Log.w("Rona", e); } }
+        @Override public void mulut(float keras, int siapa) { if (p != null) p.angka("ucapSuara", keras, siapa); }
+        @Override public void habis() { if (p != null) p.angka("ucapHabis"); } }; }
     /** loncengnya dulu, lalu Rona menyebut kegiatannya dan huskynya menyahut */
     private void ucapkan(String isi) {
-        try { JSONObject o = new JSONObject(isi); final String k = o.getString("k"); final Ucapan.Pendengar l = new Ucapan.Pendengar() {
-                @Override public void mulai(Ucapan.Isi i) { if (p != null) try { p.teks("ucapMulai", new JSONObject().put("r", i.tulis).put("h", i.h).toString()); } catch (JSONException e) { android.util.Log.w("Rona", e); } }
-                @Override public void mulut(float keras, int siapa) { if (p != null) p.angka("ucapSuara", keras, siapa); }
-                @Override public void habis() { if (p != null) p.angka("ucapHabis"); } };
-            if (Ucapan.sedang() && Ucapan.tonton(k, l)) { getar(2); return; } bunyi(0); if (suara != null || Tanya.ini != null || !Ucapan.boleh(this, s)) return; final Ucapan.Isi i = Ucapan.susun(s, o.getString("judul"), o.getDouble("w"), o.optInt("jam") == 1, o.optInt("besok") == 1);
+        try { JSONObject o = new JSONObject(isi); final String k = o.getString("k"); final Ucapan.Pendengar l = mulutnya(); if (Ucapan.sedang() && Ucapan.tonton(k, l)) { getar(2); return; } if (hantu()) { ikutBicara(k, l, 0); return; } bunyi(0); // waktu transparan, loncengnya sudah dibunyikan notifikasinya
+            if (suara != null || Tanya.ini != null || !Ucapan.boleh(this, s)) return; final Ucapan.Isi i = Ucapan.susun(s, o.getString("judul"), o.getDouble("w"), o.optInt("jam") == 1, o.optInt("besok") == 1);
             h.postDelayed(() -> { if (p != null && tampil && suara == null && Tanya.ini == null) Ucapan.ucapkan(this, s, k, i, l); }, 1300);
         } catch (JSONException e) { android.util.Log.w("Rona", e); bunyi(0); }
     }
+    /** Rona baru muncul lagi, dan tadi ada pengingat yang bunyi waktu dia tidak kelihatan */
+    private void tunjukkanIngat() { if (p == null || !tampil) return; List<String> k = Pengingat.tadiBerbunyi(); if (k.isEmpty()) return; p.teks("keluar", new JSONArray(k).toString()); ikutBicara(k.get(0), mulutnya(), 10); }
+    private void ikutBicara(final String k, final Ucapan.Pendengar l, final int n) { if (p == null || n > 14 || Ucapan.tonton(k, l)) return; h.postDelayed(() -> ikutBicara(k, l, n + 1), 250); }
 
     // ------------------------------------------------------------------ musik
     private Musik musik; private MediaSession sesi; private String terdengar = ""; private boolean laguLain; private AudioManager.AudioPlaybackCallback dengarLain;
@@ -349,8 +354,12 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private boolean sopan; /** selama Bimo mengisi tulisan di halaman Rona */
     void sopan(boolean v) { sopan = v; h.removeCallbacks(padat); if (v) tembus(true); else h.postDelayed(padat, 300); }
     private final Runnable padat = () -> { if (!sopan) tembus(false); };
-    private void tembus(boolean v) { if (tembus == v) return; tembus = v; h.removeCallbacks(pudar); pudar.run(); }
-    private final Runnable pudar = new Runnable() { @Override public void run() { float t = tembus ? BENING : 1; alfa = Math.abs(t - alfa) < 0.11f ? t : alfa + Math.signum(t - alfa) * 0.1f; for (Jendela q : j) if (q != null) q.tembus(tembus || alfa < 1, alfa); if (p != null) p.angka("bening", alfa); if (alfa != t) h.postDelayed(this, 28); } };
+    /** mode transparan: selalu bening, dan tidak ada sentuhan yang ditangkap Rona */
+    boolean hantu() { return s.pilih("hantu"); }
+    private float kadar() { return hantu() ? Math.min(Math.max(s.angka("kadarBening", 40), 15), 55) / 100f : BENING; } // paling tinggi 55%, supaya dua jendela yang bertumpuk sebentar tetap di bawah batas 80%
+    void segarkanHantu() { h.removeCallbacks(padat); tembus = hantu() || sopan; h.removeCallbacks(pudar); pudar.run(); depan(); kabarkan(); }
+    private void tembus(boolean v) { v = v || hantu(); if (tembus == v) return; tembus = v; h.removeCallbacks(pudar); pudar.run(); }
+    private final Runnable pudar = new Runnable() { @Override public void run() { float t = tembus ? kadar() : 1; alfa = Math.abs(t - alfa) < 0.11f ? t : alfa + Math.signum(t - alfa) * 0.1f; for (Jendela q : j) if (q != null) q.tembus(tembus || alfa < 1, alfa); if (p != null) p.angka("bening", alfa); if (alfa != t) h.postDelayed(this, 28); } };
 
     // ------------------------------------------------------------------ tanya jawab dengan Gemini
     private Suara suara; private int alas; private boolean diketik;
@@ -500,13 +509,15 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     /** menunya baru dipasang sesudah jendela Rona siap, supaya selalu berada di atasnya */
     private void bukaMenu(final int n) {
         if (!tampil || p == null) { membuka = false; return; } p.post(() -> { final boolean siap = SystemClock.uptimeMillis() - sejakMenu > 700 || Inti.panggil("siapMenu") > 0; final String[] k = siap ? Inti.tanya("kotak", "").split(",") : null; h.post(() -> { if (!siap) { h.postDelayed(() -> bukaMenu(n + 1), 16); return; } membuka = false; if (!tampil || menu == null) { menuTertutup(); return; }
-            DisplayMetrics m = new DisplayMetrics(); layar.getRealMetrics(m); Rect r = tepi(m); int d = Math.round(4 * m.density); Rect aman = new Rect(r.left + d, r.top, m.widthPixels - r.right - d, m.heightPixels - r.bottom), badan = null; try { badan = new Rect(Integer.parseInt(k[0]), Integer.parseInt(k[1]), Integer.parseInt(k[2]), Integer.parseInt(k[3])); } catch (RuntimeException e) { /* belum pernah digambar */ } menu.buka(aman, badan, s.bit(), lagu()); }); });
+            DisplayMetrics m = new DisplayMetrics(); layar.getRealMetrics(m); Rect r = tepi(m); int d = Math.round(4 * m.density); Rect aman = new Rect(r.left + d, r.top, m.widthPixels - r.right - d, m.heightPixels - r.bottom), badan = null; try { badan = new Rect(Integer.parseInt(k[0]), Integer.parseInt(k[1]), Integer.parseInt(k[2]), Integer.parseInt(k[3])); } catch (RuntimeException e) { /* belum pernah digambar */ } menu.buka(aman, badan, s.bit() | (hantu() ? Menu.HANTU : 0), lagu()); }); });
     }
     void menuTertutup() { if (p != null) p.angka("menunya", 0); }
 
     /** nomor perintah sama dengan versi Windows */
     void suruh(int n) {
         if (n == 50) { s.aktif(false); pulang = false; hentikanMusik(); segarkan(); tutupSemua(); return; }
+        if (n == 95) { s.pilih("hantu", !hantu()); segarkanHantu(); if (hantu()) jawabRona(s.t("Sekarang aku transparan dan nggak bisa disentuh. Kembalikan lewat notifikasi atau halamanku ya.", "I am see-through and untouchable now. Turn it back in the notification or on my page."), "senang", false); return; }
+        if (n == 96) { diamkan(); Obrolan.jalan(() -> { final Gemini.Jawaban j = Luring.jawab(this, s.inggris() ? "what's my schedule" : "jadwalku apa aja", false); h.post(() -> { if (p == null || !tampil || j == null) return; mulaiTanya(); p.angka("tanyaPikir"); sampaikan(j, true); }); }); return; }
         if (n >= 90 && n < 94) { String q = Musik.NAMA[n - 90]; if (q.equals(lagu())) hentikanMusik(); else if (setelMusik(q, 0) && volume() == 0) jawabRona(s.t("Musiknya sudah kusetel, tapi volume medianya masih nol.", "The music is on, but the media volume is at zero."), "bingung", false); return; }
         if (n == 12 && s.pilih("musikJoget") && lagu().isEmpty() && !laguLain && volume() > 0 && pemusik().putar("joget", 64 * 60000L / 140, true)) return; // 64 ketukan, jadi berhentinya pas di akhir bagian lagunya
         if (n == 80) { tanya(false); return; } if (n == 60) { Utama.bukaIsi(this, true); return; } if (n == 70) { Utama.bukaIsi(this, false); return; }

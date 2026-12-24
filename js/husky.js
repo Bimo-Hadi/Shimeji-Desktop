@@ -1,4 +1,4 @@
-// Salju si husky: 10.000 gerakan, tingkah sendiri, dan main bareng Rona, boneka, serta kursor.
+// Salju si husky: 1.000.000.000 gerakan, tingkah sendiri, dan main bareng Rona, boneka, serta kursor.
 // Posisi dunia dalam piksel layar; pose dalam satuan model (1 satuan = z.u piksel).
 (function () {
   'use strict';
@@ -23,7 +23,7 @@
   };
   const PN = ['berdiri', 'duduk', 'baring', 'ajak', 'manis', 'tegak', 'runduk', 'lebar', 'tunjuk', 'miring'];
 
-  // ---------------------------------------------------------------- 10.000 gerakan: 10 postur x 10 gerak kepala x 10 gerak badan x 10 suasana
+  // ---------------------------------------------------------------- 1.000.000.000 gerakan: (10 postur x 10 gerak kepala x 10 gerak badan x 10 suasana), lanjut ke (10 x 10 x 10 x 10) berikutnya, x 10 gaya
   const HEAD = [
     (q, p) => { q.hd[1] += Math.sin(p * 0.35) * 0.18; }, (q, p, s) => { q.hd[2] += s * 0.34 * Math.sign(Math.sin(p * 0.5)); }, (q, p) => { q.hd[0] += Math.max(Math.sin(p), 0) * 0.30; }, (q, p) => { q.hd[1] += Math.sin(p) * 0.38; },
     (q, p) => { q.hd[0] += 0.40 + Math.sin(p * 3) * 0.05; q.hp[1] -= 0.10; q.hp[2] += 0.05; q.nose = Math.sin(p * 6) > 0 ? 1 : 0; }, (q, p) => { q.hd[0] -= 0.46 + Math.sin(p * 0.5) * 0.06; }, (q, p, s) => { q.hd[1] += s * 0.62 * Math.sin(p * 0.33); q.gx = s * Math.sin(p * 0.33); },
@@ -32,16 +32,21 @@
   const BODY = [
     (q, p) => { q.cr[0] += Math.sin(p * 0.5) * 0.02; }, (q, p) => { q.FL[1] += Math.max(Math.sin(p), 0) * 0.13; q.FR[1] += Math.max(-Math.sin(p), 0) * 0.13; }, (q, p, s) => { const n = s > 0 ? 'FR' : 'FL'; q[n][1] = Math.max(q[n][1], 0.34) + Math.sin(p * 1.6) * 0.07; q[n][2] += 0.10; q[n][0] += s * (0.08 + Math.cos(p * 1.6) * 0.05); q[n + 'r'] += 0.9; },
     (q, p) => { const a = Math.sin(p * 2.6); q.FL[1] += Math.max(a, 0) * 0.13; q.FL[2] += a * 0.10; q.FR[1] += Math.max(-a, 0) * 0.13; q.FR[2] -= a * 0.10; q.cr[0] += 0.10; }, (q, p) => { q.hop += Math.abs(Math.sin(p)) * 0.17; q.sq *= 1 - 0.10 * (1 - Math.abs(Math.sin(p))); }, (q, p) => { q.hr[1] += Math.sin(p) * 0.26; q.hip[0] += Math.sin(p) * 0.05; q.cr[1] -= Math.sin(p) * 0.20; },
-    (q, p, s, m) => { const k = cl((m.t - m.T * 0.3) / (m.T * 0.4), 0, 1); q.spin = s * 2 * PI * ease(k); q.hop += bump(k) * 0.10; }, (q, p) => { const a = Math.sin(p * 1.2); q.FL[1] += Math.max(a, 0) * 0.10; q.BR[1] += Math.max(a, 0) * 0.10; q.FR[1] += Math.max(-a, 0) * 0.10; q.BL[1] += Math.max(-a, 0) * 0.10; q.hop += Math.abs(a) * 0.025; }, (q, p) => { const a = 0.5 - 0.5 * Math.cos(p); q.hip[1] -= a * 0.06; q.cr[0] += a * 0.16; q.hd[0] -= a * 0.14; }, (q, p) => { q.hip[2] += Math.sin(p) * 0.06; q.hip[0] += Math.sin(p * 0.5) * 0.05; q.hd[0] -= Math.sin(p) * 0.08; },
+    (q, p, s, m) => { const k = cl((m.t - m.T * 0.12) / (m.T * 0.72), 0, 1); q.spin = s * 2 * PI * ease(k); q.hop += bump(k) * 0.10; }, (q, p) => { const a = Math.sin(p * 1.2); q.FL[1] += Math.max(a, 0) * 0.10; q.BR[1] += Math.max(a, 0) * 0.10; q.FR[1] += Math.max(-a, 0) * 0.10; q.BL[1] += Math.max(-a, 0) * 0.10; q.hop += Math.abs(a) * 0.025; }, (q, p) => { const a = 0.5 - 0.5 * Math.cos(p); q.hip[1] -= a * 0.06; q.cr[0] += a * 0.16; q.hd[0] -= a * 0.14; }, (q, p) => { q.hip[2] += Math.sin(p) * 0.06; q.hip[0] += Math.sin(p * 0.5) * 0.05; q.hd[0] -= Math.sin(p) * 0.08; },
   ];
   const MOOD = [
     (q, p) => { q.wagA = 0.62; q.wagF = 3.4; q.jaw = 0.75; }, (q, p) => { q.wagA = 0.80; q.wagF = 4.2; q.jaw = 0.95; q.tg = 0.9; q.earS = Math.sin(p) * 0.4; }, (q, p) => { q.wagA = 0.28; q.wagF = 1.3; q.open = 0.72; }, (q, p) => { q.wagA = 0.04; q.tailE += 0.45; q.open = 1.12; q.brow = 0.3; q.jaw = 0; },
     (q, p, s) => { q.wagA = 0.22; q.wagF = 2.2; q.tailE -= 0.4; q.earL = q.earR = 0.65; q.blush = 1.25; q.gx = -s * 0.8; q.gy = -0.3; }, (q, p) => { q.wagA = 0.06; q.open = 0.34 + 0.10 * Math.sin(p * 0.4); q.earL = q.earR = 0.35; q.cv = 0.6; }, (q, p, s) => { q.wagA = 0.45; q.wagF = 1.8; q.open = 0.70; q.brow = -0.7; q[s > 0 ? 'earL' : 'earR'] = 0.8; q.cv = 1.35; q.gx = s * 0.6; }, (q, p) => { q.wagA = 0.02; q.tailE += 0.5; q.open = 1.22; q.earL = q.earR = 0.5; q.jaw = 0.45; q.brow = 0.8; },
     (q, p) => { q.wagA = 0.55; q.wagF = 2.6; q.hap = 1; q.jaw = 0.55; q.blush = 1.1; q.fx = 'heart'; }, (q, p) => { q.wagA = 0.04; q.tailE -= 0.9; q.tailC -= 0.5; q.earL = q.earR = 0.95; q.brow = 1.1; q.open = 0.80; q.cv = -0.5; q.gy = -0.5; },
   ];
-  const W = R.DogMoves = { COUNT: 10000, deck: () => R.Moves.deck(),
-    make(id) { id = ((id % 10000) + 10000) % 10000; const h = Math.abs(Math.sin(id * 12.9898) * 43758.5453) % 1; return { id, P: PN[id % 10], h: Math.floor(id / 10) % 10, b: Math.floor(id / 100) % 10, m: Math.floor(id / 1000), f: 1.5 + h * 1.1, sd: id % 7 < 4 ? 1 : -1, T: 2.4 + ((id * 7) % 10) * 0.17, t: 0 }; },
-    apply(m, t, q) { m.t = t; const k = sm(0, 0.35, t) * (1 - sm(m.T - 0.30, m.T, t)), p = t * m.f * 2 * PI; POS[m.P](q, k); HEAD[m.h](q, p, m.sd, m); BODY[m.b](q, p, m.sd, m); MOOD[m.m](q, p, m.sd, m); if (k < 1) { q.jaw *= k; q.tg *= k; } } };
+  // gaya: ekor, telinga, dan lidah; arah menghadapnya dari angka genap atau ganjil
+  const GAYA = [() => {}, (q) => { q.tailE += 0.50; q.tailC += 0.25; }, (q) => { q.tailE -= 0.45; q.wagA = Math.max(q.wagA, 0.62); }, (q, p) => { q.earL += 0.45 * Math.max(Math.sin(p * 0.8), 0); q.earR += 0.45 * Math.max(-Math.sin(p * 0.8), 0); }, (q) => { q.tg = Math.max(q.tg, 0.85); q.jaw = Math.max(q.jaw, 0.42); }];
+  // Tiap angka dari nomor sembilan digit yang sudah diacak memilih satu bagian, jadi dua nomor tidak pernah menghasilkan racikan yang sama
+  const W = R.DogMoves = { COUNT: 1e9, deck: () => R.Moves.deck(), pokok: (id) => { let x = R.Moves.acak(id); const o = []; for (let i = 0; i < 9; i++) { o.push(x % 10); x = Math.floor(x / 10); } return o; },
+    make(id) { id = ((Math.floor(id) % 1e9) + 1e9) % 1e9; const o = W.pokok(id), h = Math.abs(Math.sin((id % 99991) * 12.9898) * 43758.5453) % 1, g = Math.abs(Math.sin((id % 99989) * 78.233) * 12543.8547) % 1, Ta = 1.65 + h * 0.75, Tb = 1.65 + g * 0.85; return { id, a: { P: PN[o[0]], h: o[1], b: o[2], m: o[3], t: 0, T: Ta }, z: { P: PN[o[4]], h: o[5], b: o[6], m: o[7], t: 0, T: Tb }, g: o[8] % 5, sd: o[8] < 5 ? 1 : -1, f: 1.5 + ((h * 7) % 1) * 1.1, T: Ta + Tb }; },
+    apply(m, t, q) {
+      const A = m.a, Z = m.z, k = sm(0, 0.35, t) * (1 - sm(m.T - 0.30, m.T, t)), u = sm(A.T - 0.26, A.T + 0.26, t), p = t * m.f * 2 * PI, now = t < A.T ? A : Z; A.t = t; Z.t = t - A.T; if (A.P === Z.P) POS[A.P](q, k); else { if (u < 1) POS[A.P](q, k * (1 - u)); if (u > 0) POS[Z.P](q, k * u); }
+      HEAD[now.h](q, p, m.sd, now); BODY[now.b](q, p, m.sd, now); MOOD[now.m](q, p, m.sd, now); GAYA[m.g](q, p, m.sd); q.yawO = m.sd * 0.26 * k; if (k < 1) { q.jaw *= k; q.tg *= k; } } };
 
   // ---------------------------------------------------------------- langkah kaki: jalan, lari kecil, lari kencang
   // tiga gaya langkah dicampur dengan bobot w yang berganti halus, jadi kaki tidak tersentak saat dia menambah atau mengurangi laju
@@ -158,7 +163,7 @@
     if (!(D.mode === 'floor' && q.move)) D.v *= Math.exp(-dt * 12); if (Math.abs(D.v) > 0.3) D.dir = Math.sign(D.v);
     this.dogReact(dt, q);
     // arah hadap: menyamping saat bergerak, sisanya menghadap penonton sedikit ke arah Rona
-    const X = (D.x - this.x) / u, Y = (this.y - D.y) / u; let yt = q.yawT !== null ? q.yawT : cl(-X * 0.28, -0.45, 0.45); const ys = D.yaw; if (!q.spin && D.spin) { ys.y += D.spin; D.spin = 0; } /* putaran yang terpotong dilanjutkan dengan halus, tidak langsung kembali menghadap depan */ { const n = Math.round((yt - ys.y) / (2 * PI)) * 2 * PI; if (n) { ys.y += n; ys.x += n; } } const yaw = ys.step(dt, yt), sv = D.spin || 0, sn = q.spin || 0; D.spin = Math.abs(sn - sv) > 3 ? sn : sv + cl(sn - sv, -14 * dt, 14 * dt);
+    const X = (D.x - this.x) / u, Y = (this.y - D.y) / u; let yt = q.yawT !== null ? q.yawT : cl(-X * 0.28, -0.45, 0.45) + (q.yawO || 0); const ys = D.yaw; if (!q.spin && D.spin) { ys.y += D.spin; D.spin = 0; } /* putaran yang terpotong dilanjutkan dengan halus, tidak langsung kembali menghadap depan */ { const n = Math.round((yt - ys.y) / (2 * PI)) * 2 * PI; if (n) { ys.y += n; ys.x += n; } } const yaw = ys.step(dt, yt), sv = D.spin || 0, sn = q.spin || 0; D.spin = Math.abs(sn - sv) > 3 ? sn : sv + cl(sn - sv, -14 * dt, 14 * dt);
     // pandangan: bola, kursor, Rona, atau melihat-lihat
     let gx = q.gx, gy = q.gy; if (q.look && !q.move) { let tx = null, ty = 0; const hx = D.x, hy = D.y - 0.9 * u; if (q.lookB && D.ball) { tx = D.ball.x; ty = D.ball.y; } else if (q.lookR || (scene && scene.lookR)) { tx = this.x + r.mats.hc[0] * u; ty = this.y - r.mats.hc[1] * u; } else if (c.seen && (q.lookC || (this.t - c.last < 6 && Math.hypot(c.x - hx, c.y - hy) < 8 * u))) { tx = c.x; ty = c.y; } if (tx !== null) { const dx = (tx - hx) / u, dy = (ty - hy) / u, n = Math.hypot(dx, dy) + 1.4; gx += dx / n; gy += -dy / n; } else { if (D.t > D.look.until) D.look = { x: chance(0.4) ? 0 : rnd(-0.8, 0.8), y: rnd(-0.3, 0.4), until: D.t + rnd(0.9, 3.4) }; gx += D.look.x; gy += D.look.y; } q.hd[1] += cl(gx * 0.75 - yaw * 0.35, -0.8, 0.8) * q.look; q.hd[0] -= cl(gy, -1, 1) * 0.34 * q.look; }
     q.gx = cl(gx, -1, 1); q.gy = cl(gy, -1, 1);

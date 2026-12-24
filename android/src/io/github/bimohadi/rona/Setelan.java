@@ -28,7 +28,7 @@ final class Setelan {
     void angkat(int v) { p.edit().putInt("angkat", v).apply(); }
     boolean pilih(String k) { return p.getBoolean(k, bawaan(k)); }
     void pilih(String k, boolean v) { p.edit().putBoolean(k, v).apply(); }
-    private static boolean bawaan(String k) { return !"tetapBunyi".equals(k) && !"sudahTanya".equals(k) && !"bacaBalon".equals(k); }
+    private static boolean bawaan(String k) { return !"tetapBunyi".equals(k) && !"sudahTanya".equals(k) && !"bacaBalon".equals(k) && !"hantu".equals(k); }
     int angka(String k, int d) { return p.getInt(k, d); }
     void angka(String k, int d, int v) { if (v != angka(k, d)) p.edit().putInt(k, v).apply(); }
     String isi(String k, String d) { return p.getString(k, d); }

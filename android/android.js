@@ -306,6 +306,8 @@
   globalThis.nanti = function (t) { const o = JSON.parse(t); R.Ingat.seen[o.k] = { n: 0, at: o.at }; const c = b.card; if (c && b.act.n === 'ingat' && c.L[c.i] && c.L[c.i].k === o.k && b.act.st < 3) { b.act.st = 4; b.act.k = 0; b.say('ingatNanti'); } return 0; };
   // contoh papan dari halaman aplikasi
   globalThis.coba = function (t) { const o = JSON.parse(t), w = N.wall(), e = R.Ingat.item({ number: 0, title: o.judul, body: o.isi }, w), n = R.Ingat.next(e, w); b.pinSleep = false; b.ingatkan([{ k: '', e, w: n === null ? R.Ingat.last(e, w) : n, kind: 'lihat' }]); return ''; };
+  // pengingat yang tadi dibunyikan notifikasinya waktu Rona tidak kelihatan: papannya ditunjukkan, tanpa lonceng lagi
+  globalThis.keluar = function (txt) { const I = R.Ingat, L = []; for (const k of JSON.parse(txt)) { const q = k.split('@'), e = I.list.find((x) => String(x.id) === q[0]); if (e && !I.ok[k]) L.push({ k, e, w: +q[1], kind: q[2] ? 'besok' : 'kini' }); } if (!L.length || b.card || tj.m) return ''; b.ingatkan(L.slice(0, 5), true); return 'ok'; };
   globalThis.perlu = function () { return b.card || b.sign || R.Ingat.due(N.wall()).length ? 1 : 0; };
 
   // ------------------------------------------------------------ ketahanan

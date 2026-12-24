@@ -173,13 +173,18 @@ final class Pengingat {
         } catch (JSONException e) { Log.w("Rona", "jadwal tidak terbaca", e); }
     }
 
-    /** kalau Rona sedang kelihatan, dia sendiri yang menancapkan papan. Kalau tidak, notifikasi yang berbunyi */
+    /** Kalau Rona sedang kelihatan, dia sendiri yang menancapkan papan. Kalau tidak, atau dia sedang transparan sehingga papannya tidak bisa diketuk, notifikasi yang berbunyi */
     private static double ingatkan(Context c, Setelan s, JSONArray due, JSONObject seen, double now, double next) throws JSONException {
-        Layanan l = Layanan.ini; if (l != null && l.kelihatan()) { double t = now + 5 * 60000; return next == 0 || t < next ? t : next; }
+        Layanan l = Layanan.ini; if (l != null && l.kelihatan() && !l.hantu()) { double t = now + 5 * 60000; return next == 0 || t < next ? t : next; }
         NotificationManager n = c.getSystemService(NotificationManager.class);
-        for (int i = 0; i < Math.min(due.length(), 5); i++) { JSONObject d = due.getJSONObject(i); String k = d.getString("k"); int kali = seen.optJSONObject(k) == null ? 0 : seen.getJSONObject(k).optInt("n"); n.notify(k, 2, notif(c, s, d, k)); double at = now + 5 * 60000; seen.put(k, new JSONObject().put("n", kali + 1).put("at", at)); if (kali < 2 && (next == 0 || at < next)) next = at; }
+        for (int i = 0; i < Math.min(due.length(), 5); i++) { JSONObject d = due.getJSONObject(i); String k = d.getString("k"); int kali = seen.optJSONObject(k) == null ? 0 : seen.getJSONObject(k).optInt("n"); n.notify(k, 2, notif(c, s, d, k)); synchronized (berbunyi) { berbunyi.put(k, System.currentTimeMillis()); } double at = now + 5 * 60000; seen.put(k, new JSONObject().put("n", kali + 1).put("at", at)); if (kali < 2 && (next == 0 || at < next)) next = at; }
         s.tulis("lihat", rapikan(seen, now).toString()); Ucapan.menyusul(c, due); utama.post(() -> { if (new Setelan(c).pilih("keluar") && Layanan.izin(c)) Layanan.perintah(c, Layanan.INGAT); }); return next;
     }
+
+    // yang dibunyikan notifikasi waktu Rona tidak kelihatan dan belum dijawab
+    private static final java.util.LinkedHashMap<String, Long> berbunyi = new java.util.LinkedHashMap<>();
+    /** diambil sekali waktu Rona muncul lagi, supaya dia langsung menunjukkan papannya */
+    static List<String> tadiBerbunyi() { List<String> l = new ArrayList<>(); long n = System.currentTimeMillis(); synchronized (berbunyi) { for (java.util.Map.Entry<String, Long> e : berbunyi.entrySet()) if (Math.abs(n - e.getValue()) < 20 * 60000L) l.add(e.getKey()); berbunyi.clear(); } return l; }
 
     private static Notification notif(Context c, Setelan s, JSONObject d, String k) throws JSONException {
         PendingIntent buka = PendingIntent.getActivity(c, k.hashCode(), new Intent(c, Utama.class).setData(Uri.parse("rona:" + k)), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
@@ -203,11 +208,11 @@ final class Pengingat {
 
     // ------------------------------------------------------------------ jawaban
     static void sudah(Context c, String k, boolean dariNotif) {
-        utama.post(Ucapan::diam);         Setelan s = new Setelan(c); try { JSONArray a = new JSONArray(s.isi("ok", "[]")), o = new JSONArray(); for (int i = Math.max(a.length() - 199, 0); i < a.length(); i++) if (!k.equals(a.getString(i))) o.put(a.getString(i)); s.tulis("ok", o.put(k).toString()); } catch (JSONException e) { s.tulis("ok", "[]"); }
+        utama.post(Ucapan::diam); synchronized (berbunyi) { berbunyi.remove(k); }         Setelan s = new Setelan(c); try { JSONArray a = new JSONArray(s.isi("ok", "[]")), o = new JSONArray(); for (int i = Math.max(a.length() - 199, 0); i < a.length(); i++) if (!k.equals(a.getString(i))) o.put(a.getString(i)); s.tulis("ok", o.put(k).toString()); } catch (JSONException e) { s.tulis("ok", "[]"); }
         c.getSystemService(NotificationManager.class).cancel(k, 2); if (dariNotif && Layanan.ini != null) Layanan.ini.dijawab(k); hitung(c, false);
     }
     static void tunda(Context c, String k, int menit) {
-        utama.post(Ucapan::diam);         Setelan s = new Setelan(c); double at = kini() + menit * 60000.0; try { JSONObject o = new JSONObject(s.isi("lihat", "{}")); o.put(k, new JSONObject().put("n", 0).put("at", at)); s.tulis("lihat", o.toString()); } catch (JSONException e) { s.tulis("lihat", "{}"); }
+        utama.post(Ucapan::diam); synchronized (berbunyi) { berbunyi.remove(k); }         Setelan s = new Setelan(c); double at = kini() + menit * 60000.0; try { JSONObject o = new JSONObject(s.isi("lihat", "{}")); o.put(k, new JSONObject().put("n", 0).put("at", at)); s.tulis("lihat", o.toString()); } catch (JSONException e) { s.tulis("lihat", "{}"); }
         c.getSystemService(NotificationManager.class).cancel(k, 2); if (Layanan.ini != null) Layanan.ini.ditunda(k, at); hitung(c, false);
     }
     /** catatan Rona sendiri: pengingat mana yang sudah berapa kali ditunjukkan */

@@ -21,7 +21,7 @@
   B.dsay = function (k, p) { if (this.h.quiet || this.noDoll || !chance(p === undefined ? 1 : p)) return; const o = R.DSAYS(k); let s = pick(o); if (o.length > 1 && s === this.lastSay['d' + k]) s = pick(o); this.lastSay['d' + k] = s; s = R.isi(s); this.bubbleD = { s, t: 0, d: 1.3 + s.length * 0.055 }; };
   B.dollAct = function (n, o) { this.da = Object.assign({ n, t: 0, dur: 2, sd: pick([-1, 1]) }, o || {}); if (DOLL[n].start) DOLL[n].start(this, this.da); };
   B.dfx = function (kind, n, o) { const h = this.r.mats.dHead; if (h) this.puff(kind, n, h[12], h[13] + 0.35, Object.assign({ s: rnd(0.6, 0.9) }, o || {})); };
-  B.dollNext = function () { const a = this.act.n; if (a === 'tidur') return this.dollAct(wpick([['tidur', 3], ['jaga', 1.3], ['diam', 1]])); this.dollAct(wpick([['diam', 1.8], ['lihat', 2.4], ['lambai', 0.9], ['lompat', 1.1], ['putar', 0.7], ['duduk', 1.2], ['tepuk', 0.8], ['hormat', 0.4], ['joget', 1.3], ['ngintip', 0.7], ['malu', 0.4], ['tiruRona', 2.4], ['salto', 0.7], ['baris', 0.7], ['colek', 0.7], ['tidur', this.mood.tenaga < 0.35 ? 0.8 : 0.1]])); };
+  B.dollNext = function () { const a = this.act.n; if (a === 'tidur') return this.dollAct(wpick([['tidur', 3], ['jaga', 1.3], ['diam', 1]])); this.dollAct(wpick([['gerak', 9], ['diam', 1.8], ['lihat', 2.4], ['lambai', 0.9], ['lompat', 1.1], ['putar', 0.7], ['duduk', 1.2], ['tepuk', 0.8], ['hormat', 0.4], ['joget', 1.3], ['ngintip', 0.7], ['malu', 0.4], ['tiruRona', 2.4], ['salto', 0.7], ['baris', 0.7], ['colek', 0.7], ['tidur', this.mood.tenaga < 0.35 ? 0.8 : 0.1]])); };
 
   // ---------------------------------------------------------------- gerak boneka sendiri. d = pose, w = wajah
   const DOLL = R.DOLL = {
@@ -51,6 +51,32 @@
     pingsan: { start(z) { z.dsay('pingsan'); }, run(z, a, d, w) { const k = ease(cl(a.t / 0.45, 0, 1)); rot(d.off, a.sd * PI / 2 * k); for (const o of d.off) o[1] -= 0.12 * k; d.len = [0.8, 0.8, 0.8, 0.9, 0.9]; w.dz = 1; w.mo = 0.35; return a.t < 5; } },
     ditarik: { run(z, a, d, w) { const c = z.cur, f = c.sp > 1500, s = Math.sin(a.t * 15); arms(d.off, 0.5 + s * 0.2, 0.5 - s * 0.2); d.off[4][2] += s * 0.13; d.off[5][2] -= s * 0.13; w.open = f ? 1.28 : 1; w.mo = f ? 0.9 : 0.5; w.br = f ? -1 : 0; w.hp = 0; if (c.wig > 4) z.dDiz = 1.6; if (z.dDiz > 0) { w.dz = 1; w.mo = 0.4; } d.yaw = cl(c.vx * 0.0012, -1.1, 1.1); return true; } },
   };
+
+  // ---------------------------------------------------------------- 1.000.000.000 gerakan boneka: (10 tangan x 10 kaki x 10 badan x 10 wajah), lanjut ke (10 x 10 x 10 x 10) berikutnya, x 10 gaya
+  const pl = (o, x, y, z) => { o[0] += x; o[1] += y; o[2] += z; };
+  const TANGAN = [
+    (o, s) => { pl(o[2], 0, 0, -s * 0.05); pl(o[3], 0, 0, s * 0.05); }, (o, s) => { arms(o, 0.92 + 0.08 * s, 0.92 + 0.08 * s); }, (o, s) => { arms(o, 0.5 + 0.5 * s, 0.5 - 0.5 * s); }, (o, s, c, p) => { pl(o[3], 0.02 + Math.sin(p * 1.9) * 0.06, 0.42, 0.08); }, (o, s, c, p) => { pl(o[2], -0.02 - Math.sin(p * 1.9) * 0.06, 0.42, 0.08); },
+    (o, s, c, p) => { const w = Math.abs(Math.sin(p * 1.2)) * 0.06; pl(o[2], 0.15 + w, 0.15, 0.17); pl(o[3], -0.15 - w, 0.15, 0.17); }, (o) => { pl(o[2], 0.15, 0.34, 0.26); pl(o[3], -0.15, 0.34, 0.26); }, (o, s) => { pl(o[2], -0.10, 0.17 + s * 0.05, 0.04); pl(o[3], 0.10, 0.17 - s * 0.05, 0.04); }, (o, s) => { pl(o[2], 0.04, 0.20, 0.06 + Math.max(s, 0) * 0.20); pl(o[3], -0.04, 0.20, 0.06 + Math.max(-s, 0) * 0.20); }, (o) => { pl(o[2], 0.06, 0.07, 0.10); pl(o[3], -0.06, 0.07, 0.10); },
+  ];
+  const KAKI = [
+    () => {}, (o, s, c) => { pl(o[4], 0, Math.max(s, 0) * 0.13, c * 0.06); pl(o[5], 0, Math.max(-s, 0) * 0.13, -c * 0.06); }, (o, s) => { const a = Math.max(s, 0), b = Math.max(-s, 0); pl(o[4], 0, a * 0.10, a * 0.22); pl(o[5], 0, b * 0.10, b * 0.22); }, (o) => { pl(o[4], -0.07, 0, 0); pl(o[5], 0.07, 0, 0); }, (o, s) => { const a = Math.abs(s) * 0.07; pl(o[4], 0, a, 0); pl(o[5], 0, a, 0); },
+    (o, s) => { pl(o[5], 0, 0.14 + s * 0.03, 0.08); }, (o, s) => { pl(o[4], 0, 0.14 + s * 0.03, 0.08); }, (o) => { pl(o[4], 0.085, 0, 0.05); pl(o[5], -0.085, 0, -0.05); }, (o, s) => { const a = Math.max(s, 0), b = Math.max(-s, 0); pl(o[4], -a * 0.13, a * 0.05, 0); pl(o[5], b * 0.13, b * 0.05, 0); }, (o, s, c, p) => { seat(o, p / 4); },
+  ];
+  const BADAN = [
+    (d, s) => { d.off[0][1] += s * 0.008; }, (d, s) => { d.off[0][0] += s * 0.09; d.off[1][0] -= s * 0.045; }, (d, s) => { d.y += Math.abs(s) * 0.09; }, (d, s, c, p, g) => { d.yaw += g.sd * 2 * PI * ease(cl((g.t - g.T * 0.12) / (g.T * 0.7), 0, 1)); }, (d, s, c) => { const a = 0.5 - 0.5 * c; d.off[0][1] -= 0.10 * a; d.off[0][2] += 0.20 * a; d.off[1][2] -= 0.03 * a; },
+    (d, s) => { d.yaw += s * 0.55; }, (d, s, c, p) => { d.y += hop((p / PI) % 1, 0.24); d.k = 2.2; }, (d, s, c, p, g) => { d.off[0][0] += g.sd * 0.11; d.off[0][1] -= 0.02; d.off[1][0] += g.sd * 0.03; }, (d, s, c) => { d.off[0][0] += s * 0.08; d.off[0][2] += c * 0.08; d.off[1][0] -= s * 0.03; }, (d, s) => { d.z += s * 0.16; d.off[0][2] += s * 0.04; },
+  ];
+  const WAJAH = [
+    (w) => { w.hp = 1; w.mo = 0.25; }, (w) => { w.open = 1.26; w.mo = 0.6; w.br = -0.8; }, (w, s) => { w.open = 0.36 + 0.08 * s; w.cv = 0.5; }, (w) => { w.hp = 1; w.bl = 1; }, (w, s) => { w.hp = 1; w.mo = 0.62 + 0.2 * s; }, (w) => { w.br = 0.9; w.cv = -0.3; w.open = 0.92; }, (w) => { w.cv = -1; w.br = 0.8; w.open = 0.85; w.gy = -0.4; }, (w, s, g) => { w.open = 1.12; w.mo = 0.16; w.gx = g.sd * 0.8; w.gy = 0.3; }, (w) => { w.open = 0; w.cv = 0.6; }, (w, s) => { w.gx = s * 0.9; w.open = 1; w.cv = 0.8; },
+  ];
+  // gaya: arah menghadap (lima) dan tempo (dua)
+  const GM = R.DollMoves = { COUNT: 1e9, deck: () => R.Moves.deck(), pokok: (id) => R.DogMoves.pokok(id),
+    make(id) { id = ((Math.floor(id) % 1e9) + 1e9) % 1e9; const o = GM.pokok(id), h = Math.abs(Math.sin((id % 99991) * 39.3467) * 24634.6345) % 1, sd = h < 0.5 ? -1 : 1, Ta = 1.5 + h * 0.8, Tb = 1.5 + ((h * 9) % 1) * 0.9; return { id, a: { l: o[0], k: o[1], b: o[2], w: o[3], t: 0, T: Ta, sd }, z: { l: o[4], k: o[5], b: o[6], w: o[7], t: 0, T: Tb, sd }, yaw: (o[8] % 5 - 2) * 0.32, f: o[8] < 5 ? 4.6 + h * 1.2 : 7.0 + h * 1.6, T: Ta + Tb }; },
+    apply(m, t, d, w) {
+      const A = m.a, Z = m.z, k = sm(0, 0.30, t) * (1 - sm(m.T - 0.28, m.T, t)), u = sm(A.T - 0.24, A.T + 0.24, t), p = t * m.f, s = Math.sin(p), c = Math.cos(p), now = t < A.T ? A : Z; A.t = t; Z.t = Math.max(t - A.T, 0); let putar = 0;
+      for (const [g, e] of [[A, (1 - u) * k], [Z, u * k]]) { if (e < 0.001 && g.b !== 3) continue; const n = { off: Z6(), y: 0, z: 0, yaw: 0, k: 1 }; TANGAN[g.l](n.off, s, c, p); KAKI[g.k](n.off, s, c, p); BADAN[g.b](n, s, c, p, g); for (let i = 0; i < 6; i++) pl(d.off[i], n.off[i][0] * e, n.off[i][1] * e, n.off[i][2] * e); d.y += n.y * e; d.z += n.z * e; if (g.b === 3) putar += n.yaw; else d.yaw += n.yaw * e; d.k = Math.max(d.k, n.k); }
+      d.yaw += m.yaw * k + putar; if (now.k === 9) { d.loose = 1; d.len = [0.2, 0.2, 0.2, 0.3, 0.3]; } WAJAH[now.w](w, s, now); } };
+  DOLL.gerak = { start(z, a) { a.m = GM.make(a.id === undefined ? (z.dollDeck || (z.dollDeck = GM.deck())).next() : a.id); z.dollNo = a.m.id; }, run(z, a, d, w) { d.yaw = 0; GM.apply(a.m, a.t, d, w); return a.t < a.m.T; } };
 
   // ---------------------------------------------------------------- satu langkah otak boneka
   B.dollStep = function (dt, q) {

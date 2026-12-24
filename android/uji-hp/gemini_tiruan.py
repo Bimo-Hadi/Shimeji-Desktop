@@ -7,13 +7,13 @@ KEADAAN = {'mode': 'baik', 'live': 'baik', 'gagal': 0}; SIMPAN = LOG.name.rsplit
 REPO = '/repos/Bimo-Hadi/Shimeji-Desktop'; ISU = {}; BASI = 8  # daftar GitHub telat beberapa detik, seperti aslinya
 JAWAB = {'pendek': ('besok aku ada kegiatan apa', 'semangat', 'Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!'),
          'panjang': ('jelasin flow cytometry dong', 'senang', 'Flow cytometry itu cara menghitung dan memilah sel satu per satu. Selnya dialirkan melewati laser, lalu cahaya yang dipantulkan dibaca alatnya. Jadi kamu bisa tahu ukuran sel dan penanda di permukaannya, misalnya CD73 atau CD90 pada sel punca.')}
-def bunyi(detik, hz=24000):  # suara tiruan: nada dengan irama suku kata
+def bunyi(detik, hz=24000, nada=260):  # suara tiruan: nada dengan irama suku kata
     o = bytearray(); f = 0.0
     for i in range(int(detik * hz)):
-        t = i / hz; a = max(math.sin(t * 2 * math.pi * 2.1), 0) ** 0.6 * (0.75 + 0.25 * math.sin(t * 9)); f += (260 + 40 * math.sin(t * 3)) / hz; v = sum(math.sin(2 * math.pi * f * k) / k for k in (1, 2, 3, 5)) * 0.32 * a; o += struct.pack('<h', int(max(-1, min(1, v)) * 20000))
+        t = i / hz; a = max(math.sin(t * 2 * math.pi * 2.1), 0) ** 0.6 * (0.75 + 0.25 * math.sin(t * 9)); f += nada * (1 + 0.15 * math.sin(t * 3)) / hz; v = sum(math.sin(2 * math.pi * f * k) / k for k in (1, 2, 3, 5)) * 0.32 * a; o += struct.pack('<h', int(max(-1, min(1, v)) * 20000))
     return bytes(o)
 SUARA = bunyi(float(sys.argv[3]) if len(sys.argv) > 3 else 7)
-SUARA2 = bunyi(3.4) + b'\0\0' * 12000 + bunyi(1.8)  # Rona 3,4 detik, sela setengah detik, lalu huskynya
+SUARA2 = bunyi(1.4) + b'\0\0' * 8400 + bunyi(1.7) + b'\0\0' * 10800 + bunyi(0.5, nada=150) + b'\0\0' * 6000 + bunyi(1.2, nada=150)  # Rona dua kalimat (sampai 3,45 detik), huskynya mulai di 3,90 detik
 def galat(kode, status, pesan, rinci=None): return kode, {'error': {'code': kode, 'message': pesan, 'status': status, 'details': rinci or []}}
 def isu(n, dibuat, judul, isi, buka=True): return {'number': n, 'title': judul, 'body': isi, 'state': 'open' if buka else 'closed', 'created_at': dibuat, 'html_url': 'https://github.com/Bimo-Hadi/Shimeji-Desktop/issues/%d' % n, 'user': {'login': 'Bimo-Hadi'}, 'labels': [{'name': 'pengingat'}]}
 def hari(petunjuk, n):  # tanggal menurut jam di HP, dibaca dari petunjuk yang dikirim aplikasinya

@@ -94,11 +94,21 @@ final class Ucapan {
         final CountDownLatch t = new CountDownLatch(1); final Object[] o = new Object[2]; utama.post(() -> rakitHp(c, s, i, (d, ms) -> { o[0] = d; o[1] = ms; t.countDown(); })); try { if (!t.await(35, TimeUnit.SECONDS)) return; } catch (InterruptedException e) { return; } if (o[0] != null) simpan(c, sandi, false, (Integer) o[1], (byte[]) o[0]);
     }
 
-    /** Milidetik waktu huskynya mulai bicara: jeda hening yang panjang dan paling dekat dengan perkiraan dari panjang kalimatnya */
+    /** Milidetik waktu huskynya mulai bicara. Dicari jeda hening yang memisahkan dua tinggi suara, dibantu perkiraan dari panjang kalimatnya */
     static int batas(byte[] wav, int huruf0, int huruf1) {
-        int[] w = Suara.wav(wav); if (w == null) return Integer.MAX_VALUE; int per = w[0] / 50, n = w[2] / 2 / per; double[] db = new double[n]; double maks = -90; for (int i = 0; i < n; i++) { double e = 0; for (int k = 0; k < per; k++) { int q = w[1] + (i * per + k) * 2; double v = (short) (wav[q] & 255 | wav[q + 1] << 8) / 32768.0; e += v * v; } db[i] = 10 * Math.log10(e / per + 1e-9); maks = Math.max(maks, db[i]); }
-        double sunyi = Math.max(maks - 36, -62); int a = 0, z = n - 1; while (a < z && db[a] < sunyi) a++; while (z > a && db[z] < sunyi) z--; double kira = a + (z - a) * (double) huruf0 / Math.max(huruf0 + huruf1, 1), nilai = -1e9; int hasil = (int) Math.round(kira);
-        for (int i = a; i < z; ) { if (db[i] >= sunyi) { i++; continue; } int j = i; while (j < z && db[j] < sunyi) j++; double lama = Math.min((j - i) * 20, 800), v = lama - Math.abs((i + j) / 2.0 - kira) * 20 * 0.6; if (j - i >= 5 && v > nilai) { nilai = v; hasil = j; } i = j; } return Math.max(hasil * 20 - 30, 0);
+        int[] w = Suara.wav(wav); if (w == null) return Integer.MAX_VALUE; int per = w[0] / 50, n = w[2] / 2 / per; if (n < 20) return Integer.MAX_VALUE; double[] db = new double[n]; double maks = -90; for (int i = 0; i < n; i++) { double e = 0; for (int k = 0; k < per; k++) { double v = contoh(wav, w[1], i * per + k); e += v * v; } db[i] = 10 * Math.log10(e / per + 1e-9); maks = Math.max(maks, db[i]); }
+        double sunyi = Math.max(maks - 36, -62); int a = 0, z = n - 1; while (a < z && db[a] < sunyi) a++; while (z > a && db[z] < sunyi) z--; double kira = a + (z - a) * (double) huruf0 / Math.max(huruf0 + huruf1, 1); double[] f = new double[n]; for (int i = a; i <= z; i++) f[i] = db[i] > maks - 22 ? nada(wav, w, i * per) : 0;
+        double nilai = -1e9; int hasil = (int) Math.round(kira); for (int i = a; i < z; ) { if (db[i] >= sunyi) { i++; continue; } int j = i; while (j < z && db[j] < sunyi) j++; if (j - i >= 5) { double v = 4 * pisah(f, a, i, j, z) + 0.5 * Math.min((j - i) * 0.02, 0.8) - 0.35 * Math.abs((i + j) / 2.0 - kira) * 0.02; if (v > nilai) { nilai = v; hasil = j; } } i = j; } return Math.max(hasil * 20 - 30, 0);
+    }
+    private static double contoh(byte[] b, int awal, int i) { int q = awal + i * 2; return q + 1 >= b.length ? 0 : (short) (b[q] & 255 | b[q + 1] << 8) / 32768.0; }
+    /** tinggi nada (log2 Hz) di sekitar satu titik lewat autokorelasi, atau 0 kalau bukan suara bernada */
+    private static double nada(byte[] b, int[] w, int di) {
+        int lompat = Math.max(w[0] / 8000, 1), hz = w[0] / lompat, n = hz / 25, l0 = hz / 420, l1 = hz / 75; double[] x = new double[n + l1]; for (int i = 0; i < x.length; i++) x[i] = contoh(b, w[1], di + i * lompat); double e0 = 1e-9, puncak = 0; int di2 = 0; for (int i = 0; i < n; i++) e0 += x[i] * x[i]; double[] r = new double[l1 + 1];
+        for (int l = l0; l <= l1; l++) { double s = 0, e = 1e-9; for (int i = 0; i < n; i++) { s += x[i] * x[i + l]; e += x[i + l] * x[i + l]; } r[l] = s / Math.sqrt(e0 * e); if (r[l] > puncak) puncak = r[l]; } if (puncak < 0.55) return 0; for (int l = l0 + 1; l < l1; l++) if (r[l] > puncak * 0.88 && r[l] >= r[l - 1] && r[l] >= r[l + 1]) { di2 = l; break; } return di2 == 0 ? 0 : Math.log((double) hz / di2) / Math.log(2);
+    }
+    /** seberapa jelas nadanya terbelah dua di jeda ini, 0 sampai 1 */
+    private static double pisah(double[] f, int a, int i, int j, int z) {
+        double s0 = 0, s1 = 0, q = 0; int n0 = 0, n1 = 0; for (int k = a; k <= z; k++) { if (f[k] == 0) continue; q += f[k] * f[k]; if (k < i) { s0 += f[k]; n0++; } else if (k >= j) { s1 += f[k]; n1++; } } if (n0 < 8 || n1 < 5) return 0; double m0 = s0 / n0, m1 = s1 / n1, m = (s0 + s1) / (n0 + n1), total = q - (n0 + n1) * m * m; if (Math.abs(m0 - m1) < 0.16 || total <= 0) return 0; return Math.min((n0 * (m0 - m) * (m0 - m) + n1 * (m1 - m) * (m1 - m)) / total, 1);
     }
 
     interface Jadi { void jadi(byte[] wav, int ms); }
