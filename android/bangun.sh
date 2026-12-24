@@ -18,7 +18,7 @@ done; wait; ls -la bangunan/isi/lib/*/
 # $1 = nama, $2 = sumber tambahan, sisanya = pilihan aapt2
 rangkai() { local n=$1 x=$2; shift 2; rm -rf bangunan/$n; mkdir -p bangunan/$n/{kelas,gen}; cp AndroidManifest.xml bangunan/$n/; if [ -n "$x" ] && [ -f "$x/manifes.xml" ]; then python3 - bangunan/$n/AndroidManifest.xml "$x/manifes.xml" <<'PY'
 import sys
-s=open('AndroidManifest.xml',encoding='utf-8').read(); open(sys.argv[1],'w',encoding='utf-8').write(s.replace('</application>',open(sys.argv[2],encoding='utf-8').read()+'    </application>'))
+s=open('AndroidManifest.xml',encoding='utf-8').read(); open(sys.argv[1],'w',encoding='utf-8').write(s.replace('</application>',open(sys.argv[2],encoding='utf-8').read()+'    </application>').replace('usesCleartextTraffic="false"','usesCleartextTraffic="true"'))
 PY
 fi
   "$BT/aapt2" link -o bangunan/$n/dasar.apk -I "$PF/android.jar" --manifest bangunan/$n/AndroidManifest.xml --java bangunan/$n/gen -A rakit bangunan/res.zip --auto-add-overlay "$@"

@@ -103,6 +103,8 @@
     const o = JSON.parse(txt); if (o.en) R.LANG = 'en'; letak(o); waktu(); R.QUAL.forEach((q, i) => { if (i <= R.HD) q.ss = o.ss[i]; });
     r = new R.Rona(gl, 640, 640); fc = N.c2new(R.Face.W, R.Face.H); gov = new R.Gov(!!N.soft()); globalThis.penjaga = gov; if (o.uji) { gov.lv = 0; gov.lite = 0; gov.soft = false; gov.push = () => false; } b = new R.Brain(r, host); globalThis.brain = b; b.baseH = o.dasar; b.papanMin = o.papan; b.cur.x = (st.l + st.r) / 2; b.cur.y = st.floor / 2;
     b.limits = function () { return [16 / this.baseH, max((L.b - angkat - L.t) / D / 1.066 / this.baseH, 0.3)]; }; b.resize((o.tinggi || o.dasar) / b.baseH); b.sizeT = 0; b.bubble = null; b.scaleT.snap(b.scale); b.u = b.baseH / 4.1 * b.scale; st.floor = lantai(b.u); b.y = b.py = st.floor;
+    const otak = R.Brain.prototype; b.react = function (dt) { if (!tj.m) otak.react.call(this, dt); }; b.ingatStep = function (dt) { if (this.card || !tj.m) otak.ingatStep.call(this, dt); };
+    b.expression = function (dt, q) { if (tj.lv > 0.02 && q.mouth !== 'chew' && this.act.n !== 'tidur') { q.mo = max(q.mo * 0.3, tj.lv); if (q.mouth === 'cat' || q.mouth === 'smirk') q.mouth = 'smile'; } return otak.expression.call(this, dt, q); };
     if (o.x >= 0 && o.x <= 1) b.x = b.px = M.clamp(st.l + o.x * (st.r - st.l), st.l + b.u, st.r - b.u); const f = o.f || 0; if (f & 1) b.mask = 1; if (f & 2) b.noDoll = true; if (f & 4) b.pinSleep = true; if (f & 8) st.quiet = true; if (f & 32) gov.eco = 1; if (f & 64) b.dog.on = false; if (f & 128) mute = true;
     if (o.ok) for (const k of o.ok) R.Ingat.ok[k] = 1; if (o.lihat) Object.assign(R.Ingat.seen, o.lihat); if (o.kabar) b.kabar(o.kabar); if (o.lagi) { b.bubble = null; b.fx = []; b.setAct('regang', { react: 1 }); }
     siapkanKode(); return 'ok';
@@ -115,10 +117,10 @@
   globalThis.atur = function (txt) { const o = JSON.parse(txt), putar = o.w !== L.w || o.h !== L.h, k = (b.x - st.l) / max(st.r - st.l, 1), y0 = st.floor; letak(o); if (!putar) lompatLantai(y0); if (o.dasar && o.dasar !== b.baseH) { b.scale *= b.baseH / o.dasar; b.baseH = o.dasar; b.scaleT.snap(b.scale); } if (putar) { bersih(); b.letAll(); b.resize(b.scale); b.bubble = null; b.x = b.px = M.clamp(st.l + k * (st.r - st.l), st.l + b.u, st.r - b.u); b.y = b.py = st.floor; b.mode = 'floor'; b.vx = b.vy = 0; b.clipY = undefined; b.sp.roll.snap(0); b.queue = []; b.fx = []; b.setGround(); b.dogFix(); b.setAct('lambai', { react: 1 }); } return ''; };
 
   // ------------------------------------------------------------ satu gambar
-  let laju = 2, tepi = 0, badan = null, diamMenu = 0;
+  let balLalu = null, laju = 2, tepi = 0, badan = null, diamMenu = 0;
   globalThis.frame = function (dt, cpu, real, step) {
     waktu(); st.floor = lantai(b.u); if (b.act.n !== 'tidur') gov.push(cpu, NaN, real * 1000, step * 1000); b.sub = gov.sub; r.E.shSize(gov.sh);
-    jariTick(dt); const t0 = N.now(); if (rem < 1) catat.lambat++; b.step(dt * rem); rem = 1; W0.vT = B0.v; W1.vT = B1.v; const t1 = N.now(); for (let i = 0; i < NJ; i++) if (J[i] === 2 && N.siap(i) === 0) J[i] = 0;
+    jariTick(dt); tjStep(dt * rem); const t0 = N.now(); if (rem < 1) catat.lambat++; b.step(dt * rem); rem = 1; W0.vT = B0.v; W1.vT = B1.v; const t1 = N.now(); for (let i = 0; i < NJ; i++) if (J[i] === 2 && N.siap(i) === 0) J[i] = 0;
     const u = b.u * D, X = b.x * D, Y = b.y * D, ax = Math.round(X), ay = Math.round(Y); r.spu = u; r.prep();
     // Rona dan bonekanya, lalu husky
     const adaH = r.show.dog > 0.01 && !!r.mats.gH; r.dogExtent = null; const e = r.extent(); delete r.dogExtent; const T0 = badan = kotakPas(e, X, Y); let eh = null, T1 = null; if (adaH) { eh = batasHusky(); if (eh) T1 = kotakPas(eh, X, Y); } B0.gerak(b.x, b.y, T0, dt); if (T1) B1.gerak(b.dog.x, b.dog.y, T1, dt); else B1.lupa();
@@ -150,11 +152,12 @@
     else { W0.C1 = C0; W0.urus(dt, S0, P0, bit, 0, be0, r.alpha < 0.95); }
     // camilan yang jatuh: jendela sempit setinggi jalur jatuhnya
     const it = b.item; if (it) { const z = max(Math.round(b.u * 0.62 * D), 12), x = Math.round(it.x * D - z / 2), y = Math.round(it.y * D - z / 2); if (!it.y0) it.y0 = y; if (z !== camK) { camK = z; N.lapis(2, z, z); ig.reset(); N.c2set(2, 1, 0, 0, 1, 0, 0); N.c2clear(2); R.Overlay.snack(ig, z / 2, z / 2, z * 0.42); } N.lapisTex(2, 4, x, y); const q = potong([x - 2, it.on ? y - 4 : min(it.y0, y), x + z + 2, max(st.floor * D, y + z) + 2]); W2.C1 = null; W2.urus(dt, potong([x, y, x + z, y + z]), q, 16, 0, false, false); } else if (W2.kini || W2.nanti) W2.tutup();
+    if (b.bubble !== balLalu) { balLalu = b.bubble; if (balLalu && !tj.m && balLalu.s) N.kabari('ucap', balLalu.s); }
     if (!(nk++ & 63)) kabarkan(); const TT = globalThis.TT; TT[0] += t1 - t0; TT[1] += N.now() - t1; TT[2]++;
-    laju = W0.nanti || W1.nanti || W2.kini || W2.nanti || jari.on || pisah === 1 ? 2 : b.act.n === 'tidur' ? 0 : gov.slow ? 3 : b.act.n === 'diam' || b.act.n === 'duduk' || b.act.n === 'fokus' ? 1 : 2; return laju; // seberapa sering perlu digambar
+    laju = W0.nanti || W1.nanti || W2.kini || W2.nanti || jari.on || tj.m || pisah === 1 ? 2 : b.act.n === 'tidur' ? 0 : gov.slow ? 3 : b.act.n === 'diam' || b.act.n === 'duduk' || b.act.n === 'fokus' ? 1 : 2; return laju; // seberapa sering perlu digambar
   };
   globalThis.TT = [0, 0, 0];
-  globalThis.sembunyi = function () { b.letAll(); jari.on = false; jari.w = null; tarik = 0; antre.length = 0; bersih(); return 0; };
+  globalThis.sembunyi = function () { b.letAll(); if (tj.m) tjTutup(); jari.on = false; jari.w = null; tarik = 0; antre.length = 0; bersih(); return 0; };
   globalThis.muncul = function () { b.bubble = null; b.fx = []; if (b.mode !== 'floor') { b.mode = 'floor'; b.y = b.py = st.floor; b.clipY = undefined; b.sp.roll.snap(0); b.vx = b.vy = 0; b.setGround(); } b.camo = 1; if (b.act.n !== 'ingat' && !b.pinSleep) b.setAct('datang', { react: 1 }); return 0; };
 
   // ------------------------------------------------------------ jari
@@ -164,7 +167,7 @@
   const kena = (x, y) => { for (const q of TANYA) { const w = b.hit(x + q[0], y + q[1]); if (w) return [w, x + q[0], y + q[1]]; } return null; };
   globalThis.sentuh = function (k, px, py, t, d) { // 0 turun, 1 lepas, 2 geser, 3 batal, 4 cubit, 5 melayang (pena atau tetikus), 6 tekan lama
     const x = px / D, y = py / D;
-    if (k === 0) { antre.length = 0; jejak.length = 0; jari.on = true; jari.x = x; jari.y = y; jari.sejak = b.t; b.cursor(x, y, 0.016); const h = kena(x, y); jari.w = h ? h[0] : null; if (!h) { jari.kosong = 1; return 0; } b.press = { w: h[0], x, y, t: b.t, moved: false }; return h[0] === 'papan' ? 2 : 1; }
+    if (k === 0) { antre.length = 0; jejak.length = 0; jari.on = true; jari.x = x; jari.y = y; jari.sejak = b.t; b.cursor(x, y, 0.016); if (diBalon(px, py)) { jari.w = 'balon'; b.press = null; return 1; } const h = kena(x, y); jari.w = h ? h[0] : null; if (!h) { jari.kosong = 1; return 0; } b.press = { w: h[0], x, y, t: b.t, moved: false }; return h[0] === 'papan' ? 2 : 1; }
     if (k === 4) { b.press = null; tarik = 0; antre.length = 0; if (b.drag || b.pull || b.maskHeld) b.letAll(); b.resize(b.scale * d); return 0; }
     if (k === 5) { b.cursor(x, y, 0.016); menyala = b.t; return 0; }
     if (k === 6) { if (b.press && !b.press.moved && !tarik) { const w = b.press.w; b.press = null; jari.w = null; return w === 'papan' ? 0 : 1; } return 0; }
@@ -179,10 +182,51 @@
     if (tarik) { tarik += dt; if (!siapTarik() && tarik < 0.6) { const c = b.cur; b.cursor(c.x, c.y, dt); return; } }
     if (!antre.length) { if (jari.on) b.cursor(jari.x, jari.y, dt); else if (b.t - max(menyala, jari.sejak) > 2.2) { b.cur.seen = false; b.cur.sp = b.cur.vx = b.cur.vy = 0; } else if (b.cur.seen) b.cursor(b.cur.x, b.cur.y, dt); if (tarik && !b.press && !b.drag && !b.pull && !b.maskHeld && b.dog.mode !== 'drag' && !(b.dog.ball && b.dog.ball.user)) tarik = 0; return; }
     let lepas = null; for (const q of antre) { if (q[0] === 1) lepas = q; jari.x = q[1]; jari.y = q[2]; } const n = antre.length; antre.length = 0; void n; jari.sejak = b.t; b.cursor(jari.x, jari.y, dt); b.move(jari.x, jari.y);
+    if (lepas && jari.w === 'balon') { jari.on = false; jari.w = null; tarik = 0; balonKetuk(); return; }
+    if (lepas && tj.m && b.press && !b.press.moved && b.press.w !== 'papan') { b.press = null; if (tj.m === 1) N.kabari('tanya', 'kirim'); else if (tj.m === 3) tjTutup(true); }
     if (lepas) { jari.on = false; jari.w = null; // kecepatan lemparan dihitung dari jejak jarinya sendiri
       if (jejak.length > 1) { const a = jejak[0], z = jejak[jejak.length - 1], s = max(z[2] - a[2], 0.016), diam = lepas[3] - z[2] > 0.09; const vx = diam ? 0 : (z[0] - a[0]) / s, vy = diam ? 0 : (z[1] - a[1]) / s; b.cur.vx = vx; b.cur.vy = vy; if (b.drag) b.drag.hist = [[0, 0, 0], [vx * 0.05, vy * 0.05, 0.05]]; if (b.dog.mode === 'drag') { b.dog.vx = vx; b.dog.vy = vy; } }
       try { b.up(lepas[1], lepas[2]); } finally { b.letAll(); } tarik = 0; }
   }
+
+  // ------------------------------------------------------------ tanya jawab
+  // m: 0 = tidak ada, 1 = mendengarkan, 2 = berpikir, 3 = menjawab. Suaranya diputar aplikasinya; ke sini hanya dikirim keras lemahnya, untuk gerak mulut dan pindah halaman balon
+  const tj = { m: 0, t: 0, tulis: 0, mik: 0, ket: 0, ketT: 0, lv: 0, B: null, hal: [], bobot: [], i: 0, huruf: 0, suara: 0, mulai: 0, pos: 0, lama: -1, t0: 0, habis: 0, sisa: 0, s: 'senang' }, GERAK = { 1: 'dengar', 2: 'pikir', 3: 'jawab' }, sin = Math.sin;
+  Object.assign(R.SAY, { pikir1: ['Hmm...', 'Coba kupikir...', 'Sebentar ya...'], pikir2: ['Dikit lagi...', 'Lagi kucari...', 'Hampir ketemu!'], pikir3: ['Agak lama ya, sabar...'] }); Object.assign(R.EN.EN, { pikir1: ['Hmm...', 'Let me think...', 'One moment...'], pikir2: ['Almost there...', 'Looking it up...', 'Nearly got it!'], pikir3: ['Taking a while, hang on...'] });
+  R.Overlay.tulisUkuran = (z) => Math.round(z.scale * 100) + '%';
+  const raut = (q, s, t) => { if (s === 'semangat') { q.iris = 1.10; q.blush = 0.8; q.pel[1] += abs(sin(t * 6)) * 0.03; q.open = 1.06; } else if (s === 'bingung') { q.hd[2] += 0.12; q.bh = 0.35; q.ba = -0.2; } else if (s === 'kaget') { if (t < 0.9) { q.open = 1.12; q.iris = 0.78; q.bh = 0.6; } } else if (s === 'sedih') { q.bh = 0.35; q.ba = -0.6; q.open = 0.86; q.iris = 1.06; q.hd[0] += 0.06; } else if (s === 'senang') q.blush = 0.75; };
+  R.ACT.dengar = { run(z, a, q) { const n = sin(a.t * 2.1); if (tj.tulis) { q.hL = [-0.16, 1.02, -0.42]; q.hR = [0.16, 1.02, -0.42]; q.hd[0] += 0.10; q.look = 0; q.gy = 0.75; q.gx = sin(a.t * 0.9) * 0.25; } else { q.hR = [1.00, 2.44 + n * 0.02, 0.40]; q.oR = 1; q.thR = [-0.3, 0.2, 1]; q.hL = [-0.44, 1.10, 0.36]; q.hd[2] += 0.14; q.hd[1] += 0.10; q.hd[0] += max(sin(a.t * 1.6), 0) * 0.05 + tj.mik * 0.06; q.look = 0.4; q.gx = 0; q.gy = 0.05; q.open = 1.05; } q.pel[0] += sin(a.t * 1.1) * 0.03; q.iris = 1.06; q.bh = 0.30; q.blush = 0.65; return tj.m === 1; } };
+  R.ACT.pikir = { run(z, a, q, dt) { const n = sin(a.t * 1.7); q.hR = [0.20, 2.00 + n * 0.02, 1.02]; q.hL = [0.06, 1.36, 0.80]; q.hd[2] -= 0.13; q.hd[0] -= 0.05; q.look = 0; q.gx = 0.30 + sin(a.t * 0.8) * 0.35; q.gy = -0.60; q.mouth = 'cat'; q.bh = 0.20; q.fL = [-0.20, max(sin(a.t * 5.5), 0) * 0.05, 0.05]; if (Math.random() < dt * 0.45) z.puff('tanya', 1, 0.8, 3.5, { vx: 0.1, vy: 0.4 }); return tj.m === 2; } };
+  R.ACT.jawab = { start(z, a) { a.g = 0; a.gt = 1.2; }, run(z, a, q, dt) { const k = tj.lv, s = sin(a.t * 5.2), w = 0.04 + k * 0.08; a.gt -= dt; if (a.gt < 0) { a.gt = 1.3 + Math.random() * 1.5; a.g = (a.g + 1 + Math.floor(Math.random() * 4)) % 5; }
+    if (a.g === 0) { q.hR = [0.80, 1.56 + s * w, 0.74]; q.oR = 1; q.thR = [0, 1, 0.3]; } else if (a.g === 1) { q.hL = [-0.74, 1.46 + s * w, 0.70]; q.hR = [0.74, 1.46 - s * w, 0.70]; q.oL = q.oR = 1; } else if (a.g === 2) { q.hL = [-0.60, 1.98 + s * w, 0.74]; q.hd[2] -= 0.05; } else if (a.g === 3) { q.hL = [-0.18, 1.36, 0.94]; q.hR = [0.18, 1.36 + s * 0.02, 0.94]; } else { q.hL = [-0.80, 1.56 + s * w, 0.74]; q.oL = 1; q.thL = [0, 1, 0.3]; }
+    q.hd[0] += k * 0.07; q.hd[2] += sin(a.t * 1.3) * 0.07; q.pel[1] += k * 0.02; q.look = 0.6; raut(q, tj.s, a.t); return tj.m === 3; } };
+  const tjTutup = (jari) => { if (!tj.m) return; const m = tj.m; tj.m = 0; tj.ket = 0; if (tj.B) { tj.B.d = min(tj.B.d, tj.B.t + 0.18); tj.B = null; } if (jari && m === 3) N.kabari('tanya', 'tutup'); if (GERAK[m] === b.act.n) b.next(); };
+  const tjStep = (dt) => {
+    if (N.now() - tj.ketT > 0.16) tj.ket = 0; tj.lv += (tj.ket - tj.lv) * (1 - Math.exp(-dt * 26)); if (!tj.m) return; tj.t += dt; b.touch = b.t; const g = GERAK[tj.m]; if (b.act.n !== g && b.act.n !== 'ingat' && !b.drag && b.mode !== 'drag') b.order(g);
+    if (tj.m === 1 && tj.t > 120) return tjTutup();
+    if (tj.m === 2) { if (!st.quiet && !b.bubble) { const k = tj.t > 14 ? 3 : tj.t > 5 ? 2 : 1; if (tj.t > 0.35 && tj.i < k) { tj.i = k; b.say('pikir' + k, 2.6); } } if (tj.t > 75) tjTutup(); return; }
+    if (tj.m !== 3) return; const H = tj.hal.length; let f = 0;
+    if (tj.suara && !tj.mulai) { if (tj.t > 16) { tj.suara = 0; tj.t0 = tj.t; } return; } // suaranya masih disiapkan: halaman pertama menunggu
+    if (tj.suara) f = tj.habis ? 1 : tj.pos / (tj.lama > 0 ? tj.lama : max(tj.huruf * 0.074, tj.pos + 0.8)); else f = (tj.t - tj.t0) / (1.4 + tj.huruf * 0.058);
+    let i = 0, q = 0; while (i < H - 1 && f > (q += tj.bobot[i])) i++; if (i > tj.i) { tj.i = i; tj.tHal = tj.t; tj.B.L = tj.hal[i]; tj.B.hal = [i, H]; }
+    if (f >= 1) { tj.sisa += dt; if (tj.sisa > 1.1 && tj.t - tj.tHal > 1.3 + tj.hal[tj.i].join('').length * 0.03) tjTutup(); }
+    if (tj.B && b.bubble !== tj.B) b.bubble = tj.B;
+  };
+  globalThis.tanyaMulai = function (suara) { tjTutup(); tj.m = 1; tj.t = 0; tj.mik = 0; tj.tulis = suara ? 0 : 1; b.pinSleep = false; b.bubble = null; return 0; };
+  globalThis.tanyaMik = function (v) { tj.mik += (v - tj.mik) * 0.5; return 0; };
+  globalThis.tanyaPikir = function () { if (tj.m === 3) tjTutup(); tj.m = 2; tj.t = 0; tj.i = 0; return 0; };
+  globalThis.tanyaBatal = function () { if (tj.m === 1 || tj.m === 2) tjTutup(); return 0; };
+  globalThis.tanyaSuara = function (k, pos, lama) { tj.ket = k; tj.ketT = N.now(); if (tj.m === 3) { if (!tj.mulai) { tj.mulai = 1; tj.t0 = tj.t; } tj.suara = 1; tj.pos = pos; tj.lama = lama; } return 0; };
+  globalThis.tanyaHabis = function (bunyi) { tj.ket = 0; if (tj.m === 3) { if (bunyi && tj.mulai) tj.habis = 1; else { tj.suara = 0; tj.t0 = tj.t; } } return 0; };
+  // jawaban = {t: tulisannya, s: suasana, suara: 1 kalau suaranya menyusul}
+  globalThis.tanyaJawab = function (txt) {
+    const o = JSON.parse(txt), besar = min(L.w, L.h) / D >= 600, fs = besar ? 17 : 15, lebar = min(besar ? 330 : 246, (st.r - st.l) * 0.84 - fs * 1.5), brs = M.clamp(Math.floor((st.floor - st.t - b.u * 4.2 - fs * 2.6) / (fs * 1.24)), 2, besar ? 6 : 5); if (tj.m === 3) tjTutup();
+    const G = R.Overlay.bungkus(og, o.t, fs, lebar), H = [], per = Math.ceil(G.length / Math.ceil(G.length / brs)); for (let i = 0; i < G.length; i += per) H.push(G.slice(i, i + per)); /* isi tiap halaman dibagi rata */ const n = o.t.length || 1; let W = 0; for (const l of G) W = max(W, og.measureText(l).width);
+    Object.assign(tj, { m: 3, t: 0, t0: 0, tHal: 0, hal: H, bobot: H.map((h) => h.join(' ').length / n), i: 0, huruf: n, suara: o.suara ? 1 : 0, mulai: 0, pos: 0, lama: -1, habis: 0, sisa: 0, s: o.s || 'senang', B: { s: '', L: H[0], W, N: H[0].length, hal: [0, H.length], fs, t: 0, d: 1e9 } }); b.pinSleep = false; b.bubble = tj.B; return 'ok';
+  };
+  // kotak balon jawabannya (piksel layar), supaya bisa diketuk
+  const diBalon = (px, py) => { if (tj.m !== 3 || !tj.B) return false; const c = kotakB((z) => { z.bubble = tj.B; }); return !!c && px >= c[0] && py >= c[1] && px <= c[2] && py <= c[3]; };
+  const balonKetuk = () => { if (tj.i < tj.hal.length - 1 && !(tj.suara && tj.mulai && !tj.habis)) { let q = 0; for (let i = 0; i <= tj.i; i++) q += tj.bobot[i]; tj.suara = 0; tj.t0 = tj.t - (q + 1e-3) * (1.4 + tj.huruf * 0.058); } else tjTutup(true); };
 
   // ------------------------------------------------------------ perintah dari menu, sama nomornya dengan versi Windows
   const free = () => b.grounded() && !b.drag, wake = () => { b.pinSleep = false; }, H = R.HELP, dogOn = () => { if (!b.dog.on) b.dogToggle(true); };
@@ -191,12 +235,13 @@
     18: () => { b.berikutnya(); }, 19: () => { mute = !mute; if (!mute) N.bunyi(0); }, 20: () => { R.LANG = 'id'; b.say('halo', 3); }, 21: () => { R.LANG = 'en'; b.say('halo', 3); }, 30: () => { gov.eco = 0; gov.cool = 1; }, 31: () => { gov.eco = 1; gov.cool = 1; } };
   globalThis.perintah = function (c) { b.touch = b.t; if (CMD[c]) CMD[c](); kabarkan(); return 0; };
   globalThis.tinggi = function () { return b.scale * b.baseH; };
+  globalThis.persen = function () { return b.scale * 100; };
   globalThis.ukuran = function (dp) { b.resize(dp / b.baseH); kabarkan(); return Math.round(b.scale * b.baseH); };
   // dia kelihatan menutupi sesuatu yang mau disentuh: minggir
   globalThis.kotak = function () { return (badan || [0, 0, 0, 0]).map(Math.round).join(); };
   // selama menunya terbuka dia menunggu di tempat
-  globalThis.menunya = function (v) { if (v && free() && b.act.n !== 'ingat' && b.act.n !== 'tidur') { const q = b.bubble; b.queue = []; b.setAct('diam', { react: 1 }); b.act.dur = 60; b.act.s = 0; if (b.bubble !== q) b.bubble = null; diamMenu = 1; } else if (!v && diamMenu) { diamMenu = 0; if (b.act.n === 'diam') b.act.dur = min(b.act.dur, b.act.t + 0.4); } return 0; };
-  globalThis.minggir = function (px) { if (!free() || b.act.n === 'ingat' || b.press) return 0; const x = px / D, k = b.x >= x ? 1 : -1, u = b.u, to = b.x + k * u * 2.4, s = to < st.r - u && to > st.l + u ? to : b.x - k * u * 3.4; b.pinSleep = false; b.queue = []; b.setAct('jalan', { to: M.clamp(s, st.l + u, st.r - u), run: 1, react: 1 }); return 1; };
+  globalThis.menunya = function (v) { if (v && free() && !tj.m && b.act.n !== 'ingat' && b.act.n !== 'tidur') { const q = b.bubble; b.queue = []; b.setAct('diam', { react: 1 }); b.act.dur = 60; b.act.s = 0; if (b.bubble !== q) b.bubble = null; diamMenu = 1; } else if (!v && diamMenu) { diamMenu = 0; if (b.act.n === 'diam') b.act.dur = min(b.act.dur, b.act.t + 0.4); } return 0; };
+  globalThis.minggir = function (px) { if (!free() || b.act.n === 'ingat' || b.press || tj.m) return 0; const x = px / D, k = b.x >= x ? 1 : -1, u = b.u, to = b.x + k * u * 2.4, s = to < st.r - u && to > st.l + u ? to : b.x - k * u * 3.4; b.pinSleep = false; b.queue = []; b.setAct('jalan', { to: M.clamp(s, st.l + u, st.r - u), run: 1, react: 1 }); return 1; };
   const flags = () => (b.mask > 0.5 ? 1 : 0) | (b.noDoll ? 2 : 0) | (b.pinSleep ? 4 : 0) | (st.quiet ? 8 : 0) | (R.LANG === 'en' ? 16 : 0) | (gov.eco ? 32 : 0) | (b.dog.on ? 0 : 64) | (mute ? 128 : 0);
   let dulu = ''; const kabarkan = () => { const sc = b.act.n === 'ingat' && b.act.o !== null && b.act.o !== undefined ? b.act.o : b.scale, s = JSON.stringify({ f: flags(), h: Math.round(sc * b.baseH), x: Math.round((b.x - st.l) / max(st.r - st.l, 1) * 50) / 50, lihat: R.Ingat.seen }); if (s !== dulu) { dulu = s; N.kabari('keadaan', s); } };
 

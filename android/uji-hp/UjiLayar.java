@@ -21,5 +21,6 @@ public final class UjiLayar extends Activity {
         TextView w = new TextView(this); w.setGravity(Gravity.CENTER); w.setText("isi"); w.setTextColor(0xff888888); l.addView(w, new LinearLayout.LayoutParams(-1, 0, 1)); if (m.equals("ketik")) getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE); setContentView(l);
         if (m.startsWith("penuh")) l.setSystemUiVisibility(View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY | View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION);
     }
+    @Override protected void onNewIntent(android.content.Intent i) { super.onNewIntent(i); setIntent(i); recreate(); }
     @Override public boolean dispatchTouchEvent(MotionEvent e) { if (e.getActionMasked() == MotionEvent.ACTION_DOWN) Log.i("RonaUji", "SAMPAI " + Math.round(e.getRawX()) + "," + Math.round(e.getRawY()) + " tertutup=" + ((e.getFlags() & MotionEvent.FLAG_WINDOW_IS_OBSCURED) != 0)); return super.dispatchTouchEvent(e); }
 }

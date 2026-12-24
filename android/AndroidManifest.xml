@@ -16,8 +16,12 @@
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32"/>
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
     <uses-permission android:name="android.permission.VIBRATE"/>
+    <!-- bertanya dengan suara. Mikrofon hanya menyala selama kartu pertanyaannya terbuka -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
     <queries>
         <package android:name="com.github.android"/>
+        <intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>
         <intent><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/></intent>
     </queries>
     <application android:label="Rona" android:icon="@mipmap/ikon" android:roundIcon="@mipmap/ikon" android:theme="@style/Tema" android:allowBackup="false" android:extractNativeLibs="true" android:supportsRtl="false" android:resizeableActivity="true" android:usesCleartextTraffic="false">
@@ -25,6 +29,7 @@
             <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
             <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES"/></intent-filter>
         </activity>
+        <activity android:name=".Tanya" android:exported="false" android:theme="@style/TemaTanya" android:launchMode="singleInstance" android:taskAffinity="" android:excludeFromRecents="true" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|keyboard|keyboardHidden|navigation|uiMode|fontScale" android:windowSoftInputMode="adjustResize|stateHidden"/>
         <service android:name=".Layanan" android:exported="false" android:foregroundServiceType="specialUse">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Teman layar: karakter kecil yang berjalan di atas aplikasi lain dan mengingatkan kegiatan pengguna."/>
         </service>

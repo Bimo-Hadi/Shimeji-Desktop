@@ -12,4 +12,17 @@
         <item name="android:windowLightStatusBar">true</item>
     </style>
     <style name="Tema" parent="TemaDasar"/>
+    <!-- kartu pertanyaan: hanya kartunya yang terlihat, layar di belakangnya tetap tampak -->
+    <style name="TemaTanya" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/biru</item>
+        <item name="android:colorAccent">@color/biru</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
 </resources>

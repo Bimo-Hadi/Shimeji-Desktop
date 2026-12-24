@@ -42,7 +42,7 @@ import org.json.JSONObject;
 
 /** Rona yang melayang di atas aplikasi lain. */
 public final class Layanan extends Service implements Panggung.Pendengar, Jendela.Induk, DisplayManager.DisplayListener {
-    static final String TAMPIL = "tampil", SEMBUNYI = "sembunyi", TUTUP = "tutup", MENU = "menu", INGAT = "ingat", BUKA = "buka";
+    static final String TAMPIL = "tampil", SEMBUNYI = "sembunyi", TUTUP = "tutup", MENU = "menu", INGAT = "ingat", BUKA = "buka", TANYA = "tanya";
     static final String KANAL = "rona", KANAL_INGAT = "pengingat", KANAL_KERAS = "pengingat-keras";
     /** yang sedang berjalan, atau null. Hanya dipakai di benang utama */
     static Layanan ini;
@@ -92,6 +92,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
             case SEMBUNYI: s.aktif(false); pulang = false; break;
             case TUTUP: s.aktif(false); pulang = false; tutupSemua(); return START_NOT_STICKY;
             case MENU: s.aktif(true); h.postDelayed(this::bukaMenu, tampil ? 0 : 900); break;
+            case TANYA: s.aktif(true); h.postDelayed(() -> tanya(false), tampil ? 0 : 1200); break;
             case INGAT: if (!s.aktif() && s.pilih("keluar")) pulang = true; break;
             default: if (i != null || s.aktif()) s.aktif(true); else { stopSelf(); return START_NOT_STICKY; } pulang = false;
         }
@@ -108,7 +109,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     @Override public void onDestroy() {
         ini = null; h.removeCallbacksAndMessages(null); if (menu != null) menu.tutup(); if (terang != null) unregisterReceiver(terang); getSystemService(DisplayManager.class).unregisterDisplayListener(this);
         if (p != null) { p.akhiri(); p = null; } for (Jendela q : j) if (q != null) q.buang(); if (pengintip != null) try { wm.removeViewImmediate(pengintip); } catch (RuntimeException e) { /* sudah tidak ada */ }
-        if (lonceng != null) { lonceng.release(); lonceng = null; } Ubin.perbarui(this); kabarkan(); super.onDestroy();
+        if (lonceng != null) { lonceng.release(); lonceng = null; } diamkan(); Suara.lepasMesin(); if (Tanya.ini != null) Tanya.ini.finish(); Ubin.perbarui(this); kabarkan(); super.onDestroy();
     }
 
     @Override public IBinder onBind(Intent i) { return null; }
@@ -128,7 +129,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         boolean v = !berakhir && siap && sebabGagal == null && izin(this) && !layarMati && !terkunci && (s.aktif() || pulang) && !(layarPenuh && s.pilih("layarPenuh"));
         if (v == tampil || p == null) return; tampil = v;
         if (v) { kibor = bacaKibor(); letakBerubah(); p.jalan(true); p.muncul(); h.removeCallbacks(cekKibor); h.postDelayed(cekKibor, 450); } else { if (menu != null) menu.tutup(); if (layarMati || terkunci) p.jalan(false); else { p.sembunyi(); p.jalan(false); } }
-        if (v) h.postDelayed(cekPulang, 2500); kabarkan();
+        if (v) h.postDelayed(cekPulang, 2500); else { diamkan(); if (Tanya.ini != null) Tanya.ini.finish(); } kabarkan();
     }
     boolean kelihatan() { return tampil; }
 
@@ -174,7 +175,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private JSONObject letak() throws JSONException {
         DisplayMetrics m = new DisplayMetrics(); layar.getRealMetrics(m); int w = m.widthPixels, t = m.heightPixels; Rect r = tepi(m); double d = getResources().getConfiguration().densityDpi / 160.0; if (d < 0.5) d = m.density;
         boolean tab = Math.min(w, t) / d >= 600; int dasar = tab ? 170 : 124; if (t / d < 440) dasar = Math.min(dasar, 112); int angkat = Math.max(s.angkat(), 0); angkat = (int) Math.min(angkat, t / d * 0.5);
-        return new JSONObject().put("d", d).put("w", w).put("h", t).put("l", r.left).put("t", r.top).put("r", w - r.right).put("b", t - r.bottom - kibor).put("angkat", kibor > 0 ? 0 : angkat).put("dasar", dasar);
+        return new JSONObject().put("d", d).put("w", w).put("h", t).put("l", r.left).put("t", r.top).put("r", w - r.right).put("b", t - Math.max(r.bottom + kibor, alas)).put("angkat", kibor > 0 || alas > 0 ? 0 : angkat).put("dasar", dasar);
     }
 
     private Rect tepi(DisplayMetrics m) {
@@ -220,6 +221,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     @Override public void kabari(String apa, String isi) { h.post(() -> { switch (apa) {
         case "keadaan": try { JSONObject o = new JSONObject(isi); int f = o.getInt("f"); s.bit(f); s.tinggi(o.getInt("h")); s.letak((float) o.getDouble("x")); JSONObject l = o.optJSONObject("lihat"); if (l != null && l.length() > 0) Pengingat.lihat(this, l); kabarkan(); } catch (JSONException e) { android.util.Log.w("Rona", e); } break;
         case "jawab": Pengingat.sudah(this, isi, false); break;
+        case "tanya": if (isi.equals("kirim")) { if (Tanya.ini != null) Tanya.ini.cukup(); } else diamkan(); break;
+        case "ucap": if (s.pilih("bacaBalon") && suara == null && Tanya.ini == null) bacaBiasa(isi); break;
         case "ulang": s.tulis("galat", isi); if (menu != null) menu.tutup(); for (Jendela q : j) if (q != null) q.buang(); for (int i = 0; i < j.length; i++) j[i] = null; siap = tampil = false; siapkanJendela(); break;
         default: } }); }
 
@@ -228,7 +231,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     @Override public void getar(int k) { h.post(() -> { Vibrator v = getSystemService(Vibrator.class); if (v == null || !v.hasVibrator()) return; try { v.vibrate(k == 2 ? VibrationEffect.createWaveform(new long[]{0, 90, 120, 90}, -1) : VibrationEffect.createOneShot(k == 1 ? 26 : 14, k == 1 ? 120 : 70)); } catch (RuntimeException e) { android.util.Log.w("Rona", e); } }); }
 
     // ------------------------------------------------------------------ jari
-    private final float[][] titik = new float[12][]; private int jumlah; private float cubit; private boolean lepasDulu; private long turun; private float x0, y0; private boolean geser;
+    private final float[][] titik = new float[12][]; private int jumlah; private float cubit; private boolean lepasDulu; private float x0, y0; private boolean geser, kena, dobel; private long ketukLalu; private float xk, yk;
     private static float ax(MotionEvent e, int i) { return Build.VERSION.SDK_INT >= 29 ? e.getRawX(i) : e.getX(i) + e.getRawX() - e.getX(); }
     private static float ay(MotionEvent e, int i) { return Build.VERSION.SDK_INT >= 29 ? e.getRawY(i) : e.getY(i) + e.getRawY() - e.getY(); }
 
@@ -242,7 +245,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         switch (a) {
             case MotionEvent.ACTION_DOWN: case MotionEvent.ACTION_POINTER_DOWN:
                 q.dipegang = true; if (menu != null) menu.tutup(); jumlah = Math.min(jumlah + 1, 2);
-                if (jumlah == 1) { lepasDulu = geser = false; x0 = x; y0 = y; turun = SystemClock.uptimeMillis(); titik[0] = new float[]{x, y, q.no * 16 + id}; h.postDelayed(lama, 460); final float fx = x, fy = y; p.post(() -> { final boolean kosong = Inti.panggil("sentuh", 0, fx, fy, t, 0) < 1; h.post(() -> { if (kosong) { h.removeCallbacks(lama); lepasDulu = true; } }); if (kosong) Inti.panggil("minggir", fx); }); }
+                if (jumlah == 1) { lepasDulu = geser = kena = false; x0 = x; y0 = y; dobel = SystemClock.uptimeMillis() - ketukLalu < 330 && Math.hypot(x - xk, y - yk) < 56 * getResources().getDisplayMetrics().density; titik[0] = new float[]{x, y, q.no * 16 + id}; h.postDelayed(lama, 460); final float fx = x, fy = y; p.post(() -> { final boolean kosong = Inti.panggil("sentuh", 0, fx, fy, t, 0) < 1; h.post(() -> { if (kosong) { h.removeCallbacks(lama); lepasDulu = true; } else { kena = true; } }); if (kosong) Inti.panggil("minggir", fx); }); }
                 else { h.removeCallbacks(lama); titik[1] = new float[]{x, y, q.no * 16 + id}; cubit = jarak(); }
                 break;
             case MotionEvent.ACTION_MOVE:
@@ -252,13 +255,17 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
                 break;
             case MotionEvent.ACTION_UP: case MotionEvent.ACTION_POINTER_UP: case MotionEvent.ACTION_CANCEL:
                 h.removeCallbacks(lama); boolean batal = a == MotionEvent.ACTION_CANCEL; boolean utama = titik[0] != null && titik[0][2] == q.no * 16 + id;
-                if (batal) { jumlah = 0; titik[0] = titik[1] = null; p.angka("sentuh", 3, 0, 0, t, 0); } else { jumlah = Math.max(jumlah - 1, 0); cubit = 0; if (utama && !lepasDulu) p.angka("sentuh", 1, x, y, t, 0); else if (jumlah == 0) p.angka("sentuh", 3, 0, 0, t, 0); if (utama) { lepasDulu = true; titik[0] = null; } else titik[1] = null; if (jumlah == 0) titik[0] = titik[1] = null; }
+                if (batal) { jumlah = 0; titik[0] = titik[1] = null; p.angka("sentuh", 3, 0, 0, t, 0); } else { jumlah = Math.max(jumlah - 1, 0); cubit = 0; if (utama && !lepasDulu) { p.angka("sentuh", 1, x, y, t, 0); ketuk(x, y); } else if (jumlah == 0) p.angka("sentuh", 3, 0, 0, t, 0); if (utama) { lepasDulu = true; titik[0] = null; } else titik[1] = null; if (jumlah == 0) titik[0] = titik[1] = null; }
                 if (a != MotionEvent.ACTION_POINTER_UP) q.dilepas(); break;
             default:
         }
     }
     /** jendela yang sedang tampil di titik itu */
     Jendela jendelaDi(float x, float y) { for (int i = j.length - 1; i >= 0; i--) { Jendela q = j[i]; if (q != null && q.terbuka() && x >= q.lp.x && y >= q.lp.y && x < q.lp.x + q.lp.width && y < q.lp.y + q.lp.height) return q; } return null; }
+    /** ketuk dua kali di badan Rona = bertanya */
+    private void ketuk(float x, float y) { if (geser) { ketukLalu = 0; return; } if (dobel && s.pilih("ketukTanya") && (Kunci.ada(s) || ajak())) { ketukLalu = 0; tanya(false); return; } ketukLalu = SystemClock.uptimeMillis(); xk = x; yk = y; }
+    /** belum ada kunci Gemini: Rona mengajak memasangnya, paling banyak dua kali, sesudah itu ketukan cepat kembali jadi colekan biasa */
+    private boolean ajak() { long n = s.waktu("ajakTanya"); if (n < 2) { s.waktu("ajakTanya", n + 1); jawabRona(s.t("Mau tanya-tanya? Pasang dulu kunci Gemini-mu di halaman pengaturanku ya.", "Want to ask me things? Add your Gemini key on my settings page first."), "senang", false); } return false; }
     private float jarak() { return titik[0] == null || titik[1] == null ? 0 : (float) Math.hypot(titik[0][0] - titik[1][0], titik[0][1] - titik[1][1]); }
 
     // Bimo sedang sibuk mengetik atau menggulir di aplikasi lain: Rona jadi bening dan sentuhannya diteruskan, sampai jarinya tenang lagi.
@@ -273,6 +280,41 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private void tembus(boolean v) { if (tembus == v) return; tembus = v; h.removeCallbacks(pudar); pudar.run(); }
     private final Runnable pudar = new Runnable() { @Override public void run() { float t = tembus ? BENING : 1; alfa = Math.abs(t - alfa) < 0.11f ? t : alfa + Math.signum(t - alfa) * 0.1f; for (Jendela q : j) if (q != null) q.tembus(tembus || alfa < 1, alfa); if (alfa != t) h.postDelayed(this, 28); } };
 
+    // ------------------------------------------------------------------ tanya jawab dengan Gemini
+    private Suara suara; private int alas;
+    void tanya(boolean ketik) {
+        if (!Kunci.ada(s)) { Utama.bukaTanya(this); return; } if (!tampil || Tanya.ini != null) return; diamkan();
+        try { startActivity(new Intent(this, Tanya.class).putExtra("ketik", ketik).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_NO_ANIMATION)); } catch (RuntimeException e) { android.util.Log.w("Rona", "kartu pertanyaan", e); }
+    }
+    /** Rona berdiri di atas kartu pertanyaan setinggi ini dari bawah layar, 0 = kembali ke lantai */
+    void alas(int px) { if (px == alas) return; alas = px; letakBerubah(); }
+    void dengar(boolean suaranya) { if (p != null) p.angka("tanyaMulai", suaranya ? 1 : 0); }
+    void mik(float v) { if (p != null) p.angka("tanyaMik", v); }
+    void batalTanya() { Gemini.batal(); if (p != null) p.angka("tanyaBatal"); }
+    private void diamkan() { Gemini.batal(); Suara q = suara; suara = null; if (q != null) q.diam(); }
+
+    void proses(byte[] wav, String tulisan) {
+        diamkan(); if (p == null) return; p.angka("tanyaPikir"); Gemini.tanya(this, wav, tulisan, j -> { if (p == null || !tampil) return; if (j.kode != Gemini.BAIK) { jawabRona(keluhan(j.kode), "sedih", false); return; }
+            String m = s.isi("suara", "gemini"); boolean bunyi = !m.equals("diam") && volume() > 0; jawabRona(j.teks, j.suasana, bunyi); if (!bunyi) return; final Suara q = suara = pemutar();
+            if (m.equals("hp")) Suara.hp(this, j.teks, s.inggris(), q); else Gemini.bacakan(this, j.teks, j.suasana, q, (kode, r) -> { if (kode != Gemini.BAIK && suara == q) Suara.hp(this, j.teks, s.inggris(), q); }); });
+    }
+    private int volume() { return getSystemService(android.media.AudioManager.class).getStreamVolume(android.media.AudioManager.STREAM_MUSIC); }
+    private String keluhan(int k) { switch (k) {
+        case Gemini.KUNCI: return s.t("Kunci Gemini-nya ditolak Google. Cek lagi di halaman pengaturanku ya.", "Google rejected the Gemini key. Please check it on my settings page.");
+        case Gemini.JARINGAN: return s.t("Internetnya belum nyambung. Coba lagi sebentar lagi ya.", "No internet right now. Please try again in a moment.");
+        case Gemini.JATAH: return s.t("Jatah gratis Gemini hari ini habis. Besok siang penuh lagi.", "Today's free Gemini quota is used up. It refills tomorrow.");
+        case Gemini.DITOLAK: return s.t("Yang itu nggak bisa dijawab Gemini. Coba tanya yang lain ya.", "Gemini could not answer that one. Try asking something else.");
+        default: return s.t("Gemini lagi gangguan. Coba tanya lagi ya.", "Gemini is having trouble. Please ask again."); } }
+    private void jawabRona(String t, String suasana, boolean bunyi) { if (p != null) try { p.teks("tanyaJawab", new JSONObject().put("t", t).put("s", suasana).put("suara", bunyi ? 1 : 0).toString()); } catch (JSONException e) { android.util.Log.w("Rona", e); } }
+    private Suara pemutar() {
+        final Suara[] w = new Suara[1]; return w[0] = new Suara(this, new Suara.Pendengar() {
+            @Override public void mulut(float keras, float detik, float lama) { if (p != null) p.angka("tanyaSuara", keras, detik, lama); }
+            @Override public void habis(boolean berbunyi) { if (suara == w[0]) suara = null; if (p != null) p.angka("tanyaHabis", berbunyi ? 1 : 0); } });
+    }
+    /** balon biasa dan pengingat ikut dibacakan, memakai suara bawaan HP supaya jatah Gemini tidak terpakai */
+    private void bacaBiasa(String t) { if (volume() == 0) return; Suara q = suara = pemutar(); Suara.hp(this, t.replaceAll("[~*]", ""), s.inggris(), q); }
+    void contohSuara() { if (p == null || !tampil) return; diamkan(); String t = s.t("Halo Bimo! Ini suaraku. Mau tanya apa hari ini?", "Hi Bimo! This is my voice. What would you like to ask today?"); jawabRona(t, "semangat", true); final Suara q = suara = pemutar(); if (s.isi("suara", "gemini").equals("hp") || !Kunci.ada(s)) Suara.hp(this, t, s.inggris(), q); else Gemini.bacakan(this, t, "semangat", q, (kode, r) -> { if (kode != Gemini.BAIK && suara == q) Suara.hp(this, t, s.inggris(), q); }); }
+
     // ------------------------------------------------------------------ menu
     void bukaMenu() {
         if (!tampil || p == null) return; tembus(false); if (menu == null) menu = new Menu(kj, wm, this, s);
@@ -283,13 +325,13 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     /** nomor perintah sama dengan versi Windows */
     void suruh(int n) {
         if (n == 50) { s.aktif(false); pulang = false; segarkan(); tutupSemua(); return; }
-        if (n == 60) { Utama.bukaIsi(this, true); return; } if (n == 70) { Utama.bukaIsi(this, false); return; }
+        if (n == 80) { tanya(false); return; } if (n == 60) { Utama.bukaIsi(this, true); return; } if (n == 70) { Utama.bukaIsi(this, false); return; }
         if (p != null) p.angka("perintah", n);
     }
     void ukuran(int dp) { if (p != null) p.angka("ukuran", dp); }
     void ukuranKali(double k) { if (p != null) p.post(() -> Inti.panggil("sentuh", 4, 0, 0, 0, k)); }
     void coba(String judul, String tanggal, String jam) { if (p != null) try { p.teks("coba", new JSONObject().put("judul", judul).put("isi", "Tanggal: " + tanggal + "\nJam: " + jam).toString()); } catch (JSONException e) { android.util.Log.w("Rona", e); } }
-    void tinggiKini(Jawaban r) { if (p != null) p.post(() -> { final String t = Math.round(Inti.panggil("tinggi")) + " dp"; h.post(() -> r.isi(t)); }); }
+    void tinggiKini(Jawaban r) { if (p != null) p.post(() -> { final String t = Math.round(Inti.panggil("persen")) + "%"; h.post(() -> r.isi(t)); }); }
     void bahasa(boolean en) { if (p != null) p.angka("perintah", en ? 21 : 20); depan(); if (menu != null) { menu.tutup(); menu = null; } }
     void lantai() { letakBerubah(); }
     void kabarBaru(String kabar) { if (p != null) p.teks("kabar", kabar); }
