@@ -1,0 +1,67 @@
+Success
+Success
+[19:26:04] foto 01_halaman_izin
+[19:26:10] foto 02_halaman
+[19:26:12] ketuk 'Tampilkan Rona' di 539 1053
+[19:26:27] foto 03_tampil
+[19:26:37] foto 04_gulir1
+[19:26:52] foto 05_gulir2
+[19:27:10] foto 06_gulir3
+[19:27:30] foto 07_lambai
+[19:27:33] foto 08_balon
+[19:27:33] rekam jalan
+[19:28:04] badan 540 2172
+[19:28:09] foto 09_menu
+[19:28:09] menu 
+[19:28:10] rona 368,1897,663,2270
+[19:28:10] tombol + di , - di 
+[19:28:14] foto 10_menu_besar
+[19:28:15] sesudah + tiga kali: 100%
+[19:28:22] foto 11_menu_tertumpuk
+[19:28:23] urutan lapisan: (Rona 0#0) 
+[19:28:27] sesudah - empat kali: 100%
+[19:28:28] foto 11a_menu_kecil
+[19:28:38] foto 11b_menu_bertumpuk
+[19:28:50] foto 12_dilempar
+[19:29:05] foto 13_sesudah
+[19:29:09] foto 14_cubit
+[19:29:09] 12-24 19:28:53.521  5820  5903 I RonaUji : hasil TANYA 142.68867204902588,853.2985839844432,30.243902433374508
+12-24 19:29:05.087  5820  5903 I RonaUji : cubit selesai, tinggi 223.200016747681
+[19:29:17] foto 15_aplikasi
+[19:29:19] ketuk 'ketik di sini' di 540 361
+[19:29:24] foto 16_papan_ketik
+[19:29:25] kotak rona dengan papan ketik 548,1980,831,2279
+[19:29:30] foto 17_mengalah
+[19:29:30] tembus: badan 694 2068, 
+[19:29:30] ditolak sistem: 
+[19:29:35] foto 18_padat_lagi
+[19:29:37] ketuk badan waktu padat (696 2008) sampai ke aplikasi: 0
+[19:29:38] ketuk di luar sampai ke aplikasi: 1
+[19:29:42] foto 19_papan_tertutup
+[19:29:51] sudut 369 1896: x 206 -> 273
+[19:29:56] foto 20_layar_penuh
+[19:29:56] tampil waktu layar penuh: 6 jendela, 3 I RonaUji : 0.0 fps | detail 5rh 408x336 jalan boneka:jalan
+[19:30:02] foto 21_kembali
+[19:30:07] berputar dalam 887 ms, bergerak lagi 3373 ms kemudian
+[19:30:11] foto 22_miring
+[19:30:14] foto 23_miring_lambai
+[19:30:22] foto 24_miring_menu
+[19:30:22] menu   Window #4 Window{3422e07 u0 Rona menu}:     mFrame=[147,77][2257,697] last=[147,77][2257,697]
+[19:30:23] rona 1089,708,1375,1083
+[19:30:31] foto 25_miring_menu2
+[19:30:40] foto 26_miring_papan
+[19:30:50] foto 27_miring_halaman
+[19:30:53] foto 28_miring_halaman2
+[19:31:02] foto 29_miring_balik
+[19:31:10] foto 30_tegak_lagi
+[19:32:44] foto 31_perintah
+[19:32:44] sesudah semua perintah: RonaUji : 4.0 fps | detail 5rh 440x380 jawab boneka:joget husky:keliling floor x=190 y=851 tinggi=185 pulih 0 pisah 0 jendela 100100 ganti 70 keluar 42 gagal 0 lambat 136 otak 6.48 gambar 257.86 ms laju 2 batas 1
+[19:32:56] foto 32_bangun
+[19:32:56] bangun: 6
+[19:33:45] ketuk 'English' di 
+[19:33:49] foto 33_inggris
+[19:34:24] ketuk 'Technical info' di 
+[19:34:31] foto 34_info
+[19:34:33] ketuk 'Indonesia' di 309 1431
+[19:34:40] pulih sendiri: pulih 1
+[19:34:40] selesai, galat: 3, tersangka: 
