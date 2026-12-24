@@ -23,14 +23,14 @@
   };
   R.Gov = class {
     // soft = tidak ada kartu grafis, semuanya dihitung prosesor
-    constructor(soft) { this.soft = !!soft; this.top = soft ? R.QUAL.length - 1 : R.HD; this.lv = soft ? 4 : 0; this.half = 0; this.lite = soft ? 1 : 0; this.eco = 0; this.cpu = 0; this.gpu = 0; this.late = 1; this.n = 0; this.hasG = false; this.cool = 1.5; this.wait = 6; this.ok = 0; this.t = 0; this.up = -999; this.before = 0; this.flat = 0; this.keep = 0; }
+    constructor(soft) { this.soft = !!soft; this.top = soft ? R.QUAL.length - 1 : R.HD; this.lv = soft ? 4 : 0; this.half = 0; this.lite = soft ? 1 : 0; this.eco = 0; this.cpu = 0; this.gpu = 0; this.late = 1; this.n = 0; this.hasG = false; this.cool = 1.5; this.wait = 6; this.ok = 0; this.t = 0; this.up = -999; this.before = 0; this.flat = 0; this.keep = 0; this.calm = 0; }
     get level() { return Math.max(this.lv, this.eco ? 2 : 0); }
     get slow() { return !!(this.half || this.eco); } // true = setengah laju
     get sub() { return this.soft ? 2 : this.lite ? 3 : 4; }
     get sh() { return this.soft ? 512 : 1024; } // ukuran peta bayangan; bayangannya sendiri selalu dihitung tiap gambar
     // cpu dan gpu = milidetik kerja per gambar (gpu boleh tidak diketahui), iv = jarak antar gambar yang terjadi, step = jarak yang diinginkan
     push(cpu, gpu, iv, step) {
-      if (!(iv > 0) || iv > 1600 || !(step > 0) || !(cpu >= 0)) return false; const dt = iv / 1000; this.t += dt; if (this.cool > 0) { this.cool -= dt; this.n = 0; return false; }
+      if (!(iv > 0) || iv > 1600 || !(step > 0) || !(cpu >= 0)) return false; const dt = iv / 1000; this.t += dt; if (this.cool > 0) { this.cool -= dt; this.n = 0; if (this.cool > 4) { this.calm = iv < step * 1.25 ? this.calm + dt : 0; if (this.calm > 6) { this.calm = this.cool = 0; this.wait = Math.min(this.wait, 12); } } return false; } // jeda panjang berakhir begitu keadaan tenang enam detik
       const a = this.n < 10 ? 1 / (this.n + 1) : Math.min(dt * 2, 0.5); this.n++; this.cpu += (cpu - this.cpu) * a; if (gpu >= 0) { this.gpu += (gpu - this.gpu) * a; this.hasG = true; } this.late += (Math.min(iv / step, 8) - this.late) * a;
       if (this.n < (this.late > 3 ? 5 : 24)) return false; const c = this.cpu, g = this.hasG ? this.gpu : 0, heavy = this.late > 1.30 || c > 0.90 * step || g > 0.85 * step;
       const change = () => { this.cool = 0.6; this.ok = 0; return true; };
