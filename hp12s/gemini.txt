@@ -1,0 +1,51 @@
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin tanpa 
+--- mode ingatjam Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 22339 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5351 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 288 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 42 huruf, bentuk BENAR
+POST gemini-3.8-flash generateContent 22858 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5654 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 338 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 87 huruf, bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 735 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam sembilan pagi ada seminar proposal skripsi. Yuk, siap-siap!' / 'Guk! Ayo, aku temani!', bentuk BENAR
+--- mode pribadi Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23312 byte | giliran 5, pikir {'thinkingLevel': 'low'}, petunjuk 5736 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 340 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; tenang dan jelas'}, teks 84 huruf, bentuk BENAR
+--- mode dua Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23723 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 5814 huruf, pengingat 2 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 312 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 66 huruf, bentuk BENAR
+--- mode lewat Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24254 byte | giliran 9, pikir {'thinkingLevel': 'low'}, petunjuk 5936 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 305 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 43 huruf, bentuk BENAR
+--- mode bohong Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24465 byte | giliran 11, pikir {'thinkingLevel': 'low'}, petunjuk 5936 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 331 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 69 huruf, bentuk BENAR
+POST gemini-3.8-flash generateContent 24686 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5936 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 331 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 69 huruf, bentuk BENAR
+--- mode hapus Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24692 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5936 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 310 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; tenang dan jelas'}, teks 54 huruf, bentuk BENAR
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin tanpa 
+GITHUB POST /issues izin salah {}
+GITHUB POST /issues izin kurang {}
+GITHUB POST /issues izin boleh {}
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+GITHUB POST /issues izin boleh {"title": "Kontrol ke dokter gigi", "body": "Tanggal: 2026-12-27\nJam: 16.30\nUlangi: Tidak\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan.", "labels": ["pengingat"]}
+--- mode ingat Kirim laporan QC
+POST gemini-3.8-flash generateContent 24435 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5853 huruf, pengingat 3 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 330 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 79 huruf, bentuk BENAR
+GITHUB POST /issues izin boleh {"title": "Kirim laporan QC", "body": "Tanggal: 2026-12-25\nJam: 09.00\nUlangi: Tidak\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan.", "labels": ["pengingat"]}
+POST gemini-3.8-flash-lite-tts generateContent 722 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Bimo, waktunya kirim laporan QC! Jadwalnya jam sembilan pagi.' / 'Guk! Ayo, aku temani!', bentuk BENAR
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+--- mode hapus Kirim laporan QC
+POST gemini-3.8-flash generateContent 24503 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5897 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+GITHUB PATCH /issues/42 izin boleh {"state": "closed"}
+POST gemini-3.8-flash-tts streamGenerateContent 302 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; tenang dan jelas'}, teks 46 huruf, bentuk BENAR
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+--- mode ingat Rapat lab
+POST gemini-3.8-flash generateContent 24237 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5853 huruf, pengingat 3 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 323 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 72 huruf, bentuk BENAR
+GITHUB POST /issues izin boleh {"title": "Rapat lab", "body": "Tanggal: 2026-12-25\nJam: 09.00\nUlangi: Tidak\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan.", "labels": ["pengingat"]}
+POST gemini-3.8-flash-lite-tts generateContent 722 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Bimo, jam sembilan pagi ada rapat lab. Jangan sampai lupa ya!' / 'Guk! Kamu pasti bisa!', bentuk BENAR
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin salah 
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin tanpa 

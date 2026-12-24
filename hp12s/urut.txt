@@ -1,0 +1,115 @@
+Success
+Success
+[17:55:09] ketuk 'Tampilkan Rona' di 269 600
+[17:55:47] 12-24 17:55:46.249  4002  4002 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[17:55:50] 12-24 17:55:49.261  4002  4002 I RonaUji : github http://10.0.2.2:8321/repos/Bimo-Hadi/Shimeji-Desktop izin false
+[17:55:58] ketuk dua kali di 216 1020
+[17:56:18] TIDAK TERCAPAI: dengar
+[17:56:19] foto 01_dengar
+[17:56:21] foto 02_bertanya_balik
+[17:57:03] TIDAK TERCAPAI: dengar
+[17:57:04] foto 03_mendengar_lagi
+[17:57:06] foto 04_dicatat
+[17:57:07] sesudah dicatat:  | 900001 Seminar proposal skripsi Jumat, 25 Des, 09.00 
+[17:57:10] foto 05_papan
+[17:57:21] sesudah papannya: ingat, kartu ingat
+[17:57:23] ketuk dua kali di 324 1020
+[17:57:32] foto 06_pribadi
+[17:57:33] sesudah pribadi:  | 900001 Seminar proposal skripsi Jumat, 25 Des, 09.00  | 900002 Kontrol ke dokter gigi Minggu, 27 Des, 16.30 
+[17:57:53] ketuk dua kali di 216 1020
+[17:58:03] sesudah dua mingguan:  | 900001 Seminar proposal skripsi Jumat, 25 Des, 09.00  | 900002 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[17:58:21] ketuk dua kali di 270 1020
+[17:58:30] foto 07_lewat
+[17:58:31] balon lewat: Waktunya sudah lewat. Mau kuingatkan kapan?
+[17:58:32] lewat: mikrofonnya menyala lagi
+[17:58:38] ketuk dua kali di 270 1020
+[17:58:46] foto 07_bohong
+[17:58:47] balon bohong: Waktunya belum pas kutangkap. Mau kuingatkan hari apa dan jam berapa?
+[17:58:58] bohong: mikrofonnya menyala lagi
+[17:59:02] sesudah yang salah:  | 900001 Seminar proposal skripsi Jumat, 25 Des, 09.00  | 900002 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[17:59:05] ketuk dua kali di 270 1020
+[17:59:16] foto 08_hapus
+[17:59:17] sesudah dihapus:  | 900002 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[17:59:40] ketuk 'Sambungkan GitHub' di 269 660
+[17:59:49] foto 09_sambungkan
+[18:00:07] simpan izin salah0 di 385 614
+[18:00:11] foto 10_izin_salah0
+[18:00:26] simpan izin kurang di 385 614
+[18:00:30] ketukannya tidak sampai ke tombol: 138,805,mimik
+[18:00:30] simpan izin kurang di 385 614
+[18:00:34] foto 10_izin_kurang
+[18:00:50] simpan izin boleh0 di 385 614
+[18:00:53] foto 10_izin_boleh0
+[18:00:54] 12-24 18:00:54.039  4002  4002 I RonaUji : github http://10.0.2.2:8321/repos/Bimo-Hadi/Shimeji-Desktop izin true
+[18:01:08] foto 11_daftar
+[18:01:11] ketuk 'Kirim' di 363 635
+[18:01:14] foto 12_terkirim
+[18:01:15] sesudah satu dikirim:  | 41 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[18:01:19] ketuk dua kali di 270 1020
+[18:01:32] baru dibuat, daftar GitHub masih telat:  | 42 Kirim laporan QC Jumat, 25 Des, 09.00  | 41 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[18:01:44] sesudah GitHub menyusul:  | 42 Kirim laporan QC Jumat, 25 Des, 09.00  | 41 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[18:01:55] ketuk dua kali di 270 1020
+[18:02:09] ditutup, daftar GitHub masih telat:  | 41 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[18:02:21] ditutup, GitHub menyusul:  | 41 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[18:02:25] ketuk dua kali di 270 1020
+[18:02:37] jawaban GitHub hilang:  | 900005 Rapat lab Jumat, 25 Des, 09.00  tertunda | 41 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[18:02:52] dikirim ulang:  | 43 Rapat lab Jumat, 25 Des, 09.00  | 41 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[18:02:58] sesudah izinnya dicabut: 12-24 18:02:57.476  4002  4002 I RonaUji : github http://10.0.2.2:8321/repos/Bimo-Hadi/Shimeji-Desktop izin false
+[18:02:59] tanpa izin tetap terbaca:  | 43 Rapat lab Jumat, 25 Des, 09.00  | 41 Kontrol ke dokter gigi Minggu, 27 Des, 16.30  | 900003 Ganti medium sel Senin, 28 Des, 14.00 minggu | 900004 Ganti medium sel Kamis, 31 Des, 14.00 minggu
+[18:03:04] foto 13_halaman
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin tanpa 
+--- mode ingatjam Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 22339 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5351 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 288 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 42 huruf, bentuk BENAR
+POST gemini-3.8-flash generateContent 22858 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5654 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 338 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 87 huruf, bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 735 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam sembilan pagi ada seminar proposal skripsi. Yuk, siap-siap!' / 'Guk! Ayo, aku temani!', bentuk BENAR
+--- mode pribadi Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23312 byte | giliran 5, pikir {'thinkingLevel': 'low'}, petunjuk 5736 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 340 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; tenang dan jelas'}, teks 84 huruf, bentuk BENAR
+--- mode dua Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23723 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 5814 huruf, pengingat 2 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 312 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 66 huruf, bentuk BENAR
+--- mode lewat Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24254 byte | giliran 9, pikir {'thinkingLevel': 'low'}, petunjuk 5936 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 305 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 43 huruf, bentuk BENAR
+--- mode bohong Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24465 byte | giliran 11, pikir {'thinkingLevel': 'low'}, petunjuk 5936 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 331 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 69 huruf, bentuk BENAR
+POST gemini-3.8-flash generateContent 24686 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5936 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 331 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; sedikit ragu tapi lucu'}, teks 69 huruf, bentuk BENAR
+--- mode hapus Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24692 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5936 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 310 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; tenang dan jelas'}, teks 54 huruf, bentuk BENAR
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin tanpa 
+GITHUB POST /issues izin salah {}
+GITHUB POST /issues izin kurang {}
+GITHUB POST /issues izin boleh {}
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+GITHUB POST /issues izin boleh {"title": "Kontrol ke dokter gigi", "body": "Tanggal: 2026-12-27\nJam: 16.30\nUlangi: Tidak\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan.", "labels": ["pengingat"]}
+--- mode ingat Kirim laporan QC
+POST gemini-3.8-flash generateContent 24435 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5853 huruf, pengingat 3 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 330 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 79 huruf, bentuk BENAR
+GITHUB POST /issues izin boleh {"title": "Kirim laporan QC", "body": "Tanggal: 2026-12-25\nJam: 09.00\nUlangi: Tidak\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan.", "labels": ["pengingat"]}
+POST gemini-3.8-flash-lite-tts generateContent 722 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Bimo, waktunya kirim laporan QC! Jadwalnya jam sembilan pagi.' / 'Guk! Ayo, aku temani!', bentuk BENAR
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+--- mode hapus Kirim laporan QC
+POST gemini-3.8-flash generateContent 24503 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5897 huruf, pengingat 4 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+GITHUB PATCH /issues/42 izin boleh {"state": "closed"}
+POST gemini-3.8-flash-tts streamGenerateContent 302 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; tenang dan jelas'}, teks 46 huruf, bentuk BENAR
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+--- mode ingat Rapat lab
+POST gemini-3.8-flash generateContent 24237 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5853 huruf, pengingat 3 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 323 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 72 huruf, bentuk BENAR
+GITHUB POST /issues izin boleh {"title": "Rapat lab", "body": "Tanggal: 2026-12-25\nJam: 09.00\nUlangi: Tidak\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan.", "labels": ["pengingat"]}
+POST gemini-3.8-flash-lite-tts generateContent 722 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Bimo, jam sembilan pagi ada rapat lab. Jangan sampai lupa ya!' / 'Guk! Kamu pasti bisa!', bentuk BENAR
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin boleh 
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin salah 
+GITHUB GET /issues?state=open&per_page=100&creator=Bimo-Hadi izin tanpa 
+[18:03:09] selesai, galat: 0, tersangka:       1 12-24 18:02:53.945  4002  4002 I RonaUji : GitHub dibaca, galat 0
+      1 12-24 18:02:47.382  4002  4002 I RonaUji : GitHub dibaca, galat 0
+      1 12-24 18:02:18.519  4002  4002 I RonaUji : GitHub dibaca, galat 0
+      1 12-24 18:02:05.701  4002  4002 I RonaUji : GitHub dibaca, galat 0
+      1 12-24 18:01:41.370  4002  4002 I RonaUji : GitHub dibaca, galat 0
