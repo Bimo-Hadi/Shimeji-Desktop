@@ -1,0 +1,577 @@
+12-24 19:43:23.319   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 19:43:23.554   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:43:23.794   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=78, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10092 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:43:24.927  4034  4095 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:43:24.930  4034  4095 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:43:24.998  4072  4114 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:43:25.016  4072  4114 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:43:25.019  4072  4114 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:43:25.092   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=80, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10145 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:43:25.118  4034  4095 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:43:25.918   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=82, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.apps.maps] ]
+12-24 19:43:27.478   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=85, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 19:43:28.791  4260  4260 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:43:28.797  4260  4260 I AndroidRuntime: Using default boot image
+12-24 19:43:28.797  4260  4260 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:43:28.901  4260  4260 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:43:30.772   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=88, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:43:30.786  4260  4260 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b38; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 19:43:30.786  4260  4260 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13ef9; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 19:43:30.792   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=90, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:43:30.805  4260  4260 D AndroidRuntime: Shutting down VM
+12-24 19:43:31.239   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=92, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-24 19:43:31.733   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=95, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10117 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:43:31.762   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=97, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10117 RequestorUid: 10117 RequestorPkg: com.google.android.apps.photos] ]
+12-24 19:43:33.128   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=99, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:43:33.146   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:43:33.196   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=104, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:43:33.219   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:43:33.430   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10116 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:43:33.470  4072  4378 I RonaUji : GERAK datang
+12-24 19:43:39.650   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:43:39.986   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:43:40.039   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=116, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:43:40.211   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:43:40.532  5184  5210 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:43:40.586  5184  5210 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:43:40.599  5184  5210 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:43:40.841   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.apps.maps] ]
+12-24 19:43:41.057  5229  5256 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 19:43:48.287  4072  4072 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+12-24 19:43:52.157  4072  4378 I RonaUji : hasil 0
+12-24 19:43:52.157  4072  4378 I RonaUji : GERAK diam
+12-24 19:43:52.475  5732  5811 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:43:52.478  5732  5811 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:43:52.479  5732  5811 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:43:54.284  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.243902439024392
+12-24 19:43:55.449  4072  4378 I RonaUji : GERAK joget
+12-24 19:43:56.365  4072  6160 I Rona    : obrolan langsung siap dalam 950 ms, gemini-3.8-live cara 0
+12-24 19:43:56.388  4072  4378 I RonaUji : GERAK udara
+12-24 19:44:01.551  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:44:01.790  4072  4378 I RonaUji : GERAK jawab
+12-24 19:44:05.570   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=125, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 19:44:08.376  6526  6551 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 19:44:11.766   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:44:11.814   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:44:12.232   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=133, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:44:13.031  4072  4378 I RonaUji : GERAK diam
+12-24 19:44:13.051  4072  4378 I RonaUji : GERAK udara
+12-24 19:44:19.776   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=135, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 19:44:20.166  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:44:20.429  4072  4378 I RonaUji : GERAK jawab
+12-24 19:44:27.918   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=137, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:44:28.099   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:44:28.315   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:44:31.513  4072  4378 I RonaUji : hasil TANYA Siap, besok jam sembilan pagi sudah kucatat. Semangat ya, Bimo!
+12-24 19:44:33.650  4072  4378 I RonaUji : GERAK diam
+12-24 19:44:35.132  4072  4378 I RonaUji : GERAK ingat
+12-24 19:44:35.747   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10108 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:45:03.653   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10117 RequestorUid: 10117 RequestorPkg: com.google.android.apps.photos] ]
+12-24 19:45:13.225  4072  4378 I RonaUji : GERAK fokus
+12-24 19:45:19.309  4072  4378 I RonaUji : hasil TANYA 
+12-24 19:45:20.342  4072  4072 I RonaUji : daftar | 900001 Seminar proposal skripsi Jumat, 25 Des, 09.00 
+12-24 19:45:27.568  4072  4378 I RonaUji : GERAK gerak
+12-24 19:45:33.036  4072  4123 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=2 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara besok jam sembilan => Siap, besok jam sembilan pagi sudah kucatat. Semangat ya, Bimo! | suara ingatkan aku seminar dong => Boleh! Seminarnya hari apa dan jam berapa?
+12-24 19:45:34.578  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:45:34.644  4072  4378 I RonaUji : hasil 0
+12-24 19:45:34.764  4072  4378 I RonaUji : GERAK diam
+12-24 19:45:36.531  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:45:37.915  4072  4378 I RonaUji : GERAK geli
+12-24 19:45:38.350  4072  4378 I RonaUji : GERAK udara
+12-24 19:45:38.842  4072  8705 I Rona    : obrolan langsung siap dalam 955 ms, gemini-3.8-live cara 0
+12-24 19:45:41.511  4072  4378 I RonaUji : GERAK dengar
+12-24 19:45:42.302  4072  4378 I RonaUji : GERAK udara
+12-24 19:45:45.038  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:45:45.208  4072  4378 I RonaUji : GERAK jawab
+12-24 19:45:47.649  4072  4378 I RonaUji : hasil TANYA Flow cytometry itu cara menghitung dan memilah sel satu per satu. Selnya dialirkan melewati laser, lalu cahaya yang dipantulkan dibaca
+12-24 19:45:54.247  4072  4378 I RonaUji : hasil TANYA alatnya. Jadi kamu bisa tahu ukuran sel dan penanda di permukaannya, misalnya CD73 atau CD90 pada sel punca.
+12-24 19:45:55.216  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:45:56.444  4072  4378 I RonaUji : GERAK diam
+12-24 19:45:58.402  4072  4378 I RonaUji : hasil TANYA diam
+12-24 19:45:59.458  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:45:59.541  4072  4378 I RonaUji : hasil 0
+12-24 19:46:01.574  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:46:03.000  4072  4378 I RonaUji : GERAK gerak
+12-24 19:46:03.235  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:03.684   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=149, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10117 RequestorUid: 10117 RequestorPkg: com.google.android.apps.photos] ]
+12-24 19:46:03.830  4072  8860 I Rona    : obrolan langsung siap dalam 942 ms, gemini-3.8-live cara 0
+12-24 19:46:06.764  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:46:07.249  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:09.939  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:46:10.096  4072  4378 I RonaUji : GERAK jawab
+12-24 19:46:15.427  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:18.023  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:46:18.398  4072  4378 I RonaUji : GERAK dengar
+12-24 19:46:19.531  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:21.091  4072  4378 I RonaUji : hasil TANYA Belum bisa kuhapus.
+12-24 19:46:21.649  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:46:21.834  4072  4378 I RonaUji : GERAK jawab
+12-24 19:46:26.305  4072  4378 I RonaUji : GERAK diam
+12-24 19:46:26.586  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:29.157  4072  4123 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=5 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara batalin ya => Belum bisa kuhapus. | suara batalin ya => Oke, sudah kuhapus.
+12-24 19:46:29.862  4072  4378 I RonaUji : GERAK dengar
+12-24 19:46:30.717  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:31.397  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:46:31.553  4072  4378 I RonaUji : hasil 0
+12-24 19:46:31.553  4072  4378 I RonaUji : GERAK diam
+12-24 19:46:31.746  4072  4378 I RonaUji : GERAK jawab
+12-24 19:46:33.414  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:46:34.642  4072  4378 I RonaUji : GERAK diam
+12-24 19:46:34.847  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:38.310  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:46:38.718  4072  4378 I RonaUji : GERAK dengar
+12-24 19:46:39.050  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:41.728  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:46:41.874  4072  4378 I RonaUji : GERAK jawab
+12-24 19:46:44.311  4072  4378 I RonaUji : hasil TANYA Waktunya sudah lewat, mau kuingatkan kapan?
+12-24 19:46:48.796  4072  4378 I RonaUji : GERAK diam
+12-24 19:46:48.990  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:51.215  4072  4123 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=7 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara ingatkan aku tadi pagi => Waktunya sudah lewat, mau kuingatkan kapan? | suara batalin ya => Belum bisa kuhapus.
+12-24 19:46:52.100  4072  4378 I RonaUji : GERAK dengar
+12-24 19:46:53.133  4072  4378 I RonaUji : GERAK udara
+12-24 19:46:53.539  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:46:53.606  4072  4378 I RonaUji : hasil 0
+12-24 19:46:53.777  4072  4378 I RonaUji : GERAK jawab
+12-24 19:46:55.705  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:46:57.014  4072  4378 I RonaUji : GERAK gerak
+12-24 19:46:57.430  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:04.425  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:47:04.683  4072  4378 I RonaUji : GERAK jawab
+12-24 19:47:12.202  4072  4378 I RonaUji : GERAK diam
+12-24 19:47:12.608  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:15.185  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:47:15.641  4072  4378 I RonaUji : GERAK dengar
+12-24 19:47:16.619  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:18.421  4072  4378 I RonaUji : hasil TANYA Kamu pernah minta dijelaskan flow cytometry.
+12-24 19:47:19.358  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:47:19.614  4072  4378 I RonaUji : GERAK jawab
+12-24 19:47:21.644  4072  4123 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=10 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara dulu aku nanya apa => Kamu pernah minta dijelaskan flow cytometry. | suara dulu aku nanya apa => Kamu pernah minta dijelaskan flow cytometry.
+12-24 19:47:23.130  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:47:23.263  4072  4378 I RonaUji : hasil 0
+12-24 19:47:23.263  4072  4378 I RonaUji : GERAK diam
+12-24 19:47:23.431  4072  4378 I RonaUji : GERAK jawab
+12-24 19:47:25.266  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:47:26.014  4072  4378 I RonaUji : GERAK diam
+12-24 19:47:26.249  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:26.829  4072  9478 I Rona    : obrolan langsung siap dalam 915 ms, gemini-3.8-live cara 0
+12-24 19:47:29.214  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:47:29.842  4072  4378 I RonaUji : GERAK dengar
+12-24 19:47:30.432  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:33.332  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:47:33.518  4072  4378 I RonaUji : GERAK jawab
+12-24 19:47:35.828  4072  4378 I RonaUji : hasil TANYA Asyik, sekarang namaku Mimi!
+12-24 19:47:39.554  4072  4378 I RonaUji : GERAK diam
+12-24 19:47:39.761  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:41.920  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=11 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara namamu Mimi ya => Asyik, sekarang namaku Mimi! | suara dulu aku nanya apa => Kamu pernah minta dijelaskan flow cytometry.
+12-24 19:47:42.458  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:47:42.644  4072  4378 I RonaUji : GERAK dengar
+12-24 19:47:44.232  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:44.424  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:47:44.797  4072  4378 I RonaUji : hasil 0
+12-24 19:47:44.797  4072  4378 I RonaUji : GERAK diam
+12-24 19:47:45.005  4072  4378 I RonaUji : GERAK pikir
+12-24 19:47:45.187  4072  4378 I RonaUji : GERAK jawab
+12-24 19:47:47.014  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:47:48.160  4072  4378 I RonaUji : GERAK jalan2
+12-24 19:47:48.391  4072  4378 I RonaUji : GERAK dengar
+12-24 19:47:48.391  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:51.971  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:47:52.194  4072  4378 I RonaUji : GERAK dengar
+12-24 19:47:52.650  4072  4378 I RonaUji : GERAK udara
+12-24 19:47:54.845  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:47:54.860   552  2100 D MediaSessionService: Media button session is changed to io.github.bimohadi.rona/Rona (userId=0)
+12-24 19:47:55.131  4072  4378 I RonaUji : GERAK jawab
+12-24 19:47:57.756  4072  4378 I RonaUji : hasil TANYA Siap, selamat belajar ya!
+12-24 19:48:00.245  4072  4378 I RonaUji : GERAK catat
+12-24 19:48:02.438  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu=fokus sisa 25 obrolan=13 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara setelin musik buat belajar => Siap, selamat belajar ya! | suara namamu Mimi ya => Asyik, sekarang namaku Mimi!
+12-24 19:48:10.530  4072  4378 I RonaUji : hasil TANYA catat
+12-24 19:48:11.224  4072  4378 I RonaUji : GERAK duduk
+12-24 19:48:11.639  4072  4378 I RonaUji : hasil TANYA [19.363002458033886,1.2333333333333334]
+12-24 19:48:12.633  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:48:12.744  4072  4378 I RonaUji : hasil 0
+12-24 19:48:12.869  4072  4378 I RonaUji : GERAK diam
+12-24 19:48:14.770  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:48:16.018  4072  4378 I RonaUji : GERAK joget
+12-24 19:48:16.204  4072  4378 I RonaUji : GERAK udara
+12-24 19:48:16.828  4072  9856 I Rona    : obrolan langsung siap dalam 928 ms, gemini-3.8-live cara 0
+12-24 19:48:20.121  4072  4378 I RonaUji : GERAK dengar
+12-24 19:48:20.121  4072  4378 I RonaUji : GERAK udara
+12-24 19:48:22.495  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:48:22.648  4072  4378 I RonaUji : GERAK jawab
+12-24 19:48:25.009  4072  4378 I RonaUji : hasil TANYA Siap, lihat aku ya!
+12-24 19:48:27.474  4072  4378 I RonaUji : GERAK fokus
+12-24 19:48:30.066  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu=fokus sisa 25 obrolan=14 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara joget dong => Siap, lihat aku ya! | suara setelin musik buat belajar => Siap, selamat belajar ya!
+12-24 19:48:35.166  4072  4378 I RonaUji : hasil TANYA fokus
+12-24 19:48:36.017  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:48:36.270  4072  4378 I RonaUji : hasil 0
+12-24 19:48:36.270  4072  4378 I RonaUji : GERAK diam
+12-24 19:48:38.210  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:48:39.499  4072  4378 I RonaUji : GERAK lompat
+12-24 19:48:39.751  4072  4378 I RonaUji : GERAK udara
+12-24 19:48:40.406  4072 10011 I Rona    : obrolan langsung siap dalam 928 ms, gemini-3.8-live cara 0
+12-24 19:48:43.750  4072  4378 I RonaUji : GERAK dengar
+12-24 19:48:44.090  4072  4378 I RonaUji : GERAK udara
+12-24 19:48:46.674  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:48:46.845  4072  4378 I RonaUji : GERAK jawab
+12-24 19:48:50.871  4072  4378 I RonaUji : hasil TANYA gagal: itu tidak ada di daftar yang bisa kamu lakukan
+12-24 19:48:57.029  4072  4378 I RonaUji : GERAK diam
+12-24 19:48:57.253  4072  4378 I RonaUji : GERAK udara
+12-24 19:48:59.716  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu=fokus sisa 24 obrolan=15 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan | suara joget dong => Siap, lihat aku ya!
+12-24 19:49:00.944  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:49:01.477  4072  4378 I RonaUji : GERAK udara
+12-24 19:49:01.862  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:49:01.982  4072  4378 I RonaUji : hasil 0
+12-24 19:49:02.167  4072  4378 I RonaUji : GERAK jawab
+12-24 19:49:04.030  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:49:05.413  4072  4378 I RonaUji : GERAK bonekaUsil
+12-24 19:49:05.679  4072  4378 I RonaUji : GERAK udara
+12-24 19:49:09.352  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:49:09.902  4072  4378 I RonaUji : GERAK udara
+12-24 19:49:12.398  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:49:12.606  4072  4378 I RonaUji : GERAK pikir
+12-24 19:49:13.448   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10119 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:49:13.482  4072  4378 I RonaUji : GERAK jawab
+12-24 19:49:19.784  4072  4378 I RonaUji : GERAK h_elus
+12-24 19:49:34.972  4072  4378 I RonaUji : GERAK set
+12-24 19:49:37.432  4072  4378 I RonaUji : hasil TANYA 
+12-24 19:49:40.777  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu=santai sisa 0 obrolan=16 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b818-g-3870.wav:280844  | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan
+12-24 19:49:42.770  4072  4378 I RonaUji : GERAK pikir
+12-24 19:49:43.631  4072  4378 I RonaUji : GERAK jawab
+12-24 19:49:46.134  4072  4378 I RonaUji : hasil TANYA Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:49:59.216  4072  4378 I RonaUji : GERAK diam
+12-24 19:50:00.289  4072  4378 I RonaUji : GERAK jawab
+12-24 19:50:01.821  4072  4378 I RonaUji : hasil TANYA Sekarang jam 19.49.
+12-24 19:50:08.019  4072  4378 I RonaUji : GERAK kamuflase
+12-24 19:50:08.503  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:50:08.568  4072  4378 I RonaUji : hasil 0
+12-24 19:50:08.734  4072  4378 I RonaUji : GERAK diam
+12-24 19:50:10.566  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:50:11.926  4072  4378 I RonaUji : GERAK geli
+12-24 19:50:12.231  4072  4378 I RonaUji : GERAK udara
+12-24 19:50:13.161  4072 10852 I Rona    : obrolan langsung siap dalam 1248 ms, gemini-3.8-live cara 1
+12-24 19:50:16.119  4072  4378 I RonaUji : GERAK dengar
+12-24 19:50:16.447  4072  4378 I RonaUji : GERAK udara
+12-24 19:50:19.005  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:50:19.222  4072  4378 I RonaUji : GERAK jawab
+12-24 19:50:21.449  4072  4378 I RonaUji : hasil TANYA Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:50:30.985  4072  4378 I RonaUji : GERAK udara
+12-24 19:50:32.636  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=19 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | ketik jam berapa sekarang => Sekarang jam 19.49.
+12-24 19:50:34.123  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:50:34.252  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:50:34.259  4072  4378 I RonaUji : hasil 0
+12-24 19:50:34.259  4072  4378 I RonaUji : GERAK diam
+12-24 19:50:36.268  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:50:37.591  4072  4378 I RonaUji : GERAK kaget
+12-24 19:50:37.882  4072  4378 I RonaUji : GERAK udara
+12-24 19:50:38.474  4072 11027 I Rona    : obrolan langsung siap dalam 909 ms, gemini-3.8-live cara 1
+12-24 19:50:40.236  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:50:40.626  4072  4378 I RonaUji : GERAK dengar
+12-24 19:50:42.066  4072  4378 I RonaUji : GERAK udara
+12-24 19:50:44.197  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:50:44.340  4072  4378 I RonaUji : GERAK pikir
+12-24 19:50:49.155  4072  4072 I Rona    : kembali ke cara biasa: terlalu lama, belum terkirim 0
+12-24 19:50:51.592  4072  4378 I RonaUji : GERAK jawab
+12-24 19:50:53.283  4072  4378 I RonaUji : hasil TANYA Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:51:04.255  4072  4378 I RonaUji : GERAK viral
+12-24 19:51:05.713  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=20 hantu=false ucap=false langsung=istirahat 73 dtk: terlalu lama, belum terkirim 0 rekaman=b818-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:51:07.188  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:51:07.337  4072  4378 I RonaUji : hasil 0
+12-24 19:51:07.337  4072  4378 I RonaUji : GERAK diam
+12-24 19:51:09.493  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:51:10.702  4072  4378 I RonaUji : GERAK lompat
+12-24 19:51:11.000  4072  4378 I RonaUji : GERAK udara
+12-24 19:51:11.637  4072 11243 I Rona    : obrolan langsung siap dalam 931 ms, gemini-3.8-live cara 1
+12-24 19:51:14.736  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:51:14.793  4072 11243 I Rona    : obrolan langsung putus: java.io.EOFException: terputus
+12-24 19:51:15.019  4072  4072 I Rona    : kembali ke cara biasa: java.io.EOFException: terputus
+12-24 19:51:15.285  4072  4378 I RonaUji : GERAK udara
+12-24 19:51:17.505  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:51:17.655  4072  4378 I RonaUji : GERAK jawab
+12-24 19:51:30.357  4072  4378 I RonaUji : GERAK h_curi
+12-24 19:51:42.327  4072  4378 I RonaUji : hasil TANYA Hei, bonekaku!
+12-24 19:51:45.116  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=21 hantu=false ucap=false langsung=istirahat 59 dtk: java.io.EOFException: terputus rekaman=b818-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:51:46.577  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:51:46.686  4072  4378 I RonaUji : hasil 0
+12-24 19:51:46.686  4072  4378 I RonaUji : GERAK diam
+12-24 19:51:48.817  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:51:50.137  4072  4378 I RonaUji : GERAK geli
+12-24 19:51:50.573  4072  4378 I RonaUji : GERAK udara
+12-24 19:51:51.038  4072 11484 I Rona    : obrolan langsung siap dalam 943 ms, gemini-3.8-live cara 1
+12-24 19:51:53.934  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:51:54.853  4072  4378 I RonaUji : GERAK udara
+12-24 19:51:56.237  4072 11484 I Rona    : obrolan langsung putus: java.io.EOFException: terputus
+12-24 19:51:57.763  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:51:57.971  4072  4378 I RonaUji : GERAK jawab
+12-24 19:52:04.998  4072  4378 I RonaUji : GERAK diam
+12-24 19:52:05.393  4072  4378 I RonaUji : GERAK udara
+12-24 19:52:05.839  4072 11566 I Rona    : obrolan langsung siap dalam 980 ms, gemini-3.8-live cara 1
+12-24 19:52:08.582  4072  4378 I RonaUji : GERAK dengar
+12-24 19:52:09.139  4072  4378 I RonaUji : GERAK udara
+12-24 19:52:10.748  4072 11566 I Rona    : obrolan langsung putus: java.io.EOFException: terputus
+12-24 19:52:11.030  4072  4378 I RonaUji : hasil TANYA Besok jam sembilan pagi kamu ada seminar proposal
+12-24 19:52:11.843  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:52:12.031  4072  4378 I RonaUji : GERAK jawab
+12-24 19:52:19.603  4072  4378 I RonaUji : GERAK diam
+12-24 19:52:19.822  4072  4378 I RonaUji : GERAK udara
+12-24 19:52:20.196  4072 11658 I Rona    : obrolan langsung siap dalam 689 ms, gemini-3.8-live cara 1
+12-24 19:52:21.455  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=23 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal
+12-24 19:52:22.977  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:52:23.030  4072  4378 I RonaUji : hasil 0
+12-24 19:52:23.249  4072  4378 I RonaUji : GERAK diam
+12-24 19:52:25.106  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:52:26.351  4072  4378 I RonaUji : GERAK kaget
+12-24 19:52:26.833  4072  4378 I RonaUji : GERAK udara
+12-24 19:52:26.944  4072 11747 I Rona    : obrolan langsung putus: io.github.bimohadi.rona.Kabel$Ditolak: 1011 You exceeded your current quota, please check your plan and billing details.
+12-24 19:52:30.441  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:52:30.789  4072  4378 I RonaUji : GERAK udara
+12-24 19:52:33.809  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:52:33.976  4072  4378 I RonaUji : GERAK jawab
+12-24 19:52:47.070  4072  4378 I RonaUji : GERAK h_bola
+12-24 19:52:57.911  4072  4378 I RonaUji : hasil TANYA Kejar!
+12-24 19:53:00.833  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=24 hantu=false ucap=false langsung=istirahat 1766 dtk: io.github.bimohadi.rona.Kabel$Ditolak: 1011 You exceeded your current quota, please check your plan and billing details. rekaman=b818-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal
+12-24 19:53:02.284  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:53:02.424  4072  4378 I RonaUji : hasil 0
+12-24 19:53:02.424  4072  4378 I RonaUji : GERAK diam
+12-24 19:53:04.589  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:53:05.877  4072  4378 I RonaUji : GERAK kaget
+12-24 19:53:06.063  4072  4378 I RonaUji : GERAK putar
+12-24 19:53:06.369  4072  4378 I RonaUji : GERAK udara
+12-24 19:53:08.824  4072  4378 I RonaUji : GERAK dengar
+12-24 19:53:10.578  4072  4378 I RonaUji : GERAK udara
+12-24 19:53:12.743  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:53:12.911  4072  4378 I RonaUji : GERAK pikir
+12-24 19:53:15.072  4072  4072 I Rona    : kembali ke cara biasa: terlalu lama, belum terkirim 26
+12-24 19:53:17.257  4072  4378 I RonaUji : GERAK jawab
+12-24 19:53:19.353  4072  4378 I RonaUji : hasil TANYA Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:53:29.769  4072  4378 I RonaUji : GERAK duduk
+12-24 19:53:31.403  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=25 hantu=false ucap=false langsung=istirahat 73 dtk: terlalu lama, belum terkirim 26 rekaman=b818-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:53:32.886  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:53:33.115  4072  4378 I RonaUji : hasil 0
+12-24 19:53:33.115  4072  4378 I RonaUji : GERAK diam
+12-24 19:53:35.091  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:53:36.238  4072  4378 I RonaUji : GERAK joget
+12-24 19:53:36.832  4072  4378 I RonaUji : GERAK udara
+12-24 19:53:36.879  4072 12184 I Rona    : obrolan langsung siap dalam 621 ms, gemini-3.8-live cara 1
+12-24 19:53:39.866  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:53:40.064  4072  4378 I RonaUji : GERAK dengar
+12-24 19:53:40.878  4072  4378 I RonaUji : GERAK udara
+12-24 19:53:43.738  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:53:43.882  4072  4378 I RonaUji : GERAK jawab
+12-24 19:53:45.753  4072  4378 I RonaUji : hasil TANYA Besok jam sembilan pagi kamu ada seminar
+12-24 19:53:56.627  4072  4378 I RonaUji : GERAK diam
+12-24 19:53:56.844  4072  4378 I RonaUji : GERAK udara
+12-24 19:53:58.562  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=26 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:54:00.064  4072  4072 I RonaUji : live ws://10.0.2.2:8321/ws/x
+12-24 19:54:00.128  4072  4378 I RonaUji : hasil 0
+12-24 19:54:00.329  4072  4378 I RonaUji : GERAK diam
+12-24 19:54:02.319  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5484320557491,30.24390243902439
+12-24 19:54:03.657  4072  4378 I RonaUji : GERAK bleh
+12-24 19:54:03.992  4072  4378 I RonaUji : GERAK udara
+12-24 19:54:04.511  4072 12467 I Rona    : obrolan langsung siap dalam 940 ms, gemini-3.8-live cara 1
+12-24 19:54:08.102  4072 12467 I Rona    : obrolan langsung putus: java.io.EOFException: terputus
+12-24 19:54:08.127  4072  4072 I Rona    : kembali ke cara biasa: java.io.EOFException: terputus
+12-24 19:54:12.368  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:54:12.576  4072  4378 I RonaUji : GERAK jawab
+12-24 19:54:17.544  4072  4378 I RonaUji : GERAK diam
+12-24 19:54:18.463  4072  4378 I RonaUji : GERAK ingat
+12-24 19:54:36.627  4072  4378 I RonaUji : hasil TANYA 
+12-24 19:54:39.643  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo lagu= sisa 0 obrolan=26 hantu=false ucap=false langsung=istirahat 58 dtk: java.io.EOFException: terputus rekaman=b818-g-3870.wav:280844 5f0d-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+12-24 19:54:41.131  4072  4072 I RonaUji : daftar | 900001 Rapat lab Sabtu, 26 Des, 10.30 
+12-24 19:54:42.433  4072  4072 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+12-24 19:54:43.836  4072  4378 I RonaUji : hasil 0
+12-24 19:54:43.840  4072  4378 I RonaUji : GERAK diam
+12-24 19:54:45.239  4072  4378 I RonaUji : hasil TANYA 205.71428571428572,804.5506281905126,30.267115298221952
+12-24 19:54:46.481  4072  4378 I RonaUji : GERAK lompat
+12-24 19:54:46.676  4072  4378 I RonaUji : GERAK dengar
+12-24 19:54:46.892  4072  4378 I RonaUji : GERAK udara
+12-24 19:54:49.258  4072  4378 I RonaUji : GERAK dengar
+12-24 19:54:51.514  4072  4378 I RonaUji : GERAK udara
+12-24 19:54:53.709  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:54:53.850  4072  4378 I RonaUji : GERAK pikir
+12-24 19:55:47.982  4072 12757 I Rona    : Gemini: 2 gemini-3.8-flash java.net.SocketTimeoutException: Read timed out
+12-24 19:55:48.300  4072  4378 I RonaUji : GERAK jawab
+12-24 19:55:50.252  4072  4378 I RonaUji : hasil TANYA Sudah kucoba tiga kali, tapi sambungan ke Google putus terus. Coba lagi sebentar lagi ya.
+12-24 19:56:10.800  4072  4378 I RonaUji : GERAK ngumpet
+12-24 19:56:11.504  4072  4378 I RonaUji : hasil TANYA 189.9861935665106,804.5484320557491,30.24390243902439
+12-24 19:56:13.173  4072  4378 I RonaUji : GERAK udara
+12-24 19:56:19.942  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:56:20.097  4072  4378 I RonaUji : GERAK pikir
+12-24 19:57:14.206  4072 13214 I Rona    : Gemini: 2 gemini-3.8-flash java.net.SocketTimeoutException: Read timed out
+12-24 19:57:14.385  4072  4378 I RonaUji : GERAK jawab
+12-24 19:57:16.296  4072  4378 I RonaUji : hasil TANYA Sudah kucoba tiga kali, tapi sambungan ke Google putus terus. Coba lagi sebentar lagi ya.
+12-24 19:57:36.287  4072  4378 I RonaUji : GERAK kedip
+12-24 19:57:36.877  4072  4378 I RonaUji : hasil TANYA 118.65709953751812,804.5484320557491,30.24390243902439
+12-24 19:57:38.178  4072  4378 I RonaUji : GERAK lompat
+12-24 19:57:38.366  4072  4378 I RonaUji : GERAK udara
+12-24 19:57:41.442  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:57:41.614  4072  4378 I RonaUji : GERAK dengar
+12-24 19:57:42.918  4072  4378 I RonaUji : GERAK udara
+12-24 19:57:46.500  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:57:46.717  4072  4378 I RonaUji : GERAK jawab
+12-24 19:57:58.263  4072  4378 I RonaUji : GERAK diam
+12-24 19:58:00.902  4072  4378 I RonaUji : hasil TANYA 118.65709953751812,804.5484320557491,30.24390243902439
+12-24 19:58:02.415  4072  4378 I RonaUji : GERAK putar
+12-24 19:58:02.651  4072  4378 I RonaUji : GERAK udara
+12-24 19:58:06.279  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:58:06.444  4072  4378 I RonaUji : GERAK dengar
+12-24 19:58:07.194  4072  4378 I RonaUji : GERAK udara
+12-24 19:58:10.424  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:58:10.584  4072  4378 I RonaUji : GERAK jawab
+12-24 19:58:19.690  4072 13214 I Rona    : suara Gemini: 2 
+12-24 19:58:30.411  4072  4378 I RonaUji : GERAK diam
+12-24 19:58:31.271  4072  4378 I RonaUji : hasil TANYA 118.65709953751812,804.5484320557491,30.24390243902439
+12-24 19:58:32.618  4072  4378 I RonaUji : GERAK gerak
+12-24 19:58:33.055  4072  4378 I RonaUji : GERAK udara
+12-24 19:58:36.435  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:58:36.692  4072  4378 I RonaUji : GERAK dengar
+12-24 19:58:37.381  4072  4378 I RonaUji : GERAK udara
+12-24 19:58:39.721  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:58:39.919  4072  4378 I RonaUji : GERAK pikir
+12-24 19:58:41.026  4072  4378 I RonaUji : GERAK jawab
+12-24 19:58:42.672  4072  4378 I RonaUji : hasil TANYA Kamu minta dijelaskan flow cytometry, cara menghitung sel satu per satu.
+12-24 19:58:51.852  4072  4378 I RonaUji : GERAK h_curi
+12-24 19:58:52.569  4072  4378 I RonaUji : hasil TANYA 118.65709953751812,804.5484320557491,30.24390243902439
+12-24 19:58:53.882  4072  4378 I RonaUji : GERAK putar
+12-24 19:58:54.183  4072  4378 I RonaUji : GERAK udara
+12-24 19:58:56.882  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:58:57.301  4072  4378 I RonaUji : GERAK dengar
+12-24 19:58:58.957  4072  4378 I RonaUji : GERAK udara
+12-24 19:59:01.319  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:59:01.527  4072  4378 I RonaUji : GERAK jawab
+12-24 19:59:03.089  4072  4378 I RonaUji : hasil TANYA Asyik, mulai sekarang aku Mimi!
+12-24 19:59:08.616  4072  4378 I RonaUji : GERAK regang
+12-24 19:59:09.602  4072  4378 I RonaUji : hasil TANYA 118.65709953751812,804.5484320557491,30.24390243902439
+12-24 19:59:10.875  4072  4378 I RonaUji : GERAK gerak
+12-24 19:59:11.162  4072  4378 I RonaUji : GERAK udara
+12-24 19:59:14.278  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:59:14.802  4072  4378 I RonaUji : GERAK dengar
+12-24 19:59:15.516  4072  4378 I RonaUji : GERAK udara
+12-24 19:59:18.160  4072  4378 I RonaUji : GERAK mendarat
+12-24 19:59:18.317  4072  4378 I RonaUji : GERAK jawab
+12-24 19:59:20.686  4072  4378 I RonaUji : GERAK diam
+12-24 19:59:20.879  4072  4378 I RonaUji : GERAK jawab
+12-24 19:59:44.470  4072  4378 I RonaUji : GERAK lirik
+12-24 19:59:49.365  4072  4378 I RonaUji : GERAK v_budots
+12-24 19:59:49.517  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Kak Bimo lagu= sisa 0 obrolan=31 hantu=true ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844 5f0d-g-3870.wav:280844  | suara jadi transparan dong => Oke, aku jadi bening ya! | suara namamu sekarang Mimi ya => Asyik, mulai sekarang aku Mimi!
+12-24 19:59:55.572  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Kak Bimo lagu= sisa 0 obrolan=31 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844 5f0d-g-3870.wav:280844  | suara jadi transparan dong => Oke, aku jadi bening ya! | suara namamu sekarang Mimi ya => Asyik, mulai sekarang aku Mimi!
+12-24 19:59:57.191  4072  4378 I RonaUji : hasil 0
+12-24 19:59:57.191  4072  4378 I RonaUji : GERAK diam
+12-24 19:59:58.523  4072  4378 I RonaUji : hasil TANYA 123.42857142857143,804.5484320557491,30.24390243902439
+12-24 19:59:59.879  4072  4378 I RonaUji : GERAK gerak
+12-24 20:00:00.487  4072  4378 I RonaUji : GERAK udara
+12-24 20:00:04.159  4072  4378 I RonaUji : GERAK mendarat
+12-24 20:00:04.799  4072  4378 I RonaUji : GERAK udara
+12-24 20:00:06.554  4072  4378 I RonaUji : GERAK mendarat
+12-24 20:00:06.781  4072  4378 I RonaUji : GERAK jawab
+12-24 20:00:09.873   552  2704 D MediaSessionService: Media button session is changed to io.github.bimohadi.rona/Rona (userId=0)
+12-24 20:00:14.929  4072  4378 I RonaUji : GERAK diam
+12-24 20:00:20.705  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Kak Bimo lagu=tidur sisa 1 obrolan=32 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844 5f0d-g-3870.wav:280844  | suara setelin musik buat belajar dua puluh lima menit => Siap, selamat belajar ya Bimo! | suara jadi transparan dong => Oke, aku jadi bening ya!
+12-24 20:00:21.255  4072  4378 I RonaUji : GERAK tidur
+12-24 20:00:22.357  4072  4378 I RonaUji : GERAK regang
+12-24 20:00:23.138   552   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10093 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 20:00:26.957  4072  4378 I RonaUji : GERAK jawab
+12-24 20:00:28.237  4072  4378 I RonaUji : hasil TANYA Oke, Olahraga besok jam 07.00. Sudah kucatat!
+12-24 20:00:35.466  4072  4378 I RonaUji : GERAK diam
+12-24 20:00:36.315  4072  4378 I RonaUji : GERAK ingat
+12-24 20:00:38.707  4072  4378 I RonaUji : GERAK diam
+12-24 20:00:38.890  4072  4378 I RonaUji : GERAK jawab
+12-24 20:00:40.689  4072  4378 I RonaUji : hasil TANYA Yang terdekat: Olahraga, besok jam 07.00; Rapat lab, lusa jam 10.30.
+12-24 20:00:49.298  4072  4378 I RonaUji : GERAK duduk
+12-24 20:00:52.286  4072  4378 I RonaUji : GERAK jawab
+12-24 20:00:53.532  4072  4378 I RonaUji : hasil TANYA Siap, ini musiknya!
+12-24 20:00:54.122   552  1750 D MediaSessionService: Media button session is changed to io.github.bimohadi.rona/Rona (userId=0)
+12-24 20:00:57.808  4072  4378 I RonaUji : GERAK catat
+12-24 20:01:00.704  4072  4378 I RonaUji : GERAK jawab
+12-24 20:01:02.025  4072  4378 I RonaUji : hasil TANYA Oke, musiknya kumatikan.
+12-24 20:01:06.768  4072  4378 I RonaUji : GERAK viral
+12-24 20:01:09.605  4072 13688 I Rona    : Gemini: 7 
+12-24 20:01:09.790  4072  4378 I RonaUji : GERAK jawab
+12-24 20:01:11.578  4072  4378 I RonaUji : hasil TANYA HP-mu lagi nggak ada internet. Tanpa internet aku masih bisa bikin pengingat, setel musik, sama lihat jam dan jadwal.
+12-24 20:01:35.995  4072  4378 I RonaUji : GERAK pipet
+12-24 20:01:38.977  4072  4072 I RonaUji : daftar | 900002 Olahraga Jumat, 25 Des, 07.00  | 900001 Rapat lab Sabtu, 26 Des, 10.30 
+12-24 20:01:40.312  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Kak Bimo lagu= sisa 0 obrolan=36 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844 5f0d-g-3870.wav:280844 bf87-p-4970.wav:349244 414b-p-5465.wav:350204  | ketik stop musik => Oke, musiknya kumatikan. | ketik setel musik fokus => Siap, ini musiknya!
+12-24 20:01:42.500  4072  4378 I RonaUji : hasil TANYA 123.42857142857143,804.5484320557491,30.24390243902439
+12-24 20:01:43.828  4072  4378 I RonaUji : GERAK lompat
+12-24 20:01:44.028  4072  4378 I RonaUji : GERAK udara
+12-24 20:01:47.074  4072  4378 I RonaUji : GERAK dengar
+12-24 20:01:48.258  4072 13214 I Rona    : Gemini: 7 
+12-24 20:01:48.480  4072  4378 I RonaUji : GERAK udara
+12-24 20:01:50.655   552  1765 W InputManager-JNI: Input channel object '88fb802 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-24 20:01:50.657   552  1765 W InputManager-JNI: Input channel object '2ebff6f Rona 1 (client)' was disposed without first being removed with the input manager!
+12-24 20:01:50.659   552  2696 W InputManager-JNI: Input channel object '98cac68 Rona 2 (client)' was disposed without first being removed with the input manager!
+12-24 20:01:50.674   552   755 W InputManager-JNI: Input channel object 'bea25b2 Rona 3 (client)' was disposed without first being removed with the input manager!
+12-24 20:01:50.679   552   755 W InputManager-JNI: Input channel object '7d0eafe Rona 4 (client)' was disposed without first being removed with the input manager!
+12-24 20:01:50.680   552  1750 W InputManager-JNI: Input channel object '5ccb90a Rona 5 (client)' was disposed without first being removed with the input manager!
+12-24 20:01:50.685   552  1189 W InputManager-JNI: Input channel object '58c0fae Rona intip (client)' was disposed without first being removed with the input manager!
+12-24 20:01:57.532 15180 15180 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:01:57.534 15180 15180 I AndroidRuntime: Using default boot image
+12-24 20:01:57.534 15180 15180 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:01:57.603 15180 15180 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:01:58.630 15180 15180 D AndroidRuntime: Shutting down VM
+12-24 20:02:01.165 15212 15212 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:01.167 15212 15212 I AndroidRuntime: Using default boot image
+12-24 20:02:01.167 15212 15212 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:01.230 15212 15212 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:02.281 15212 15212 D AndroidRuntime: Shutting down VM
+12-24 20:02:04.833 15239 15239 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:04.836 15239 15239 I AndroidRuntime: Using default boot image
+12-24 20:02:04.836 15239 15239 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:04.900 15239 15239 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:05.927 15239 15239 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@c640b; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 1798 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Pilih Rona sebagai asisten digital, lalu tahan tombol home untuk langsung bicara dengan Mimi.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 20:02:05.932 15239 15239 D AndroidRuntime: Shutting down VM
+12-24 20:02:08.495 15264 15264 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:08.497 15264 15264 I AndroidRuntime: Using default boot image
+12-24 20:02:08.497 15264 15264 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:08.564 15264 15264 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:09.594 15264 15264 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@c6416; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 1293 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Pilih Rona sebagai asisten digital, lalu tahan tombol home untuk langsung bicara dengan Mimi.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 20:02:09.606 15264 15264 D AndroidRuntime: Shutting down VM
+12-24 20:02:12.166 15290 15290 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:12.168 15290 15290 I AndroidRuntime: Using default boot image
+12-24 20:02:12.168 15290 15290 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:12.232 15290 15290 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:13.257 15290 15290 D AndroidRuntime: Shutting down VM
+12-24 20:02:15.810 15316 15316 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:15.812 15316 15316 I AndroidRuntime: Using default boot image
+12-24 20:02:15.812 15316 15316 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:15.876 15316 15316 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:16.902 15316 15316 D AndroidRuntime: Shutting down VM
+12-24 20:02:19.465 15343 15343 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:19.467 15343 15343 I AndroidRuntime: Using default boot image
+12-24 20:02:19.467 15343 15343 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:19.532 15343 15343 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:20.563 15343 15343 D AndroidRuntime: Shutting down VM
+12-24 20:02:21.584 15368 15368 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:21.586 15368 15368 I AndroidRuntime: Using default boot image
+12-24 20:02:21.587 15368 15368 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:21.655 15368 15368 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:22.711 15368 15368 D AndroidRuntime: Shutting down VM
+12-24 20:02:26.754 15415 15415 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:26.757 15415 15415 I AndroidRuntime: Using default boot image
+12-24 20:02:26.757 15415 15415 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:26.823 15415 15415 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:27.856 15415 15415 D AndroidRuntime: Shutting down VM
+12-24 20:02:28.832  1521  1896 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 20:02:28.833  1521  1896 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 20:02:28.835  1521  1896 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 20:02:34.774 15538 15538 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:34.776 15538 15538 I AndroidRuntime: Using default boot image
+12-24 20:02:34.776 15538 15538 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:34.839 15538 15538 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:35.863 15538 15538 D AndroidRuntime: Shutting down VM
+12-24 20:02:37.931 15570 15570 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:37.934 15570 15570 I AndroidRuntime: Using default boot image
+12-24 20:02:37.934 15570 15570 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:38.002 15570 15570 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:39.025 15570 15570 D AndroidRuntime: Shutting down VM
+12-24 20:02:41.917  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Kak Bimo lagu=- obrolan=35 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844 5f0d-g-3870.wav:280844 414b-g-3870.wav:280844 bf87-g-3870.wav:280844  | ketik stop musik => Oke, musiknya kumatikan. | ketik setel musik fokus => Siap, ini musiknya!
+12-24 20:02:43.281 15604 15604 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:43.283 15604 15604 I AndroidRuntime: Using default boot image
+12-24 20:02:43.283 15604 15604 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:43.349 15604 15604 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:44.369 15604 15604 D AndroidRuntime: Shutting down VM
+12-24 20:02:47.473 15635 15635 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 20:02:47.475 15635 15635 I AndroidRuntime: Using default boot image
+12-24 20:02:47.475 15635 15635 I AndroidRuntime: Leaving lock profiling enabled
+12-24 20:02:47.546 15635 15635 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 20:02:48.562 15635 15635 D AndroidRuntime: Shutting down VM
+12-24 20:02:51.575  4072  4123 I RonaUji : keadaan nama=Mimi/Salju/Pip/Kak Bimo lagu=- obrolan=35 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=b818-g-3870.wav:280844 5f0d-g-3870.wav:280844 414b-g-3870.wav:280844 bf87-g-3870.wav:280844  | ketik stop musik => Oke, musiknya kumatikan. | ketik setel musik fokus => Siap, ini musiknya!
