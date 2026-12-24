@@ -214,7 +214,9 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private int dimensi(String n) { int id = getResources().getIdentifier(n, "dimen", "android"); return id > 0 ? getResources().getDimensionPixelSize(id) : 0; }
 
     void letakBerubah() { if (p == null) return; p.layar(layar.getRefreshRate()); try { String o = letak().toString(); if (o.equals(letakKini)) return; letakKini = o; p.teks("atur", o); } catch (JSONException e) { throw new IllegalStateException(e); } }
-    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); if (menu != null) menu.tutup(); letakBerubah(); }
+    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); boolean m = menu != null && menu.terbuka(); if (menu != null) menu.tutup(); letakBerubah(); if (m) { h.removeCallbacks(menuLagi); h.postDelayed(menuLagi, 320); } }
+    /** di tablet, menutup panel notifikasi juga mengubah ukuran layarnya. Menu yang baru dibuka dari notifikasi harus tetap ada sesudahnya */
+    private final Runnable menuLagi = this::bukaMenu;
     @Override public void onDisplayAdded(int id) { } @Override public void onDisplayRemoved(int id) { }
     @Override public void onDisplayChanged(int id) { if (id != Display.DEFAULT_DISPLAY) return; letakBerubah(); cekLayar(); }
 
