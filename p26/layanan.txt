@@ -1,0 +1,13 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{b0c31ea u0 io.github.bimohadi.rona/.Layanan}
+    intent={act=tampil cmp=io.github.bimohadi.rona/.Layanan}
+    packageName=io.github.bimohadi.rona
+    processName=io.github.bimohadi.rona
+    baseDir=/data/app/io.github.bimohadi.rona-Z4IC0y-MmQp5IIrlhPaunw==/base.apk
+    dataDir=/data/user/0/io.github.bimohadi.rona
+    app=ProcessRecord{b40ca46 4509:io.github.bimohadi.rona/u0a77}
+    isForeground=true foregroundId=1 foregroundNoti=Notification(channel=rona pri=0 contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0xff2f72e6 actions=3 vis=PRIVATE)
+    createTime=-2m50s306ms startingBgTimeout=--
+    lastActivity=-2m50s306ms restartTime=-2m50s306ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
