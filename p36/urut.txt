@@ -1,0 +1,34 @@
+[22:47:38] Android 16 API 36
+Success
+[22:47:47] foto 01_buka
+[22:47:50] ketuk 'Buka pengaturan izin' di 269 523
+[22:47:54] foto 02_izin_sistem
+[22:48:09] foto 03_kembali
+[22:48:20] foto 04_tampil
+[22:48:23] notifikasi diizinkan
+[22:48:29] foto 05_halaman
+[22:48:32] foto 06_gulir
+[22:48:36] foto 07_gulir
+[22:48:47] foto 08_layar_depan
+[22:48:47] jendela: 1 0 913 540 1200;
+[22:48:54] foto 09_menu
+[22:48:54] menu: menu 5 307 535 981
+[22:49:00] foto 10_ketuk_dua
+[22:49:08] foto 11_dilempar
+[22:49:15] foto 12_sesudah
+[22:49:38] tidak ketemu: Tambah pengingat
+[22:49:51] ketuk 'Tambah pengingat' di 
+[22:50:05] tidak ketemu: Misalnya
+[22:50:06] foto 13_isian
+[22:50:09] ketuk 'Misalnya' di 229 819
+[22:50:14] foto 14_ketik
+[22:50:34] tidak ketemu: Simpan di HP ini saja
+[22:50:47] ketuk 'Simpan di HP ini saja' di 
+[22:50:54] foto 15_tersimpan
+[22:51:09] foto 16_miring
+[22:51:22] foto 17_tegak
+[22:51:27] foto 18_notifikasi
+[22:51:53] foto 19_akhir
+[22:51:53] layanan: 1
+[22:51:58] pulih sendiri: 
+[22:51:59] selesai, galat: 0, tersangka: 
