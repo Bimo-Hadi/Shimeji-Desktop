@@ -30,7 +30,7 @@ final class Setelan {
     void pilih(String k, boolean v) { p.edit().putBoolean(k, v).apply(); }
     private static boolean bawaan(String k) { return !"tetapBunyi".equals(k) && !"sudahTanya".equals(k); }
     String isi(String k, String d) { return p.getString(k, d); }
-    void isi(String k, String v) { p.edit().putString(k, v).apply(); }
+    void tulis(String k, String v) { p.edit().putString(k, v).apply(); }
     long waktu(String k) { return p.getLong(k, 0); }
     void waktu(String k, long v) { p.edit().putLong(k, v).apply(); }
     String t(String id, String en) { return inggris() ? en : id; }

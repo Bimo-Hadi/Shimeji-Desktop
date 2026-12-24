@@ -71,7 +71,7 @@ final class Pengingat {
         Setelan s = new Setelan(c); HttpURLConnection k = null;
         try {
             k = (HttpURLConnection) new URL(API).openConnection(); k.setConnectTimeout(9000); k.setReadTimeout(12000); k.setRequestProperty("Accept", "application/vnd.github+json"); k.setRequestProperty("User-Agent", "Rona-Shimeji-Desktop"); String et = s.isi("etag", ""); if (!et.isEmpty() && !s.isi("kabar", "").isEmpty()) k.setRequestProperty("If-None-Match", et);
-            int kode = k.getResponseCode(); if (kode == 200) { ByteArrayOutputStream o = new ByteArrayOutputStream(); byte[] b = new byte[16384]; try (InputStream i = k.getInputStream()) { int n; while ((n = i.read(b)) > 0) { o.write(b, 0, n); if (o.size() > 4 << 20) throw new IOException("terlalu besar"); } } String t = o.toString("UTF-8"); String r = ringkas(t); boolean beda = !r.equals(s.isi("kabar", "")); s.isi("kabar", r); String e = k.getHeaderField("ETag"); s.isi("etag", e == null ? "" : e); if (beda) utama.post(() -> { if (Layanan.ini != null) Layanan.ini.kabarBaru(r); }); }
+            int kode = k.getResponseCode(); if (kode == 200) { ByteArrayOutputStream o = new ByteArrayOutputStream(); byte[] b = new byte[16384]; try (InputStream i = k.getInputStream()) { int n; while ((n = i.read(b)) > 0) { o.write(b, 0, n); if (o.size() > 4 << 20) throw new IOException("terlalu besar"); } } String t = o.toString("UTF-8"); String r = ringkas(t); boolean beda = !r.equals(s.isi("kabar", "")); s.tulis("kabar", r); String e = k.getHeaderField("ETag"); s.tulis("etag", e == null ? "" : e); if (beda) utama.post(() -> { if (Layanan.ini != null) Layanan.ini.kabarBaru(r); }); }
             galat = kode == 200 || kode == 304 ? 0 : kode == 403 || kode == 429 ? 2 : kode == 404 ? 3 : 1; if (galat == 0) s.waktu("kabarWaktu", System.currentTimeMillis()); else s.waktu("kabarWaktu", System.currentTimeMillis() - 10 * 60000L);
         } catch (IOException | JSONException e) { galat = 1; Log.i("Rona", "GitHub belum terbaca: " + e); } finally { if (k != null) k.disconnect(); }
     }
@@ -129,15 +129,15 @@ final class Pengingat {
 
     // ------------------------------------------------------------------ jawaban
     static void sudah(Context c, String k, boolean dariNotif) {
-        Setelan s = new Setelan(c); try { JSONArray a = new JSONArray(s.isi("ok", "[]")), o = new JSONArray(); int mulai = Math.max(a.length() - 199, 0); for (int i = mulai; i < a.length(); i++) if (!k.equals(a.getString(i))) o.put(a.getString(i)); o.put(k); s.isi("ok", o.toString()); } catch (JSONException e) { s.isi("ok", "[]"); }
+        Setelan s = new Setelan(c); try { JSONArray a = new JSONArray(s.isi("ok", "[]")), o = new JSONArray(); int mulai = Math.max(a.length() - 199, 0); for (int i = mulai; i < a.length(); i++) if (!k.equals(a.getString(i))) o.put(a.getString(i)); o.put(k); s.tulis("ok", o.toString()); } catch (JSONException e) { s.tulis("ok", "[]"); }
         c.getSystemService(NotificationManager.class).cancel(k, 2); if (dariNotif && Layanan.ini != null) Layanan.ini.dijawab(k); hitung(c, false);
     }
     static void tunda(Context c, String k, int menit) {
-        Setelan s = new Setelan(c); double at = kini() + menit * 60000.0; try { JSONObject o = new JSONObject(s.isi("lihat", "{}")); o.put(k, new JSONObject().put("n", 0).put("at", at)); s.isi("lihat", o.toString()); } catch (JSONException e) { s.isi("lihat", "{}"); }
+        Setelan s = new Setelan(c); double at = kini() + menit * 60000.0; try { JSONObject o = new JSONObject(s.isi("lihat", "{}")); o.put(k, new JSONObject().put("n", 0).put("at", at)); s.tulis("lihat", o.toString()); } catch (JSONException e) { s.tulis("lihat", "{}"); }
         c.getSystemService(NotificationManager.class).cancel(k, 2); if (Layanan.ini != null) Layanan.ini.ditunda(k, at); hitung(c, false);
     }
     /** catatan Rona sendiri: pengingat mana yang sudah berapa kali ditunjukkan */
-    static void lihat(Context c, JSONObject baru) { Setelan s = new Setelan(c); try { JSONObject o = new JSONObject(s.isi("lihat", "{}")); for (java.util.Iterator<String> i = baru.keys(); i.hasNext(); ) { String k = i.next(); o.put(k, baru.get(k)); } String t = rapikan(o, kini()).toString(); if (!t.equals(s.isi("lihat", "{}"))) { s.isi("lihat", t); hitung(c, false); } } catch (JSONException e) { s.isi("lihat", "{}"); } }
+    static void lihat(Context c, JSONObject baru) { Setelan s = new Setelan(c); try { JSONObject o = new JSONObject(s.isi("lihat", "{}")); for (java.util.Iterator<String> i = baru.keys(); i.hasNext(); ) { String k = i.next(); o.put(k, baru.get(k)); } String t = rapikan(o, kini()).toString(); if (!t.equals(s.isi("lihat", "{}"))) { s.tulis("lihat", t); hitung(c, false); } } catch (JSONException e) { s.tulis("lihat", "{}"); } }
     private static JSONObject rapikan(JSONObject o, double now) throws JSONException { JSONObject r = new JSONObject(); for (java.util.Iterator<String> i = o.keys(); i.hasNext(); ) { String k = i.next(); JSONObject q = o.optJSONObject(k); if (q != null && q.optDouble("at") > now - 3 * 864e5) r.put(k, q); } return r; }
 
     /** alamat formulir GitHub yang sudah terisi, sama dengan yang dibuat halaman webnya */

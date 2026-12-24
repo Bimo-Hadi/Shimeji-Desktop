@@ -194,7 +194,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
 
     // ------------------------------------------------------------------ permintaan dari benang gambar
     @Override public void siap() { h.post(() -> { siap = true; sebabGagal = null; letakBerubah(); segarkan(); }); }
-    @Override public void gagal(String sebab) { h.post(() -> { sebabGagal = sebab == null ? "?" : sebab; s.isi("galat", sebabGagal); segarkan(); kabarkan(); stopSelf(); }); }
+    @Override public void gagal(String sebab) { h.post(() -> { sebabGagal = sebab == null ? "?" : sebab; s.tulis("galat", sebabGagal); segarkan(); kabarkan(); stopSelf(); }); }
     @Override public void buka(int i, int x, int y, int w, int t) { h.post(() -> { if (p == null || berakhir && !tampil) return; if (j[i] == null) { j[i] = new Jendela(kj, wm, i, this); j[i].tembus(tembus, bening()); } j[i].buka(x, y, w, t); }); }
     @Override public void tutup(int i) { h.post(() -> { if (j[i] != null) j[i].tutup(); else if (p != null) p.jendelaBebas(i); }); }
     @Override public Panggung panggung() { return p; }
@@ -203,7 +203,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     @Override public void kabari(String apa, String isi) { h.post(() -> { switch (apa) {
         case "keadaan": try { JSONObject o = new JSONObject(isi); int f = o.getInt("f"); s.bit(f); s.tinggi(o.getInt("h")); s.letak((float) o.getDouble("x")); JSONObject l = o.optJSONObject("lihat"); if (l != null && l.length() > 0) Pengingat.lihat(this, l); kabarkan(); } catch (JSONException e) { android.util.Log.w("Rona", e); } break;
         case "jawab": Pengingat.sudah(this, isi, false); break;
-        case "ulang": s.isi("galat", isi); for (Jendela q : j) if (q != null) q.buang(); for (int i = 0; i < j.length; i++) j[i] = null; siap = tampil = false; break;
+        case "ulang": s.tulis("galat", isi); for (Jendela q : j) if (q != null) q.buang(); for (int i = 0; i < j.length; i++) j[i] = null; siap = tampil = false; break;
         default: } }); }
 
     private MediaPlayer lonceng;

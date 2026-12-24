@@ -98,7 +98,7 @@ static const struct { const char *n; int x; } GLC[] = { {"TEXTURE_2D", 0x0DE1}, 
 // Lembar 0 dan 1 = gambar 3D, 2 = ucapan Rona, 3 = ucapan husky, 4 = camilan. Lembar ditempel ke satu jendela atau lebih.
 typedef struct { GLuint ms, col, dep, rs, tex; int w, h, n; } Bingkai; static Bingkai bk[2];
 typedef struct { GLuint tex; int tw, th, x, y, w, h, balik; } Lembar; static Lembar lb[5];
-static GLuint qp, qv, qb; static GLint quR, quT, quD, quF; static int faceFirst = 1, tuaD = -1, tuaF = -1;
+static GLuint qp, qv, qb; static GLint quR, quT, quD, quF; static int faceFirst = 1;
 static void lupakan(void) { memset(bk, 0, sizeof bk); memset(lb, 0, sizeof lb); qp = qv = qb = 0; faceFirst = 1; }
 static GLenum pasang(Bingkai *b, int w, int h, int ms) {
   glBindRenderbuffer(GL_RENDERBUFFER, b->col); glRenderbufferStorageMultisample(GL_RENDERBUFFER, ms, GL_RGBA8, w, h);

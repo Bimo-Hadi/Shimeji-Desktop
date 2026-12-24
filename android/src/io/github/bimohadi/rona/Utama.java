@@ -166,7 +166,7 @@ public final class Utama extends Activity implements Layanan.Perubahan {
     }
 
     // ------------------------------------------------------------------ tindakan
-    private void tampilkan(boolean v) { s.isi("galat", ""); s.aktif(v); Layanan.perintah(this, v ? Layanan.TAMPIL : Layanan.SEMBUNYI); if (v && !bolehNotif() && !s.pilih("sudahTanya")) { s.pilih("sudahTanya", true); mintaNotif(); } berubah(); }
+    private void tampilkan(boolean v) { s.tulis("galat", ""); s.aktif(v); Layanan.perintah(this, v ? Layanan.TAMPIL : Layanan.SEMBUNYI); if (v && !bolehNotif() && !s.pilih("sudahTanya")) { s.pilih("sudahTanya", true); mintaNotif(); } berubah(); }
     private void mintaIzin() { menunggu = true; try { startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName()))); } catch (ActivityNotFoundException e) { startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION)); } }
     private boolean bolehNotif() { return getSystemService(NotificationManager.class).areNotificationsEnabled(); }
     private void mintaNotif() { if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED && s.waktu("tanyaNotif") < 2) { s.waktu("tanyaNotif", s.waktu("tanyaNotif") + 1); requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1); } else try { startActivity(new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, getPackageName())); } catch (ActivityNotFoundException e) { rincian(); } }
