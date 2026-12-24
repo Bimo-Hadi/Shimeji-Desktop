@@ -10,8 +10,10 @@
   const bounds = () => ({ l: 0, t: 0, r: innerWidth, floor: innerHeight - Math.max(mode.over ? 2 : 56, kaki()) });
   const wins = [...document.querySelectorAll('.win')];
   const platforms = () => { if (mode.over) return []; const out = []; for (const w of wins) { const r = w.getBoundingClientRect(); if (r.width && r.top > 40) out.push({ id: w.id, x0: r.left, x1: r.right, y: r.top }); } return out; };
-  let st, b; const pref = ingat(); if (pref.l === 'en') R.LANG = 'en'; const small = Math.min(innerWidth, innerHeight) < 560;
-  try { st = new R.Stage({ root: $('lapis'), bounds, platforms, height: small ? (R.WebIngat ? 165 : 200) : 270 }); b = st.b; } catch (e) { fail(T('Rona butuh WebGL2, dan peramban ini belum mendukungnya. Coba buka di Chrome, Edge, atau Firefox versi baru.', 'Rona needs WebGL2, which this browser does not support yet. Try a recent Chrome, Edge, or Firefox.')); console.error(e); return; }
+  // ruang kosong di antara panel kiri dan kanan
+  const ruang = () => { let l = 0, r = innerWidth; if (mode.over) return { l, r }; for (const w of wins) { const q = w.getBoundingClientRect(); if (!q.width || q.width > innerWidth * 0.7) continue; if (q.left + q.width / 2 < innerWidth / 2) l = Math.max(l, q.right); else r = Math.min(r, q.left); } return { l, r }; };
+  let st, b; const pref = ingat(); if (pref.l === 'en') R.LANG = 'en';
+  try { st = new R.Stage({ root: $('lapis'), bounds, ruang, platforms, height: innerWidth < 560 ? (R.WebIngat ? (innerHeight < 680 ? 120 : 165) : 200) : innerHeight < 640 ? 230 : 270 }); b = st.b; } catch (e) { fail(T('Rona butuh WebGL2, dan peramban ini belum mendukungnya. Coba buka di Chrome, Edge, atau Firefox versi baru.', 'Rona needs WebGL2, which this browser does not support yet. Try a recent Chrome, Edge, or Firefox.')); console.error(e); return; }
   if (pref.s) { const q = b.limits(); b.scale = M.clamp(pref.s, q[0], q[1]); b.scaleT.snap(b.scale); } st.quiet = !!pref.q; b.noDoll = !!pref.d; if (pref.h) b.dog.on = false; st.mute = !!pref.m; if (matchMedia('(prefers-reduced-motion:reduce)').matches) b.mood.tenaga = 0.15;
   window.rona = b;
 
