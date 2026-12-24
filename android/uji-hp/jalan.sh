@@ -95,7 +95,12 @@ skenario_ingat() {
 # server tiruan (Gemini dan GitHub) di komputer yang menjalankan emulator
 server() { pkill -f gemini_tiruan.py; (python3 "$(dirname "$0")/gemini_tiruan.py" 8321 $O/gemini.txt $1 > $O/gemini_galat.txt 2>&1 &); sleep 1.5; }
 atur() { curl -s -G "http://localhost:8321/atur" --data-urlencode "mode=$1" >/dev/null; }
-pasang() { a shell am broadcast -n $P/.UjiTerima --es gemini "http://10.0.2.2:8321/v1beta/" ${1:+--es kunci $1} --ez mik true >/dev/null; sleep 1; log "$(hasil | cut -c1-200)"; }
+pasang() { a shell am broadcast -n $P/.UjiTerima --es gemini "http://10.0.2.2:8321/v1beta/" ${1:+--es kunci $1} --ez mik true ${2:+--ez lgs true} >/dev/null; sleep 1; log "$(hasil | cut -c1-200)"; }
+live() { curl -s -G "http://localhost:8321/atur" --data-urlencode "live=$1" >/dev/null; }
+gagal() { curl -s "http://localhost:8321/atur?gagal=$1" >/dev/null; }
+keadaan() { a shell am broadcast -n $P/.UjiTerima --ez keadaan true >/dev/null; sleep 1.2; log "$1: $(a logcat -d -s RonaUji | grep -o 'keadaan .*' | tail -1 | tr -d '\r' | cut -c9-900)"; }
+tulisan() { a shell am broadcast -n $P/.UjiTerima --es tulis "$(printf '%s' "$1" | base64 -w0)" >/dev/null; }
+balon() { log "$1: balon $(tanya "brain.bubble&&brain.bubble.L?brain.bubble.L.join(' '):brain.bubble?brain.bubble.s:''")"; }
 dua() { local x; x=$(badan 0 0.9); a shell "(input tap $x &); sleep 0.12; input tap $x"; log "ketuk dua kali di $x"; }
 isi_daftar() { a shell am broadcast -n $P/.UjiTerima --ez daftar true >/dev/null; sleep 1; log "$1: $(hasil | sed 's/.*daftar//' | cut -c1-600)"; }
 segarkan() { a shell am broadcast -n $P/.UjiTerima --ez segar true >/dev/null; sleep ${1:-2.5}; }
@@ -135,6 +140,53 @@ PY
   a shell input keyevent 3; bicara "ingat:Kirim laporan QC"; sleep 1; segarkan; isi_daftar "baru dibuat, daftar GitHub masih telat"; sleep 9; segarkan; isi_daftar "sesudah GitHub menyusul"; selesai_bicara; sleep 8; bicara "hapus:Kirim laporan QC"; sleep 1; segarkan; isi_daftar "ditutup, daftar GitHub masih telat"; sleep 9; segarkan; isi_daftar "ditutup, GitHub menyusul"; selesai_bicara
   # 6. jawaban GitHub hilang di jalan: tidak boleh tercatat dua kali. Lalu izinnya dicabut
   curl -s "http://localhost:8321/atur?putus" >/dev/null; bicara "ingat:Rapat lab"; sleep 4; isi_daftar "jawaban GitHub hilang"; sleep 9; segarkan 4; isi_daftar "dikirim ulang"; a shell am broadcast -n $P/.UjiTerima --es github $GH --es izin github_pat_salah0123456789 >/dev/null; sleep 1; segarkan 4; a shell am broadcast -n $P/.UjiTerima --es github $GH >/dev/null; sleep 1; log "sesudah izinnya dicabut: $(hasil | cut -c1-200)"; isi_daftar "tanpa izin tetap terbaca"; a shell am start -n $P/.Utama >/dev/null; sleep 4; foto 13_halaman; cat $O/gemini.txt | cut -c1-300 >> $O/urut.txt; tutup; }
+
+# ngobrol langsung (Gemini Live tiruan), lalu waktu sambungannya bermasalah, lalu tanpa internet sama sekali
+skenario_langsung() {
+  server 3; siapkan; tampilkan; pasang abcdefghijklmnopqrstuvwx ya; a shell pm grant $P android.permission.RECORD_AUDIO; a shell input keyevent 3; diam 0.5 2
+  G() { live "$1"; a shell am broadcast -n $P/.UjiTerima --es live ws://10.0.2.2:8321/ws/x >/dev/null; diam 0.5 1.2; catat dengar pikir jawab ingat; dua; tunggu dengar 25; tunggu jawab ${2:-40}; sleep 1.2; }
+  # 1. dua giliran dalam satu sambungan: Rona bertanya balik, mikrofonnya menyala lagi sendiri, lalu dicatat
+  live ingatjam; (T=90 a shell screenrecord --time-limit 60 --bit-rate 20000000 /sdcard/l.mp4 &); sleep 1; catat dengar pikir jawab ingat; dua; tunggu dengar 20; foto 01_dengar; tunggu jawab 30; sleep 0.8; foto 02_bertanya_balik; balon "giliran 1"; tunggu dengar 40; foto 03_dengar_lagi; tunggu jawab 30; sleep 1; foto 04_dicatat; balon "giliran 2"; isi_daftar "sesudah dicatat"; tunggu ingat 40; sleep 2.5; foto 05_papan; selesai_bicara; sleep 8; keadaan "sesudah dua giliran"; a pull /sdcard/l.mp4 $O/langsung.mp4 >/dev/null 2>&1
+  # 2. jawaban panjang yang mengalir, ditutup dengan ketukan
+  G panjang; foto 06_panjang; balon "panjang"; sleep 5; foto 07_panjang2; balon "panjang, 5 detik kemudian"; X=$(badan 0 5.4); a shell input tap $X; sleep 1.5; foto 08_ditutup; log "sesudah diketuk: $(tanya brain.act.n)"
+  # 3. tugas lain
+  for m in "hapus:Seminar proposal skripsi" lewat cari nama musik diamsaja; do G "$m"; foto 09_${m%%:*}; balon "$m"; a shell input keyevent 4; selesai_bicara; sleep 2; keadaan "sesudah $m"; a shell input keyevent 4; [ $m = musik ] && { sleep 6; foto 10_musik; log "musik: $(tanya brain.act.n), irama $(tanya 'JSON.stringify(brain.irama())')"; }; done; a shell am broadcast -n $P/.UjiTerima --es musik berhenti >/dev/null
+  # 4. diketik
+  live baik; catat jawab; tulisan "apa itu ELISA"; tunggu jawab 30; sleep 1; foto 11_ketikan; balon "ketikan"; selesai_bicara; catat jawab; tulisan "jam berapa sekarang"; tunggu jawab 20; sleep 0.6; balon "jam"; selesai_bicara
+  # 5. yang bermasalah: harus tetap dijawab lewat cara biasa, dan tidak dikerjakan dua kali
+  atur pendek; for m in cara bisu putus putustengah jatah diam pelan "tugasputus:Rapat lab"; do G "$m" 60; balon "masalah $m"; foto 12_${m%%:*}; selesai_bicara; a shell input keyevent 4; sleep 1; keadaan "sesudah $m"; done; isi_daftar "Rapat lab harus satu"
+  # 6. cara biasa: sambungan putus dua kali lalu berhasil, putus terus, suara lambat, suara macet
+  pasang abcdefghijklmnopqrstuvwx; atur panjang; diam 0.5 1; gagal 2; catat jawab; dua; tunggu jawab 60; sleep 1; balon "putus dua kali"; selesai_bicara; gagal 9; catat jawab; dua; tunggu jawab 60; sleep 1; foto 13_putus_terus; balon "putus terus"; selesai_bicara; gagal 0; atur suaralambat; catat jawab; dua; tunggu jawab 60; sleep 12; foto 14_suara_lambat; log "suara lambat: $(a logcat -d -s Rona | tail -4 | cut -c30-200 | tr '\n' ' ')"; selesai_bicara; atur suaramacet; catat jawab; dua; tunggu jawab 60; sleep 14; foto 15_suara_macet; selesai_bicara
+  atur cari; catat jawab; dua; tunggu jawab 60; sleep 1; balon "cari cara biasa"; selesai_bicara; atur nama; catat jawab; dua; tunggu jawab 60; sleep 1; balon "nama cara biasa"; foto 16_nama; selesai_bicara; atur "musik:tidur | 1"; catat jawab; dua; tunggu jawab 60; selesai_bicara; sleep 5; foto 17_musik_tidur; keadaan "musik tidur satu menit"
+  # 7. tanpa internet
+  a shell am broadcast -n $P/.UjiTerima --es musik berhenti >/dev/null; a shell svc wifi disable; a shell svc data disable; sleep 4; log "jaringan: $(a shell dumpsys connectivity | grep -m1 -o 'Active default network: .*')"; for q in "ingatkan aku besok jam 7 pagi olahraga" "jadwalku apa aja" "setel musik fokus" "stop musik" "jelaskan ELISA"; do catat jawab; tulisan "$q"; tunggu jawab 20; sleep 0.8; balon "luring: $q"; selesai_bicara; sleep 2; done; foto 18_tanpa_internet; isi_daftar "luring"; keadaan "luring"; catat dengar jawab; dua; sleep 6; foto 19_dengar_tanpa_internet
+  # 8. halaman obrolan
+  a shell svc wifi enable; a shell svc data enable; a shell input keyevent 3; a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Buka obrolan" 14; foto 20_kartu_tanya; ketuk "Buka obrolan"; sleep 3; foto 21_obrolan; ketuk "Cari di semua"; sleep 1; a shell input text "flow"; sleep 2; foto 22_cari; a shell input keyevent 4; sleep 1; ketuk "Hapus"; sleep 1; foto 23_yakin; ketuk "Yakin?"; sleep 2; keadaan "satu dihapus"; ketuk "Hapus semua"; sleep 2; foto 24_hapus_semua; ketuk "Hapus semua"; sleep 2; foto 25_kosong; keadaan "dihapus semua"; cat $O/gemini.txt | cut -c1-420 >> $O/urut.txt; tutup; }
+
+# musik, nama, dan pengingat yang diucapkan
+skenario_musik() {
+  server 3; siapkan; tampilkan; pasang abcdefghijklmnopqrstuvwx; a shell input keyevent 3; a shell am broadcast -n $P/.UjiTerima --ez ukurmusik true >/dev/null; sleep 22; a logcat -d -s RonaUji | grep -o "ukur .*" | tee -a $O/urut.txt
+  for m in joget fokus santai tidur; do a shell am broadcast -n $P/.UjiTerima --es musik $m >/dev/null; sleep 5; (T=30 a shell screenrecord --time-limit 9 --bit-rate 16000000 /sdcard/m_$m.mp4 &); sleep 10; foto 01_$m; log "$m: $(tanya brain.act.n) irama $(tanya 'JSON.stringify(brain.irama())')"; keadaan $m; a pull /sdcard/m_$m.mp4 $O/m_$m.mp4 >/dev/null 2>&1; done
+  a shell input keyevent 26; sleep 20; keadaan "layar mati"; a shell dumpsys power | grep -i "rona:" | head -3 | tee -a $O/urut.txt; a shell input keyevent 26; sleep 1; a shell wm dismiss-keyguard; sleep 5; a shell cmd statusbar expand-notifications; sleep 3; foto 02_notifikasi; ketuk "Berhenti"; sleep 3; a shell cmd statusbar collapse; keadaan "dihentikan dari notifikasi"
+  diam 0.5 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 03_menu; log "menu $(jendela | grep menu)"; ketuk "Musik santai"; sleep 4; foto 04_dari_menu; keadaan "dari menu"; diam 0.5 1; a shell am broadcast -a rona.uji --ez menu true >/dev/null; sleep 2.5; foto 05_menu_menyala; ketuk "Musik santai"; sleep 3; keadaan "ditekan lagi"; a shell am broadcast -a rona.uji --ei suruh 12 >/dev/null; sleep 6; foto 06_joget_viral; keadaan "joget viral"; sleep 26; keadaan "joget viral selesai"
+  # nama
+  a shell am start -n $P/.Utama >/dev/null; sleep 4; foto 07_halaman; cari "Simpan nama" 16; foto 08_nama; ketuk "Simpan nama"; python3 - > /tmp/xy.txt <<'PY'
+import re
+s=open('/tmp/u.xml',encoding='utf-8',errors='replace').read()
+for m in re.finditer(r'text="(Rona|Salju|Pip|Bimo)"[^>]*class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s): print((int(m[2])+int(m[4]))//2,(int(m[3])+int(m[5]))//2,m[1])
+PY
+  while read x y n; do [ $n = Rona ] && { a shell input tap $x $y </dev/null; sleep 1.2; a shell input keyevent 123 </dev/null; a shell "input keyevent $(printf '67 %.0s' $(seq 1 18))" </dev/null; a shell input text Mimi </dev/null; sleep 0.6; a shell input keyevent 4 </dev/null; sleep 1; }; done < /tmp/xy.txt; cari "Simpan nama" 4; ketuk "Simpan nama"; sleep 3; foto 09_nama_baru; keadaan "nama diganti"; for i in 1 2 3 4 5 6; do gulir 20 90 200; done; sleep 1; foto 10_atas_nama_baru; js "brain.say('halo',4)"; tutup; }
+
+# pengingat yang diucapkan: direkam lebih dulu, dibunyikan waktu Rona kelihatan dan waktu layarnya mati
+skenario_ucap() {
+  server 3; siapkan; tampilkan; pasang abcdefghijklmnopqrstuvwx; a shell input keyevent 3; hari() { a shell date +%F -d @$(( $(a shell date +%s | tr -d '\r') + ${1:-0} )) | tr -d '\r'; }; jam() { a shell date +%H.%M -d @$(( $(a shell date +%s | tr -d '\r') + $1 )) | tr -d '\r'; }; detik() { a shell date +%S | tr -d '\r' | sed 's/^0//'; }; a shell cmd audio set-volume 5 5 2>/dev/null; a shell media volume --stream 5 --set 5 >/dev/null 2>&1; log "volume notifikasi $(a shell dumpsys audio | grep -A6 'STREAM_NOTIFICATION' | grep -m1 -o 'streamVolume:[0-9]*')"
+  while [ $(detik) -gt 15 ]; do sleep 2; done; J1=$(jam 120); kabar "Seminar proposal skripsi" "$(hari 120)" "$J1" Tidak "Bimbingan Pak Rizal" "$(hari 86400)" "09.30" Tidak; sleep 8; keadaan "rekaman disiapkan"; grep REKAMAN $O/gemini.txt | tee -a $O/urut.txt; diam 0.3 1; while [ "$(jam 0)" != "$J1" ]; do sleep 1; done; (T=60 a shell screenrecord --time-limit 25 --bit-rate 20000000 /sdcard/u.mp4 &); for i in $(seq 1 40); do [ "$(tanya 'brain.act.n==="ingat"&&!!brain.bubble&&!!brain.bubble.L')" = true ] && break; sleep 0.4; done; foto 01_rona_bicara; balon "Rona"; for i in $(seq 1 30); do [ "$(tanya '!!brain.dog.bubble')" = true ] && break; sleep 0.3; done; foto 02_husky_bicara; log "husky: $(tanya "brain.dog.bubble?brain.dog.bubble.s:''") rahang $(tanya 'brain.jawV')"; sleep 9; foto 03_sesudah; keadaan "sesudah diucapkan"; a pull /sdcard/u.mp4 $O/ucap.mp4 >/dev/null 2>&1; js "brain.ingatOk()"; sleep 3
+  # layar mati: suaranya menyusul notifikasi
+  while [ $(detik) -gt 15 ]; do sleep 2; done; J1=$(jam 120); kabar "Ganti medium sel" "$(hari 120)" "$J1" "Tiap hari"; sleep 8; keadaan "rekaman kedua"; a shell input keyevent 26; while [ "$(jam 0)" != "$J1" ]; do sleep 1; done; sleep 4; log "layar $(a shell dumpsys power | grep -o 'mWakefulness=[A-Za-z]*' | head -1), pemain suara: $(a shell dumpsys audio | grep -c 'usage=USAGE_NOTIFICATION_EVENT content=CONTENT_TYPE_SPEECH')"; keadaan "layar mati"; a shell dumpsys power | grep -i "rona:" | head -2 | tee -a $O/urut.txt; sleep 8; keadaan "layar mati, selesai"
+  # Rona disembunyikan dan layanannya mati: aplikasinya harus bertahan sampai selesai bicara
+  a shell input keyevent 26; a shell wm dismiss-keyguard; sleep 6; js "brain.ingatOk()"; sleep 2; a shell am start -n $P/.Utama >/dev/null; sleep 3; for i in 1 2 3; do gulir 20 90 200; done; ketuk "Sembunyikan Rona"; sleep 3; a shell input keyevent 3; while [ $(detik) -gt 15 ]; do sleep 2; done; J1=$(jam 120); kabar "Kirim laporan QC" "$(hari 120)" "$J1" Tidak; sleep 8; keadaan "tersembunyi, direkam"; a shell input keyevent 26; while [ "$(jam 0)" != "$J1" ]; do sleep 1; done; sleep 4.5; keadaan "tersembunyi, layar mati"; sleep 8; a shell input keyevent 26; a shell wm dismiss-keyguard; sleep 8; foto 04_keluar; js "brain.ingatOk()"; sleep 6
+  # dibisukan: tidak ada suara
+  a shell cmd audio set-ringer-mode SILENT 2>/dev/null; a shell am broadcast -n $P/.UjiTerima --ez keadaan true >/dev/null; a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Dengarkan contohnya" 10; foto 05_halaman; ketuk "Dengarkan contohnya"; sleep 4; foto 06_contoh; keadaan "contoh"; cat $O/gemini.txt | cut -c1-300 >> $O/urut.txt; tutup; }
 
 # lama berjalan: gerakan dan sentuhan acak, dicatat pemakaian memorinya tiap menit
 skenario_tahan() {

@@ -4,7 +4,7 @@
   'use strict';
   const M = R.M, PI = Math.PI, S = M.Spring, { rnd, pick, chance, wpick, ease, bump, walkPose, go: goR, at, crouch, hand } = R.HELP, B = R.Brain.prototype, ACT = R.ACT, sm = M.smooth, cl = M.clamp, H = R.DogDim, V3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
   R.NAMAH = 'Salju';
-  const HSAY = { guk: ['Guk!', 'Guk guk!', 'Wuf!'], auu: ['Auuuu~', 'Auuu... uuu~'], hah: ['Hah hah hah', 'Hehe, guk~'], kaing: ['Kaing...', 'Nguik...'], tanya: ['Guk?', 'Wuf?'], elus: ['Lagi, guk~', 'Enak~'], main: ['Ayo main, guk!', 'Lempar, lempar!'], tidur: ['Zzz... guk...'], nyam: ['Nyam, guk!', 'Tulaaang!'], tarik: ['Guk?!', 'Wuf wuf!'], halo: ['Guk! {n}!', 'Halo, guk!'], kejar: ['Guk guk guk!'], bersin: ['Haciw!'], ups: ['Guk... hehe'], bola: ['Bolaaa!'] };
+  const HSAY = { guk: ['Guk!', 'Guk guk!', 'Wuf!'], auu: ['Auuuu~', 'Auuu... uuu~'], hah: ['Hah hah hah', 'Hehe, guk~'], kaing: ['Kaing...', 'Nguik...'], tanya: ['Guk?', 'Wuf?'], elus: ['Lagi, guk~', 'Enak~'], main: ['Ayo main, guk!', 'Lempar, lempar!'], tidur: ['Zzz... guk...'], nyam: ['Nyam, guk!', 'Tulaaang!'], tarik: ['Guk?!', 'Wuf wuf!'], halo: ['Guk! {n}!', '{r}! Guk!', 'Halo, guk!'], kejar: ['Guk guk guk!'], bersin: ['Haciw!'], ups: ['Guk... hehe'], bola: ['Bolaaa!'] };
   R.HSAY = HSAY;
 
   // ---------------------------------------------------------------- postur dasar; k = seberapa penuh (0..1)
@@ -112,7 +112,7 @@
     const p = R.DogPose(); for (const k in SK) D.sp[k] = new S(p[k], SK[k][0], SK[k][1], SK[k][2]); for (const k in VK) for (let i = 0; i < 3; i++) D.sp[k + i] = new S(p[k][i], VK[k][0], VK[k][1], VK[k][2]); this.dogAct('datang');
   };
   B.dogAct = function (n, o) { const D = this.dog; if (D.act && G[D.act.n].end) G[D.act.n].end(this, D, D.act); D.act = Object.assign({ n, t: 0, dur: 2 }, o || {}); if (!D.act.react) { D.hist.unshift(n); D.hist.length = Math.min(D.hist.length, 8); } if (G[n].start) G[n].start(this, D, D.act); };
-  B.hsay = function (k, p, d) { if (this.h.quiet || !this.dog.on || !chance(p === undefined ? 1 : p)) return; const o = R.HSAYS ? R.HSAYS(k) : HSAY[k], s = pick(o).replace('{n}', R.NAMA); this.dog.bubble = { s, t: 0, d: d || (1.1 + s.length * 0.05) }; };
+  B.hsay = function (k, p, d) { if (this.h.quiet || !this.dog.on || !chance(p === undefined ? 1 : p)) return; const o = R.HSAYS ? R.HSAYS(k) : HSAY[k], s = R.isi(pick(o)); this.dog.bubble = { s, t: 0, d: d || (1.1 + s.length * 0.05) }; };
   B.dogNext = function () {
     const D = this.dog, m = this.mood, c = this.cur, night = ['larut', 'dini'].includes(this.phase()); if (D.next) { const n = D.next; D.next = null; return this.dogAct(n); }
     if (this.act.n === 'tidur' && chance(0.8)) return this.dogAct('tidur'); if (/^v_|^viral$|^joget$|^set$/.test(this.act.n) && D.act.n !== 'joget' && chance(0.7)) return this.dogAct('joget'); const near = c.seen && this.t - c.last < 8, b = this.h.bounds(), wide = b.r - b.l > 9 * this.u;

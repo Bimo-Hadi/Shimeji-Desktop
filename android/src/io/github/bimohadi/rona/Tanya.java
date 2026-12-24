@@ -25,27 +25,30 @@ import android.widget.TextView;
 
 /** Kartu kecil di bawah layar waktu Bimo bertanya. Latarnya tembus pandang, dan Rona berdiri di atas kartunya sambil mendengarkan. */
 public final class Tanya extends Activity {
-    private Setelan s; private Gaya g; private Dengar d; private boolean ketik, lanjut, terkirim, izinDiminta; private String tulisan = "", catatan = "";
+    private Setelan s; private Gaya g; private Dengar d; private Kenali n; private boolean mati, ketik, lanjut, terkirim, izinDiminta; private String tulisan = "", catatan = "";
     private FrameLayout akar; private LinearLayout kartu; private Lingkar mik; private TextView atas, bawah; private EditText kotak;
     static Tanya ini;
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b); ini = this; s = new Setelan(this); overridePendingTransition(0, 0); getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE); if (b != null) { ketik = b.getBoolean("ketik"); tulisan = b.getString("tulisan", ""); izinDiminta = b.getBoolean("izin"); } else { ketik = getIntent().getBooleanExtra("ketik", false); lanjut = getIntent().getBooleanExtra("lanjut", false); }
-        if (Layanan.ini == null || !Layanan.ini.kelihatan() || !Kunci.ada(s)) { finish(); return; } if (!ketik && !bolehMik()) { if (izinDiminta) { ketik = true; catatan = tolakan(); } else { izinDiminta = true; requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, 5); } } susun();
+        if (Layanan.ini == null || !Layanan.ini.kelihatan() || !Kunci.ada(s)) { finish(); return; } mati = Jaringan.ada(this) == 0; if (mati && !ketik && !Kenali.ada(this)) { ketik = true; catatan = petunjukMati(); } if (!ketik && !bolehMik()) { if (izinDiminta) { ketik = true; catatan = tolakan(); } else { izinDiminta = true; requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, 5); } } susun();
     }
     @Override protected void onSaveInstanceState(Bundle b) { super.onSaveInstanceState(b); b.putBoolean("ketik", ketik); b.putBoolean("izin", izinDiminta); b.putString("tulisan", tulisan); }
     @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); setIntent(i); if (i.getBooleanExtra("kirim", false)) cukup(); }
     @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); if (kartu != null) susun(); }
     @Override public void onRequestPermissionsResult(int k, String[] p, int[] h) { super.onRequestPermissionsResult(k, p, h); if (kartu == null) return; if (!bolehMik()) { ketik = true; catatan = tolakan(); } susun(); mulai(); }
     @Override protected void onResume() { super.onResume(); mulai(); }
-    @Override protected void onPause() { super.onPause(); if (d != null) { d.batal(); d = null; if (!terkirim && !isChangingConfigurations()) finish(); } }
+    @Override protected void onPause() { super.onPause(); if (d != null || n != null) { lepasMik(); if (!terkirim && !isChangingConfigurations()) finish(); } }
     @Override protected void onStop() { super.onStop(); if (!isChangingConfigurations()) finish(); }
     @Override protected void onDestroy() { beres(); super.onDestroy(); }
     @Override public void finish() { beres(); super.finish(); overridePendingTransition(0, 0); }
     /** langsung dibereskan begitu kartunya ditutup, tidak menunggu Android membuang halamannya */
-    private boolean sudahBeres; private void beres() { if (sudahBeres) return; sudahBeres = true; if (ini == this) ini = null; if (d != null) { d.batal(); d = null; } if (Layanan.ini != null) { Layanan.ini.alas(0); if (!terkirim) Layanan.ini.batalTanya(); } }
+    private boolean sudahBeres; private void beres() { if (sudahBeres) return; sudahBeres = true; if (ini == this) ini = null; lepasMik(); if (Layanan.ini != null) { Layanan.ini.alas(0); if (!terkirim) Layanan.ini.batalTanya(); } }
+
+    private void lepasMik() { if (d != null) { d.batal(); d = null; } if (n != null) { n.batal(); n = null; } }
 
     private String t(String id, String en) { return s.t(id, en); }
+    private String petunjukMati() { return t("Internetnya mati. Coba ketik: ingatkan aku besok jam 9 seminar", "No internet. Try typing: remind me tomorrow at 9 seminar"); }
     private String tolakan() { return t("Mikrofonnya belum diizinkan, jadi ketik saja.", "The microphone is not allowed, so just type."); }
     private boolean bolehMik() { return Dengar.tiruan != null || checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED; }
 
@@ -56,8 +59,8 @@ public final class Tanya extends Activity {
             kotak = new EditText(this); kotak.setText(tulisan); kotak.setSelection(tulisan.length()); kotak.setHint(catatan.isEmpty() ? t("Mau tanya apa?", "What would you like to ask?") : catatan); kotak.setTextSize(17); kotak.setTextColor(Gaya.TINTA); kotak.setHintTextColor(0xff5f7196); kotak.setBackground(g.kotak(Gaya.LATAR, 20, 0xffb9d2f5)); kotak.setPadding(g.dp(16), g.dp(11), g.dp(16), g.dp(11)); kotak.setMinHeight(g.dp(50)); kotak.setMaxLines(4); kotak.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES | InputType.TYPE_TEXT_FLAG_MULTI_LINE); kotak.setHorizontallyScrolling(false); kotak.setImeOptions(EditorInfo.IME_ACTION_SEND); kotak.setRawInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES); kotak.setOnEditorActionListener((v, a, e) -> { if (a == EditorInfo.IME_ACTION_SEND || e != null && e.getAction() == android.view.KeyEvent.ACTION_DOWN) { kirimTulisan(); return true; } return a == EditorInfo.IME_NULL; }); kartu.addView(kotak, Gaya.bagi(1));
             if (bolehMik()) { Lambang m = new Lambang(MIK, Gaya.MUDA, Gaya.BIRU_TUA); m.setContentDescription(t("Bicara saja", "Speak instead")); m.setOnClickListener(v -> { tulisan = kotak.getText().toString(); sembunyikanPapan(); ketik = false; susun(); mulai(); }); k = Gaya.lp(g.dp(50), g.dp(50)); k.leftMargin = g.dp(8); kartu.addView(m, k); } Lambang q = new Lambang(KIRIM, Gaya.BIRU, Gaya.PUTIH); q.setContentDescription(t("Kirim", "Send")); q.setOnClickListener(v -> kirimTulisan()); k = Gaya.lp(g.dp(50), g.dp(50)); k.leftMargin = g.dp(8); kartu.addView(q, k);
         } else {
-            mik = new Lingkar(); mik.setContentDescription(t("Selesai bicara, kirim", "Done, send")); mik.setOnClickListener(v -> cukup()); kartu.addView(mik, Gaya.lp(g.dp(60), g.dp(60))); LinearLayout i = g.tegak(); atas = g.judul(t("Rona mendengarkan", "Rona is listening"), 18); bawah = g.teks(t("Ngomong saja, nanti berhenti sendiri.", "Just talk, it stops on its own."), 14, Gaya.TINTA2); i.addView(atas); i.addView(bawah); k = Gaya.bagi(1); k.leftMargin = g.dp(12); kartu.addView(i, k);
-            Lambang q = new Lambang(PAPAN, Gaya.MUDA, Gaya.BIRU_TUA); q.setContentDescription(t("Ketik saja", "Type instead")); q.setOnClickListener(v -> { if (d != null) { d.batal(); d = null; } ketik = true; catatan = ""; susun(); mulai(); }); k = Gaya.lp(g.dp(50), g.dp(50)); k.leftMargin = g.dp(8); kartu.addView(q, k);
+            mik = new Lingkar(); mik.setContentDescription(t("Selesai bicara, kirim", "Done, send")); mik.setOnClickListener(v -> cukup()); kartu.addView(mik, Gaya.lp(g.dp(60), g.dp(60))); LinearLayout i = g.tegak(); atas = g.judul(t("Rona mendengarkan", "Rona is listening"), 18); bawah = g.teks(mati ? t("Internetnya mati, tapi pengingat, musik, dan jadwal tetap bisa.", "No internet, but reminders, music, and your schedule still work.") : t("Ngomong saja, nanti berhenti sendiri.", "Just talk, it stops on its own."), 14, Gaya.TINTA2); i.addView(atas); i.addView(bawah); k = Gaya.bagi(1); k.leftMargin = g.dp(12); kartu.addView(i, k);
+            Lambang q = new Lambang(PAPAN, Gaya.MUDA, Gaya.BIRU_TUA); q.setContentDescription(t("Ketik saja", "Type instead")); q.setOnClickListener(v -> { lepasMik(); ketik = true; catatan = mati ? petunjukMati() : ""; susun(); mulai(); }); k = Gaya.lp(g.dp(50), g.dp(50)); k.leftMargin = g.dp(8); kartu.addView(q, k);
         }
         int w = Math.min(g.dp(560), getResources().getDisplayMetrics().widthPixels - g.dp(20)); FrameLayout.LayoutParams f = new FrameLayout.LayoutParams(w, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL); f.bottomMargin = g.dp(10); akar.addView(kartu, f); setContentView(akar);
         // Rona naik ke atas kartunya
@@ -65,14 +68,16 @@ public final class Tanya extends Activity {
     }
 
     private void mulai() {
-        if (kartu == null || terkirim || isFinishing()) return; if (ketik) { if (Layanan.ini != null) Layanan.ini.dengar(false); kotak.requestFocus(); kotak.postDelayed(() -> { if (!isFinishing()) getSystemService(InputMethodManager.class).showSoftInput(kotak, 0); }, 180); return; } if (d != null || !bolehMik()) return; if (Layanan.ini != null) Layanan.ini.dengar(true);
-        d = new Dengar(new Dengar.Pendengar() {
+        if (kartu == null || terkirim || isFinishing()) return; if (ketik) { if (Layanan.ini != null) Layanan.ini.dengar(false); kotak.requestFocus(); kotak.postDelayed(() -> { if (!isFinishing()) getSystemService(InputMethodManager.class).showSoftInput(kotak, 0); }, 180); return; } if (d != null || n != null || !bolehMik()) return; if (Layanan.ini != null) Layanan.ini.dengar(true);
+        // tanpa internet: dikenali oleh HP-nya sendiri, dan hanya perintah sederhana yang bisa dikerjakan
+        if (mati && Dengar.tiruan == null) { n = new Kenali(this, s.inggris(), null, new Kenali.Hasil() { @Override public void keras(float v) { mik.keras(v); if (Layanan.ini != null) Layanan.ini.mik(v); } @Override public void teks(String q) { n = null; if (terkirim) return; terkirim = true; if (Layanan.ini != null) Layanan.ini.tanpaInternet(q, Gemini.MATI); finish(); } @Override public void gagal() { n = null; if (isFinishing()) return; if (lanjut) { finish(); return; } ketik = true; catatan = petunjukMati(); susun(); mulai(); } }); return; }
+        final Dengar.Alir alir = Layanan.ini == null ? null : Layanan.ini.alir(); d = new Dengar(new Dengar.Pendengar() {
             @Override public void keras(float v, boolean bicara) { mik.keras(v); if (Layanan.ini != null) Layanan.ini.mik(v); }
             @Override public void selesai(byte[] wav) { d = null; kirim(wav, null); }
             @Override public void gagal(int sebab) { d = null; if (sebab == Dengar.MIKROFON) { ketik = true; catatan = t("Mikrofonnya sedang dipakai, jadi ketik saja.", "The microphone is busy, so just type."); susun(); mulai(); } else if (lanjut) finish(); else { atas.setText(t("Belum kedengaran", "I heard nothing")); bawah.setText(t("Ketuk lingkarannya untuk coba lagi.", "Tap the circle to try again.")); mik.keras(0); mik.setOnClickListener(v -> { susun(); mulai(); }); } }
-        });
+        }, alir, alir == null ? 1.15f : 0.85f);
     }
-    void cukup() { if (d != null) d.cukup(); }
+    void cukup() { if (d != null) d.cukup(); if (n != null) n.cukup(); }
     private void sembunyikanPapan() { getSystemService(InputMethodManager.class).hideSoftInputFromWindow(kotak.getWindowToken(), 0); }
     private void kirimTulisan() { String q = kotak.getText().toString().trim(); if (q.isEmpty()) return; sembunyikanPapan(); kirim(null, q.length() > 1500 ? q.substring(0, 1500) : q); }
     private void kirim(byte[] wav, String q) { if (terkirim) return; terkirim = true; if (Layanan.ini != null) Layanan.ini.proses(wav, q); finish(); }

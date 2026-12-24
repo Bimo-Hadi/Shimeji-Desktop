@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.bimohadi.rona" android:versionCode="4" android:versionName="4">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.bimohadi.rona" android:versionCode="5" android:versionName="5">
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
     <uses-feature android:glEsVersion="0x00030000" android:required="true"/>
     <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
@@ -16,12 +16,17 @@
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32"/>
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
     <uses-permission android:name="android.permission.VIBRATE"/>
+    <!-- mengucapkan pengingat dan memutar musik waktu layarnya mati -->
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <!-- bertanya dengan suara. Mikrofon hanya menyala selama kartu pertanyaannya terbuka -->
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <uses-feature android:name="android.hardware.microphone" android:required="false"/>
     <queries>
         <package android:name="com.github.android"/>
+        <package android:name="com.google.android.tts"/>
         <intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>
+        <intent><action android:name="android.speech.RecognitionService"/></intent>
+        <intent><action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH"/></intent>
         <intent><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/></intent>
     </queries>
     <application android:label="Rona" android:icon="@mipmap/ikon" android:roundIcon="@mipmap/ikon" android:theme="@style/Tema" android:allowBackup="false" android:extractNativeLibs="true" android:supportsRtl="false" android:resizeableActivity="true" android:usesCleartextTraffic="false">
@@ -30,6 +35,12 @@
             <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES"/></intent-filter>
         </activity>
         <activity android:name=".Tanya" android:exported="false" android:theme="@style/TemaTanya" android:launchMode="singleInstance" android:taskAffinity="" android:excludeFromRecents="true" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|keyboard|keyboardHidden|navigation|uiMode|fontScale" android:windowSoftInputMode="adjustResize|stateHidden"/>
+        <!-- supaya bisa dipilih sebagai asisten digital: tahan tombol home untuk memanggil Rona -->
+        <activity android:name=".Panggil" android:exported="true" android:theme="@style/TemaTanya" android:taskAffinity="" android:excludeFromRecents="true" android:noHistory="true">
+            <intent-filter><action android:name="android.intent.action.ASSIST"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+            <intent-filter><action android:name="android.intent.action.VOICE_COMMAND"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+        </activity>
+        <activity android:name=".HalamanObrolan" android:exported="false" android:label="Obrolan" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|keyboard|keyboardHidden|navigation|uiMode|fontScale" android:windowSoftInputMode="adjustResize|stateHidden"/>
         <service android:name=".Layanan" android:exported="false" android:foregroundServiceType="specialUse">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Teman layar: karakter kecil yang berjalan di atas aplikasi lain dan mengingatkan kegiatan pengguna."/>
         </service>

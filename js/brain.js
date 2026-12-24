@@ -7,7 +7,9 @@
   const wpick = (list) => { let t = 0; for (const e of list) t += e[1]; let r = Math.random() * t; for (const e of list) { r -= e[1]; if (r <= 0) return e[0]; } return list[list.length - 1][0]; };
   const ease = (t) => t * t * (3 - 2 * t), bump = (t) => Math.sin(PI * M.clamp(t, 0, 1));
 
-  R.NAMA = 'Bimo'; // nama yang dipanggil Rona dan bonekanya; {n} di ucapan diganti nama ini
+  // nama-nama, bisa diganti dari luar: {n} = yang dipanggil Rona, {r} = Rona, {h} = husky, {b} = boneka
+  R.NAMA = 'Bimo'; R.NAMAR = 'Rona'; R.NAMAB = 'Pip';
+  R.isi = (s) => (s.indexOf('{') < 0 ? s : s.replace(/\{([nrhb])\}/g, (a, k) => (k === 'n' ? R.NAMA : k === 'r' ? R.NAMAR : k === 'h' ? R.NAMAH || '' : R.NAMAB)));
   const SAY = {
     halo: ['Haiii, {n}~', 'Halo, {n}!', 'Eh, {n}, ketemu lagi!', 'Yuhuu, {n}~'], ciluk: ['Ciluk... ba!', 'Kaget nggak?', 'Hehe, ketipu!', 'Aku di siniii~'],
     ngedip: ['Hehe~', 'Kedip dulu~', 'Sst, rahasia lab'], kaget: ['Eh?!', 'Waa!', 'Kaget tau!', 'Astaga!'], geli: ['Hihi, geli~', 'Lagi, lagi~', 'Enaknya~', 'Ehehe~'],
@@ -42,7 +44,7 @@
       this.da = { n: 'diam', t: 0, dur: 1, sd: 1 }; this.dp = null; this.rubD = 0; this.bubbleD = null; this.dDiz = 0; this.barMix = 0; this.sub = 4; for (const k of ['kx', 'ky', 'kz']) mk(k, 0, 2.6, 0.7, 0);
       if (this.dogNew) this.dogNew();
     }
-    say(k, dur, p) { if (this.h.quiet || !chance(p === undefined ? 1 : p)) return; const o = R.SAYS(k); let s = pick(o); if (o.length > 1 && s === this.lastSay[k]) s = pick(o); this.lastSay[k] = s; s = s.replace('{t}', this.clockText()).replace('{n}', R.NAMA).replace('{h}', R.NAMAH || ''); this.bubble = { s, t: 0, d: dur || (1.5 + s.length * 0.055) }; }
+    say(k, dur, p) { if (this.h.quiet || !chance(p === undefined ? 1 : p)) return; const o = R.SAYS(k); let s = pick(o); if (o.length > 1 && s === this.lastSay[k]) s = pick(o); this.lastSay[k] = s; s = R.isi(s.replace('{t}', this.clockText())); this.bubble = { s, t: 0, d: dur || (1.5 + s.length * 0.055) }; }
     // waktu sungguhan dari komputer: [jam, menit, detik]
     now() { return this.h.time ? this.h.time() : [this.h.hour(), 0, 0]; }
     phase() { const h = this.now()[0]; return h >= 22 || h < 3 ? 'larut' : h < 6 ? 'dini' : h < 10 ? 'pagi' : h < 15 ? 'siang' : h < 18 ? 'sore' : 'malam'; }

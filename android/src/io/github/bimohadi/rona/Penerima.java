@@ -17,5 +17,5 @@ public final class Penerima extends BroadcastReceiver {
             default:
         }
     }
-    private void kerjakan(Context c) { final PendingResult r = goAsync(); final Context q = c.getApplicationContext(); new Thread(() -> { try { Pengingat.hitungSekarang(q, true); } finally { r.finish(); } }, "Alarm").start(); }
+    private void kerjakan(Context c) { final PendingResult r = goAsync(); final Context q = c.getApplicationContext(); new Thread(() -> { try { Pengingat.hitungSekarang(q, true); Ucapan.tunggu(28000); } finally { r.finish(); } }, "Alarm").start(); }
 }

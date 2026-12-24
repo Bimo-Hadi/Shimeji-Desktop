@@ -37,7 +37,7 @@
   N.due = (now) => { const out = []; for (const e of N.list) { const a = N.last(e, now); if (a !== null && day0(a) === day0(now)) { const k = e.id + '@' + a; if (!N.ok[k]) out.push({ k, e, w: a, kind: 'kini' }); } const b = N.next(e, now); if (b !== null && e.ulang !== 'hari' && day0(b) === day0(now) + DAY && now - day0(now) >= 7 * 60 * MIN) { const k = e.id + '@' + b + '@besok'; if (!N.ok[k]) out.push({ k, e, w: b, kind: 'besok' }); } } return out.filter((c) => { const s = N.seen[c.k]; return !s || (s.n < 3 && now >= s.at); }).sort((x, y) => (x.kind === y.kind ? x.w - y.w : x.kind === 'kini' ? -1 : 1)); };
 
   // ------------------------------------------------------------ Rona yang mengingatkan
-  B.ucap = function (s, d) { if (this.h.quiet) return; this.bubble = { s: s.replace('{n}', R.NAMA), t: 0, d: d || (1.6 + s.length * 0.055) }; };
+  B.ucap = function (s, d) { if (this.h.quiet) return; this.bubble = { s: R.isi ? R.isi(s) : s, t: 0, d: d || (1.6 + s.length * 0.055) }; };
   B.wall = function () { return this.h.wall ? this.h.wall() : 0; };
   // daftar baru dari GitHub
   B.kabar = function (txt) { const now = this.wall(), l = N.parse(txt, now); if (!l) return -1; N.list = l; N.at = now; return l.length; };
@@ -74,7 +74,7 @@
         if (!a.p3) { a.p3 = 1; if (g) g.on = false; if (a.st === 3) { z.puff('spark', 9, s * D.x, 2.4); if (!a.quiet || c.i >= c.L.length - 1) { if (!a.quiet) z.say('ingatOk'); } if (!a.quiet && z.dog && z.dog.on) z.hsay('hah', 0.8); } }
         const k = sm(0, 0.2, t) * (1 - sm(0.9, 1.2, t)); if (a.st === 3 && !a.quiet) { q.hL = M.mix3([-0.57, 1.05, 0.17], [-0.80, 1.98, 0.5], k); q.hR = M.mix3([0.57, 1.05, 0.17], [0.80, 1.98, 0.5], k); q.oL = q.oR = 1; q.hop = Math.max(Math.sin(t * 9), 0) * 0.16 * k; q.smile = 1; q.open = 0; q.mo = 0.8; } else { q.mo = 0.3; q.hR = M.mix3([0.57, 1.05, 0.17], [0.92, 1.9, 0.6], k); }
         if (t > 0.62 && !z.sign && c.i < c.L.length - 1) { c.i++; a.st = 1; a.k = 0; a.p1 = a.p3 = a.quiet = 0; return true; } if (t > 1.25) { z.card = null; return false; } }
-      const G = z.sign, bark = a.st === 2 && (t % 3.1) > 1.2 && (t % 3.1) < 1.9; if (z.dog && z.dog.on && z.dog.mode === 'floor' && z.ground && z.dog.gid === z.ground.id) z.dogDo = { x: z.x + s * (D.x + 0.05) * U, yaw: -s * 0.12, z: 0.80, lookR: 0, pose: (p, d, th) => { if (!th) { p.jaw = 0.6; return; } R.DogPos.duduk(p, 1); p.jaw = bark ? 0.95 : 0.5; p.hop += bark ? Math.abs(Math.sin(t * 9)) * 0.07 : 0; p.hap = a.st >= 3 ? 1 : 0; p.wagA = 0.7; p.wagF = 3.4; } }; 
+      const G = z.sign, bark = a.st === 2 && (t % 3.1) > 1.2 && (t % 3.1) < 1.9; if (z.dog && z.dog.on && z.dog.mode === 'floor' && z.ground && z.dog.gid === z.ground.id) z.dogDo = { x: z.x + s * (D.x + 0.05) * U, yaw: -s * 0.12, z: 0.80, lookR: 0, pose: (p, d, th) => { if (!th) { p.jaw = 0.6; return; } R.DogPos.duduk(p, 1); p.jaw = z.jawV > 0 ? 0.44 + z.jawV * 0.6 : bark ? 0.95 : 0.5; p.hop += z.jawV > 0 ? z.jawV * 0.05 : bark ? Math.abs(Math.sin(t * 9)) * 0.07 : 0; p.hap = a.st >= 3 ? 1 : 0; p.wagA = 0.7; p.wagF = 3.4; } }; 
       return true; },
     end(z, a) { z.vx0 = 0; if (z.sign) z.sign.on = false; if (a.o !== null && a.o !== undefined && Math.abs(z.scale - a.sc) < 1e-6) z.scale = a.o; /* ukuran kembali seperti semula, kecuali kalau Bimo mengubahnya sendiri */ if (z.pinWas && !z.card) { z.pinSleep = true; z.pinWas = false; } if (z.card && a.st > 0 && a.st < 3) { z.card.wait = -4; } },
   };

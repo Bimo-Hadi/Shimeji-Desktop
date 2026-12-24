@@ -29,9 +29,12 @@ final class Setelan {
     boolean pilih(String k) { return p.getBoolean(k, bawaan(k)); }
     void pilih(String k, boolean v) { p.edit().putBoolean(k, v).apply(); }
     private static boolean bawaan(String k) { return !"tetapBunyi".equals(k) && !"sudahTanya".equals(k) && !"bacaBalon".equals(k); }
+    int angka(String k, int d) { return p.getInt(k, d); }
+    void angka(String k, int d, int v) { if (v != angka(k, d)) p.edit().putInt(k, v).apply(); }
     String isi(String k, String d) { return p.getString(k, d); }
     void tulis(String k, String v) { p.edit().putString(k, v).apply(); }
     long waktu(String k) { return p.getLong(k, 0); }
     void waktu(String k, long v) { p.edit().putLong(k, v).apply(); }
-    String t(String id, String en) { return inggris() ? en : id; }
+    /** tulisan dalam bahasa yang dipilih, dengan nama-nama yang dipilih Bimo. {app} = nama aplikasinya, yang selalu Rona */
+    String t(String id, String en) { return Nama.pasang(this, inggris() ? en : id); }
 }

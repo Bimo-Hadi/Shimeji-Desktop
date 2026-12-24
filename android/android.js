@@ -22,7 +22,10 @@
   // telapak depan husky dan boneka digambar sedikit di bawah garis lantai, jadi lantainya dinaikkan supaya tidak menutupi tombol di bawah
   const lantai = (u) => max((L.b - angkat) / D - max(u * 0.27, 1) - 1, st.t + u * 4.3 < (L.b / D) ? st.t + u * 4.3 : 0);
   const waktu = () => { const s = (N.wall() / 1000) % 86400, h = Math.floor(s / 3600); st.hour = h; st.tm = [h, Math.floor(s / 60) % 60, s % 60]; };
-  const host = { bounds: () => st, platforms: () => KOSONG, get quiet() { return st.quiet; }, hour: () => st.hour, time: () => st.tm, wall: () => N.wall(), bunyi: (n) => { if (!mute) N.bunyi(n || 0); }, ingatOk: (k) => { N.kabari('jawab', k); } }, KOSONG = [];
+  // nama yang dipilih Bimo: [Rona, husky, boneka, panggilannya]
+  const namai = (a) => { if (a) { R.NAMAR = a[0] || 'Rona'; R.NAMAH = a[1] || 'Salju'; R.NAMAB = a[2] || 'Pip'; R.NAMA = a[3] || 'Bimo'; } };
+  const uc = { m: 0, r: '', h: '', siapa: -1, ket: 0, ketT: 0, lv: 0, t: 0 }; // pengingat yang sedang diucapkan: siapa = 0 Rona, 1 husky
+  const host = { bounds: () => st, platforms: () => KOSONG, get quiet() { return st.quiet; }, hour: () => st.hour, time: () => st.tm, wall: () => N.wall(), bunyi: (n) => { if (mute || uc.m) return; const c = b.card, e = c && c.L[c.i]; if (e && e.k && !((n || 0) % 3)) N.kabari('ucapkan', JSON.stringify({ k: e.k, judul: e.e.judul, w: e.w, jam: e.e.jam ? 1 : 0, besok: e.kind === 'besok' ? 1 : 0 })); else N.bunyi(n || 0); }, ingatOk: (k) => { N.kabari('jawab', k); if (uc.m) globalThis.ucapHabis(); } }, KOSONG = [];
   const letak = (o) => { D = o.d; L.w = o.w; L.h = o.h; L.l = o.l; L.t = o.t; L.r = o.r; L.b = o.b; angkat = (o.angkat || 0) * D; st.l = L.l / D; st.t = L.t / D; st.r = L.r / D; st.floor = lantai(b ? b.u : (o.dasar || 120) / 4.1); };
 
   // ------------------------------------------------------------ jendela
@@ -110,11 +113,11 @@
   const siapkanKode = () => { for (const k of KODE) { const q = k.split('/'); r.E.program(q[0], q[1], q[2] || ''); } };
 
   globalThis.mulai = function (txt) {
-    const o = JSON.parse(txt); if (o.en) R.LANG = 'en'; letak(o); waktu(); R.QUAL.forEach((q, i) => { if (i <= R.HD) q.ss = o.ss[i]; });
+    const o = JSON.parse(txt); if (o.en) R.LANG = 'en'; namai(o.nama); letak(o); waktu(); R.QUAL.forEach((q, i) => { if (i <= R.HD) q.ss = o.ss[i]; });
     r = new R.Rona(gl, 640, 640); fc = N.c2new(R.Face.W, R.Face.H); gov = new R.Gov(!!N.soft()); globalThis.penjaga = gov; if (o.uji) { gov.lv = 0; gov.lite = 0; gov.soft = false; gov.push = () => false; } b = new R.Brain(r, host); globalThis.brain = b; b.baseH = o.dasar; b.papanMin = o.papan; b.cur.x = (st.l + st.r) / 2; b.cur.y = st.floor / 2;
     b.limits = function () { return [16 / this.baseH, max((L.b - angkat - L.t) / D / 1.066 / this.baseH, 0.3)]; }; b.resize((o.tinggi || o.dasar) / b.baseH); b.sizeT = 0; b.bubble = null; b.scaleT.snap(b.scale); b.u = b.baseH / 4.1 * b.scale; st.floor = lantai(b.u); b.y = b.py = st.floor;
     const otak = R.Brain.prototype; b.react = function (dt) { if (!tj.m) otak.react.call(this, dt); }; b.ingatStep = function (dt) { if (this.card || !tj.m) otak.ingatStep.call(this, dt); };
-    b.expression = function (dt, q) { if (tj.lv > 0.02 && q.mouth !== 'chew' && this.act.n !== 'tidur') { q.mo = max(q.mo * 0.3, tj.lv); if (q.mouth === 'cat' || q.mouth === 'smirk') q.mouth = 'smile'; } return otak.expression.call(this, dt, q); };
+    b.expression = function (dt, q) { const lv = uc.m ? (uc.siapa === 0 ? uc.lv : 0) : tj.lv; if ((lv > 0.02 || uc.m && uc.siapa >= 0) && q.mouth !== 'chew' && this.act.n !== 'tidur') { q.mo = uc.m ? lv : max(q.mo * 0.3, lv); if (q.mouth === 'cat' || q.mouth === 'smirk') q.mouth = 'smile'; } return otak.expression.call(this, dt, q); };
     if (o.x >= 0 && o.x <= 1) b.x = b.px = M.clamp(st.l + o.x * (st.r - st.l), st.l + b.u, st.r - b.u); const f = o.f || 0; if (f & 1) b.mask = 1; if (f & 2) b.noDoll = true; if (f & 4) b.pinSleep = true; if (f & 8) st.quiet = true; if (f & 32) gov.eco = 1; if (f & 64) b.dog.on = false; if (f & 128) mute = true;
     if (o.ok) for (const k of o.ok) R.Ingat.ok[k] = 1; if (o.lihat) Object.assign(R.Ingat.seen, o.lihat); if (o.kabar) b.kabar(o.kabar); if (o.lagi) { b.bubble = null; b.fx = []; b.setAct('regang', { react: 1 }); }
     siapkanKode(); return 'ok';
@@ -130,7 +133,7 @@
   let balLalu = null, laju = 2, tepi = 0, badan = null, diamMenu = 0, menuBuka = 0;
   globalThis.frame = function (dt, cpu, real, step) {
     waktu(); st.floor = lantai(b.u); if (b.act.n !== 'tidur') gov.push(cpu, NaN, real * 1000, step * 1000); b.sub = gov.sub; r.E.shSize(gov.sh);
-    jariTick(dt); tjStep(dt * rem); const t0 = N.now(); if (rem < 1) catat.lambat++; b.step(dt * rem); rem = 1; W0.vT = B0.v; W1.vT = B1.v; const t1 = N.now(); for (let i = 0; i < NJ; i++) if (J[i] === 2 && N.siap(i) === 0) J[i] = 0;
+    jariTick(dt); tjStep(dt * rem); ucStep(dt); muStep(dt); const t0 = N.now(); if (rem < 1) catat.lambat++; b.step(dt * rem); rem = 1; W0.vT = B0.v; W1.vT = B1.v; const t1 = N.now(); for (let i = 0; i < NJ; i++) if (J[i] === 2 && N.siap(i) === 0) J[i] = 0;
     const u = b.u * D, X = b.x * D, Y = b.y * D, ax = Math.round(X), ay = Math.round(Y); r.spu = u; r.prep();
     // Rona dan bonekanya, lalu husky
     const adaH = r.show.dog > 0.01 && !!r.mats.gH; r.dogExtent = null; const e = r.extent(); delete r.dogExtent; const T0 = badan = kotakPas(e, X, Y); let eh = null, T1 = null; if (adaH) { eh = batasHusky(); if (eh) T1 = kotakPas(eh, X, Y); } B0.gerak(b.x, b.y, T0, dt); if (T1) B1.gerak(b.dog.x, b.dog.y, T1, dt); else B1.lupa();
@@ -209,7 +212,24 @@
   // m: 0 = tidak ada, 1 = mendengarkan, 2 = berpikir, 3 = menjawab. Suaranya diputar aplikasinya; ke sini hanya dikirim keras lemahnya, untuk gerak mulut dan pindah halaman balon
   const tj = { m: 0, t: 0, tulis: 0, mik: 0, ket: 0, ketT: 0, lv: 0, B: null, hal: [], bobot: [], i: 0, huruf: 0, suara: 0, mulai: 0, pos: 0, lama: -1, t0: 0, habis: 0, sisa: 0, s: 'senang', papan: null, lanjut: 0, sejak: 0 }, GERAK = { 1: 'dengar', 2: 'pikir', 3: 'jawab' }, sin = Math.sin;
   Object.assign(R.SAY, { pikir1: ['Hmm...', 'Coba kupikir...', 'Sebentar ya...'], pikir2: ['Dikit lagi...', 'Lagi kucari...', 'Hampir ketemu!'], pikir3: ['Agak lama ya, sabar...'], ingatBaru: ['Kutulis di papan ya!', 'Sudah kucatat!', 'Nanti kuingatkan!'] }); Object.assign(R.EN.EN, { pikir1: ['Hmm...', 'Let me think...', 'One moment...'], pikir2: ['Almost there...', 'Looking it up...', 'Nearly got it!'], pikir3: ['Taking a while, hang on...'], ingatBaru: ['Written on the sign!', 'Noted!', 'I will remind you!'] });
-  { const say0 = R.Brain.prototype.say; R.Brain.prototype.say = function (k, d, p) { return say0.call(this, k === 'ingatLihat' && this.card && this.card.baru ? 'ingatBaru' : k, d, p); }; } // papan untuk pengingat yang baru saja dicatat
+  { const say0 = R.Brain.prototype.say; R.Brain.prototype.say = function (k, d, p) { if (uc.m && /^ingat(Besok|Klik)?$/.test(k)) return; /* sedang diucapkan: balonnya berisi kalimat itu */ if ((mu.n === 'fokus' || mu.n === 'tidur') && !/^(ingat|pikir|halo)/.test(k) && Math.random() < 0.7) return; /* musik tenang: tidak banyak bicara */ return say0.call(this, k === 'ingatLihat' && this.card && this.card.baru ? 'ingatBaru' : k, d, p); }; } // papan untuk pengingat yang baru saja dicatat
+  // ------------------------------------------------------------ mengucapkan pengingat: Rona dulu, lalu huskynya menyahut
+  const balonB = (t, fs, maks) => { const L_ = R.Overlay.bungkus(og, t, fs, maks); let W = 0; for (const l of L_) W = max(W, og.measureText(l).width); return { s: '', L: L_, W, N: L_.length, fs, t: 0, d: 1e9 }; }, padam = (q) => { if (q && q.d > 1e8) q.d = q.t + 0.5; };
+  const ucStep = (dt) => { if (N.now() - uc.ketT > 0.16) uc.ket = 0; uc.lv += (uc.ket - uc.lv) * (1 - Math.exp(-dt * 26)); if (uc.m) { uc.t += dt; b.touch = b.t; if (uc.t > 45) globalThis.ucapHabis(); } b.jawV = uc.m && uc.siapa === 1 ? max(uc.lv, 0.02) : 0; };
+  globalThis.ucapMulai = function (txt) { const o = JSON.parse(txt); Object.assign(uc, { m: 1, r: o.r, h: o.h, siapa: -1, ket: 0, lv: 0, t: 0 }); return 'ok'; };
+  globalThis.ucapSuara = function (k, siapa) { if (!uc.m) return 0; uc.ket = k; uc.ketT = N.now(); if (siapa !== uc.siapa) { uc.siapa = siapa; const besar = min(L.w, L.h) / D >= 600; if (!st.quiet) { if (siapa === 0) b.bubble = uc.br = balonB(uc.r, besar ? 17 : 15, min(besar ? 300 : 226, (st.r - st.l) * 0.7)); else { padam(uc.br); if (b.dog.on) { b.dog.bubble = uc.bh = { s: uc.h, t: 0, d: 1e9 }; if (b.dog.act.n === 'tidur') b.dogAct('duduk', { react: 1 }); } } } } return 0; };
+  globalThis.ucapHabis = function () { uc.m = 0; uc.siapa = -1; uc.ket = 0; padam(uc.br); padam(uc.bh); uc.br = uc.bh = null; return 0; };
+
+  // ------------------------------------------------------------ musik
+  // Musiknya diputar aplikasinya; ke sini hanya dikirim namanya, ketukan per menit, dan sudah sampai mana, supaya joget Rona jatuh tepat di ketukannya
+  const mu = { n: '', bps: 2, t0: 0, not: 1 }, SUASANA = { fokus: [['fokus', 4], ['duduk', 2], ['catat', 3], ['amati', 2.4], ['pipet', 2], ['campur', 1], ['tengkurap', 1.4]], santai: [['gerak', 5], ['set', 2], ['duduk', 2], ['regang', 1], ['v_ayun', 2], ['v_gelombang', 2], ['lambai', 0.6], ['ngobrolB', 1], ['tiru', 1], ['h_dansa', 1.4], ['h_elus', 1]] };
+  const adaHusky = (z) => z.dog && z.dog.on && z.dog.mode === 'floor' && z.ground && z.dog.gid === z.ground.id;
+  { const p0 = R.Brain.prototype.choose, n0 = R.Brain.prototype.next, Q = R.HELP; R.Brain.prototype.irama = () => (mu.n && mu.n !== 'hp' ? [(N.now() - mu.t0) * mu.bps, mu.bps] : null);
+    const viral = (z) => { let v; do v = 'v_' + Q.pick(R.VIRAL); while (v === z.hist[0]); return v; };
+    R.Brain.prototype.choose = function () { const m = mu.n, k = Math.random(); if (!m || this.pinSleep) return p0.call(this); if (m === 'tidur') return 'tidur'; if (m === 'hp') return k < 0.45 ? viral(this) : p0.call(this); if (m === 'joget') return k < 0.12 && adaHusky(this) ? 'h_dansa' : k < 0.2 && !this.noDoll ? 'tiru' : k < 0.27 ? 'set' : viral(this); return Q.wpick(SUASANA[m].filter((e) => (e[0].slice(0, 2) !== 'h_' || adaHusky(this)) && (!this.noDoll || !R.DUET.includes(e[0])))); };
+    R.Brain.prototype.next = function () { if (mu.n === 'joget' && !this.queue.length && !this.pinSleep) this.setAct(this.choose()); else n0.call(this); }; }
+  const muStep = (dt) => { if (!mu.n || b.act.n === 'tidur' && mu.n !== 'tidur') return; mu.not -= dt; if (mu.not < 0) { mu.not = (mu.n === 'joget' ? 1.2 : mu.n === 'tidur' ? 5 : 2.6) * (0.7 + Math.random() * 0.6); if (b.act.n !== 'ingat' && b.act.n !== 'viral' && b.act.n.slice(0, 2) !== 'v_') b.puff('note', 1, Math.random() * 2.2 - 1.1, 3.3); } };
+  globalThis.musik = function (txt) { const o = JSON.parse(txt), lama = mu.n; mu.n = o.n || ''; mu.bps = (o.bpm || 120) / 60; mu.t0 = N.now() - (o.pos || 0) / 1000; if (mu.n === lama) return ''; if (mu.n && mu.n !== 'hp') { b.pinSleep = false; mu.not = 0.6; } if (b.grounded() && !b.drag && !b.card && !tj.m && !uc.m && (mu.n && mu.n !== 'hp' || lama === 'tidur' && b.act.n === 'tidur')) { b.queue = []; if (mu.n) b.next(); else b.setAct('regang', { react: 1 }); } return ''; };
   R.Overlay.tulisUkuran = (z) => Math.round(z.scale * 100) + '%';
   const raut = (q, s, t) => { if (s === 'semangat') { q.iris = 1.10; q.blush = 0.8; q.pel[1] += abs(sin(t * 6)) * 0.03; q.open = 1.06; } else if (s === 'bingung') { q.hd[2] += 0.12; q.bh = 0.35; q.ba = -0.2; } else if (s === 'kaget') { if (t < 0.9) { q.open = 1.12; q.iris = 0.78; q.bh = 0.6; } } else if (s === 'sedih') { q.bh = 0.35; q.ba = -0.6; q.open = 0.86; q.iris = 1.06; q.hd[0] += 0.06; } else if (s === 'senang') q.blush = 0.75; };
   R.ACT.dengar = { run(z, a, q) { const n = sin(a.t * 2.1); if (tj.tulis) { q.hL = [-0.16, 1.02, -0.42]; q.hR = [0.16, 1.02, -0.42]; q.hd[0] += 0.10; q.look = 0; q.gy = 0.75; q.gx = sin(a.t * 0.9) * 0.25; } else { q.hR = [1.00, 2.44 + n * 0.02, 0.40]; q.oR = 1; q.thR = [-0.3, 0.2, 1]; q.hL = [-0.44, 1.10, 0.36]; q.hd[2] += 0.14; q.hd[1] += 0.10; q.hd[0] += max(sin(a.t * 1.6), 0) * 0.05 + tj.mik * 0.06; q.look = 0.4; q.gx = 0; q.gy = 0.05; q.open = 1.05; } q.pel[0] += sin(a.t * 1.1) * 0.03; q.iris = 1.06; q.bh = 0.30; q.blush = 0.65; return tj.m === 1; } };
@@ -239,11 +259,18 @@
   globalThis.tanyaBatal = function () { if (tj.m === 1 || tj.m === 2) tjTutup(); return 0; };
   globalThis.tanyaSuara = function (k, pos, lama) { tj.ket = k; tj.ketT = N.now(); if (tj.m === 3) { if (!tj.mulai) { tj.mulai = 1; tj.t0 = tj.t; } tj.suara = 1; tj.pos = pos; tj.lama = lama; } return 0; };
   globalThis.tanyaHabis = function (bunyi) { tj.ket = 0; if (tj.m === 3) { if (bunyi && tj.mulai) tj.habis = 1; else { tj.suara = 0; tj.t0 = tj.t; } } return 0; };
+  // tulisannya dibagi menjadi beberapa halaman balon. alir = tulisannya masih akan bertambah, jadi halaman yang sudah ada tidak boleh bergeser
+  const halaman = (t, alir) => { const besar = min(L.w, L.h) / D >= 600, fs = besar ? 17 : 15, lebar = min(besar ? 330 : 246, (st.r - st.l) * 0.84 - fs * 1.5), brs = M.clamp(Math.floor((st.floor - st.t - b.u * 4.2 - fs * 2.6) / (fs * 1.24)), 2, besar ? 6 : 5), G = R.Overlay.bungkus(og, t, fs, lebar), H = [], per = alir ? min(brs, 4) : Math.ceil(G.length / Math.ceil(G.length / brs)); for (let i = 0; i < G.length; i += per) H.push(G.slice(i, i + per)); /* isi tiap halaman dibagi rata */ let W = 0; for (const l of G) W = max(W, og.measureText(l).width); return { H, W, n: t.length || 1, fs }; };
+  // Ngobrol langsung: jawabannya datang sedikit demi sedikit bersama suaranya. o = {t: tulisan sejauh ini, s: suasana, selesai: 1 kalau sudah lengkap, papan, lanjut}
+  globalThis.tanyaAlir = function (txt) {
+    const o = JSON.parse(txt), t = (o.t || '').trim(); if (tj.m !== 3 || !tj.alir) { if (o.selesai && tj.m !== 2 && tj.m !== 1) return 'tutup'; globalThis.tanyaJawab(JSON.stringify({ t: t || '...', s: o.s, suara: 1 })); tj.alir = 1; tj.kosong = t ? 0 : 1; }
+    else if (t) { const q = halaman(t, 1); tj.hal = q.H; tj.huruf = q.n; tj.bobot = q.H.map((h) => h.join(' ').length / q.n); tj.i = min(tj.i, q.H.length - 1); if (tj.B) { tj.B.L = q.H[tj.i]; tj.B.W = q.W; tj.B.N = max(...q.H.map((h) => h.length)); tj.B.hal = [tj.i, q.H.length]; } if (tj.kosong) { tj.kosong = 0; tj.tHal = tj.t; } }
+    if (o.s) tj.s = o.s; if (o.selesai) { tj.papan = o.papan || null; tj.lanjut = o.lanjut || 0; } return 'ok';
+  };
   // jawaban = {t: tulisannya, s: suasana, suara: 1 kalau suaranya menyusul, papan: pengingat yang baru dicatat, lanjut: 1 kalau menunggu jawaban Bimo}
   globalThis.tanyaJawab = function (txt) {
-    const o = JSON.parse(txt), besar = min(L.w, L.h) / D >= 600, fs = besar ? 17 : 15, lebar = min(besar ? 330 : 246, (st.r - st.l) * 0.84 - fs * 1.5), brs = M.clamp(Math.floor((st.floor - st.t - b.u * 4.2 - fs * 2.6) / (fs * 1.24)), 2, besar ? 6 : 5); if (tj.m === 3) tjTutup(2);
-    const G = R.Overlay.bungkus(og, o.t, fs, lebar), H = [], per = Math.ceil(G.length / Math.ceil(G.length / brs)); for (let i = 0; i < G.length; i += per) H.push(G.slice(i, i + per)); /* isi tiap halaman dibagi rata */ const n = o.t.length || 1; let W = 0; for (const l of G) W = max(W, og.measureText(l).width);
-    Object.assign(tj, { m: 3, t: 0, sejak: b.t, t0: 0, tHal: 0, hal: H, bobot: H.map((h) => h.join(' ').length / n), i: 0, huruf: n, suara: o.suara ? 1 : 0, mulai: 0, pos: 0, lama: -1, habis: 0, sisa: 0, s: o.s || 'senang', papan: o.papan || null, lanjut: o.lanjut || 0, B: { s: '', L: H[0], W, N: H[0].length, hal: [0, H.length], fs, t: 0, d: 1e9 } }); b.pinSleep = false; b.bubble = tj.B; return 'ok';
+    const o = JSON.parse(txt); if (tj.m === 3) tjTutup(2); const { H, W, n, fs } = halaman(o.t, 0);
+    Object.assign(tj, { m: 3, alir: 0, t: 0, sejak: b.t, t0: 0, tHal: 0, hal: H, bobot: H.map((h) => h.join(' ').length / n), i: 0, huruf: n, suara: o.suara ? 1 : 0, mulai: 0, pos: 0, lama: -1, habis: 0, sisa: 0, s: o.s || 'senang', papan: o.papan || null, lanjut: o.lanjut || 0, B: { s: '', L: H[0], W, N: H[0].length, hal: [0, H.length], fs, t: 0, d: 1e9 } }); b.pinSleep = false; b.bubble = tj.B; return 'ok';
   };
   // kotak balon jawabannya (piksel layar), supaya bisa diketuk
   const diBalon = (px, py) => { if (tj.m !== 3 || !tj.B) return false; const c = kotakB((z) => { z.bubble = tj.B; }); return !!c && px >= c[0] && py >= c[1] && px <= c[2] && py <= c[3]; };
@@ -255,6 +282,7 @@
     9: () => { wake(); b.call((st.l + st.r) / 2); }, 10: () => { wake(); b.order('jam'); }, 11: () => { wake(); b.noDoll = false; b.order(H.pick(R.DUET)); }, 12: () => { wake(); b.order('viral'); }, 13: () => { wake(); dogOn(); b.order(H.pick(R.HDUET)); }, 14: () => b.dogToggle(), 15: () => b.dogBone(), 16: () => { wake(); b.cur.seen = false; b.dogPlay(); }, 17: () => { wake(); b.order('jelajah'); },
     18: () => { b.berikutnya(); }, 19: () => { mute = !mute; if (!mute) N.bunyi(0); }, 20: () => { R.LANG = 'id'; b.say('halo', 3); }, 21: () => { R.LANG = 'en'; b.say('halo', 3); }, 30: () => { gov.eco = 0; gov.cool = 1; }, 31: () => { gov.eco = 1; gov.cool = 1; } };
   globalThis.perintah = function (c) { b.touch = b.t; if (CMD[c]) CMD[c](); kabarkan(); return 0; };
+  globalThis.nama = function (t) { const l = R.NAMAR + '|' + R.NAMA; namai(JSON.parse(t)); if (l !== R.NAMAR + '|' + R.NAMA && !tj.m && !b.card) b.say('halo', 3); return ''; };
   globalThis.tinggi = function () { return b.scale * b.baseH; };
   globalThis.persen = function () { return b.scale * 100; };
   globalThis.ukuran = function (dp) { b.resize(dp / b.baseH); kabarkan(); return Math.round(b.scale * b.baseH); };
@@ -274,7 +302,7 @@
   const beresKartu = () => { const c = b.card, a = b.act; if (!c) return; const ada = (q) => R.Ingat.list.some((e) => (q.e.id ? e.id === q.e.id : !c.baru || (e.judul === q.e.judul && e.w === q.e.w))) || (!q.e.id && !c.baru);
     if (a.n === 'ingat') { if (a.st < 3 && !ada(c.L[c.i])) { a.st = 3; a.k = 0; a.quiet = 1; a.p3 = 0; } c.L = c.L.filter((q, i) => i <= c.i || ada(q)); return; } c.L = c.L.filter(ada); c.i = 0; if (!c.L.length) b.card = null; };
   globalThis.kabar = function (t) { const n = b.kabar(t); beresKartu(); return n; };
-  globalThis.jawab = function (k) { R.Ingat.ok[k] = 1; const c = b.card; if (c && b.act.n === 'ingat' && c.L[c.i] && c.L[c.i].k === k) b.ingatOk(); else if (c) { c.L = c.L.filter((q, i) => i <= c.i || q.k !== k); } return 0; };
+  globalThis.jawab = function (k) { R.Ingat.ok[k] = 1; if (uc.m) globalThis.ucapHabis(); const c = b.card; if (c && b.act.n === 'ingat' && c.L[c.i] && c.L[c.i].k === k) b.ingatOk(); else if (c) { c.L = c.L.filter((q, i) => i <= c.i || q.k !== k); } return 0; };
   globalThis.nanti = function (t) { const o = JSON.parse(t); R.Ingat.seen[o.k] = { n: 0, at: o.at }; const c = b.card; if (c && b.act.n === 'ingat' && c.L[c.i] && c.L[c.i].k === o.k && b.act.st < 3) { b.act.st = 4; b.act.k = 0; b.say('ingatNanti'); } return 0; };
   // contoh papan dari halaman aplikasi
   globalThis.coba = function (t) { const o = JSON.parse(t), w = N.wall(), e = R.Ingat.item({ number: 0, title: o.judul, body: o.isi }, w), n = R.Ingat.next(e, w); b.pinSleep = false; b.ingatkan([{ k: '', e, w: n === null ? R.Ingat.last(e, w) : n, kind: 'lihat' }]); return ''; };

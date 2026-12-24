@@ -43,7 +43,7 @@ final class Pengingat {
     private static final Handler utama = new Handler(Looper.getMainLooper());
 
     /** satu baris daftar */
-    static final class Isi { int id; String judul, waktu, lengkap, ulang, url; boolean lewat, sudah, tertunda; boolean diHp() { return id >= LOKAL; } }
+    static final class Isi { int id; double w; String judul, waktu, lengkap, ulang, url; /** jam = jamnya ditentukan, pribadi = isinya hanya boleh ada di HP ini */ boolean jam, pribadi, lewat, sudah, tertunda; boolean diHp() { return id >= LOKAL; } }
     static volatile List<Isi> daftar = new ArrayList<>();
     static volatile boolean terbaca, sedang;
     /** 0 = baik, 1 = tidak tersambung, 2 = dibatasi GitHub, 3 = repo tidak terbaca */
@@ -59,6 +59,7 @@ final class Pengingat {
         NotificationChannel a = new NotificationChannel(Layanan.KANAL, s.t("Rona di layar", "Rona on screen"), NotificationManager.IMPORTANCE_MIN); a.setShowBadge(false); a.setDescription(s.t("Selalu ada selama Rona tampil. Boleh disembunyikan.", "Shown while Rona is on screen. Safe to hide.")); n.createNotificationChannel(a);
         NotificationChannel b = new NotificationChannel(Layanan.KANAL_INGAT, s.t("Pengingat", "Reminders"), NotificationManager.IMPORTANCE_HIGH); b.setSound(Uri.parse(ContentResolver.SCHEME_ANDROID_RESOURCE + "://" + c.getPackageName() + "/" + R.raw.lonceng), new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_NOTIFICATION_EVENT).setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build()); b.enableVibration(true); b.setVibrationPattern(new long[]{0, 140, 120, 140}); b.setDescription(s.t("Kegiatanmu, waktu Rona tidak kelihatan.", "Your plans, while Rona is not visible.")); b.setLockscreenVisibility(Notification.VISIBILITY_PUBLIC); n.createNotificationChannel(b);
         NotificationChannel k = new NotificationChannel(Layanan.KANAL_KERAS, s.t("Pengingat, tetap bunyi", "Reminders, always ring"), NotificationManager.IMPORTANCE_HIGH); k.setSound(b.getSound(), new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ALARM).setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build()); k.enableVibration(true); k.setVibrationPattern(new long[]{0, 140, 120, 140}); k.setDescription(s.t("Dipakai kalau pilihan tetap bunyi walau HP dibisukan dinyalakan.", "Used when always ring is turned on.")); k.setLockscreenVisibility(Notification.VISIBILITY_PUBLIC); n.createNotificationChannel(k);
+        NotificationChannel m = new NotificationChannel(Layanan.KANAL_MUSIK, s.t("Musik", "Music"), NotificationManager.IMPORTANCE_LOW); m.setShowBadge(false); m.setDescription(s.t("Tombol untuk menghentikan musik dari Rona.", "The button to stop Rona's music.")); m.setLockscreenVisibility(Notification.VISIBILITY_PUBLIC); n.createNotificationChannel(m);
     }
 
     // ------------------------------------------------------------------ membaca GitHub
@@ -110,7 +111,7 @@ final class Pengingat {
     /** Langsung dicatat di HP ini, jadi pasti berbunyi. Kalau GitHub tersambung, catatannya lalu dipindahkan ke sana. ok = sudah sampai di GitHub */
     static void tambah(Context c0, final String judul, final String tanggal, final String jam, final String ulang, final boolean hanyaHp, final Hasil h) {
         final Context c = c0.getApplicationContext(); antre.execute(() -> { Setelan s = new Setelan(c); boolean ke = !hanyaHp && Kunci.github(s), jadi = false; try { JSONArray l = new JSONArray(s.isi("lokal", "[]")); int n = LOKAL; for (int i = 0; i < l.length(); i++) n = Math.max(n, l.getJSONObject(i).getInt("number") + 1);
-            l.put(new JSONObject().put("number", n).put("title", judul).put("body", isian(tanggal, jam, ulang)).put("state", "open").put("created_at", "").put("html_url", "").put("user", new JSONObject().put("login", "Bimo-Hadi")).put("kirim", ke ? 1 : 0)); s.tulis("lokal", l.toString()); kenal(s, n, tanggal, jam); terapkan(c, s); if (ke) jadi = pindahkan(c, s, n); } catch (JSONException e) { Log.w("Rona", "tambah", e); } balas(h, jadi); });
+            l.put(new JSONObject().put("number", n).put("title", judul).put("body", isian(tanggal, jam, ulang)).put("state", "open").put("created_at", "").put("html_url", "").put("user", new JSONObject().put("login", "Bimo-Hadi")).put("kirim", ke ? 1 : 0).put("pribadi", hanyaHp ? 1 : 0)); s.tulis("lokal", l.toString()); kenal(s, n, tanggal, jam); terapkan(c, s); if (ke) jadi = pindahkan(c, s, n); } catch (JSONException e) { Log.w("Rona", "tambah", e); } balas(h, jadi); });
     }
     private static String isian(String tanggal, String jam, String ulang) { return "Tanggal: " + tanggal + "\nJam: " + jam + "\nUlangi: " + ulang + "\n\nTutup issue ini kalau kegiatannya sudah selesai, nanti Rona berhenti mengingatkan."; }
 
@@ -165,7 +166,7 @@ final class Pengingat {
         try {
             Inti.siapkan(c.getAssets()); double now = kini(); JSONObject seen = new JSONObject(s.isi("lihat", "{}")); JSONObject q = new JSONObject().put("kabar", kabar).put("now", now).put("ok", new JSONArray(s.isi("ok", "[]"))).put("lihat", seen).put("en", s.inggris());
             String t = Inti.s(Inti.jadwal(Inti.b(q.toString()))); if (t == null) return; JSONObject r = new JSONObject(t); if (r.has("galat")) return;
-            List<Isi> l = new ArrayList<>(); java.util.Set<Integer> tunggu = new java.util.HashSet<>(); JSONArray hp = new JSONArray(s.isi("lokal", "[]")); for (int i = 0; i < hp.length(); i++) if (hp.getJSONObject(i).optInt("kirim") == 1) tunggu.add(hp.getJSONObject(i).getInt("number")); JSONArray a = r.getJSONArray("list"); for (int i = 0; i < a.length(); i++) { JSONObject o = a.getJSONObject(i); Isi x = new Isi(); x.id = o.getInt("id"); x.judul = o.getString("judul"); x.waktu = o.getString("waktu"); x.lengkap = o.getString("lengkap"); x.ulang = o.optString("ulang", ""); x.url = o.optString("url", ""); x.lewat = o.optInt("lewat") == 1; x.sudah = o.optInt("sudah") == 1; x.tertunda = tunggu.contains(x.id); l.add(x); } daftar = l; terbaca = true;
+            List<Isi> l = new ArrayList<>(); java.util.Set<Integer> tunggu = new java.util.HashSet<>(), rahasia = new java.util.HashSet<>(); JSONArray hp = new JSONArray(s.isi("lokal", "[]")); for (int i = 0; i < hp.length(); i++) { JSONObject o = hp.getJSONObject(i); if (o.optInt("kirim") == 1) tunggu.add(o.getInt("number")); if (o.optInt("pribadi", o.optInt("kirim") == 1 ? 0 : 1) == 1) rahasia.add(o.getInt("number")); } JSONArray a = r.getJSONArray("list"); for (int i = 0; i < a.length(); i++) { JSONObject o = a.getJSONObject(i); Isi x = new Isi(); x.id = o.getInt("id"); x.w = o.getDouble("w"); x.jam = o.optInt("jam") == 1; x.pribadi = rahasia.contains(x.id); x.judul = o.getString("judul"); x.waktu = o.getString("waktu"); x.lengkap = o.getString("lengkap"); x.ulang = o.optString("ulang", ""); x.url = o.optString("url", ""); x.lewat = o.optInt("lewat") == 1; x.sudah = o.optInt("sudah") == 1; x.tertunda = tunggu.contains(x.id); l.add(x); } daftar = l; terbaca = true; Ucapan.siapkan(c);
             double next = r.getDouble("next"); JSONArray due = r.getJSONArray("due");
             if (due.length() > 0) next = ingatkan(c, s, due, seen, now, next);
             pasangAlarm(c, next, now);
@@ -177,7 +178,7 @@ final class Pengingat {
         Layanan l = Layanan.ini; if (l != null && l.kelihatan()) { double t = now + 5 * 60000; return next == 0 || t < next ? t : next; }
         NotificationManager n = c.getSystemService(NotificationManager.class);
         for (int i = 0; i < Math.min(due.length(), 5); i++) { JSONObject d = due.getJSONObject(i); String k = d.getString("k"); int kali = seen.optJSONObject(k) == null ? 0 : seen.getJSONObject(k).optInt("n"); n.notify(k, 2, notif(c, s, d, k)); double at = now + 5 * 60000; seen.put(k, new JSONObject().put("n", kali + 1).put("at", at)); if (kali < 2 && (next == 0 || at < next)) next = at; }
-        s.tulis("lihat", rapikan(seen, now).toString()); utama.post(() -> { if (new Setelan(c).pilih("keluar") && Layanan.izin(c)) Layanan.perintah(c, Layanan.INGAT); }); return next;
+        s.tulis("lihat", rapikan(seen, now).toString()); Ucapan.menyusul(c, due); utama.post(() -> { if (new Setelan(c).pilih("keluar") && Layanan.izin(c)) Layanan.perintah(c, Layanan.INGAT); }); return next;
     }
 
     private static Notification notif(Context c, Setelan s, JSONObject d, String k) throws JSONException {
@@ -202,11 +203,11 @@ final class Pengingat {
 
     // ------------------------------------------------------------------ jawaban
     static void sudah(Context c, String k, boolean dariNotif) {
-        Setelan s = new Setelan(c); try { JSONArray a = new JSONArray(s.isi("ok", "[]")), o = new JSONArray(); for (int i = Math.max(a.length() - 199, 0); i < a.length(); i++) if (!k.equals(a.getString(i))) o.put(a.getString(i)); s.tulis("ok", o.put(k).toString()); } catch (JSONException e) { s.tulis("ok", "[]"); }
+        utama.post(Ucapan::diam);         Setelan s = new Setelan(c); try { JSONArray a = new JSONArray(s.isi("ok", "[]")), o = new JSONArray(); for (int i = Math.max(a.length() - 199, 0); i < a.length(); i++) if (!k.equals(a.getString(i))) o.put(a.getString(i)); s.tulis("ok", o.put(k).toString()); } catch (JSONException e) { s.tulis("ok", "[]"); }
         c.getSystemService(NotificationManager.class).cancel(k, 2); if (dariNotif && Layanan.ini != null) Layanan.ini.dijawab(k); hitung(c, false);
     }
     static void tunda(Context c, String k, int menit) {
-        Setelan s = new Setelan(c); double at = kini() + menit * 60000.0; try { JSONObject o = new JSONObject(s.isi("lihat", "{}")); o.put(k, new JSONObject().put("n", 0).put("at", at)); s.tulis("lihat", o.toString()); } catch (JSONException e) { s.tulis("lihat", "{}"); }
+        utama.post(Ucapan::diam);         Setelan s = new Setelan(c); double at = kini() + menit * 60000.0; try { JSONObject o = new JSONObject(s.isi("lihat", "{}")); o.put(k, new JSONObject().put("n", 0).put("at", at)); s.tulis("lihat", o.toString()); } catch (JSONException e) { s.tulis("lihat", "{}"); }
         c.getSystemService(NotificationManager.class).cancel(k, 2); if (Layanan.ini != null) Layanan.ini.ditunda(k, at); hitung(c, false);
     }
     /** catatan Rona sendiri: pengingat mana yang sudah berapa kali ditunjukkan */
