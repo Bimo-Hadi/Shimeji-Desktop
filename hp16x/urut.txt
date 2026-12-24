@@ -1,0 +1,21 @@
+Success
+Success
+[14:42:04] ketuk 'Tampilkan Rona' di 269 523
+[14:42:47] padat (harusnya 0): sampai ke aplikasi lain 0 dari 3, ditahan Android 0 | 1 alpha=1; 0 alpha=1
+[14:42:52] foto 01_bening
+[14:43:08] bening, diam: sampai ke aplikasi lain 5 dari 5, ditahan Android 0 | 1 alpha=0.4 tembus
+[14:43:10] foto 02_bening
+[14:44:05] bening, bergerak: sampai ke aplikasi lain 24 dari 24, ditahan Android 0 | 2 alpha=0.4 tembus; 0 alpha=0.4 tembus
+[14:44:06] foto 03_bening_gerak
+[14:44:19] padat lagi (harusnya 0): sampai ke aplikasi lain 0 dari 3, ditahan Android 0 | 3 alpha=1; 1 alpha=1; 0 alpha=1
+[14:44:26] tiga ketukan cepat lalu di badannya: sampai 3 dari 4 | 1 alpha=1; 0 alpha=1
+[14:44:30] sesudah tenang: 2 alpha=1; 0 alpha=1
+[14:44:40] ketuk 'Tambah pengingat' di 187 782
+[14:44:52] ketuk 'Misalnya' di 269 791
+[14:44:56] foto 04_mengetik_di_halaman
+[14:44:56] mengetik di halamannya: 2 alpha=0.4 tembus; 1 alpha=0.4 tembus; 0 alpha=0.4 tembus
+[14:45:04] foto 05_pulang
+[14:45:04] pulang sambil mengetik: 2 alpha=1; 0 alpha=1
+[14:45:21] padat sesudah pulang (harusnya 0): sampai ke aplikasi lain 0 dari 3, ditahan Android 0 | 2 alpha=1; 0 alpha=1
+[14:46:05] RonaUji : 4.0 fps | detail 5rh 144x120 intipAtas boneka:gantung husky:tunggu wall x=310 y=40 tinggi=124 pulih 0 pisah 2 jendela 111021 ganti 49 keluar 48 gagal 0 lambat 69 otak 10.70 gambar 237.85 ms
+[14:46:12] selesai, galat: 0, tersangka: 

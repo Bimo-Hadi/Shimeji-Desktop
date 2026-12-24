@@ -1,0 +1,303 @@
+12-24 14:41:50.742  3217  3217 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:41:51.304   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=97, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-24 14:41:54.238   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=102, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:41:54.706   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:41:55.231   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:41:55.245   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=110, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:41:55.265  3440  3440 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:41:55.623   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 14:41:57.427   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10215 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 14:41:57.553   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 14:41:57.600   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10215 RequestorUid: 10215 RequestorPkg: com.google.android.rkpdapp UnderlyingNetworks: Null] ]
+12-24 14:41:58.931  1365  1403 D AlphabeticIndexCompat: computeSectionName: cs: Rona sectionName: R
+12-24 14:41:58.964  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:41:58.964  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:41:59.167  3603  3603 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:00.561  3648  3648 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:00.726  3661  3661 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:00.752  3661  3661 I AndroidRuntime: Using default boot image
+12-24 14:42:00.752  3661  3661 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:42:00.930  3661  3661 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 14:42:01.106  3661  3661 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:42:01.217  1365  1403 D AlphabeticIndexCompat: computeSectionName: cs: Rona sectionName: R
+12-24 14:42:01.218  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:01.221  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:01.379   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=121, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-24 14:42:01.936  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:01.937  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:02.011  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:02.012  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:02.544  3735  3735 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:02.686  3661  3661 D AndroidRuntime: Shutting down VM
+12-24 14:42:02.833   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-24 14:42:03.497   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=125, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-24 14:42:05.006   684   702 D CoreBackPreview: Window{7b5391d u0 Rona 0}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@62f94ee, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 14:42:05.055   684  1399 D CoreBackPreview: Window{d714a19 u0 Rona 1}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@88bda08, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 14:42:05.077   684  1399 D CoreBackPreview: Window{dfaaddb u0 Rona 2}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5088eb4, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 14:42:05.104   684  2286 D CoreBackPreview: Window{3069c24 u0 Rona 3}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@af9e220, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 14:42:05.112   684   703 D CoreBackPreview: Window{2235690 u0 Rona 4}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2af5881, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 14:42:05.135   684  2286 D CoreBackPreview: Window{66367a8 u0 Rona 5}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8f97714, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 14:42:05.141   684  1218 D CoreBackPreview: Window{e4a7916 u0 Rona intip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1f7fbbd, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 14:42:07.128  3495  3831 I RonaUji : GERAK datang
+12-24 14:42:22.301   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 14:42:22.301   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=129, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10141 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 14:42:22.895  3495  3831 I RonaUji : hasil 0
+12-24 14:42:22.895  3495  3831 I RonaUji : GERAK diam
+12-24 14:42:23.451   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-24 14:42:23.635   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=134, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-24 14:42:36.573  2345  2353 F libc    : Fatal signal 6 (SIGABRT), code -6 (SI_TKILL) in tid 2353 (binder:2345_1), pid 2345 (.android.gms.ui)
+12-24 14:42:37.456  4182  4182 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:37.690  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:42:37.696  4162  4162 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:37.754  4202  4202 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:37.860  4216  4216 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:37.863  4163  4163 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-24 14:42:37.863  4163  4163 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys'
+12-24 14:42:37.863  4163  4163 F DEBUG   : Revision: '0'
+12-24 14:42:37.863  4163  4163 F DEBUG   : ABI: 'x86_64'
+12-24 14:42:37.863  4163  4163 F DEBUG   : Timestamp: 2026-12-24 14:42:36.971194133+0000
+12-24 14:42:37.863  4163  4163 F DEBUG   : Process uptime: 70s
+12-24 14:42:37.863  4163  4163 F DEBUG   : Cmdline: com.google.android.gms.ui
+12-24 14:42:37.863  4163  4163 F DEBUG   : pid: 2345, tid: 2353, name: binder:2345_1  >>> com.google.android.gms.ui <<<
+12-24 14:42:37.863  4163  4163 F DEBUG   : uid: 10146
+12-24 14:42:37.863  4163  4163 F DEBUG   : signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+12-24 14:42:37.863  4163  4163 F DEBUG   : Abort message: 'Caused main failure : SuspendThreadByThreadId timed out: binder:2345_1: state&flags: 0x9, Java/native priority: 5/0, barriers: 0x7ffcc4c36f20, ours: 0x7ffcc4c36f20, barrier value: 1, nsusps: 0, ncheckpts: 0, thread_info: Target states: [2353 (binder:2345_1) D 469 469 0 0 -1 4194368 30 0 0 0 0 0 0 0 20 0 27 0 6007 16878354432 47448 184, 2353 (binder:2345_1) D 469 469 0 0 -1 4194368 30 0 0 0 0 0 0 0 20 0 27 0 6007 16878354432 47448 184] Final wait time: 1.013s; appr. total wait time: 4.053s'
+12-24 14:42:37.863  4163  4163 F DEBUG   :     rax 0000000000000010  rbx 00007abac7bcf380  rcx 0000000000000017  rdx fffffffffffffff8
+12-24 14:42:37.863  4163  4163 F DEBUG   :     r8  0000000000000000  r9  0000000000000020  r10 00007abb4de2fb88  r11 0000000000000043
+12-24 14:42:37.863  4163  4163 F DEBUG   :     r12 00007abc50e51d00  r13 00007aba80113ac0  r14 00007abac4f80a74  r15 00007abcb0e98250
+12-24 14:42:37.863  4163  4163 F DEBUG   :     rdi 00007abc50e51d00  rsi 00007aba80113bc0
+12-24 14:42:37.863  4163  4163 F DEBUG   :     rbp 00007abac7bcf0f0  rsp 00007abac7bceff0  rip 00007abb4e897b55
+12-24 14:42:37.863  4163  4163 F DEBUG   : 38 total frames
+12-24 14:42:37.863  4163  4163 F DEBUG   : backtrace:
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #00 pc 0000000000497b55  /apex/com.android.art/lib64/libart.so (art::ClassLinker::VerifyClass(art::Thread*, art::verifier::VerifierDeps*, art::Handle<art::mirror::Class>, art::verifier::HardFailLogMode)+2261) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #01 pc 000000000049b1fe  /apex/com.android.art/lib64/libart.so (art::ClassLinker::InitializeClass(art::Thread*, art::Handle<art::mirror::Class>, bool, bool)+798) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #02 pc 00000000004745cc  /apex/com.android.art/lib64/libart.so (art::ClassLinker::EnsureInitialized(art::Thread*, art::Handle<art::mirror::Class>, bool, bool)+76) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #03 pc 00000000007d4920  /apex/com.android.art/lib64/libart.so (art::Constructor_newInstance0(_JNIEnv*, _jobject*, _jobjectArray*) (.__uniq.114100828369361150012403296395805223021)+336) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #04 pc 00000000002df6ee  /system/framework/x86_64/boot.oat (art_jni_trampoline+110) (BuildId: 9083d3c301e7d514bb074e4d021820fc53775ff6)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #05 pc 00000000001122a1  /system/framework/x86_64/boot.oat (java.lang.reflect.Constructor.newInstance+65) (BuildId: 9083d3c301e7d514bb074e4d021820fc53775ff6)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #06 pc 00000000002097ed  /apex/com.android.art/lib64/libart.so (nterp_helper+3837) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #07 pc 00000000003df60e  /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk (offset 0x12b5000) (waq.a+22)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #08 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #09 pc 00000000003dfc5e  /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk (offset 0x12b5000) (wav.e+838)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #10 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #11 pc 00000000003df8fc  /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk (offset 0x12b5000) (wav.d+16)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #12 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #13 pc 00000000003d3926  /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk (offset 0x12b5000) (vvg.g+18)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #14 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #15 pc 00000000001def38  /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk (offset 0x12b5000) (augm.g+76)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #16 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #17 pc 00000000003d36a4  /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk (offset 0x12b5000) (vvg.a+68)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #18 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #19 pc 00000000003d33b8  /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk (offset 0x12b5000) (vvg.query+0)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #20 pc 000000000034ec48  /system/framework/x86_64/boot-framework.oat (android.content.ContentProvider$Transport.query+1368) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #21 pc 000000000034c5d5  /system/framework/x86_64/boot-framework.oat (android.content.ContentProviderNative.onTransact+8501) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #22 pc 00000000004e24d9  /system/framework/x86_64/boot-framework.oat (android.os.Binder.execTransactInternal+697) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #23 pc 00000000004e206b  /system/framework/x86_64/boot-framework.oat (android.os.Binder.execTransact+379) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #24 pc 0000000000211e94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+756) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #25 pc 00000000004621c5  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+181) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #26 pc 000000000089d298  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeVirtualOrInterfaceWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, __va_list_tag*)+584) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #27 pc 0000000000699dec  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallBooleanMethodV(_JNIEnv*, _jobject*, _jmethodID*, __va_list_tag*)+668) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #28 pc 0000000000105b2b  /system/lib64/libandroid_runtime.so (_JNIEnv::CallBooleanMethod(_jobject*, _jmethodID*, ...)+139) (BuildId: 88fea1b94cf3198cbd0e8df7e23e9710)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #29 pc 00000000001c8082  /system/lib64/libandroid_runtime.so (JavaBBinder::onTransact(unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+162) (BuildId: 88fea1b94cf3198cbd0e8df7e23e9710)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #30 pc 0000000000044e32  /system/lib64/libbinder.so (android::IPCThreadState::executeCommand(int)+1362) (BuildId: b7589d9934fb8f80f7e724921db0fb7a)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #31 pc 000000000004ebc3  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+355) (BuildId: b7589d9934fb8f80f7e724921db0fb7a)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #32 pc 000000000007e07c  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+28) (BuildId: b7589d9934fb8f80f7e724921db0fb7a)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #33 pc 00000000000196f1  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+161) (BuildId: 5cc628b071d29c54b7d93955e6a5c990)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #34 pc 000000000011b82e  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::javaThreadShell(void*)+142) (BuildId: 88fea1b94cf3198cbd0e8df7e23e9710)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #35 pc 000000000001b9af  /system/lib64/libutils.so (libutil_thread_trampoline(void*) (.__uniq.226528677032898775202282855395389835431)+15) (BuildId: 5cc628b071d29c54b7d93955e6a5c990)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #36 pc 000000000007ac5f  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+63) (BuildId: fcb82240218d1473de1e3d2137c0be35)
+12-24 14:42:37.863  4163  4163 F DEBUG   :       #37 pc 000000000006d94d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+61) (BuildId: fcb82240218d1473de1e3d2137c0be35)
+12-24 14:42:38.119   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=136, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-24 14:42:38.989  4265  4265 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:39.336   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=138, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 14:42:39.493  3495  3831 I RonaUji : GERAK bleh
+12-24 14:42:39.629   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=140, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:42:39.930  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:42:42.131  3495  3831 I RonaUji : GERAK joget
+12-24 14:42:42.748  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:42:44.863  3495  3831 I RonaUji : GERAK lompat
+12-24 14:42:45.215  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:45.215  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:45.980  4539  4539 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:47.150  3495  3831 I RonaUji : hasil 0
+12-24 14:42:47.150  3495  3831 I RonaUji : GERAK diam
+12-24 14:42:50.323  4684  4684 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:42:50.453  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:50.455  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:50.981  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:50.981  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:51.898  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:51.898  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:52.510   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10167 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 14:42:52.728  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:52.728  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:53.278  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:42:53.625  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:53.625  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:54.455  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:54.456  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:54.796  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:42:55.056  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:55.057  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:55.349  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:42:55.873   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 14:42:56.295  3495  3831 I RonaUji : GERAK sapa
+12-24 14:42:56.316  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:56.316  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:42:56.867  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:42:57.599  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:42:58.146   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:42:58.811  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:42:59.783  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:02.136  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:02.662  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:02.670  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:43:02.671  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:43:04.061  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:05.155   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-24 14:43:08.693  3495  3831 I RonaUji : GERAK h_tos
+12-24 14:43:11.098  3495  3831 I RonaUji : GERAK gerak
+12-24 14:43:11.100  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:12.342  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:13.461  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:14.628  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:15.535  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:17.058  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:18.237  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:19.420  5296  5296 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:43:19.569  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:19.996  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:21.358  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:43:21.359  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:43:22.441  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:22.447   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=170, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 14:43:22.518   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=172, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:43:22.960  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:24.756  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:25.540  3495  3831 I RonaUji : GERAK h_tos
+12-24 14:43:25.540  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:26.156   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=174, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 14:43:27.322   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-24 14:43:27.379  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:28.418  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:29.584  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:30.454  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:31.408  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:32.095  3495  3831 I RonaUji : GERAK jelajah
+12-24 14:43:32.562  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:33.723  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:34.386   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:43:34.522  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:43:35.606  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:36.063  3495  3831 I RonaUji : GERAK salto
+12-24 14:43:36.330  3495  3831 I RonaUji : hasil TANYA 206.122487178941,880.7389082462254,30.243902439024392
+12-24 14:43:37.987  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:38.574  3495  3831 I RonaUji : GERAK ambilMakan
+12-24 14:43:38.574  3495  3831 I RonaUji : hasil TANYA 210.337763346699,880.7389082462254,30.243902439024392
+12-24 14:43:40.089  3901  3901 I RonaUji : SAMPAI 276,1120 tertutup=true
+12-24 14:43:40.881  3495  3831 I RonaUji : hasil TANYA 210.337763346699,880.7389082462254,30.243902439024392
+12-24 14:43:42.437  3901  3901 I RonaUji : SAMPAI 276,1120 tertutup=true
+12-24 14:43:43.210  3495  3831 I RonaUji : hasil TANYA 210.337763346699,880.7389082462254,30.243902439024392
+12-24 14:43:44.942  3901  3901 I RonaUji : SAMPAI 276,1120 tertutup=true
+12-24 14:43:45.626  3495  3831 I RonaUji : GERAK viral
+12-24 14:43:45.626  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:43:47.243  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:48.117  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:43:49.106  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:49.888  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:43:51.001  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:51.880  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:43:53.191  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:53.806  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:43:55.080  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:55.854  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:43:56.964  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:57.700  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:43:58.941  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:43:59.195   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=181, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-24 14:43:59.577  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:44:00.728  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:44:01.302  3495  3831 I RonaUji : hasil TANYA 206.0738834956987,880.7389082462254,30.243902439024392
+12-24 14:44:02.664  3901  3901 I RonaUji : SAMPAI 270,1120 tertutup=true
+12-24 14:44:08.403  3495  3831 I RonaUji : hasil 0
+12-24 14:44:08.403  3495  3831 I RonaUji : GERAK diam
+12-24 14:44:11.449  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:44:12.956  3495  3831 I RonaUji : GERAK gerak
+12-24 14:44:13.190  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:44:14.805  3495  3831 I RonaUji : GERAK joget
+12-24 14:44:15.032  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:44:16.700  3495  3831 I RonaUji : GERAK geli
+12-24 14:44:18.761  3495  3831 I RonaUji : hasil 0
+12-24 14:44:18.761  3495  3831 I RonaUji : GERAK diam
+12-24 14:44:20.011  6041  6041 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:44:21.679  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:44:22.816   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=186, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-24 14:44:22.923  3901  3901 I RonaUji : SAMPAI 270,360 tertutup=false
+12-24 14:44:23.205  3901  3901 I RonaUji : SAMPAI 180,384 tertutup=false
+12-24 14:44:23.526  3901  3901 I RonaUji : SAMPAI 270,408 tertutup=false
+12-24 14:44:24.548  3495  3831 I RonaUji : GERAK putar
+12-24 14:44:25.941   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=190, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-24 14:44:26.165   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=194, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-24 14:44:34.520  6350  6350 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:34.614  6350  6350 I AndroidRuntime: Using default boot image
+12-24 14:44:34.614  6350  6350 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:34.992  6350  6350 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 14:44:35.111  6350  6350 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:44:35.924  3495  3831 I RonaUji : GERAK duduk
+12-24 14:44:36.349  6350  6350 D AndroidRuntime: Shutting down VM
+12-24 14:44:37.576  6365  6365 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:37.581  6365  6365 I AndroidRuntime: Using default boot image
+12-24 14:44:37.581  6365  6365 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:37.676  6365  6365 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 14:44:37.738  6365  6365 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:44:38.883  6365  6365 D AndroidRuntime: Shutting down VM
+12-24 14:44:39.219  6387  6387 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:44:41.749  6456  6456 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:41.760  6456  6456 I AndroidRuntime: Using default boot image
+12-24 14:44:41.760  6456  6456 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:41.881  6456  6456 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 14:44:41.956  6456  6456 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:44:43.154  6456  6456 D AndroidRuntime: Shutting down VM
+12-24 14:44:46.235  6480  6480 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:46.244  6480  6480 I AndroidRuntime: Using default boot image
+12-24 14:44:46.244  6480  6480 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:46.441  6480  6480 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 14:44:46.535  6480  6480 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:44:48.086  6480  6480 D AndroidRuntime: Shutting down VM
+12-24 14:44:49.330  6497  6497 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:49.337  6497  6497 I AndroidRuntime: Using default boot image
+12-24 14:44:49.340  6497  6497 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:49.503  6497  6497 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 14:44:49.574  6497  6497 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:44:50.808  6497  6497 D AndroidRuntime: Shutting down VM
+12-24 14:44:52.572   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=197, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-24 14:44:53.649   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=199, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-24 14:44:54.007  3495  3831 I RonaUji : GERAK diam
+12-24 14:44:54.007  3495  3831 I RonaUji : GERAK udara
+12-24 14:44:57.948  6562  6562 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 14:45:00.920   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=201, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10159 RequestorUid: 10159 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-24 14:45:01.085   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=203, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10159 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 14:45:01.366   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=205, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10159 RequestorUid: 10159 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-24 14:45:03.058  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:45:03.058  1365  1365 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: R with appInfoTitle: Rona
+12-24 14:45:05.039  3495  3831 I RonaUji : GERAK pusing
+12-24 14:45:09.517  3495  3831 I RonaUji : hasil 0
+12-24 14:45:09.517  3495  3831 I RonaUji : GERAK diam
+12-24 14:45:12.820  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:45:14.409  3495  3831 I RonaUji : GERAK lompat
+12-24 14:45:14.611  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:45:16.331  3495  3831 I RonaUji : GERAK gerak
+12-24 14:45:16.331  3495  3831 I RonaUji : hasil TANYA 205.71428571428572,880.7389082462254,30.243902439024392
+12-24 14:45:18.181  3495  3831 I RonaUji : GERAK putar
+12-24 14:45:20.874  3495  3831 I RonaUji : hasil 0
+12-24 14:45:20.874  3495  3831 I RonaUji : GERAK diam
+12-24 14:45:23.466  3495  3831 I RonaUji : GERAK jelajah
+12-24 14:45:24.811   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=210, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 14:45:26.948  3495  3831 I RonaUji : GERAK salto
+12-24 14:45:28.197  3495  3831 I RonaUji : GERAK pasangTopeng
+12-24 14:45:32.958  3495  3831 I RonaUji : GERAK lambai
+12-24 14:45:37.659  3495  3831 I RonaUji : GERAK viral
+12-24 14:45:42.283  3495  3831 I RonaUji : GERAK campur
+12-24 14:45:46.845  3495  3831 I RonaUji : GERAK jelajah
+12-24 14:45:49.220  3495  3831 I RonaUji : GERAK intipAtas
+12-24 14:46:05.652   684  1017 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=212, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
