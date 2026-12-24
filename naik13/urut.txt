@@ -1,0 +1,22 @@
+[22:47:39] terpasang: versionName=4
+[22:47:47] ketuk 'Tampilkan Rona' di 207 422
+[22:47:59] foto 01_lama
+[22:48:07] ketuk 'Tambah pengingat' di 141 634
+[22:48:17] ketuk 'Misalnya' di 207 413
+[22:48:32] ketuk 'Simpan di HP ini saja' di 207 779
+[22:48:36] foto 02_lama_pengingat
+[22:48:41] ketuk 'Hemat baterai' di 560 696
+[22:48:44] foto 03_lama_hemat
+Success
+[22:48:49] sekarang: versionName=5
+[22:49:03] layanan sesudah dipasang: 1
+[22:49:08] foto 04_sesudah_dipasang
+[22:49:20] foto 05_halaman
+[22:49:27] pengingatnya masih ada: 
+[22:49:28] foto 06_pengingat
+[22:49:49] foto 07_batas
+[22:49:51] pilihan: ['Jarang bergerak']
+[22:49:58] foto 08_akhir
+[22:49:58] layanan: 1
+[22:50:03] pulih sendiri: 
+[22:50:03] selesai, galat: 0, tersangka: 
