@@ -1,0 +1,30 @@
+[22:46:57] Android 10 API 29
+Success
+[22:47:04] foto 01_buka
+[22:47:06] ketuk 'Buka pengaturan izin' di 269 487
+[22:47:10] foto 02_izin_sistem
+[22:47:23] foto 03_kembali
+[22:47:35] foto 04_tampil
+[22:47:46] foto 05_halaman
+[22:47:50] foto 06_gulir
+[22:47:53] foto 07_gulir
+[22:48:02] foto 08_layar_depan
+[22:48:02] jendela: 2 122 774 378 1159;
+[22:48:07] foto 09_menu
+[22:48:07] menu: menu 5 267 535 941
+[22:48:12] foto 10_ketuk_dua
+[22:48:21] foto 11_dilempar
+[22:48:27] foto 12_sesudah
+[22:48:35] ketuk 'Tambah pengingat' di 188 746
+[22:48:43] foto 13_isian
+[22:48:44] ketuk 'Misalnya' di 269 676
+[22:48:53] foto 14_ketik
+[22:49:10] ketuk 'Simpan di HP ini saja' di 269 520
+[22:49:16] foto 15_tersimpan
+[22:49:31] foto 16_miring
+[22:49:44] foto 17_tegak
+[22:49:48] foto 18_notifikasi
+[22:50:13] foto 19_akhir
+[22:50:13] layanan: 1
+[22:50:19] pulih sendiri: 
+[22:50:19] selesai, galat: 0, tersangka: 

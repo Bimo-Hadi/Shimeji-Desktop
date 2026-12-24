@@ -1,0 +1,482 @@
+12-24 22:46:27.852  1755  1755 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:27.915  1706  1706 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-24 22:46:27.941  1755  1755 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:27.947  1755  1755 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:27.954  1755  1755 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:28.125  1706  1706 I AndroidRuntime: Using default boot image
+12-24 22:46:28.125  1706  1706 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:46:28.226  1707  1707 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-24 22:46:28.293  1707  1707 I AndroidRuntime: Using default boot image
+12-24 22:46:28.293  1707  1707 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:46:33.046  2271  2271 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 22:46:33.112  2278  2278 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 22:46:33.450  2417  2448 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:33.470  2417  2448 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:33.471  2417  2448 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:33.472  2417  2448 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:33.521  2127  2358 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:33.543  2127  2358 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:33.543  2127  2358 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:33.544  2127  2358 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:33.574  2451  2483 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:33.593  2451  2483 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:33.593  2451  2483 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:33.594  2451  2483 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:33.983  2526  2584 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:34.011  2526  2584 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:34.012  2526  2584 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:34.012  2526  2584 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:37.054  1960  2066 D UntrustedWifiNetworkFactory: Registering NetworkFactory
+12-24 22:46:37.054  1960  2069 D ConnectivityService: Got NetworkFactory Messenger for UntrustedWifiNetworkFactory
+12-24 22:46:37.066  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=9, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1000] ] with score 50 and serial 2
+12-24 22:46:37.066  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=7, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 50 and serial 2
+12-24 22:46:37.066  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10115] ] with score 50 and serial 2
+12-24 22:46:37.066  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 50 and serial 2
+12-24 22:46:37.066  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ BACKGROUND_REQUEST id=2, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 50 and serial 2
+12-24 22:46:39.683  3148  3222 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:39.711  3148  3222 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:39.711  3148  3222 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:39.713  3148  3222 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:40.395  2683  3330 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:40.497  2683  3330 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:40.500  2683  3330 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:40.510  2683  3330 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:42.387  3154  3600 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:42.402  3154  3600 D libEGL  : loaded /vendor/lib/egl/libEGL_emulation.so
+12-24 22:46:42.407  3154  3600 D libEGL  : loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+12-24 22:46:42.409  3154  3600 D libEGL  : loaded /vendor/lib/egl/libGLESv2_emulation.so
+12-24 22:46:44.325  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10122] ] with score 60 and serial -1
+12-24 22:46:47.053  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
+12-24 22:46:49.836  4139  4157 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:49.892  4139  4157 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:49.892  4139  4157 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:49.893  4139  4157 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:50.428  4214  4214 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:46:50.447  4214  4214 I AndroidRuntime: Using default boot image
+12-24 22:46:50.447  4214  4214 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:46:51.461  4214  4214 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:46:51.482  4214  4214 D AndroidRuntime: Shutting down VM
+12-24 22:46:53.659  4318  4318 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:46:53.662  4318  4318 I AndroidRuntime: Using default boot image
+12-24 22:46:53.662  4318  4318 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:46:53.821  4318  4318 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-24 22:46:53.822  4318  4318 D AndroidRuntime: Shutting down VM
+12-24 22:46:53.831  4318  4345 I AndroidRuntime: NOTE: attach of thread 'Binder:4318_1' failed
+12-24 22:46:57.338  2494  2879 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:57.459  2494  2879 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:57.338  2494  2879 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:57.459  2494  2879 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:57.508  2494  2879 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:57.509  2494  2879 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:59.167  4603  4635 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:46:59.172  4603  4635 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:59.173  4603  4635 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:59.181  4603  4635 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:05.261  4740  4740 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:05.262  4740  4740 I AndroidRuntime: Using default boot image
+12-24 22:47:05.262  4740  4740 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:05.331  4740  4740 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:47:06.384  4740  4740 D AndroidRuntime: Shutting down VM
+12-24 22:47:06.525  4767  4767 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:06.527  4767  4767 I AndroidRuntime: Using default boot image
+12-24 22:47:06.527  4767  4767 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:06.585  4767  4767 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:47:06.591  4767  4767 D AndroidRuntime: Shutting down VM
+12-24 22:47:07.569  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10120] ] with score 60 and serial -1
+12-24 22:47:23.610  5344  5344 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:23.612  5344  5344 I AndroidRuntime: Using default boot image
+12-24 22:47:23.612  5344  5344 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:23.756  5344  5344 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:47:24.827  5344  5344 D AndroidRuntime: Shutting down VM
+12-24 22:47:26.917  5669  5699 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:47:27.023  5669  5699 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:27.024  5669  5699 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:27.029  5669  5699 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:32.122  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
+12-24 22:47:32.836  1960  2066 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=24, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144] ] with score 60 and serial -1
+12-24 22:47:36.320  6242  6354 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:47:36.366  6242  6354 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:36.370  6242  6354 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:36.396  6242  6354 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:36.558  6666  6666 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:36.560  6666  6666 I AndroidRuntime: Using default boot image
+12-24 22:47:36.560  6666  6666 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:36.568  6685  6715 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:47:36.618  6685  6715 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:36.619  6685  6715 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:36.627  6685  6715 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:36.706  6666  6666 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:47:37.771  6666  6666 D AndroidRuntime: Shutting down VM
+12-24 22:47:38.086  6809  6809 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:38.088  6809  6809 I AndroidRuntime: Using default boot image
+12-24 22:47:38.088  6809  6809 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:38.175  6809  6809 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:47:39.593  6809  6809 D AndroidRuntime: Shutting down VM
+12-24 22:47:39.994  6830  6830 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:39.996  6830  6830 I AndroidRuntime: Using default boot image
+12-24 22:47:39.997  6830  6830 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:40.078  6830  6830 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:47:41.200  6830  6830 D AndroidRuntime: Shutting down VM
+12-24 22:47:43.170  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 5 lines
+12-24 22:47:47.164  6911  6911 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:47.185  6911  6911 I AndroidRuntime: Using default boot image
+12-24 22:47:47.185  6911  6911 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:47.302  6911  6911 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:47:48.350  6911  6911 D AndroidRuntime: Shutting down VM
+12-24 22:47:50.886  6957  6957 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:50.887  6957  6957 I AndroidRuntime: Using default boot image
+12-24 22:47:50.888  6957  6957 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:50.973  6957  6957 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:47:51.734  6957  6957 D AndroidRuntime: Shutting down VM
+12-24 22:47:54.079  6993  6993 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:54.083  6993  6993 I AndroidRuntime: Using default boot image
+12-24 22:47:54.083  6993  6993 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:54.165  6993  6993 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:47:54.173  6993  6993 D AndroidRuntime: Shutting down VM
+12-24 22:47:55.968  1960  7018 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:47:56.064  1960  7018 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:56.065  1960  7018 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:56.066  1960  7018 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:58.081  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:47:59.302  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:48:00.801  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:01.959  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:48:03.466  7085  7085 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:03.468  7085  7085 I AndroidRuntime: Using default boot image
+12-24 22:48:03.468  7085  7085 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:03.571  7085  7085 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:04.591  7085  7085 D AndroidRuntime: Shutting down VM
+12-24 22:48:06.446  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:08.281  7110  7110 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:08.283  7110  7110 I AndroidRuntime: Using default boot image
+12-24 22:48:08.283  7110  7110 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:08.412  7110  7110 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:08.441  7110  7110 D AndroidRuntime: Shutting down VM
+12-24 22:48:10.282  7130  7130 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:10.284  7130  7130 I AndroidRuntime: Using default boot image
+12-24 22:48:10.284  7130  7130 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:10.401  7130  7130 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:10.411  7130  7130 D AndroidRuntime: Shutting down VM
+12-24 22:48:10.453  7132  7132 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:10.458  7132  7132 I AndroidRuntime: Using default boot image
+12-24 22:48:10.458  7132  7132 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:10.543  7132  7132 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:10.841  7132  7132 D AndroidRuntime: Shutting down VM
+12-24 22:48:13.272  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:13.370  7170  7170 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:13.374  7170  7170 I AndroidRuntime: Using default boot image
+12-24 22:48:13.378  7170  7170 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:13.394  7172  7172 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:13.428  7172  7172 I AndroidRuntime: Using default boot image
+12-24 22:48:13.428  7172  7172 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:13.503  7170  7170 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:13.507  7170  7170 D AndroidRuntime: Shutting down VM
+12-24 22:48:13.603  7172  7172 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:13.614  7172  7172 D AndroidRuntime: Shutting down VM
+12-24 22:48:13.971  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:14.286  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:15.015  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:48:15.164  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:15.586  7204  7204 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:15.588  7204  7204 I AndroidRuntime: Using default boot image
+12-24 22:48:15.588  7204  7204 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:15.657  7204  7204 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:15.661  7204  7204 D AndroidRuntime: Shutting down VM
+12-24 22:48:15.684  7204  7217 I AndroidRuntime: NOTE: attach of thread 'Binder:7204_1' failed
+12-24 22:48:15.770  7216  7216 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:15.771  7216  7216 I AndroidRuntime: Using default boot image
+12-24 22:48:15.772  7216  7216 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:15.862  7216  7216 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:15.865  7216  7216 D AndroidRuntime: Shutting down VM
+12-24 22:48:15.898  7216  7229 I AndroidRuntime: NOTE: attach of thread 'Binder:7216_2' failed
+12-24 22:48:16.506  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:48:17.855  7239  7239 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:17.857  7239  7239 I AndroidRuntime: Using default boot image
+12-24 22:48:17.857  7239  7239 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:17.995  7239  7239 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:18.041  7239  7239 D AndroidRuntime: Shutting down VM
+12-24 22:48:18.050  7241  7241 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:18.051  7241  7241 I AndroidRuntime: Using default boot image
+12-24 22:48:18.051  7241  7241 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:18.131  7241  7241 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:18.139  7241  7241 D AndroidRuntime: Shutting down VM
+12-24 22:48:19.940  7269  7269 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:19.941  7269  7269 I AndroidRuntime: Using default boot image
+12-24 22:48:19.941  7269  7269 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:20.044  7269  7269 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:20.375  7269  7269 D AndroidRuntime: Shutting down VM
+12-24 22:48:20.517  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:21.209  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:48:21.956  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:22.781  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:48:22.804  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:23.013  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:23.781  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:24.485  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:48:24.767  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:25.191  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:26.596  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 11 lines
+12-24 22:48:27.006  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:27.198  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:27.432  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:27.603  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:27.831  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:28.108  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:28.810  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:29.342  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 5 lines
+12-24 22:48:30.256  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:31.060  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 22:48:31.611  7302  7302 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:31.613  7302  7302 I AndroidRuntime: Using default boot image
+12-24 22:48:31.613  7302  7302 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:31.701  7302  7302 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:31.977  7302  7302 D AndroidRuntime: Shutting down VM
+12-24 22:48:32.312  7316  7316 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:32.314  7316  7316 I AndroidRuntime: Using default boot image
+12-24 22:48:32.315  7316  7316 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:32.371  7316  7316 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:32.754  7316  7316 D AndroidRuntime: Shutting down VM
+12-24 22:48:33.065  7330  7330 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:33.067  7330  7330 I AndroidRuntime: Using default boot image
+12-24 22:48:33.067  7330  7330 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:33.161  7330  7330 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:34.374  7330  7330 D AndroidRuntime: Shutting down VM
+12-24 22:48:34.840  7348  7348 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:34.842  7348  7348 I AndroidRuntime: Using default boot image
+12-24 22:48:34.843  7348  7348 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:34.953  7348  7348 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:36.169  7348  7348 D AndroidRuntime: Shutting down VM
+12-24 22:48:36.537  7450  7450 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:36.540  7450  7450 I AndroidRuntime: Using default boot image
+12-24 22:48:36.540  7450  7450 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:36.645  7450  7450 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:36.658  7450  7450 D AndroidRuntime: Shutting down VM
+12-24 22:48:38.305  7465  7465 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:38.307  7465  7465 I AndroidRuntime: Using default boot image
+12-24 22:48:38.307  7465  7465 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:38.389  7465  7465 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:39.519  7465  7465 D AndroidRuntime: Shutting down VM
+12-24 22:48:39.752  7486  7486 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:39.754  7486  7486 I AndroidRuntime: Using default boot image
+12-24 22:48:39.754  7486  7486 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:39.826  7486  7486 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:40.341  7486  7486 D AndroidRuntime: Shutting down VM
+12-24 22:48:41.711  7500  7500 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:41.713  7500  7500 I AndroidRuntime: Using default boot image
+12-24 22:48:41.713  7500  7500 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:41.825  7500  7500 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:42.931  7500  7500 D AndroidRuntime: Shutting down VM
+12-24 22:48:43.641  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:43.673  7522  7522 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:43.674  7522  7522 I AndroidRuntime: Using default boot image
+12-24 22:48:43.674  7522  7522 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:43.793  7522  7522 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:44.436  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 22:48:44.904  7522  7522 D AndroidRuntime: Shutting down VM
+12-24 22:48:45.265  7540  7540 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:45.266  7540  7540 I AndroidRuntime: Using default boot image
+12-24 22:48:45.266  7540  7540 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:45.360  7540  7540 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:45.385  7540  7540 D AndroidRuntime: Shutting down VM
+12-24 22:48:46.510  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:46.675  2616  7566 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 22:48:46.686  2616  7566 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:48:46.688  2616  7566 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:48:46.689  2616  7566 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:48:47.186  7568  7568 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:47.215  7568  7568 I AndroidRuntime: Using default boot image
+12-24 22:48:47.215  7568  7568 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:47.263  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:47.379  7568  7568 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:47.950  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:48.228  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:48.586  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:51.584  7568  7568 D AndroidRuntime: Shutting down VM
+12-24 22:48:52.542  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:52.997  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:53.424  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:53.801  7602  7602 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:53.803  7602  7602 I AndroidRuntime: Using default boot image
+12-24 22:48:53.803  7602  7602 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:53.888  7602  7602 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:53.942  7602  7602 D AndroidRuntime: Shutting down VM
+12-24 22:48:54.834  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:55.247  7616  7616 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:55.249  7616  7616 I AndroidRuntime: Using default boot image
+12-24 22:48:55.249  7616  7616 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:55.331  7616  7616 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:55.725  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:56.387  7616  7616 D AndroidRuntime: Shutting down VM
+12-24 22:48:56.556  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:56.780  7637  7637 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:56.789  7637  7637 I AndroidRuntime: Using default boot image
+12-24 22:48:56.789  7637  7637 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:56.888  7637  7637 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:48:57.198  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:57.449  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:57.457  7637  7637 D AndroidRuntime: Shutting down VM
+12-24 22:48:58.466  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 12 lines
+12-24 22:48:58.620  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:58.801  7651  7651 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:58.803  7651  7651 I AndroidRuntime: Using default boot image
+12-24 22:48:58.803  7651  7651 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:58.876  7651  7651 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:59.174  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:48:59.386  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:48:59.850  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:00.098  7651  7651 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8f22; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, -100); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:00.098  7651  7651 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@92e3; boundsInParent: Rect(0, 0 - 111, 80); boundsInScreen: Rect(21, 32 - 132, 1); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:00.343  7651  7651 D AndroidRuntime: Shutting down VM
+12-24 22:49:00.690  7684  7684 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:00.692  7684  7684 I AndroidRuntime: Using default boot image
+12-24 22:49:00.692  7684  7684 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:00.791  7684  7684 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:49:01.431  7684  7684 D AndroidRuntime: Shutting down VM
+12-24 22:49:02.825  7713  7713 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:02.828  7713  7713 I AndroidRuntime: Using default boot image
+12-24 22:49:02.828  7713  7713 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:02.954  7713  7713 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:04.107  7713  7713 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8f33; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, -221); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:04.107  7713  7713 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@92f4; boundsInParent: Rect(0, 0 - 111, 80); boundsInScreen: Rect(21, 32 - 132, -120); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:04.107  7713  7713 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9a76; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 32 - 518, 31); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:04.213  7713  7713 D AndroidRuntime: Shutting down VM
+12-24 22:49:04.560  7732  7732 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:04.562  7732  7732 I AndroidRuntime: Using default boot image
+12-24 22:49:04.563  7732  7732 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:04.656  7732  7732 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:49:05.186  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:05.236  7732  7732 D AndroidRuntime: Shutting down VM
+12-24 22:49:05.703  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:06.662  7747  7747 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:06.667  7747  7747 I AndroidRuntime: Using default boot image
+12-24 22:49:06.667  7747  7747 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:06.861  7747  7747 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:07.479  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:08.373  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 22:49:08.417  7747  7747 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8f3d; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, -499); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:08.417  7747  7747 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@92fe; boundsInParent: Rect(0, 0 - 111, 80); boundsInScreen: Rect(21, 32 - 132, -398); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:08.420  7747  7747 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9a80; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 32 - 518, -247); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:08.420  7747  7747 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@b106; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 32 - 494, -109); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Belum ada pengingat. Isi yang pertama, nanti Rona yang mengingatkan.; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:08.491  7747  7747 D AndroidRuntime: Shutting down VM
+12-24 22:49:08.591  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:08.803  7766  7766 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:08.809  7766  7766 I AndroidRuntime: Using default boot image
+12-24 22:49:08.809  7766  7766 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:08.934  7766  7766 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:09.526  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 6 lines
+12-24 22:49:09.663  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:09.828  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:10.362  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 22:49:10.407  7766  7766 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8f4d; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, -499); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:10.407  7766  7766 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@930e; boundsInParent: Rect(0, 0 - 111, 80); boundsInScreen: Rect(21, 32 - 132, -398); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:10.413  7766  7766 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9a90; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 32 - 518, -247); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:10.413  7766  7766 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@b116; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 32 - 494, -109); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Belum ada pengingat. Isi yang pertama, nanti Rona yang mengingatkan.; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:49:10.469  7766  7766 D AndroidRuntime: Shutting down VM
+12-24 22:49:10.775  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:49:10.845  7785  7785 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:10.850  7785  7785 I AndroidRuntime: Using default boot image
+12-24 22:49:10.850  7785  7785 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:10.947  7785  7785 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:49:10.978  7785  7785 D AndroidRuntime: Shutting down VM
+12-24 22:49:11.420  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:11.825  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:12.039  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:12.452  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:12.610  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:13.640  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:49:13.861  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:14.093  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:14.310  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:14.333  7852  7852 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:14.336  7852  7852 I AndroidRuntime: Using default boot image
+12-24 22:49:14.336  7852  7852 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:14.530  7852  7852 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:49:14.634  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:15.155  7852  7852 D AndroidRuntime: Shutting down VM
+12-24 22:49:15.455  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:15.719  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:49:16.678  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 5 lines
+12-24 22:49:17.293  7880  7880 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:17.298  7880  7880 I AndroidRuntime: Using default boot image
+12-24 22:49:17.298  7880  7880 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:17.427  7880  7880 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 22:49:17.431  7880  7880 D AndroidRuntime: Shutting down VM
+12-24 22:49:19.856  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:49:20.140  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:20.728  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 6 lines
+12-24 22:49:22.539  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 18 lines
+12-24 22:49:22.782  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:23.060  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:24.304  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 14 lines
+12-24 22:49:24.536  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:24.696  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:25.702  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 13 lines
+12-24 22:49:25.972  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:27.545  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 19 lines
+12-24 22:49:27.887  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:28.160  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:28.681  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:28.690  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:30.088  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 18 lines
+12-24 22:49:31.228  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 8 lines
+12-24 22:49:31.496  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:33.021  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 18 lines
+12-24 22:49:33.781  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:49:33.928  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:34.177  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:35.623  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 22 lines
+12-24 22:49:36.033  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:36.234  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:36.761  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 22:49:37.065  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:37.234  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:37.888  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 8 lines
+12-24 22:49:39.457  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 19 lines
+12-24 22:49:39.740  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:41.019  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 16 lines
+12-24 22:49:42.883  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 21 lines
+12-24 22:49:46.639  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:47.747  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:49.437  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:49:49.473  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:52.513  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 27 lines
+12-24 22:49:52.763  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:52.966  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:53.934  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 17 lines
+12-24 22:49:54.178  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:54.348  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:54.917  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 8 lines
+12-24 22:49:55.158  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:49:55.362  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:49:55.768  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:49:55.777  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:49:56.193  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 6 lines
+12-24 22:49:56.522  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:49:59.758  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:50:02.443  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 26 lines
+12-24 22:50:02.703  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:50:02.872  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:50:03.139  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:50:03.337  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:50:05.503  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 30 lines
+12-24 22:50:05.834  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:50:06.256  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:50:07.526  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 15 lines
+12-24 22:50:07.746  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:50:08.660  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 22:50:08.852  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 22:50:09.009  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:50:09.374  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:50:09.617  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:50:09.823  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:50:11.371  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 20 lines
+12-24 22:50:11.538  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:50:13.487  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 19 lines
+12-24 22:50:13.989  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:50:14.185  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:50:15.382  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 11 lines
+12-24 22:50:16.254  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 22:50:17.542  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 6 lines
+12-24 22:50:17.786  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 22:50:17.935  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 22:50:18.882  4603  5264 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 14 lines
