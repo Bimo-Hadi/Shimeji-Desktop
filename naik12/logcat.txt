@@ -1,0 +1,430 @@
+12-24 22:46:39.291   431   440 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:39.292   431   440 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:39.293   431   440 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:39.390   343   343 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-24 22:46:39.394   343   343 I AndroidRuntime: Using default boot image
+12-24 22:46:39.394   343   343 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:46:53.382   894   894 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 22:46:53.711  1034  1095 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:53.712  1034  1095 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:53.714  1034  1095 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:53.830  1113  1146 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:53.831  1113  1146 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:53.832  1113  1146 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:54.061  1180  1217 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:54.062  1180  1217 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:54.063  1180  1217 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:54.539   826   826 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:54.539   826   826 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:54.541   826   826 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:46:54.555   826   826 E libEGL  : validate_display:538 error 3001 (EGL_NOT_INITIALIZED)
+12-24 22:46:57.178   552   749 D UntrustedWifiNetworkFactory: Registering NetworkFactory
+12-24 22:46:57.188   552   756 D ConnectivityService: Got NetworkProvider Messenger for UntrustedWifiNetworkFactory
+12-24 22:46:57.234   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=7, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:46:57.234   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:46:57.234   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=15, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:46:57.234   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1073 RequestorUid: 1073 RequestorPkg: com.google.android.networkstack] ]
+12-24 22:46:57.234   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.android.systemui] ]
+12-24 22:46:57.234   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=30, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1001 RequestorUid: 1001 RequestorPkg: com.android.phone] ]
+12-24 22:46:57.234   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=24, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.android.systemui] ]
+12-24 22:46:57.234   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=28, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1001 RequestorUid: 1001 RequestorPkg: com.android.phone] ]
+12-24 22:46:58.658   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=32, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:46:59.867  1705  1766 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:46:59.868  1705  1766 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:46:59.874  1705  1766 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:00.579   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=34, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10098 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:01.345   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=36, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10116 RequestorUid: 10116 RequestorPkg: com.google.android.inputmethod.latin] ]
+12-24 22:47:01.863   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:01.926   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:01.942   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:02.038   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=46, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:02.065  1089  2092 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:02.066  1089  2092 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:02.067  1089  2092 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:02.892   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=48, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10116 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:03.697   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:04.576   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=52, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:04.900   552   982 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:04.903   552   982 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:04.912   552   982 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:05.187  1807  2279 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:05.187  1807  2279 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:05.188   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=54, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:05.188   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=57, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:05.189  1807  2279 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:05.747   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=60, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:05.942  1279  2629 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:05.943  1279  2629 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:05.944  1279  2629 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:06.897   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 22:47:09.309  2384  2397 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:09.310  2384  2397 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:09.311  2384  2397 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:09.876   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=65, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:12.203   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=67, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:12.215   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=69, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10097 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:12.388  3209  3209 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:12.439  3209  3209 I AndroidRuntime: Using default boot image
+12-24 22:47:12.439  3209  3209 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:12.988  3209  3209 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-24 22:47:12.993  3209  3209 D AndroidRuntime: Shutting down VM
+12-24 22:47:13.967   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=71, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-24 22:47:19.092   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10095 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:20.171  3918  3943 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:20.181  3918  3943 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:20.182  3918  3943 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:20.236   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10145 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:20.310   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=78, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:20.443   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=80, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 22:47:21.135  3990  4023 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:21.136  3990  4023 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:21.137  3990  4023 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:21.747   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=82, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 10113 RequestorPkg: com.google.android.apps.maps] ]
+12-24 22:47:21.780   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=85, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 22:47:25.640  4186  4186 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:25.643  4186  4186 I AndroidRuntime: Using default boot image
+12-24 22:47:25.643  4186  4186 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:25.724  4186  4186 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:47:26.743  4186  4186 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@12c32; boundsInParent: Rect(0, 0 - 449, 42); boundsInScreen: Rect(45, 1068 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tanya Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:47:26.743  4186  4186 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@12ff3; boundsInParent: Rect(0, 0 - 449, 131); boundsInScreen: Rect(45, 1118 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Ketuk Rona dua kali, lalu ngomong atau ketik. Google Gemini yang menjawab, tulisannya muncul di balon Rona dan dibacakan. Bisa juga membuat pengingat, misalnya: ingatkan aku besok jam 9 ada seminar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:47:26.747  4186  4186 D AndroidRuntime: Shutting down VM
+12-24 22:47:27.322   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=88, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:27.329   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=90, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:28.025   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=92, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-24 22:47:28.901   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=95, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10117 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:28.964   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=97, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10117 RequestorUid: 10117 RequestorPkg: com.google.android.apps.photos] ]
+12-24 22:47:30.518   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=99, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:30.685   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:30.685   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:30.890   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:31.557   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10114 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:36.710   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:36.924   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:36.988   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:37.518   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:38.066  5190  5226 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:38.067  5190  5226 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:38.068  5190  5226 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:38.495   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 10113 RequestorPkg: com.google.android.apps.maps] ]
+12-24 22:47:38.558  5249  5271 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 22:47:41.613  5409  5425 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 22:47:46.074  5573  5573 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:46.081  5573  5573 I AndroidRuntime: Using default boot image
+12-24 22:47:46.081  5573  5573 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:46.240  5573  5573 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:47:56.871  5573  5573 D AndroidRuntime: Shutting down VM
+12-24 22:48:00.023  5790  5790 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:00.026  5790  5790 I AndroidRuntime: Using default boot image
+12-24 22:48:00.026  5790  5790 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:00.120  5790  5790 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:01.186  5790  5790 D AndroidRuntime: Shutting down VM
+12-24 22:48:02.183  5986  5986 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:02.185  5986  5986 I AndroidRuntime: Using default boot image
+12-24 22:48:02.185  5986  5986 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:02.281  5986  5986 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:03.397  5986  5986 D AndroidRuntime: Shutting down VM
+12-24 22:48:05.987  6200  6200 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:05.991  6200  6200 I AndroidRuntime: Using default boot image
+12-24 22:48:05.991  6200  6200 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:06.089  6200  6200 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:06.892   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=125, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 22:48:07.197  6200  6200 D AndroidRuntime: Shutting down VM
+12-24 22:48:09.836  6244  6244 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:09.840  6244  6244 I AndroidRuntime: Using default boot image
+12-24 22:48:09.840  6244  6244 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:09.959  6244  6244 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:10.174   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:48:10.225   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:48:10.231   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=132, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:48:10.409   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=135, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:48:11.110  6244  6244 D AndroidRuntime: Shutting down VM
+12-24 22:48:12.131  6436  6436 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:12.133  6436  6436 I AndroidRuntime: Using default boot image
+12-24 22:48:12.133  6436  6436 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:12.251  6436  6436 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:13.973  6436  6436 D AndroidRuntime: Shutting down VM
+12-24 22:48:14.152   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=137, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 22:48:14.976   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:48:15.117   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=141, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:48:15.119   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:48:16.977   552   791 W InputManager-JNI: Input channel object 'b3fa353 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-24 22:48:16.990   552  2049 W InputManager-JNI: Input channel object '9f6d9bc Rona 1 (client)' was disposed without first being removed with the input manager!
+12-24 22:48:17.012   552   742 W InputManager-JNI: Input channel object 'e7804f2 Rona 2 (client)' was disposed without first being removed with the input manager!
+12-24 22:48:17.045   552   791 W InputManager-JNI: Input channel object '95df8d8 Rona 3 (client)' was disposed without first being removed with the input manager!
+12-24 22:48:17.047   552  2044 W InputManager-JNI: Input channel object '925ca84 Rona 4 (client)' was disposed without first being removed with the input manager!
+12-24 22:48:17.055   552   742 W InputManager-JNI: Input channel object '8770af0 Rona 5 (client)' was disposed without first being removed with the input manager!
+12-24 22:48:17.147   552  1908 W InputManager-JNI: Input channel object 'a68f39e Rona intip (client)' was disposed without first being removed with the input manager!
+12-24 22:48:19.334  6707  6707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:19.336  6707  6707 I AndroidRuntime: Using default boot image
+12-24 22:48:19.336  6707  6707 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:19.415  6707  6707 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:20.473  6707  6707 D AndroidRuntime: Shutting down VM
+12-24 22:48:23.223  6798  6798 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:23.225  6798  6798 I AndroidRuntime: Using default boot image
+12-24 22:48:23.225  6798  6798 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:23.300  6798  6798 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:24.323  6798  6798 D AndroidRuntime: Shutting down VM
+12-24 22:48:26.927  6832  6832 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:26.928  6832  6832 I AndroidRuntime: Using default boot image
+12-24 22:48:26.929  6832  6832 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:26.979  6832  6832 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:27.991  6832  6832 D AndroidRuntime: Shutting down VM
+12-24 22:48:30.599  6882  6882 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:30.601  6882  6882 I AndroidRuntime: Using default boot image
+12-24 22:48:30.601  6882  6882 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:30.653  6882  6882 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:31.667  6882  6882 D AndroidRuntime: Shutting down VM
+12-24 22:48:32.645   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10108 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:48:34.535  7060  7060 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:34.537  7060  7060 I AndroidRuntime: Using default boot image
+12-24 22:48:34.537  7060  7060 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:34.609  7060  7060 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:35.655  7060  7060 D AndroidRuntime: Shutting down VM
+12-24 22:48:38.162  7082  7082 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:38.164  7082  7082 I AndroidRuntime: Using default boot image
+12-24 22:48:38.164  7082  7082 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:38.216  7082  7082 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:39.227  7082  7082 D AndroidRuntime: Shutting down VM
+12-24 22:48:41.614  7102  7102 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:41.616  7102  7102 I AndroidRuntime: Using default boot image
+12-24 22:48:41.616  7102  7102 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:41.668  7102  7102 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:42.682  7102  7102 D AndroidRuntime: Shutting down VM
+12-24 22:48:48.252  7126  7126 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:48.254  7126  7126 I AndroidRuntime: Using default boot image
+12-24 22:48:48.254  7126  7126 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:48.306  7126  7126 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:49.318  7126  7126 D AndroidRuntime: Shutting down VM
+12-24 22:48:52.142  7152  7152 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:52.144  7152  7152 I AndroidRuntime: Using default boot image
+12-24 22:48:52.144  7152  7152 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:52.197  7152  7152 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:53.217  7152  7152 D AndroidRuntime: Shutting down VM
+12-24 22:48:55.783  7180  7180 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:55.785  7180  7180 I AndroidRuntime: Using default boot image
+12-24 22:48:55.785  7180  7180 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:55.837  7180  7180 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:48:56.851  7180  7180 D AndroidRuntime: Shutting down VM
+12-24 22:48:59.413  7205  7205 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:48:59.415  7205  7205 I AndroidRuntime: Using default boot image
+12-24 22:48:59.415  7205  7205 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:48:59.469  7205  7205 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:00.493  7205  7205 D AndroidRuntime: Shutting down VM
+12-24 22:49:03.039  7230  7230 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:03.041  7230  7230 I AndroidRuntime: Using default boot image
+12-24 22:49:03.041  7230  7230 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:03.094  7230  7230 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:04.121  7230  7230 D AndroidRuntime: Shutting down VM
+12-24 22:49:06.699  7255  7255 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:06.701  7255  7255 I AndroidRuntime: Using default boot image
+12-24 22:49:06.701  7255  7255 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:06.753  7255  7255 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:07.770  7255  7255 D AndroidRuntime: Shutting down VM
+12-24 22:49:10.369  7302  7302 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:10.371  7302  7302 I AndroidRuntime: Using default boot image
+12-24 22:49:10.371  7302  7302 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:10.424  7302  7302 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:11.442  7302  7302 D AndroidRuntime: Shutting down VM
+12-24 22:49:13.995  7345  7345 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:13.997  7345  7345 I AndroidRuntime: Using default boot image
+12-24 22:49:13.997  7345  7345 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:14.048  7345  7345 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:15.066  7345  7345 D AndroidRuntime: Shutting down VM
+12-24 22:49:17.604  7370  7370 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:17.606  7370  7370 I AndroidRuntime: Using default boot image
+12-24 22:49:17.606  7370  7370 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:17.657  7370  7370 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:18.673  7370  7370 D AndroidRuntime: Shutting down VM
+12-24 22:49:21.224  7395  7395 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:21.225  7395  7395 I AndroidRuntime: Using default boot image
+12-24 22:49:21.225  7395  7395 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:21.278  7395  7395 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:22.299  7395  7395 D AndroidRuntime: Shutting down VM
+12-24 22:49:24.866  7420  7420 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:24.868  7420  7420 I AndroidRuntime: Using default boot image
+12-24 22:49:24.868  7420  7420 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:24.922  7420  7420 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:25.936  7420  7420 D AndroidRuntime: Shutting down VM
+12-24 22:49:28.547  7446  7446 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:28.548  7446  7446 I AndroidRuntime: Using default boot image
+12-24 22:49:28.549  7446  7446 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:28.600  7446  7446 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:29.618  7446  7446 D AndroidRuntime: Shutting down VM
+12-24 22:49:32.164  7471  7471 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:32.166  7471  7471 I AndroidRuntime: Using default boot image
+12-24 22:49:32.166  7471  7471 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:32.218  7471  7471 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:33.240  7471  7471 D AndroidRuntime: Shutting down VM
+12-24 22:49:35.791  7516  7516 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:35.793  7516  7516 I AndroidRuntime: Using default boot image
+12-24 22:49:35.793  7516  7516 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:35.846  7516  7516 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:36.861  7516  7516 D AndroidRuntime: Shutting down VM
+12-24 22:49:39.437  7580  7580 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:39.439  7580  7580 I AndroidRuntime: Using default boot image
+12-24 22:49:39.439  7580  7580 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:39.491  7580  7580 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:40.505  7580  7580 D AndroidRuntime: Shutting down VM
+12-24 22:49:42.895  7601  7601 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:42.897  7601  7601 I AndroidRuntime: Using default boot image
+12-24 22:49:42.897  7601  7601 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:42.950  7601  7601 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:43.964  7601  7601 D AndroidRuntime: Shutting down VM
+12-24 22:49:46.354  7621  7621 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:49:46.355  7621  7621 I AndroidRuntime: Using default boot image
+12-24 22:49:46.355  7621  7621 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:49:46.407  7621  7621 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:49:47.420  7621  7621 D AndroidRuntime: Shutting down VM
+12-24 22:50:08.711  7705  7787 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:50:08.716  7705  7787 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:50:08.717  7705  7787 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:50:14.867  7807  7807 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:50:14.869  7807  7807 I AndroidRuntime: Using default boot image
+12-24 22:50:14.869  7807  7807 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:50:14.923  7807  7807 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:50:15.938  7807  7807 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13c7d; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:50:15.938  7807  7807 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1403e; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:50:15.942  7807  7807 D AndroidRuntime: Shutting down VM
+12-24 22:50:16.832  7829  7829 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:50:16.833  7829  7829 I AndroidRuntime: Using default boot image
+12-24 22:50:16.833  7829  7829 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:50:16.884  7829  7829 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:50:17.898  7829  7829 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13c86; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:50:17.899  7829  7829 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@14047; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:50:17.901  7829  7829 D AndroidRuntime: Shutting down VM
+12-24 22:50:27.845  7865  7865 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:50:27.848  7865  7865 I AndroidRuntime: Using default boot image
+12-24 22:50:27.848  7865  7865 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:50:27.929  7865  7865 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:50:28.954  7865  7865 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13c89; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1096 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:50:28.954  7865  7865 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1404a; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1112 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:50:28.958  7865  7865 D AndroidRuntime: Shutting down VM
+12-24 22:50:30.568  7890  7890 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:50:30.570  7890  7890 I AndroidRuntime: Using default boot image
+12-24 22:50:30.571  7890  7890 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:50:30.674  7890  7890 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:50:31.751  7890  7890 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13c9f; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1096 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:50:31.752  7890  7890 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@14060; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1112 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:50:31.766  7890  7890 D AndroidRuntime: Shutting down VM
+12-24 22:50:38.860   552   665 I WindowManager: ANR in io.github.bimohadi.rona/io.github.bimohadi.rona.Utama. Reason:f6667b4 io.github.bimohadi.rona/io.github.bimohadi.rona.Utama (server) is not responding. Waited 5005ms for MotionEvent(deviceId=-1, eventTime=244343000000, source=0x00001002, displayId=0, action=MOVE, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 809.3)]), policyFlags=0x6b000000
+12-24 22:50:42.532  7971  7971 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:50:42.534  7971  7971 I AndroidRuntime: Using default boot image
+12-24 22:50:42.534  7971  7971 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:50:42.663  7971  7971 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:50:42.877   552  7919 E ActivityManager: ANR in io.github.bimohadi.rona (io.github.bimohadi.rona/.Utama)
+12-24 22:50:42.877   552  7919 E ActivityManager:     101% 7856/Rona: 0% user + 101% kernel
+12-24 22:50:42.985   552  1770 I WindowManager: WIN DEATH: Window{2480cff u0 Rona 2}
+12-24 22:50:42.985   552  1770 W InputManager-JNI: Input channel object '2480cff Rona 2 (client)' was disposed without first being removed with the input manager!
+12-24 22:50:42.986   552  2048 I WindowManager: WIN DEATH: Window{b9a7a1b u0 Rona 3}
+12-24 22:50:42.986   552  2048 W InputManager-JNI: Input channel object 'b9a7a1b Rona 3 (client)' was disposed without first being removed with the input manager!
+12-24 22:50:42.994   552   586 I WindowManager: WIN DEATH: Window{4dc9cf7 u0 Rona 4}
+12-24 22:50:42.994   552   586 W InputManager-JNI: Input channel object '4dc9cf7 Rona 4 (client)' was disposed without first being removed with the input manager!
+12-24 22:50:42.994   552  2044 I WindowManager: WIN DEATH: Window{a5363da u0 Rona intip}
+12-24 22:50:42.995   552  2044 W InputManager-JNI: Input channel object 'a5363da Rona intip (client)' was disposed without first being removed with the input manager!
+12-24 22:50:42.997   552  2043 I WindowManager: WIN DEATH: Window{ab41193 u0 Rona 5}
+12-24 22:50:42.997   552  2043 W InputManager-JNI: Input channel object 'ab41193 Rona 5 (client)' was disposed without first being removed with the input manager!
+12-24 22:50:42.998   552  2041 I WindowManager: WIN DEATH: Window{628a407 u0 Rona 0}
+12-24 22:50:42.998   552  2041 W InputManager-JNI: Input channel object '628a407 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-24 22:50:43.001   552   742 I WindowManager: WIN DEATH: Window{2a179a3 u0 Rona 1}
+12-24 22:50:43.001   552   742 W InputManager-JNI: Input channel object '2a179a3 Rona 1 (client)' was disposed without first being removed with the input manager!
+12-24 22:50:44.120  8003  8021 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:50:44.121  8003  8021 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:50:44.133  8003  8021 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:50:45.907  7971  7971 D AndroidRuntime: Shutting down VM
+12-24 22:50:51.843   552   665 I WindowManager: ANR in com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity. Reason:1b130d1 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (server) is not responding. Waited 5001ms for MotionEvent(deviceId=-1, eventTime=257335000000, source=0x00001002, displayId=0, action=MOVE, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 829.4)]), policyFlags=0x6b000000
+12-24 22:50:53.693   552  8040 E ActivityManager: ANR in com.google.android.apps.nexuslauncher (com.google.android.apps.nexuslauncher/.NexusLauncherActivity)
+12-24 22:50:53.693   552  8040 E ActivityManager:     96% 8021/Rona: 0% user + 96% kernel
+12-24 22:50:54.042  8097  8129 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:50:54.043  8097  8129 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:50:54.044  8097  8129 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:50:55.061  8131  8131 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:50:55.063  8131  8131 I AndroidRuntime: Using default boot image
+12-24 22:50:55.063  8131  8131 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:50:55.217  8131  8131 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:50:59.304  8131  8131 D AndroidRuntime: Shutting down VM
+12-24 22:51:02.545   552   665 I WindowManager: ANR in com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity. Reason:8216943 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (server) is not responding. Waited 5002ms for FocusEvent(hasFocus=false)
+12-24 22:51:05.961   552   665 I WindowManager: ANR in com.android.systemui.ImageWallpaper. Reason:eb5c183 com.android.systemui.ImageWallpaper (server) is not responding. Waited 5002ms for MotionEvent(deviceId=-1, eventTime=271439000000, source=0x00001002, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 864.0)]), policyFlags=0x6b000000
+12-24 22:51:05.981   552   665 I WindowManager: ANR in NavigationBar0. Reason:bac7d9f NavigationBar0 (server) is not responding. Waited 5031ms for MotionEvent(deviceId=-1, eventTime=271439000000, source=0x00001002, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 864.0)]), policyFlags=0x6b000000
+12-24 22:51:09.672   552  8175 E ActivityManager: ANR in com.google.android.apps.nexuslauncher (com.google.android.apps.nexuslauncher/.NexusLauncherActivity)
+12-24 22:51:09.672   552  8175 E ActivityManager:     101% 8021/Rona: 0% user + 101% kernel
+12-24 22:51:09.835  8245  8245 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:09.838  8245  8245 I AndroidRuntime: Using default boot image
+12-24 22:51:09.838  8245  8245 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:09.866  8244  8269 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:51:09.867  8244  8269 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:51:09.868  8244  8269 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:51:09.927  8245  8245 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:10.963  8245  8245 D AndroidRuntime: Shutting down VM
+12-24 22:51:12.833   552  8175 E ActivityManager: ANR in com.android.systemui
+12-24 22:51:12.833   552  8175 E ActivityManager:     75% 8021/Rona: 4.6% user + 70% kernel
+12-24 22:51:13.797  8399  8399 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:13.800  8399  8399 I AndroidRuntime: Using default boot image
+12-24 22:51:13.800  8399  8399 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:13.915  8399  8399 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:14.135   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.android.systemui] ]
+12-24 22:51:14.157   552   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.android.systemui] ]
+12-24 22:51:14.719  8374  8396 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:51:14.720  8374  8396 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:51:14.721  8374  8396 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:51:15.274  8399  8399 D AndroidRuntime: Shutting down VM
+12-24 22:51:15.339  8399  8475 I AndroidRuntime: NOTE: attach of thread 'Binder:8399_3' failed
+12-24 22:51:18.223  8501  8501 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:18.231  8501  8501 I AndroidRuntime: Using default boot image
+12-24 22:51:18.233  8501  8501 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:18.347  8501  8501 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:20.671  8501  8501 D AndroidRuntime: Shutting down VM
+12-24 22:51:24.208  8529  8529 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:24.210  8529  8529 I AndroidRuntime: Using default boot image
+12-24 22:51:24.210  8529  8529 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:24.291  8529  8529 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:25.344  8529  8529 D AndroidRuntime: Shutting down VM
+12-24 22:51:28.279  8553  8553 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:28.285  8553  8553 I AndroidRuntime: Using default boot image
+12-24 22:51:28.285  8553  8553 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:28.419  8553  8553 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:29.449  8553  8553 D AndroidRuntime: Shutting down VM
+12-24 22:51:32.577  8585  8585 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:32.580  8585  8585 I AndroidRuntime: Using default boot image
+12-24 22:51:32.581  8585  8585 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:32.653  8585  8585 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:33.699  8585  8585 D AndroidRuntime: Shutting down VM
+12-24 22:51:36.819  8613  8613 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:36.823  8613  8613 I AndroidRuntime: Using default boot image
+12-24 22:51:36.823  8613  8613 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:36.895  8613  8613 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:37.933  8613  8613 D AndroidRuntime: Shutting down VM
+12-24 22:51:40.861  8637  8637 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:40.865  8637  8637 I AndroidRuntime: Using default boot image
+12-24 22:51:40.865  8637  8637 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:40.955  8637  8637 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:41.983  8637  8637 D AndroidRuntime: Shutting down VM
+12-24 22:51:45.179  8669  8669 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:45.181  8669  8669 I AndroidRuntime: Using default boot image
+12-24 22:51:45.181  8669  8669 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:45.280  8669  8669 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:46.313  8669  8669 D AndroidRuntime: Shutting down VM
+12-24 22:51:49.119  8714  8714 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:49.121  8714  8714 I AndroidRuntime: Using default boot image
+12-24 22:51:49.121  8714  8714 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:49.193  8714  8714 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:50.250  8714  8714 D AndroidRuntime: Shutting down VM
+12-24 22:51:53.398  8738  8738 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:53.401  8738  8738 I AndroidRuntime: Using default boot image
+12-24 22:51:53.401  8738  8738 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:53.514  8738  8738 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:54.535  8738  8738 D AndroidRuntime: Shutting down VM
+12-24 22:51:57.427  8770  8770 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:51:57.429  8770  8770 I AndroidRuntime: Using default boot image
+12-24 22:51:57.429  8770  8770 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:51:57.514  8770  8770 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:51:58.594  8770  8770 D AndroidRuntime: Shutting down VM
+12-24 22:52:01.498  8795  8795 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:52:01.503  8795  8795 I AndroidRuntime: Using default boot image
+12-24 22:52:01.505  8795  8795 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:52:01.592  8795  8795 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:52:03.674  8795  8795 D AndroidRuntime: Shutting down VM
+12-24 22:52:07.262  8824  8824 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:52:07.265  8824  8824 I AndroidRuntime: Using default boot image
+12-24 22:52:07.265  8824  8824 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:52:07.361  8824  8824 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:52:08.484  8824  8824 D AndroidRuntime: Shutting down VM
