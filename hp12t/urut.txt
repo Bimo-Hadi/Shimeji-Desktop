@@ -1,0 +1,82 @@
+Success
+Success
+[19:43:25] ketuk 'Tampilkan Rona' di 269 600
+[19:44:20] 12-24 19:44:18.923  3329  3329 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 0
+[19:44:46] foto 01_pasang_kunci
+[19:44:48] ketuk 'Tempel kuncinya' di 269 706
+[19:44:58] foto 01b_mengisi_kunci
+[19:45:10] ketuk 'Simpan' di 385 670
+[19:45:14] foto 02_kunci_salah
+[19:45:16] ketuk '•' di 269 593
+[19:45:35] ketuk 'Simpan' di 385 475
+[19:45:38] foto 03_kunci_cocok
+[19:45:40] 12-24 19:45:38.364  3329  3329 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 0
+[19:45:40] KUNCI TIDAK TERSIMPAN LEWAT HALAMAN
+[19:45:41] 12-24 19:45:39.897  3329  3329 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[19:45:44] 12-24 19:45:41.386  3329  3329 I RonaUji : simpanan ok=[] lihat={} alarm=-1798141541 aktif=true layanan=true
+[19:45:49] ketuk dua kali di 270 1020
+[19:46:16] TIDAK TERCAPAI: dengar
+[19:46:18] foto 04_mendengarkan
+[19:46:45] TIDAK TERCAPAI: pikir
+[19:46:46] foto 05_berpikir
+[19:46:47] foto 06_menjawab
+[19:46:51] foto 07_menjawab2
+[19:46:52] foto 08_selesai
+[19:46:55] ketuk dua kali di 270 1020
+[19:47:04] foto 09_panjang
+[19:47:05] panjang: Flow cytometry itu cara menghitung dan memilah sel satu per satu. Selnya dialirkan melewati laser, lalu cahaya yang dipantulkan dibaca
+[19:47:11] foto 10_panjang2
+[19:47:12] ketuk balon di 270 841
+[19:47:14] foto 11_ditutup
+[19:47:22] foto 12_ketik
+[19:47:31] foto 13_ketik_isi
+[19:47:39] foto 14_jawab_ketikan
+[19:47:57] ketuk dua kali di 270 1020
+[19:48:07] foto 15_flash_habis
+[19:48:08] flashhabis: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[19:48:23] ketuk dua kali di 270 1020
+[19:48:33] foto 16_suara_habis
+[19:48:34] suarahabis: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[19:48:51] ketuk dua kali di 270 1020
+[19:49:03] foto 17_pikir
+[19:49:04] pikirsalah: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[19:49:19] ketuk dua kali di 270 1020
+[19:49:29] foto 18_semua_habis
+[19:49:30] semuahabis: Jatah gratis Gemini hari ini habis. Besok siang penuh lagi.
+[19:49:53] ketuk dua kali di 270 1020
+[19:50:02] foto 19_tanpa_internet
+[19:50:03] baik: Jatah gratis Gemini hari ini habis. Besok siang penuh lagi.
+[19:50:33] ketuk dua kali di 602 492
+[19:51:41] TIDAK TERCAPAI: dengar
+[19:51:43] foto 20_miring_dengar
+[19:51:44] foto 21_miring_jawab
+[19:51:55] ketuk dua kali di 270 1020
+[19:52:30] TIDAK TERCAPAI: dengar
+[19:52:34] ditutup dengan ketukan di luar: duduk, kartu 0
+[19:52:37] foto 22_menu
+GET /v1beta/models?pageSize=1 kunci 21 huruf
+POST gemini-3.8-flash generateContent 22577 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5588 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode panjang Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23140 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 489 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 243 huruf, bentuk BENAR
+POST gemini-3.8-flash generateContent 6779 byte | giliran 5, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], tulisan 'apa itu ELISA'
+POST gemini-3.8-flash-tts streamGenerateContent 489 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 243 huruf, bentuk BENAR
+--- mode flashhabis Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23928 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.5-flash-lite generateContent 23928 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode suarahabis Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 24187 byte | giliran 9, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+POST gemini-3.8-flash-lite-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode pikirsalah Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 24446 byte | giliran 11, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.5-flash-lite generateContent 24405 byte | giliran 11, pikir None, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+--- mode semuahabis Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 24705 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-flash-latest generateContent 24705 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-flash-lite-latest generateContent 24705 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 5891 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+--- mode panjang Seminar proposal skripsi
+[19:52:42] pulih sendiri: pulih 0
+[19:52:43] selesai, galat: 0, tersangka: 
