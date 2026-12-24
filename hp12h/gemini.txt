@@ -1,0 +1,22 @@
+--- live simpan:Skripsi Bimo tentang exosome
+--- live simpan:Bimo magang di ProSTEM
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4298 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.32 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f1 {"result": "berhasil diingat, nomornya i1"}
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.45 detik, mode simpan
+--- live lupa:prostem
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f2 {"result": "berhasil: itu memang sudah kamu ingat, nomornya i1"}
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 3: suara 3.58 detik, diterima selama 3.21 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 1} -> f3 {"result": "berhasil dilupakan"}
+LIVE dijawab: Oke, sudah kulupakan.
+LIVE giliran 4: suara 3.58 detik, diterima selama 3.30 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 1} -> f4 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+POST gemini-3.8-flash generateContent 6914 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 6152 huruf, pengingat 0 baris, ingatan [], tulisan 'inget ya, aku suka matcha'
+LIVE putus: BrokenPipeError(32, 'Broken pipe')
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4817 huruf, ingatan []
+LIVE giliran 1: tulisan 'inget ya, dospemku Pak Rizal', mode lupa
+LIVE tugas hapus_ingatan {"nomor": 1} -> f1 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
