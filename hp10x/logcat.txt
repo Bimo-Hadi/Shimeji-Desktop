@@ -1,0 +1,500 @@
+12-24 14:40:52.571  1960  2065 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10120] ] with score 60 and serial -1
+12-24 14:40:55.183  1960  2065 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=20, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10145] ] with score 60 and serial -1
+12-24 14:40:57.474  4417  4417 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:40:57.476  4417  4417 I AndroidRuntime: Using default boot image
+12-24 14:40:57.482  4417  4417 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:40:57.661  4417  4417 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:40:57.671  4417  4417 D AndroidRuntime: Shutting down VM
+12-24 14:40:58.606  2353  4335 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:40:58.655  2353  4335 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:40:58.658  2353  4335 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:40:58.683  2353  4335 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:40:59.395  4498  4522 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:40:59.398  4498  4522 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:40:59.408  4498  4522 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:40:59.449  4498  4522 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:41:00.157  4443  4461 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:41:00.204  4443  4461 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:41:00.205  4443  4461 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:41:00.206  4443  4461 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:41:03.060  4584  4584 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:03.076  4584  4584 I AndroidRuntime: Using default boot image
+12-24 14:41:03.077  4584  4584 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:41:03.233  4584  4584 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:41:04.383  4584  4584 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@18a0c; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 1808 - 494, 1137); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Jatah suara Gemini gratis terbatas tiap hari. Kalau habis, Rona memakai suara HP.; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 14:41:04.388  4584  4584 D AndroidRuntime: Shutting down VM
+12-24 14:41:04.744  4642  4642 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:04.749  4642  4642 I AndroidRuntime: Using default boot image
+12-24 14:41:04.750  4642  4642 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:41:04.851  4642  4642 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:04.863  4642  4642 D AndroidRuntime: Shutting down VM
+12-24 14:41:06.285  4498  4660 I RonaUji : GERAK datang
+12-24 14:41:18.621  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 14:41:19.457  4786  4812 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:41:19.488  4786  4812 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:41:19.489  4786  4812 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:41:19.490  4786  4812 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:41:20.045  1960  4817 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:41:20.154  1960  4817 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:41:20.165  1960  4817 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:41:20.166  1960  4817 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:41:33.415  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:41:38.725  4498  4660 I RonaUji : GERAK gerak
+12-24 14:41:48.360  4498  4660 I RonaUji : hasil 0
+12-24 14:41:48.360  4498  4660 I RonaUji : GERAK diam
+12-24 14:42:07.450  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:42:09.768  5549  5549 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:09.770  5549  5549 I AndroidRuntime: Using default boot image
+12-24 14:42:09.770  5549  5549 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:42:09.934  5549  5549 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:10.181  5549  5549 D AndroidRuntime: Shutting down VM
+12-24 14:42:10.600  4498  4660 I RonaUji : GERAK bleh
+12-24 14:42:13.926  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:42:16.117  5592  5592 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:16.137  5592  5592 I AndroidRuntime: Using default boot image
+12-24 14:42:16.138  5592  5592 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:42:16.323  5592  5592 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:16.414  5592  5592 D AndroidRuntime: Shutting down VM
+12-24 14:42:16.639  4498  4660 I RonaUji : GERAK lompat
+12-24 14:42:17.583  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:42:21.970  4498  4660 I RonaUji : GERAK intipKursor
+12-24 14:42:28.871  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 14:42:29.616  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:42:29.686  5941  5974 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:42:29.799  5941  5974 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:42:29.800  5941  5974 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:42:29.801  5941  5974 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:42:32.627  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 14:42:39.272  4498  4660 I RonaUji : GERAK v_kibas
+12-24 14:42:47.679  1960  2065 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10145] ] with score 60 and serial -1
+12-24 14:42:49.556  6607  6739 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:42:49.634  6607  6739 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:42:49.638  6607  6739 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:42:49.649  6607  6739 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:42:50.467  1960  2065 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=24, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10145] ] with score 60 and serial -1
+12-24 14:42:51.065  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:42:52.205  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:42:53.123  6911  6941 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:42:53.566  6911  6941 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:42:53.567  6911  6941 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:42:53.568  6911  6941 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:42:54.592  6966  6966 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:54.618  6966  6966 I AndroidRuntime: Using default boot image
+12-24 14:42:54.618  6966  6966 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:42:55.035  6966  6966 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:55.066  6966  6966 D AndroidRuntime: Shutting down VM
+12-24 14:42:55.438  4498  4660 I RonaUji : GERAK bleh
+12-24 14:43:00.880  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:43:00.884  4498  4660 I RonaUji : GERAK gerak
+12-24 14:43:01.349  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:43:06.413  4498  4660 I RonaUji : hasil 0
+12-24 14:43:06.413  4498  4660 I RonaUji : GERAK diam
+12-24 14:43:20.483  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:22.841  7156  7156 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:22.858  7156  7156 I AndroidRuntime: Using default boot image
+12-24 14:43:22.858  7156  7156 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:23.225  7156  7156 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:23.228  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:23.232  7156  7156 D AndroidRuntime: Shutting down VM
+12-24 14:43:23.630  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:25.920  7202  7202 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:25.921  7202  7202 I AndroidRuntime: Using default boot image
+12-24 14:43:25.922  7202  7202 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:26.071  7202  7202 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:26.087  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:26.091  7202  7202 D AndroidRuntime: Shutting down VM
+12-24 14:43:26.702  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:28.472  7240  7240 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:28.474  7240  7240 I AndroidRuntime: Using default boot image
+12-24 14:43:28.474  7240  7240 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:28.551  7240  7240 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:28.556  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:28.558  7240  7240 D AndroidRuntime: Shutting down VM
+12-24 14:43:29.010  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:30.874  7269  7269 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:30.876  7269  7269 I AndroidRuntime: Using default boot image
+12-24 14:43:30.877  7269  7269 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:30.961  7269  7269 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:30.967  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:30.976  7269  7269 D AndroidRuntime: Shutting down VM
+12-24 14:43:31.451  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:31.877  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:43:32.524  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 14:43:32.757  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 14:43:33.456  7292  7292 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:33.457  7292  7292 I AndroidRuntime: Using default boot image
+12-24 14:43:33.457  7292  7292 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:33.539  7292  7292 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:33.546  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:33.554  7292  7292 D AndroidRuntime: Shutting down VM
+12-24 14:43:39.269  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 14:43:39.739  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:43:40.176  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:43:40.752  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:43:40.757  4498  4660 I RonaUji : GERAK lambai
+12-24 14:43:40.757  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:41.002  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 14:43:41.338  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 14:43:41.670  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:43:42.605  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 14:43:42.814  7372  7372 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:42.819  7372  7372 I AndroidRuntime: Using default boot image
+12-24 14:43:42.819  7372  7372 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:42.933  7372  7372 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:42.936  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:42.947  7372  7372 D AndroidRuntime: Shutting down VM
+12-24 14:43:43.153  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:43:43.435  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:43.873  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 14:43:45.465  7395  7395 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:45.466  7395  7395 I AndroidRuntime: Using default boot image
+12-24 14:43:45.467  7395  7395 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:45.543  7395  7395 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:45.553  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:45.559  7395  7395 D AndroidRuntime: Shutting down VM
+12-24 14:43:46.048  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:48.086  7419  7419 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:48.088  7419  7419 I AndroidRuntime: Using default boot image
+12-24 14:43:48.089  7419  7419 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:48.223  7419  7419 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:48.226  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:48.230  7419  7419 D AndroidRuntime: Shutting down VM
+12-24 14:43:48.750  4498  4660 I RonaUji : GERAK campur
+12-24 14:43:48.897  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:50.858  7450  7450 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:50.860  7450  7450 I AndroidRuntime: Using default boot image
+12-24 14:43:50.861  7450  7450 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:50.969  7450  7450 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:50.980  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:50.983  7450  7450 D AndroidRuntime: Shutting down VM
+12-24 14:43:51.084  7450  7462 I AndroidRuntime: NOTE: attach of thread 'Binder:7450_1' failed
+12-24 14:43:51.616  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:53.427  7472  7472 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:53.429  7472  7472 I AndroidRuntime: Using default boot image
+12-24 14:43:53.430  7472  7472 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:53.537  7472  7472 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:53.541  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:53.542  7472  7472 D AndroidRuntime: Shutting down VM
+12-24 14:43:53.961  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:56.049  7495  7495 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:56.051  7495  7495 I AndroidRuntime: Using default boot image
+12-24 14:43:56.052  7495  7495 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:56.162  7495  7495 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:56.166  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:56.169  7495  7495 D AndroidRuntime: Shutting down VM
+12-24 14:43:56.671  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:43:56.671  4498  4660 I RonaUji : GERAK jam
+12-24 14:43:58.683  7523  7523 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:58.684  7523  7523 I AndroidRuntime: Using default boot image
+12-24 14:43:58.685  7523  7523 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:43:58.762  7523  7523 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:58.795  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:43:58.799  7523  7523 D AndroidRuntime: Shutting down VM
+12-24 14:43:59.283  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:01.314  7547  7547 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:01.330  7547  7547 I AndroidRuntime: Using default boot image
+12-24 14:44:01.331  7547  7547 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:01.426  7547  7547 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:01.447  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:01.451  7547  7547 D AndroidRuntime: Shutting down VM
+12-24 14:44:01.871  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:03.833  7571  7571 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:03.835  7571  7571 I AndroidRuntime: Using default boot image
+12-24 14:44:03.835  7571  7571 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:04.023  7571  7571 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:04.038  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:04.041  7571  7571 D AndroidRuntime: Shutting down VM
+12-24 14:44:04.538  4498  4660 I RonaUji : GERAK set
+12-24 14:44:04.665  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:05.174  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:05.930  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 6 lines
+12-24 14:44:06.580  7599  7599 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:06.581  7599  7599 I AndroidRuntime: Using default boot image
+12-24 14:44:06.581  7599  7599 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:06.666  7599  7599 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:06.672  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:06.681  7599  7599 D AndroidRuntime: Shutting down VM
+12-24 14:44:07.061  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:07.455  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 5 lines
+12-24 14:44:09.107  7625  7625 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:09.112  7625  7625 I AndroidRuntime: Using default boot image
+12-24 14:44:09.112  7625  7625 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:09.207  7625  7625 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:09.211  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:09.215  7625  7625 D AndroidRuntime: Shutting down VM
+12-24 14:44:09.719  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:10.489  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:11.415  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 14:44:11.700  7649  7649 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:11.703  7649  7649 I AndroidRuntime: Using default boot image
+12-24 14:44:11.703  7649  7649 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:11.798  7649  7649 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:11.806  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:11.808  7649  7649 D AndroidRuntime: Shutting down VM
+12-24 14:44:12.385  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:12.395  4498  4660 I RonaUji : GERAK gerak
+12-24 14:44:12.396  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:12.656  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 14:44:14.071  7677  7677 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:14.084  7677  7677 I AndroidRuntime: Using default boot image
+12-24 14:44:14.084  7677  7677 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:14.251  7677  7677 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:14.266  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:14.267  7677  7677 D AndroidRuntime: Shutting down VM
+12-24 14:44:14.726  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:16.646  7701  7701 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:16.652  7701  7701 I AndroidRuntime: Using default boot image
+12-24 14:44:16.655  7701  7701 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:16.768  7701  7701 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:16.773  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:16.777  7701  7701 D AndroidRuntime: Shutting down VM
+12-24 14:44:17.300  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:19.376  7726  7726 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:19.378  7726  7726 I AndroidRuntime: Using default boot image
+12-24 14:44:19.378  7726  7726 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:19.493  7726  7726 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:19.516  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:19.523  7726  7726 D AndroidRuntime: Shutting down VM
+12-24 14:44:20.006  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:20.006  4498  4660 I RonaUji : GERAK jam
+12-24 14:44:21.967  7754  7754 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:21.969  7754  7754 I AndroidRuntime: Using default boot image
+12-24 14:44:21.969  7754  7754 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:22.055  7754  7754 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:22.062  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:22.069  7754  7754 D AndroidRuntime: Shutting down VM
+12-24 14:44:22.546  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:24.645  7777  7777 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:24.647  7777  7777 I AndroidRuntime: Using default boot image
+12-24 14:44:24.648  7777  7777 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:24.733  7777  7777 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:24.739  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:24.753  7777  7777 D AndroidRuntime: Shutting down VM
+12-24 14:44:25.224  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:27.169  7800  7800 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:27.172  7800  7800 I AndroidRuntime: Using default boot image
+12-24 14:44:27.173  7800  7800 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:27.305  7800  7800 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:27.341  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:27.346  7800  7800 D AndroidRuntime: Shutting down VM
+12-24 14:44:27.837  4498  4660 I RonaUji : GERAK jelajah
+12-24 14:44:27.837  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:28.784  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 14:44:29.717  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:29.726  4498  4660 I RonaUji : GERAK intipAtas
+12-24 14:44:30.018  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:30.040  7829  7829 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:30.041  7829  7829 I AndroidRuntime: Using default boot image
+12-24 14:44:30.041  7829  7829 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:30.146  7829  7829 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:30.150  4786  4786 I RonaUji : SAMPAI 270,1089 tertutup=true
+12-24 14:44:30.151  7829  7829 D AndroidRuntime: Shutting down VM
+12-24 14:44:30.313  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 14:44:30.646  4498  4660 I RonaUji : hasil TANYA 231.19772000776467,857.1198606271778,30.243902439024392
+12-24 14:44:32.540  7854  7854 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:32.543  7854  7854 I AndroidRuntime: Using default boot image
+12-24 14:44:32.543  7854  7854 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:32.625  7854  7854 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:32.628  4786  4786 I RonaUji : SAMPAI 303,1089 tertutup=true
+12-24 14:44:32.631  7854  7854 D AndroidRuntime: Shutting down VM
+12-24 14:44:33.119  4498  4660 I RonaUji : hasil TANYA 379.6697172480964,857.1198606271778,30.243902439024392
+12-24 14:44:34.827  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 14:44:35.018  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 14:44:35.344  7877  7877 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:35.346  7877  7877 I AndroidRuntime: Using default boot image
+12-24 14:44:35.346  7877  7877 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:35.455  7877  7877 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:35.463  4786  4786 I RonaUji : SAMPAI 498,1089 tertutup=true
+12-24 14:44:35.465  7877  7877 D AndroidRuntime: Shutting down VM
+12-24 14:44:35.926  4498  4660 I RonaUji : GERAK campur
+12-24 14:44:36.051  4498  4660 I RonaUji : hasil TANYA 445.85121503860984,857.1198606271778,30.243902439024392
+12-24 14:44:36.338  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:36.701  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:37.109  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:38.020  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 6 lines
+12-24 14:44:38.278  7905  7905 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:38.284  7905  7905 I AndroidRuntime: Using default boot image
+12-24 14:44:38.284  7905  7905 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:38.373  7905  7905 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:38.399  7905  7905 D AndroidRuntime: Shutting down VM
+12-24 14:44:38.537  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 14:44:39.008  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:39.015  4498  4660 I RonaUji : hasil TANYA 382.69686411149826,857.1198606271778,30.243902439024392
+12-24 14:44:39.257  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:40.897  7933  7933 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:40.899  7933  7933 I AndroidRuntime: Using default boot image
+12-24 14:44:40.900  7933  7933 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:40.968  7933  7933 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:40.978  4786  4786 I RonaUji : SAMPAI 502,1089 tertutup=true
+12-24 14:44:40.983  7933  7933 D AndroidRuntime: Shutting down VM
+12-24 14:44:41.426  4498  4660 I RonaUji : hasil TANYA 382.69686411149826,857.1198606271778,30.243902439024392
+12-24 14:44:43.351  7956  7956 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:43.355  7956  7956 I AndroidRuntime: Using default boot image
+12-24 14:44:43.355  7956  7956 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:43.465  7956  7956 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:43.479  4786  4786 I RonaUji : SAMPAI 502,1089 tertutup=true
+12-24 14:44:43.487  7956  7956 D AndroidRuntime: Shutting down VM
+12-24 14:44:43.497  7956  7968 I AndroidRuntime: NOTE: attach of thread 'Binder:7956_1' failed
+12-24 14:44:49.856  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:50.267  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:50.275  4498  4660 I RonaUji : hasil 0
+12-24 14:44:50.275  4498  4660 I RonaUji : GERAK diam
+12-24 14:44:50.518  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 14:44:50.967  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:51.656  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 14:44:54.976  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:56.949  8015  8015 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:56.950  8015  8015 I AndroidRuntime: Using default boot image
+12-24 14:44:56.951  8015  8015 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:57.119  8015  8015 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:57.152  8015  8015 D AndroidRuntime: Shutting down VM
+12-24 14:44:57.246  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 1 line
+12-24 14:44:57.435  4498  4660 I RonaUji : GERAK kaget
+12-24 14:44:57.624  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:44:57.995  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:44:58.242  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 3 lines
+12-24 14:44:59.666  8039  8039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:44:59.667  8039  8039 I AndroidRuntime: Using default boot image
+12-24 14:44:59.668  8039  8039 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:44:59.738  8039  8039 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:44:59.752  8039  8039 D AndroidRuntime: Shutting down VM
+12-24 14:44:59.886  4498  4660 I RonaUji : GERAK gerak
+12-24 14:45:00.149  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:45:02.463  8063  8063 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:02.468  8063  8063 I AndroidRuntime: Using default boot image
+12-24 14:45:02.468  8063  8063 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:02.577  8063  8063 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:02.586  8063  8063 D AndroidRuntime: Shutting down VM
+12-24 14:45:02.823  4498  4660 I RonaUji : GERAK geli
+12-24 14:45:06.847  4498  4660 I RonaUji : GERAK kejarB
+12-24 14:45:06.847  4498  4660 I RonaUji : hasil 0
+12-24 14:45:06.847  4498  4660 I RonaUji : GERAK diam
+12-24 14:45:07.167  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:45:07.831  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 14:45:08.335  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:45:09.019  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 14:45:10.082  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:45:12.051  8112  8112 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:12.054  8112  8112 I AndroidRuntime: Using default boot image
+12-24 14:45:12.055  8112  8112 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:12.147  8112  8112 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:12.153  4786  4786 I RonaUji : SAMPAI 270,360 tertutup=false
+12-24 14:45:12.166  8112  8112 D AndroidRuntime: Shutting down VM
+12-24 14:45:12.547  8126  8126 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:12.549  8126  8126 I AndroidRuntime: Using default boot image
+12-24 14:45:12.549  8126  8126 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:12.641  8126  8126 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:12.644  4786  4786 I RonaUji : SAMPAI 180,384 tertutup=false
+12-24 14:45:12.654  8126  8126 D AndroidRuntime: Shutting down VM
+12-24 14:45:13.019  8140  8140 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:13.021  8140  8140 I AndroidRuntime: Using default boot image
+12-24 14:45:13.021  8140  8140 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:13.145  8140  8140 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:13.156  4786  4786 I RonaUji : SAMPAI 270,408 tertutup=false
+12-24 14:45:13.161  8140  8140 D AndroidRuntime: Shutting down VM
+12-24 14:45:13.963  8154  8154 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:13.965  8154  8154 I AndroidRuntime: Using default boot image
+12-24 14:45:13.966  8154  8154 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:14.068  8154  8154 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:14.088  8154  8154 D AndroidRuntime: Shutting down VM
+12-24 14:45:14.318  4498  4660 I RonaUji : GERAK gerak
+12-24 14:45:16.513  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:45:17.151  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 14:45:21.124  4498  4660 I RonaUji : GERAK pesawat
+12-24 14:45:24.279  8190  8190 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:24.281  8190  8190 I AndroidRuntime: Using default boot image
+12-24 14:45:24.281  8190  8190 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:24.417  8190  8190 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:45:25.288  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:45:25.953  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 7 lines
+12-24 14:45:26.182  8190  8190 D AndroidRuntime: Shutting down VM
+12-24 14:45:26.451  8208  8208 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:26.452  8208  8208 I AndroidRuntime: Using default boot image
+12-24 14:45:26.452  8208  8208 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:26.545  8208  8208 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:45:27.635  8208  8208 D AndroidRuntime: Shutting down VM
+12-24 14:45:27.910  8226  8226 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:27.912  8226  8226 I AndroidRuntime: Using default boot image
+12-24 14:45:27.912  8226  8226 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:28.041  8226  8226 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:28.127  8226  8226 D AndroidRuntime: Shutting down VM
+12-24 14:45:29.886  8241  8241 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:29.888  8241  8241 I AndroidRuntime: Using default boot image
+12-24 14:45:29.888  8241  8241 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:29.988  8241  8241 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:45:31.155  8241  8241 D AndroidRuntime: Shutting down VM
+12-24 14:45:31.384  8259  8259 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:31.386  8259  8259 I AndroidRuntime: Using default boot image
+12-24 14:45:31.387  8259  8259 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:31.538  8259  8259 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:32.126  8259  8259 D AndroidRuntime: Shutting down VM
+12-24 14:45:33.475  8274  8274 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:33.480  8274  8274 I AndroidRuntime: Using default boot image
+12-24 14:45:33.481  8274  8274 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:33.610  8274  8274 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:45:34.691  8274  8274 D AndroidRuntime: Shutting down VM
+12-24 14:45:34.948  8292  8292 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:34.950  8292  8292 I AndroidRuntime: Using default boot image
+12-24 14:45:34.950  8292  8292 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:35.027  8292  8292 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:45:36.308  8292  8292 D AndroidRuntime: Shutting down VM
+12-24 14:45:36.591  8310  8310 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:36.595  8310  8310 I AndroidRuntime: Using default boot image
+12-24 14:45:36.595  8310  8310 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:36.712  8310  8310 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:36.747  8310  8310 D AndroidRuntime: Shutting down VM
+12-24 14:45:38.169  2589  8337 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-24 14:45:38.366  2589  8337 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 14:45:38.367  2589  8337 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 14:45:38.368  2589  8337 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 14:45:38.798  4498  4660 I RonaUji : GERAK udara
+12-24 14:45:41.819  8356  8356 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:45:41.821  8356  8356 I AndroidRuntime: Using default boot image
+12-24 14:45:41.821  8356  8356 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:45:41.943  8356  8356 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:45:41.972  8356  8356 D AndroidRuntime: Shutting down VM
+12-24 14:45:47.132  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:45:48.866  4498  4660 I RonaUji : GERAK mendarat
+12-24 14:45:52.519  4498  4660 I RonaUji : GERAK diam
+12-24 14:45:53.404  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 14:45:53.409  4498  4660 I RonaUji : hasil 0
+12-24 14:45:58.956  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:46:01.188  8482  8482 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:46:01.190  8482  8482 I AndroidRuntime: Using default boot image
+12-24 14:46:01.190  8482  8482 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:46:01.311  8482  8482 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:46:01.329  8482  8482 D AndroidRuntime: Shutting down VM
+12-24 14:46:01.362  8482  8495 I AndroidRuntime: NOTE: attach of thread 'Binder:8482_2' failed
+12-24 14:46:01.536  4498  4660 I RonaUji : GERAK putar
+12-24 14:46:01.785  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:46:03.908  8506  8506 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:46:03.912  8506  8506 I AndroidRuntime: Using default boot image
+12-24 14:46:03.912  8506  8506 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:46:04.036  8506  8506 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:46:04.042  8506  8506 D AndroidRuntime: Shutting down VM
+12-24 14:46:04.267  4498  4660 I RonaUji : GERAK kaget
+12-24 14:46:04.409  4498  4660 I RonaUji : hasil TANYA 205.71428571428572,857.1198606271778,30.243902439024392
+12-24 14:46:06.592  8529  8529 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:46:06.594  8529  8529 I AndroidRuntime: Using default boot image
+12-24 14:46:06.594  8529  8529 I AndroidRuntime: Leaving lock profiling enabled
+12-24 14:46:06.705  8529  8529 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:46:06.726  8529  8529 D AndroidRuntime: Shutting down VM
+12-24 14:46:06.920  4498  4660 I RonaUji : GERAK gerak
+12-24 14:46:11.170  4498  4660 I RonaUji : hasil 0
+12-24 14:46:11.170  4498  4660 I RonaUji : GERAK diam
+12-24 14:46:11.582  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:46:12.177  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 14:46:13.890  4498  4660 I RonaUji : GERAK jelajah
+12-24 14:46:16.947  4498  4660 I RonaUji : GERAK intipAtas
+12-24 14:46:18.441  4498  4660 I RonaUji : GERAK pasangTopeng
+12-24 14:46:23.041  4498  4660 I RonaUji : GERAK lambai
+12-24 14:46:27.623  4498  4660 I RonaUji : GERAK viral
+12-24 14:46:32.477  4498  4660 I RonaUji : GERAK campur
+12-24 14:46:37.143  4498  4660 I RonaUji : GERAK jelajah
+12-24 14:46:39.124  4498  4660 I RonaUji : GERAK intipAtas
+12-24 14:46:45.682  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:46:57.006  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 6 lines
+12-24 14:46:59.720  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines
+12-24 14:47:00.313  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 4 lines
+12-24 14:47:01.352  4498  4660 I RonaUji : GERAK udara
+12-24 14:47:03.694  4498  4660 I chatty  : uid=10146(io.github.bimohadi.rona) Rona identical 2 lines

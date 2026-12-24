@@ -1,0 +1,53 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 404538 Realtime: 404538
+
+** MEMINFO in pid 4498 [io.github.bimohadi.rona] **
+                   Pss  Private  Private  SwapPss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------
+  Native Heap    49115    49020        0        3    59752    52204     7547
+  Dalvik Heap     4145     4084        0        0     4441     2221     2220
+ Dalvik Other      804      668        0        0                           
+        Stack       68       68        0        0                           
+       Ashmem       11        0        0        0                           
+    Other dev       12        0       12        0                           
+     .so mmap     3866      204     1300       14                           
+    .jar mmap     1814        0      148        0                           
+    .apk mmap      712        0       20        0                           
+    .ttf mmap       30        0        0        0                           
+    .dex mmap      221      220        0        0                           
+    .oat mmap       84        0        0        0                           
+    .art mmap     6129     5848        0        4                           
+   Other mmap     1007      256      100        0                           
+      Unknown     1112     1076        0        0                           
+        TOTAL    69151    61444     1580       21    64193    54425     9767
+ 
+ App Summary
+                       Pss(KB)
+                        ------
+           Java Heap:     9932
+         Native Heap:    49020
+                Code:     1892
+               Stack:       68
+            Graphics:        0
+       Private Other:     2112
+              System:     6127
+ 
+               TOTAL:    69151       TOTAL SWAP PSS:       21
+ 
+ Objects
+               Views:      188         ViewRootImpl:        8
+         AppContexts:        7           Activities:        1
+              Assets:       11        AssetManagers:        0
+       Local Binders:       21        Proxy Binders:       39
+       Parcel memory:        7         Parcel count:       32
+    Death Recipients:        0      OpenSSL Sockets:        2
+            WebViews:        0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 
+ 
+ Asset Allocations
+    : 35K
