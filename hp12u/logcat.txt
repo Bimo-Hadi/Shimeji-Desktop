@@ -1,0 +1,330 @@
+12-24 17:06:06.881   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=72, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10099 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:06:10.097  3605  3659 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:06:10.098  3605  3659 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:06:10.100  3605  3659 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:06:10.167   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10145 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:06:14.028  3838  3838 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:06:14.032  3838  3838 I AndroidRuntime: Using default boot image
+12-24 17:06:14.032  3838  3838 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:06:14.251  3838  3838 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:06:14.723   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10092 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:06:15.193   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=78, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:06:15.415  3838  3838 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b3d; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:06:15.415  3838  3838 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13efe; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:06:15.430  3838  3838 D AndroidRuntime: Shutting down VM
+12-24 17:06:15.545   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=80, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 17:06:15.809  4108  4147 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:06:15.810  4108  4147 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:06:15.850  4108  4147 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:06:16.210   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=82, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.maps] ]
+12-24 17:06:16.268   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=85, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 17:06:19.030  3605  4215 I RonaUji : GERAK datang
+12-24 17:06:20.482   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=88, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:06:21.159   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=90, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:06:28.683   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=92, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-24 17:06:29.581   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=95, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10118 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:06:29.591   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=97, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10118 RequestorUid: 10118 RequestorPkg: com.google.android.apps.photos] ]
+12-24 17:06:36.430   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=99, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 17:06:36.620   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 17:06:36.748   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=104, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 17:06:36.753   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 17:06:37.576   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10116 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:06:51.137   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 17:06:55.238   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 17:06:55.461   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 17:06:55.644   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 17:06:56.012   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 17:06:56.746  5469  5500 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:06:56.747  5469  5500 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:06:56.749  5469  5500 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:06:57.240  5517  5537 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:06:57.310   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.maps] ]
+12-24 17:06:58.871   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=125, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 17:06:59.473  3605  4215 I RonaUji : GERAK campur
+12-24 17:07:02.558  5742  5758 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:07:10.782  3605  3605 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+12-24 17:07:14.791   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 17:07:26.227   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 17:07:29.740  3605  3605 I RonaUji : simpanan ok=[] lihat={} alarm=-1798132049 aktif=true layanan=true
+12-24 17:07:30.681  3605  4215 I RonaUji : GERAK viral
+12-24 17:07:34.228  3605  4215 I RonaUji : GERAK ingat
+12-24 17:07:45.482  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 ucap=false langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 
+12-24 17:07:48.875   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=134, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10108 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:07:49.868   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=136, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 17:07:53.486  3605  4215 I RonaUji : hasil 0
+12-24 17:07:53.486  3605  4215 I RonaUji : GERAK diam
+12-24 17:08:16.912  3605  4215 I RonaUji : GERAK ingat
+12-24 17:09:01.329  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:01.329  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:01.329  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:01.329  3605  4215 I RonaUji : hasil null
+12-24 17:09:01.329  3605  4215 I RonaUji : GERAK diam
+12-24 17:09:03.197  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:03.197  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:03.197  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:03.198  3605  4215 I RonaUji : hasil null
+12-24 17:09:04.942  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:04.942  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:04.942  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:04.943  3605  4215 I RonaUji : hasil null
+12-24 17:09:06.404  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:06.404  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:06.404  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:06.415  3605  4215 I RonaUji : hasil null
+12-24 17:09:08.003  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:08.003  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:08.003  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:08.004  3605  4215 I RonaUji : hasil null
+12-24 17:09:09.560  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:09.560  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:09.560  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:09.561  3605  4215 I RonaUji : hasil null
+12-24 17:09:11.232  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:11.232  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:11.232  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:11.232  3605  4215 I RonaUji : hasil null
+12-24 17:09:13.079  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:13.079  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:13.079  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:13.080  3605  4215 I RonaUji : hasil null
+12-24 17:09:14.624  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:14.624  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:14.624  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:14.624  3605  4215 I RonaUji : hasil null
+12-24 17:09:16.223  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:16.223  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:16.223  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:16.223  3605  4215 I RonaUji : hasil null
+12-24 17:09:17.900  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:17.900  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:17.900  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:17.901  3605  4215 I RonaUji : hasil null
+12-24 17:09:19.612  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:19.612  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:19.612  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:19.613  3605  4215 I RonaUji : hasil null
+12-24 17:09:21.651  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:21.651  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:21.651  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:21.652  3605  4215 I RonaUji : hasil null
+12-24 17:09:23.013  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:23.013  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:23.013  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:23.013  3605  4215 I RonaUji : hasil null
+12-24 17:09:24.827  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:24.827  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:24.827  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:24.828  3605  4215 I RonaUji : hasil null
+12-24 17:09:26.648  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:26.648  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:26.648  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:26.649  3605  4215 I RonaUji : hasil null
+12-24 17:09:28.052  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:28.052  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:28.052  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:28.053  3605  4215 I RonaUji : hasil null
+12-24 17:09:29.700  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:29.700  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:29.700  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:29.700  3605  4215 I RonaUji : hasil null
+12-24 17:09:31.315  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:31.315  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:31.315  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:31.315  3605  4215 I RonaUji : hasil null
+12-24 17:09:32.739  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:32.739  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:32.739  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:32.740  3605  4215 I RonaUji : hasil null
+12-24 17:09:34.228  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:34.228  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:34.228  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:34.228  3605  4215 I RonaUji : hasil null
+12-24 17:09:35.648  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:35.648  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:35.648  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:35.648  3605  4215 I RonaUji : hasil null
+12-24 17:09:37.192   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10118 RequestorUid: 10118 RequestorPkg: com.google.android.apps.photos] ]
+12-24 17:09:37.252  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:37.252  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:37.252  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:37.252  3605  4215 I RonaUji : hasil null
+12-24 17:09:38.612  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:38.612  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:38.612  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:38.614  3605  4215 I RonaUji : hasil null
+12-24 17:09:40.150  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:40.150  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:40.150  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:40.150  3605  4215 I RonaUji : hasil null
+12-24 17:09:41.528  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:41.528  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:41.528  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:41.528  3605  4215 I RonaUji : hasil null
+12-24 17:09:42.970  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:42.970  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:42.970  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:42.970  3605  4215 I RonaUji : hasil null
+12-24 17:09:44.512  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:44.512  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:44.512  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:44.513  3605  4215 I RonaUji : hasil null
+12-24 17:09:45.918  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:45.918  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:45.918  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:45.919  3605  4215 I RonaUji : hasil null
+12-24 17:09:47.661  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:47.661  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:47.661  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:47.661  3605  4215 I RonaUji : hasil null
+12-24 17:09:49.017  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:49.017  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:49.017  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:49.017  3605  4215 I RonaUji : hasil null
+12-24 17:09:50.501  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:50.501  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:50.501  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:50.502  3605  4215 I RonaUji : hasil null
+12-24 17:09:51.887  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:51.887  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:51.887  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:51.888  3605  4215 I RonaUji : hasil null
+12-24 17:09:53.420  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:53.420  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:53.420  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:53.421  3605  4215 I RonaUji : hasil null
+12-24 17:09:55.125  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:55.125  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:55.125  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:55.125  3605  4215 I RonaUji : hasil null
+12-24 17:09:56.670  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:56.670  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:56.670  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:56.671  3605  4215 I RonaUji : hasil null
+12-24 17:09:58.255  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:58.255  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:58.255  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:58.255  3605  4215 I RonaUji : hasil null
+12-24 17:09:59.511  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:09:59.511  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:09:59.511  3605  4215 I Rona    :     at eval (native)
+12-24 17:09:59.511  3605  4215 I RonaUji : hasil null
+12-24 17:10:01.305  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:10:01.305  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:10:01.305  3605  4215 I Rona    :     at eval (native)
+12-24 17:10:01.305  3605  4215 I RonaUji : hasil null
+12-24 17:10:02.963  3605  4215 I Rona    : eval: ReferenceError: ingat is not defined
+12-24 17:10:02.963  3605  4215 I Rona    :     at <eval> (<input>:1:25)
+12-24 17:10:02.963  3605  4215 I Rona    :     at eval (native)
+12-24 17:10:02.964  3605  4215 I RonaUji : hasil null
+12-24 17:10:05.075  3605  4215 I RonaUji : hasil TANYA 
+12-24 17:10:06.358  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:07.828  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:09.312  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:10.934  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:11.684  3605  4215 I RonaUji : GERAK ingat
+12-24 17:10:12.803  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:14.396  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:15.834  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:17.275  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:18.876  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:20.123  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:21.702  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:23.079  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:24.465  3605  4215 I RonaUji : hasil TANYA false
+12-24 17:10:25.815  3605  4215 I RonaUji : hasil TANYA true
+12-24 17:10:27.467  3605  4215 I RonaUji : hasil TANYA Guk! Tidurnya jangan malam-malam ya!
+12-24 17:10:28.938  3605  4215 I RonaUji : hasil TANYA 0
+12-24 17:10:37.200   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=141, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10118 RequestorUid: 10118 RequestorPkg: com.google.android.apps.photos] ]
+12-24 17:10:39.283  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 ucap=false langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 
+12-24 17:10:40.918  3605  4215 I RonaUji : hasil undefined
+12-24 17:10:46.051  3605  4215 I RonaUji : GERAK gerak
+12-24 17:10:48.068  3605  4215 I RonaUji : GERAK ingat
+12-24 17:11:00.864  3605  3605 I RonaUji : simpanan ok=["2@1798191000000@besok"] lihat={} alarm=280 aktif=true layanan=true
+12-24 17:11:11.237  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 ucap=false langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 7b42-g-3870.wav:280844 
+12-24 17:11:15.774   552   616 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+12-24 17:13:07.957  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 ucap=false langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 7b42-g-3870.wav:280844 
+12-24 17:13:17.325  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 ucap=false langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 7b42-g-3870.wav:280844 
+12-24 17:13:24.814  3605  4215 I RonaUji : hasil undefined
+12-24 17:13:31.634  9143  9143 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:13:31.646  9143  9143 I AndroidRuntime: Using default boot image
+12-24 17:13:31.646  9143  9143 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:13:31.787  9143  9143 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:13:31.789  3605  4215 I RonaUji : GERAK diam
+12-24 17:13:33.281  9143  9143 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b46; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1096 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:13:33.281  9143  9143 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f07; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1112 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:13:33.312  9143  9143 D AndroidRuntime: Shutting down VM
+12-24 17:13:34.877   552  2532 W InputManager-JNI: Input channel object 'c24ffd4 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-24 17:13:34.879   552   978 W InputManager-JNI: Input channel object 'ac32c79 Rona 1 (client)' was disposed without first being removed with the input manager!
+12-24 17:13:34.883   552   978 W InputManager-JNI: Input channel object '9411735 Rona 2 (client)' was disposed without first being removed with the input manager!
+12-24 17:13:34.887   552  2532 W InputManager-JNI: Input channel object '90696 Rona 3 (client)' was disposed without first being removed with the input manager!
+12-24 17:13:34.895   552   978 W InputManager-JNI: Input channel object 'faecd0f Rona 4 (client)' was disposed without first being removed with the input manager!
+12-24 17:13:34.901   552  2532 W InputManager-JNI: Input channel object '9152b2b Rona 5 (client)' was disposed without first being removed with the input manager!
+12-24 17:13:34.929   552  2532 W InputManager-JNI: Input channel object 'a36632a Rona intip (client)' was disposed without first being removed with the input manager!
+12-24 17:14:01.766  3605  3605 I RonaUji : simpanan ok=["2@1798191000000@besok","1@1798132140000"] lihat={"1@1798132380000":{"n":1,"at":1798132680019}} alarm=238 aktif=false layanan=false
+12-24 17:14:11.879  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu=- obrolan=0 ucap=false langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 7b42-g-3870.wav:280844 a14a-g-3870.wav:280844 
+12-24 17:16:00.556  3605  9682 I RonaUji : GERAK datang
+12-24 17:16:07.959  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 ucap=false langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 7b42-g-3870.wav:280844 a14a-g-3870.wav:280844 
+12-24 17:16:17.813  9696  9815 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:16:17.815  9696  9815 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:16:17.816  9696  9815 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:16:28.227   552  9843 E ActivityManager: ANR in com.google.android.googlequicksearchbox:search
+12-24 17:16:35.160  3605  9682 I RonaUji : hasil undefined
+12-24 17:16:36.670  9869  9907 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:16:36.672  9869  9907 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:16:36.675  9869  9907 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:16:49.711  3605  9682 I RonaUji : GERAK ingat
+12-24 17:16:50.919   552   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-24 17:16:51.010  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 ucap=false langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 7b42-g-3870.wav:280844 a14a-g-3870.wav:280844 
+12-24 17:16:55.380 10036 10036 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:16:55.383 10036 10036 I AndroidRuntime: Using default boot image
+12-24 17:16:55.383 10036 10036 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:16:55.489 10036 10036 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:16:56.546 10036 10036 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b54; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:16:56.547 10036 10036 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f15; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:16:56.552 10036 10036 D AndroidRuntime: Shutting down VM
+12-24 17:16:58.484  3605  9682 I RonaUji : GERAK barisB
+12-24 17:16:59.249 10068 10068 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:16:59.253 10068 10068 I AndroidRuntime: Using default boot image
+12-24 17:16:59.253 10068 10068 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:16:59.374 10068 10068 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:16:59.462   552  1227 W InputManager-JNI: Input channel object 'ca1e414 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-24 17:16:59.463   552  1227 W InputManager-JNI: Input channel object 'dc32d80 Rona 1 (client)' was disposed without first being removed with the input manager!
+12-24 17:16:59.465   552  2531 W InputManager-JNI: Input channel object '4eda1ac Rona 2 (client)' was disposed without first being removed with the input manager!
+12-24 17:16:59.476   552  1227 W InputManager-JNI: Input channel object 'f692c98 Rona 3 (client)' was disposed without first being removed with the input manager!
+12-24 17:16:59.481   552  1227 W InputManager-JNI: Input channel object '5107a44 Rona 4 (client)' was disposed without first being removed with the input manager!
+12-24 17:16:59.482   552  1227 W InputManager-JNI: Input channel object 'ebcf6b0 Rona 5 (client)' was disposed without first being removed with the input manager!
+12-24 17:16:59.494   552  1805 W InputManager-JNI: Input channel object 'ec9446b Rona intip (client)' was disposed without first being removed with the input manager!
+12-24 17:17:00.636 10068 10068 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b5e; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:00.636 10068 10068 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f1f; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:00.645 10068 10068 D AndroidRuntime: Shutting down VM
+12-24 17:17:03.215 10093 10093 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:17:03.217 10093 10093 I AndroidRuntime: Using default boot image
+12-24 17:17:03.217 10093 10093 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:17:03.276 10093 10093 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:17:04.288 10093 10093 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8ec3; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 145 - 518, -90); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:04.288 10093 10093 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9284; boundsInParent: Rect(0, 0 - 112, 80); boundsInScreen: Rect(21, 145 - 133, 11); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:04.288 10093 10093 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9a06; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 145 - 518, 135); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tampilkan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:04.308 10093 10093 D AndroidRuntime: Shutting down VM
+12-24 17:17:06.857 10121 10121 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:17:06.859 10121 10121 I AndroidRuntime: Using default boot image
+12-24 17:17:06.859 10121 10121 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:17:06.919 10121 10121 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:17:07.934 10121 10121 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8ed1; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 145 - 518, -305); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:07.934 10121 10121 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9292; boundsInParent: Rect(0, 0 - 112, 80); boundsInScreen: Rect(21, 145 - 133, -204); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:07.934 10121 10121 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9a14; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 145 - 518, -80); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tampilkan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:07.935 10121 10121 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@b09a; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 145 - 494, 58); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Belum ada pengingat. Isi yang pertama, nanti Rona yang mengingatkan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:07.956 10121 10121 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1ac1d; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 1580 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Jatah suara Gemini gratis terbatas tiap hari. Kalau habis atau internetnya terlalu pelan, Rona memakai suara HP.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:07.962 10121 10121 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@20274; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 2231 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Pilih Rona sebagai asisten digital, lalu tahan tombol home untuk langsung bicara dengan Rona.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:07.976 10121 10121 D AndroidRuntime: Shutting down VM
+12-24 17:17:09.017 10146 10146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:17:09.019 10146 10146 I AndroidRuntime: Using default boot image
+12-24 17:17:09.019 10146 10146 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:17:09.084 10146 10146 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:17:10.118 10146 10146 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8ed5; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 145 - 518, -305); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:10.118 10146 10146 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9296; boundsInParent: Rect(0, 0 - 112, 80); boundsInScreen: Rect(21, 145 - 133, -204); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:10.118 10146 10146 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9a18; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 145 - 518, -80); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tampilkan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:10.120 10146 10146 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@b09e; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 145 - 494, 58); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Belum ada pengingat. Isi yang pertama, nanti Rona yang mengingatkan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:10.138 10146 10146 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1ac21; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 1580 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Jatah suara Gemini gratis terbatas tiap hari. Kalau habis atau internetnya terlalu pelan, Rona memakai suara HP.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:10.145 10146 10146 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@20278; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 2231 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Pilih Rona sebagai asisten digital, lalu tahan tombol home untuk langsung bicara dengan Rona.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 17:17:10.152 10146 10146 D AndroidRuntime: Shutting down VM
+12-24 17:17:15.224  3605  3702 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu=- obrolan=0 ucap=true langsung=siap, cara 0.0 rekaman=f54e-g-3870.wav:280844 b10a-g-3870.wav:280844 7b42-g-3870.wav:280844 a14a-g-3870.wav:280844 a416-g-3870.wav:280844 
