@@ -1,9 +1,9 @@
-name: Android
+name: Android tiga
 on:
-  push: {branches: [uji-android]}
+  push: {branches: [uji-tiga]}
   workflow_dispatch:
 permissions: {contents: write}
-concurrency: {group: android, cancel-in-progress: true}
+concurrency: {group: tiga, cancel-in-progress: true}
 jobs:
   bangun:
     runs-on: ubuntu-latest
@@ -16,7 +16,7 @@ jobs:
         with: {name: apk, path: /tmp/hasil, retention-days: 1}
       - name: Simpan hasil
         run: |
-          set +e; cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil bangun" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-hasil; true
+          set +e; cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil bangun" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-tiga-hasil; true
       - id: rencana
         run: echo "matriks=$(cat android/uji-hp/rencana.json | tr -d '\n')" >> $GITHUB_OUTPUT
     outputs: {matriks: "${{ steps.rencana.outputs.matriks }}"}
@@ -29,7 +29,7 @@ jobs:
       - name: Uji di ARM
         run: |
           set +e; [ -f android/uji-hp/arm.sh ] || exit 0; mkdir -p /tmp/hasil/arm; bash android/uji-hp/arm.sh /tmp/hasil/arm > /tmp/hasil/arm/catatan.txt 2>&1; tail -60 /tmp/hasil/arm/catatan.txt
-          cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil arm" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-hasil-arm; true
+          cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil arm" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-tiga-hasil-arm; true
   coba:
     needs: bangun
     runs-on: ubuntu-latest
@@ -56,4 +56,4 @@ jobs:
       - name: Simpan hasil
         if: always()
         run: |
-          set +e; cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil ${{ matrix.nama }}" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-hasil-${{ matrix.nama }}; true
+          set +e; cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil ${{ matrix.nama }}" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-tiga-hasil-${{ matrix.nama }}; true
