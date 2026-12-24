@@ -304,6 +304,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     void namaBaru() { if (p != null) p.teks("nama", namanya().toString()); depan(); notifMusik(); if (menu != null) { menu.tutup(); menu = null; } Ubin.perbarui(this); if (!lgAktif) tutupLangsung(); }
     /** pilihan suaranya diganti: sambungan yang lama tidak dipakai lagi */
     void suaraBaru() { if (!lgAktif) tutupLangsung(); }
+    /** ingatannya diubah di halaman Ingatan: yang sudah dihapus tidak boleh masih teringat dari obrolan barusan */
+    static void ingatanBaru() { Gemini.lupakan(); if (ini != null) ini.suaraBaru(); kabarkan(); }
 
     // ------------------------------------------------------------------ jari
     private final float[][] titik = new float[12][]; private int jumlah; private float cubit; private boolean lepasDulu; private float x0, y0; private boolean geser, kena, dobel; private long ketukLalu; private float xk, yk;
@@ -433,7 +435,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     };
     private void selesaiLangsung() {
         h.removeCallbacks(lgLama); lgAktif = false; final Suara q = lgSuara; lgSuara = null; final byte[] w = lgWav; lgWav = null; Gemini.Jawaban j = lgJ; if (lgTeks.isEmpty() && q == null) { j.teks = lgHasil.isEmpty() ? s.t("Oke, sudah ya!", "Okay, done!") : lgHasil; j.luring = true; lapor(j, w != null); return; }
-        j.teks = lgTeks; if (j.dengar.isEmpty()) j.dengar = s.t("(suara yang tidak tertangkap)", "(speech that was not caught)"); if (!lgTeks.isEmpty()) { Gemini.ingat(j.dengar, j); simpanObrolan(j, w != null); }
+        j.teks = lgTeks; if (j.dengar.isEmpty()) j.dengar = s.t("(suara yang tidak tertangkap)", "(speech that was not caught)"); if (!lgTeks.isEmpty()) { if (!j.rahasia) Gemini.ingat(j.dengar, j); simpanObrolan(j, w != null); }
         kirimKata(true, w != null && j.catat.isEmpty() && sesudah == null && s.pilih("ngobrolTerus")); if (q != null && q == suara) q.tutup(); else if (q == null) { lepasTanya(); if (p != null) p.angka("tanyaHabis", 0); h.postDelayed(this::jalankanSesudah, 500); }
     }
     /** Gemini minta sesuatu dikerjakan di HP ini. Dijawab apa adanya, supaya Rona tidak bilang sudah padahal belum */
@@ -445,6 +447,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
             case "setel_musik": Gemini.perintah("MUSIK: " + o.optString("musik").trim() + (o.optString("judul").isEmpty() ? o.optInt("menit") > 0 ? " | " + o.optInt("menit") : "" : " | " + o.optString("judul").replaceAll("[|\n]", " ")), j); if (j.musik.isEmpty()) { jawabTugas(q, id, nama, "gagal: musiknya tidak dikenal", ""); return; } Runnable lagu = laguDiminta(j); if (lagu != null) lalu(lagu); jawabTugas(q, id, nama, lagu == null ? "gagal: " + j.teks : "berhasil, mulai sesudah kamu selesai bicara", lagu == null ? "" : s.t("Siap!", "Sure!")); return;
             case "lakukan": Runnable r = tingkah(o.optString("tingkah")); if (r != null) lalu(r); jawabTugas(q, id, nama, r == null ? "gagal: itu tidak ada di daftar yang bisa kamu lakukan" : "berhasil, mulai sesudah kamu selesai bicara", r == null ? "" : s.t("Siap!", "Sure!")); return;
             case "ganti_nama": Gemini.perintah("NAMA: " + o.optString("siapa").trim() + " | " + o.optString("nama"), j); boolean ok = false; for (String[] x : j.nama) ok = Nama.simpan(s, Integer.parseInt(x[0]), x[1]); if (ok) { namaBaru(); kabarkan(); } jawabTugas(q, id, nama, ok ? "berhasil, sekarang namanya " + j.nama.get(0)[1] : "gagal: namanya harus memakai huruf Latin, paling panjang 16 huruf", ok ? s.t("Namanya sudah kuganti.", "The name is changed.") : ""); return;
+            case "simpan_ingatan": final String hal = o.optString("isi"); Obrolan.jalan(() -> { final int k = Ingatan.nyala(s) ? Ingatan.tambah(this, hal) : -1; h.post(() -> { if (k == Ingatan.RAHASIA && lgJ != null) lgJ.rahasia = true; kabarkan(); jawabTugas(q, id, nama, k == Ingatan.BAIK ? "berhasil diingat" : k == Ingatan.SUDAH ? "berhasil: itu memang sudah kamu ingat" : "gagal: " + (k < 0 ? Ingatan.mati(s) : Ingatan.kabar(s, k)), k == Ingatan.BAIK || k == Ingatan.SUDAH ? s.t("Oke, kuingat ya.", "Okay, I will remember.") : k < 0 ? Ingatan.mati(s) : Ingatan.kabar(s, k)); }); }); return;
+            case "hapus_ingatan": final long no = o.optLong("nomor", -1); Obrolan.jalan(() -> { final boolean ya = Ingatan.hapus(this, no); h.post(() -> { kabarkan(); jawabTugas(q, id, nama, ya ? "berhasil dilupakan" : "gagal: nomornya tidak ada di daftar yang kamu ingat", ya ? s.t("Oke, sudah kulupakan.", "Okay, forgotten.") : ""); }); }); return;
             case "cari_obrolan": final String kata = o.optString("kata"); Obrolan.jalan(() -> { final String d = s.pilih("ingatObrolan") ? Obrolan.kutip(Obrolan.buka(this).mirip(kata, System.currentTimeMillis(), 6), s.inggris() ? Locale.ENGLISH : new Locale("id", "ID")) : ""; h.post(() -> jawabTugas(q, id, nama, d.isEmpty() ? "tidak ada obrolan lama yang cocok" : d.trim(), "")); }); return;
             default: jawabTugas(q, id, nama, "gagal: tidak dikenal", ""); }
     }
@@ -454,7 +458,9 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     /** dari pengenal suara HP: hanya perintah sederhana yang bisa dikerjakan */
     void tanpaInternet(final String t, final int sebab) { if (p == null) return; mulaiTanya(); diketik = false; p.angka("tanyaPikir"); Obrolan.jalan(() -> { final Gemini.Jawaban j = Luring.jawab(this, t, false); h.post(() -> { if (p == null || !tampil) { lepasTanya(); return; } if (j == null) jawabRona(s.t("Yang kudengar: ", "I heard: ") + t + ". " + keluhan(sebab), "sedih", false); else kerjakan(j, true, t); }); }); }
     private void kerjakan(final Gemini.Jawaban j, final boolean lisan, final String tulisan) {
-        if (j.dengar.isEmpty() && tulisan != null) j.dengar = tulisan; if (j.hapus.isEmpty()) { sampaikan(j, lisan); return; } final int[] sisa = {j.hapus.size(), 0}; // dihapus dulu, baru dijawab, supaya jawabannya tidak bohong kalau gagal
+        if (j.dengar.isEmpty() && tulisan != null) j.dengar = tulisan;
+        if (!j.ingat.isEmpty() || !j.lupa.isEmpty()) { Obrolan.jalan(() -> { final String x = Ingatan.kerjakan(this, s, j); h.post(() -> { j.ingat.clear(); j.lupa.clear(); if (!x.isEmpty()) { j.teks = x; j.suasana = "bingung"; } kabarkan(); kerjakan(j, lisan, null); }); }); return; }
+        if (j.hapus.isEmpty()) { sampaikan(j, lisan); return; } final int[] sisa = {j.hapus.size(), 0}; // dihapus dulu, baru dijawab, supaya jawabannya tidak bohong kalau gagal
         for (int n : j.hapus) Pengingat.tutup(this, n, ok -> { if (!ok) sisa[1]++; if (--sisa[0] > 0) return; if (sisa[1] > 0) { j.teks = j.catat.isEmpty() ? s.t("Belum bisa kuhapus. Coba tekan Selesai di halamanku ya.", "I could not remove it. Please press Done on my page.") : s.t("Yang baru sudah kucatat, tapi yang lama belum bisa kuhapus. Tekan Selesai di halamanku ya.", "The new one is saved, but I could not remove the old one. Please press Done on my page."); j.suasana = "sedih"; } sampaikan(j, lisan); });
     }
     private void sampaikan(final Gemini.Jawaban j, boolean lisan) {
@@ -479,7 +485,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
             default: if (volume() == 0) { j.teks += s.t(" Volume medianya masih nol, naikkan dulu ya.", " The media volume is at zero, turn it up first."); } return () -> setelMusik(j.musik, j.menit);
         }
     }
-    private void simpanObrolan(Gemini.Jawaban j, final boolean lisan) { if (j.dengar.isEmpty() || !s.pilih("ingatObrolan")) return; final long w = System.currentTimeMillis(); final String a = j.dengar, b = j.teks; Obrolan.jalan(() -> { Obrolan.buka(this).catat(w, lisan, a, b); h.post(Layanan::kabarkan); }); }
+    private void simpanObrolan(Gemini.Jawaban j, final boolean lisan) { if (j.dengar.isEmpty() || j.rahasia || !s.pilih("ingatObrolan")) return; final long w = System.currentTimeMillis(); final String a = j.dengar, b = j.teks; Obrolan.jalan(() -> { Obrolan.buka(this).catat(w, lisan, a, b); h.post(Layanan::kabarkan); }); }
     private int volume() { return getSystemService(android.media.AudioManager.class).getStreamVolume(android.media.AudioManager.STREAM_MUSIC); }
     private String keluhan(int k) { switch (k) {
         case Gemini.KUNCI: return s.t("Kunci Gemini-nya ditolak Google. Cek lagi di halaman pengaturanku ya.", "Google rejected the Gemini key. Please check it on my settings page.");

@@ -31,13 +31,13 @@ import java.util.Locale;
 /** Semua obrolan dengan Rona: dibaca, dicari, disalin ke berkas, atau dihapus. */
 public final class HalamanObrolan extends Activity implements Layanan.Perubahan {
     private static final int SATU_HALAMAN = 40, BERKAS = 3;
-    private Setelan s; private Gaya g; private ScrollView gulir; private LinearLayout daftar; private TextView ukuran, lagi; private String kata = ""; private long terakhir; private String hari = ""; private int urut; private long banyakLalu = -1;
+    private Setelan s; private Gaya g; private ScrollView gulir; private LinearLayout daftar; private TextView ukuran, lagi; private String kata = ""; private long terakhir; private String hari = ""; private int urut; private long banyakLalu = -1; private Sopan sopan;
 
-    @Override protected void onCreate(Bundle b) { super.onCreate(b); s = new Setelan(this); if (b != null) kata = b.getString("kata", ""); susun(); }
+    @Override protected void onCreate(Bundle b) { super.onCreate(b); s = new Setelan(this); sopan = new Sopan(this); if (b != null) kata = b.getString("kata", ""); susun(); }
     @Override protected void onSaveInstanceState(Bundle b) { super.onSaveInstanceState(b); b.putString("kata", kata); }
     @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); susun(); }
-    @Override protected void onResume() { super.onResume(); Layanan.pendengar.add(this); berubah(); }
-    @Override protected void onPause() { Layanan.pendengar.remove(this); super.onPause(); }
+    @Override protected void onResume() { super.onResume(); sopan.depan(true); Layanan.pendengar.add(this); berubah(); }
+    @Override protected void onPause() { sopan.depan(false); Layanan.pendengar.remove(this); super.onPause(); }
     private String t(String id, String en) { return s.t(id, en); }
     private Locale bahasa() { return s.inggris() ? Locale.ENGLISH : new Locale("id", "ID"); }
 
@@ -62,7 +62,7 @@ public final class HalamanObrolan extends Activity implements Layanan.Perubahan 
     private void tambah(final Obrolan.Isi x) {
         String h = namaHari(x.w); if (!h.equals(hari)) { hari = h; daftar.addView(g.judul(h, 16), g.lp(-1, -2, 18)); } final LinearLayout k = g.tegak(); k.setBackground(g.kotak(Gaya.PUTIH, 20, Gaya.GARIS)); int p = g.dp(12); k.setPadding(p, p, p, p);
         TextView a = g.teks(x.tanya, 16, Gaya.PUTIH), b = g.teks(x.jawab, 16, Gaya.TINTA); a.setTextIsSelectable(true); b.setTextIsSelectable(true); a.setBackground(g.kotak(Gaya.BIRU, 16)); b.setBackground(g.kotak(Gaya.MUDA, 16)); a.setPadding(g.dp(13), g.dp(9), g.dp(13), g.dp(9)); b.setPadding(g.dp(13), g.dp(9), g.dp(13), g.dp(9)); LinearLayout.LayoutParams q = Gaya.lp(-2, -2), w = Gaya.lp(-2, -2); q.gravity = Gravity.END; q.leftMargin = g.dp(36); w.topMargin = g.dp(8); w.rightMargin = g.dp(36); k.addView(a, q); k.addView(b, w);
-        LinearLayout r = g.datar(); r.addView(g.teks(new SimpleDateFormat(s.inggris() ? "HH:mm" : "HH.mm", Locale.ROOT).format(new Date(x.w)) + (x.suara ? t(", lewat suara", ", by voice") : t(", diketik", ", typed")), 14, Gaya.TINTA2), Gaya.bagi(1)); final TextView d = kecil(t("Hapus", "Delete"), null); d.setContentDescription(t("Hapus obrolan: ", "Delete chat: ") + x.tanya); d.setOnClickListener(v -> { if (d.getTag() == null) { d.setTag(1); d.setText(t("Yakin?", "Sure?")); d.postDelayed(() -> { d.setTag(null); d.setText(t("Hapus", "Delete")); }, 3000); return; } k.setVisibility(View.GONE); Gemini.lupakan(); Obrolan.jalan(() -> { Obrolan.buka(this).hapus(x.id); runOnUiThread(this::berubah); }); }); r.addView(d); k.addView(r, g.lp(-1, -2, 2)); daftar.addView(k, g.lp(-1, -2, 8));
+        LinearLayout r = g.datar(); r.addView(g.teks(new SimpleDateFormat(s.inggris() ? "HH:mm" : "HH.mm", Locale.ROOT).format(new Date(x.w)) + (x.suara ? t(", lewat suara", ", by voice") : t(", diketik", ", typed")), 14, Gaya.TINTA2), Gaya.bagi(1)); final TextView d = kecil(t("Hapus", "Delete"), null); d.setContentDescription(t("Hapus obrolan: ", "Delete chat: ") + x.tanya); d.setOnClickListener(v -> { if (d.getTag() == null) { d.setTag(1); d.setText(t("Yakin?", "Sure?")); d.postDelayed(() -> { d.setTag(null); d.setText(t("Hapus", "Delete")); }, 4000); return; } k.setVisibility(View.GONE); Gemini.lupakan(); Obrolan.jalan(() -> { Obrolan.buka(this).hapus(x.id); runOnUiThread(this::berubah); }); }); r.addView(d); k.addView(r, g.lp(-1, -2, 2)); daftar.addView(k, g.lp(-1, -2, 8));
     }
 
     private void hapusSemua() { if (banyakLalu <= 0) return; new AlertDialog.Builder(this).setTitle(t("Hapus semua obrolan?", "Delete all chats?")).setMessage(t("Semuanya hilang dari HP ini dan tidak bisa dikembalikan. Pengingatmu tidak ikut terhapus.", "Everything is removed from this phone and cannot be restored. Your reminders are not affected.")).setNegativeButton(t("Batal", "Cancel"), null).setPositiveButton(t("Hapus semua", "Delete all"), (d, w) -> { Gemini.lupakan(); Obrolan.jalan(() -> { Obrolan.buka(this).hapusSemua(); runOnUiThread(() -> { if (isDestroyed()) return; berubah(); muat(true); Layanan.kabarkan(); }); }); }).show(); }

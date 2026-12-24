@@ -18,6 +18,8 @@ def galat(kode, status, pesan, rinci=None): return kode, {'error': {'code': kode
 def isu(n, dibuat, judul, isi, buka=True): return {'number': n, 'title': judul, 'body': isi, 'state': 'open' if buka else 'closed', 'created_at': dibuat, 'html_url': 'https://github.com/Bimo-Hadi/Shimeji-Desktop/issues/%d' % n, 'user': {'login': 'Bimo-Hadi'}, 'labels': [{'name': 'pengingat'}]}
 def hari(petunjuk, n):  # tanggal menurut jam di HP, dibaca dari petunjuk yang dikirim aplikasinya
     return re.findall(r'\d{4}-\d{2}-\d{2}', petunjuk.split('mulai hari ini:')[1])[n]
+def teringat(petunjuk):  # yang diingat tentang Bimo, seperti yang dikirim aplikasinya
+    return re.findall(r'\n\[i(\d+)\] ([^\n]*)', petunjuk)
 class H(BaseHTTPRequestHandler):
     protocol_version = 'HTTP/1.1'
     # ---------------- GitHub
@@ -68,7 +70,7 @@ class H(BaseHTTPRequestHandler):
             for i in range(0, len(SUARA), 24000 * 2):
                 d = ('data: ' + json.dumps({'candidates': [{'content': {'parts': [{'inlineData': {'mimeType': 'audio/L16;codec=pcm;rate=24000', 'data': base64.b64encode(SUARA[i:i + 48000]).decode()}}], 'role': 'model'}}]}) + '\r\n\r\n').encode(); self.wfile.write(b'%x\r\n' % len(d) + d + b'\r\n'); self.wfile.flush(); time.sleep(1.9 if mode == 'suaralambat' else 5 if mode == 'suaramacet' else 0.25)
             self.wfile.write(b'0\r\n\r\n'); return
-        p = b['contents'][-1]['parts']; s = b['systemInstruction']['parts'][0]['text']; ket = 'giliran %d, pikir %s, petunjuk %d huruf, pengingat %d baris' % (len(b['contents']), g.get('thinkingConfig'), len(s), len(re.findall(r'\n\[\d+\] ', s)))
+        p = b['contents'][-1]['parts']; s = b['systemInstruction']['parts'][0]['text']; ket = 'giliran %d, pikir %s, petunjuk %d huruf, pengingat %d baris, ingatan %s' % (len(b['contents']), g.get('thinkingConfig'), len(s), len(re.findall(r'\n\[\d+\] ', s)), [x[1][:40] for x in teringat(s)] if 'tulis baris INGAT' in s else 'MATI')
         if 'inlineData' in p[0]:
             w = base64.b64decode(p[0]['inlineData']['data']); open(SIMPAN + '/tanya_%d.%s' % (len(w), 'aac' if w[:1] == b'\xff' else 'wav'), 'wb').write(w)
         if 'inlineData' in p[0] and w[:4] != b'RIFF': ket += ', suara %s %d byte, kepala %s' % (p[0]['inlineData']['mimeType'], len(w), w[:2].hex())
@@ -87,6 +89,10 @@ class H(BaseHTTPRequestHandler):
         if mode == 'pribadi': return kalau('DENGAR: ingatkan kontrol ke dokter gigi\nSUASANA: tenang\nPENGINGAT: Kontrol ke dokter gigi | %s | 16.30 | sekali | pribadi\nJAWAB: Kucatat ya, tiga hari lagi jam setengah lima sore. Yang ini kusimpan di HP ini saja.' % hari(s, 3))
         if mode == 'musik': return kalau('DENGAR: setelin musik buat belajar dua puluh lima menit\nSUASANA: semangat\nMUSIK: %s\nJAWAB: Siap, selamat belajar ya Bimo!' % KEADAAN['judul'])
         if mode == 'tingkah': return kalau('DENGAR: jadi transparan dong\nSUASANA: senang\nTINGKAH: %s\nJAWAB: Oke, aku jadi bening ya!' % KEADAAN['judul'])
+        if mode == 'simpan': return kalau('DENGAR: inget ya %s\nSUASANA: senang\nINGAT: %s\nJAWAB: Oke, kuingat ya!' % (KEADAAN['judul'].lower(), KEADAAN['judul']))
+        if mode == 'lupa': k = [x[0] for x in teringat(s) if KEADAAN['judul'].lower() in x[1].lower()]; return kalau('DENGAR: lupain aja\nSUASANA: senang\nLUPA: %s\nJAWAB: Oke, sudah kulupakan.' % (k[0] if k else '777'))
+        if mode == 'ganti': k = [x[0] for x in teringat(s) if 'skripsi' in x[1].lower()]; return kalau('DENGAR: skripsiku ganti topik\nSUASANA: senang\nLUPA: %s\nINGAT: %s\nJAWAB: Oke, topik barunya kuingat ya!' % (k[0] if k else '777', KEADAAN['judul']))
+        if mode == 'tanyaingat': k = teringat(s); return kalau('DENGAR: kamu inget apa soal aku\nSUASANA: senang\nJAWAB: %s' % ('Yang kuingat: ' + '; '.join(x[1] for x in k) if k else 'Belum ada yang kuingat.'))
         if mode == 'nama': return kalau('DENGAR: namamu sekarang Mimi ya\nSUASANA: senang\nNAMA: rona | Mimi\nNAMA: bimo | Kak Bimo\nJAWAB: Asyik, mulai sekarang aku Mimi!')
         if mode == 'cari' and 'Potongan obrolan lama' not in s: return kalau('DENGAR: waktu itu aku nanya apa soal flow cytometry\nCARI: flow cytometry sel')
         if mode == 'cari': k = s.split('Potongan obrolan lama')[1].split('\n\n')[0]; LOG.write('OBROLAN LAMA ' + k[:300].replace('\n', ' / ') + '\n'); return kalau('DENGAR: waktu itu aku nanya apa soal flow cytometry\nSUASANA: senang\nJAWAB: %s' % ('Kamu minta dijelaskan flow cytometry, cara menghitung sel satu per satu.' if 'Flow cytometry itu' in k else 'Belum ketemu.'))
@@ -116,8 +122,8 @@ class H(BaseHTTPRequestHandler):
             if mode == 'cara' and any('behavior' in f for f in F): return tutup(1007, "Invalid JSON payload received. Unknown name \"behavior\" at 'setup.tools[0].function_declarations[0]': Cannot find field.")
             if mode == 'jatah': return tutup(1011, 'You exceeded your current quota, please check your plan and billing details.')
             if mode == 'diam': time.sleep(30); return
-            benar = s['model'] == 'models/gemini-3.8-live' and g.get('responseModalities') == ['AUDIO'] and 'voiceName' in g['speechConfig']['voiceConfig']['prebuiltVoiceConfig'] and s['realtimeInputConfig']['automaticActivityDetection']['disabled'] is True and 'inputAudioTranscription' in s and len(F) == 6 and 'key=' in self.path
-            L('tersambung, kunci %d huruf, bentuk %s, petunjuk %d huruf' % (len(self.path.split('key=')[1]), 'BENAR' if benar else 'SALAH ' + json.dumps(s)[:900], len(pet))); time.sleep(0.4); kirim({'setupComplete': {}}); pcm = b''; mulai = 0; giliran = 0
+            benar = s['model'] == 'models/gemini-3.8-live' and g.get('responseModalities') == ['AUDIO'] and 'voiceName' in g['speechConfig']['voiceConfig']['prebuiltVoiceConfig'] and s['realtimeInputConfig']['automaticActivityDetection']['disabled'] is True and 'inputAudioTranscription' in s and len(F) == 8 and 'key=' in self.path
+            L('tersambung, kunci %d huruf, bentuk %s, petunjuk %d huruf, ingatan %s' % (len(self.path.split('key=')[1]), 'BENAR' if benar else 'SALAH ' + json.dumps(s)[:900], len(pet), [x[1][:40] for x in teringat(pet)])); time.sleep(0.4); kirim({'setupComplete': {}}); pcm = b''; mulai = 0; giliran = 0
             def jawab(dengar, teks, detik=None):
                 if dengar: kirim({'serverContent': {'inputTranscription': {'text': dengar}}})
                 time.sleep(0.5); K = teks.split(' '); n = len(teks) * 0.062 if detik is None else detik; S = bunyi(n); per = 4800; B = [S[i:i + per * 2] for i in range(0, len(S), per * 2)]; cepat = 1.6 if mode == 'pelan' else 0.35
@@ -147,6 +153,9 @@ class H(BaseHTTPRequestHandler):
                 elif mode == 'hapus': k = re.search(r'\[(\d+)\] ' + re.escape(judul), pet); h = tugas('hapus_pengingat', {'nomor': int(k[1]) if k else 77}); jawab('batalin ya', 'Oke, sudah kuhapus.' if h.startswith('berhasil') else 'Belum bisa kuhapus.')
                 elif mode == 'musik': h = tugas('setel_musik', {'musik': judul or 'fokus', 'menit': 25}); jawab('setelin musik buat belajar', 'Siap, selamat belajar ya!' if h.startswith('berhasil') else h)
                 elif mode == 'tingkah': h = tugas('lakukan', {'tingkah': judul or 'joget'}); jawab('joget dong', 'Siap, lihat aku ya!' if h.startswith('berhasil') else h)
+                elif mode == 'simpan': h = tugas('simpan_ingatan', {'isi': judul}); jawab('inget ya ' + judul.lower(), 'Oke, kuingat ya!' if h.startswith('berhasil') else 'Yang itu nggak bisa kusimpan.')
+                elif mode == 'lupa': k = [x[0] for x in teringat(pet) if judul.lower() in x[1].lower()]; h = tugas('hapus_ingatan', {'nomor': int(k[0]) if k else 777}); jawab('lupain aja', 'Oke, sudah kulupakan.' if h.startswith('berhasil') else 'Itu nggak ada di ingatanku.')
+                elif mode == 'tanyaingat': k = teringat(pet); jawab('kamu inget apa soal aku', 'Yang kuingat: ' + '; '.join(x[1] for x in k) if k else 'Belum ada yang kuingat.')
                 elif mode == 'nama': h = tugas('ganti_nama', {'siapa': 'rona', 'nama': 'Mimi'}); jawab('namamu Mimi ya', 'Asyik, sekarang namaku Mimi!' if h.startswith('berhasil') else h)
                 elif mode == 'cari': h = tugas('cari_obrolan', {'kata': 'flow cytometry'}); jawab('dulu aku nanya apa', 'Kamu pernah minta dijelaskan flow cytometry.' if 'low cytometry' in h else 'Belum ketemu catatannya.')
                 elif mode == 'diamsaja': tugas('setel_musik', {'musik': 'santai'}); kirim({'serverContent': {'turnComplete': True}})

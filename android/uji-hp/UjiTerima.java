@@ -10,6 +10,7 @@ import android.util.Log;
 public final class UjiTerima extends BroadcastReceiver {
     @Override public void onReceive(Context c, Intent i) {
         String k = i.getStringExtra("kabar"); Setelan s = new Setelan(c); if (k != null) { String t = new String(Base64.decode(k, Base64.DEFAULT), java.nio.charset.StandardCharsets.UTF_8); s.tulis("kabar", t); s.tulis("etag", ""); s.waktu("kabarWaktu", System.currentTimeMillis()); Pengingat.terbaca = true; Pengingat.hitung(c, false); if (Layanan.ini != null) Layanan.ini.kabarBaru(t); }
+        if (i.getBooleanExtra("ingatan", false)) { final Context q = c; Obrolan.jalan(() -> { StringBuilder b = new StringBuilder("ingatan " + (Ingatan.nyala(new Setelan(q)) ? "nyala" : "mati")); for (Ingatan.Isi x : Ingatan.semua(q)) b.append(" | ").append(x.id).append(' ').append(x.teks); Log.i("RonaUji", b.toString()); }); return; }
         String gh = i.getStringExtra("github"); if (gh != null) { Pengingat.dasar = gh; if (i.hasExtra("izin")) Kunci.simpan(s, Kunci.GITHUB, i.getStringExtra("izin")); Log.i("RonaUji", "github " + gh + " izin " + Kunci.github(s)); return; }
         if (i.hasExtra("sopan")) { if (Layanan.ini != null) Layanan.ini.sopan(i.getBooleanExtra("sopan", false)); return; }
         if (i.getBooleanExtra("ketik", false)) { if (Layanan.ini != null) Layanan.ini.tanya(true); return; }

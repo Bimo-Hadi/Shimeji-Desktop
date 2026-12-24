@@ -30,10 +30,11 @@ final class Obrolan extends SQLiteOpenHelper {
     /** membaca dan menulis dari benang utama lewat sini */
     static void jalan(Runnable r) { kerja.execute(r); }
     static synchronized Obrolan buka(Context c) { if (ini == null) ini = new Obrolan(c.getApplicationContext()); return ini; }
-    private Obrolan(Context c) { super(c, BERKAS, null, 1); this.c = c; }
+    private Obrolan(Context c) { super(c, BERKAS, null, 2); this.c = c; }
 
-    @Override public void onCreate(SQLiteDatabase d) { d.execSQL("CREATE TABLE obrolan(_id INTEGER PRIMARY KEY AUTOINCREMENT, w INTEGER NOT NULL, suara INTEGER NOT NULL, tanya TEXT NOT NULL, jawab TEXT NOT NULL)"); d.execSQL("CREATE INDEX obrolan_w ON obrolan(w)"); }
-    @Override public void onUpgrade(SQLiteDatabase d, int a, int b) { }
+    @Override public void onCreate(SQLiteDatabase d) { d.execSQL("CREATE TABLE obrolan(_id INTEGER PRIMARY KEY AUTOINCREMENT, w INTEGER NOT NULL, suara INTEGER NOT NULL, tanya TEXT NOT NULL, jawab TEXT NOT NULL)"); d.execSQL("CREATE INDEX obrolan_w ON obrolan(w)"); onUpgrade(d, 1, 2); }
+    /** tabel ingatan dipakai Ingatan.java */
+    @Override public void onUpgrade(SQLiteDatabase d, int a, int b) { if (a < 2) d.execSQL("CREATE TABLE ingatan(_id INTEGER PRIMARY KEY AUTOINCREMENT, w INTEGER NOT NULL, isi TEXT NOT NULL)"); }
 
     void catat(long w, boolean suara, String tanya, String jawab) { try { ContentValues v = new ContentValues(); v.put("w", w); v.put("suara", suara ? 1 : 0); v.put("tanya", tanya); v.put("jawab", jawab); getWritableDatabase().insertOrThrow("obrolan", null, v); } catch (SQLiteException e) { Log.w("Rona", "obrolan tidak tersimpan", e); } }
 
