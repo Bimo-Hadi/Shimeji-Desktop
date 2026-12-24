@@ -1,4 +1,4 @@
-// Menyatukan halaman: jendela, tombol, dan menu klik kanan.
+// Menyatukan halaman: jendela, tombol, menu klik kanan, dan mode melayang di desktop.
 (function () {
   'use strict';
   const $ = (i) => document.getElementById(i), desk = $('desk'), menu = $('menu'), grip = $('grip'), M = R.M;
@@ -81,4 +81,26 @@
   // ---- tombol unduh di halaman pengingat
   const btn = (e, id, en) => { e.dataset.id = id; e.dataset.en = en; e.textContent = T(id, en); e.hidden = false; };
   if (R.WebIngat) { const B = $('pasang'); btn(B, 'Unduh untuk Windows', 'Download for Windows'); B.classList.add('unduh'); B.onclick = () => { location.href = 'unduh/Rona-untuk-Windows.zip'; }; }
+/*desktop*/
+  // ---- mode desktop: jendela bening di atas segalanya, klik tembus kecuali tepat di badan Rona
+  const OPT = { frame: false, transparent: true, alwaysOnTop: true, hasShadow: false, resizable: false, movable: false, minimizable: true, fullscreenable: false, maximizable: false, dragHeight: 0 };
+  (async () => {
+    const d = window.claude && claude.use ? await claude.use('desktop').catch(() => null) : null; const B = $('pasang');
+    if (R.WebIngat) return;
+    if (!d || (!d.window && !d.install)) { say('Untuk desktop: buka halaman ini di aplikasi Claude desktop.', 'For your desktop: open this page in the Claude desktop app.'); return; }
+    if (!d.window) { const s = await d.install.state().catch(() => 'unavailable'); const set = (s) => { if (s === 'available') { btn(B, 'Pasang di desktop', 'Install on desktop'); say(''); B.onclick = () => d.install.request().then((r) => { if (r === 'installed') set('installed'); }).catch(console.error); } else if (s === 'installed') { if (d.install.open) { btn(B, 'Buka di desktop', 'Open on desktop'); say(''); B.onclick = () => d.install.open().catch(console.error); } else say('Sudah terpasang. Buka Rona dari daftar aplikasimu.', 'Installed. Open Rona from your apps.'); } else say('Untuk desktop: buka halaman ini di aplikasi Claude desktop.', 'For your desktop: open this page in the Claude desktop app.'); }; set(s); return; }
+    // di dalam aplikasi yang terpasang
+    setTimeout(() => { try { d.app.dock.setIcon(st.icon(256)).catch(console.error); } catch (e) { console.error(e); } }, 900);
+    const enter = async () => { const p = await d.permissions.request(['overlay', 'menu-bar']); if (p.overlay !== 'granted') { say('Izin melayang belum diberikan, jadi Rona tetap di jendela ini.', 'Overlay permission was not granted, so Rona stays in this window.'); return; } const r = await d.window.setOptions(OPT); if (r.applied === 'next_open') say('Tutup lalu buka lagi Rona supaya dia keluar ke desktop.', 'Close and reopen Rona so she can step out onto the desktop.'); else if (!r.reloading) start(); };
+    const start = async () => {
+      const ds = await d.screen.getAllDisplays(); let n = 0; const place = async (i) => { const w = ds[i].workArea; mode.o = w; await d.window.setBounds({ x: w.x, y: w.y, width: w.width, height: w.height }); }; const bb = await d.window.getBounds().catch(() => null); if (bb) { const k = ds.findIndex((s) => bb.x + bb.width / 2 >= s.bounds.x && bb.x + bb.width / 2 < s.bounds.x + s.bounds.width); if (k > 0) n = k; } await place(n);
+      document.documentElement.classList.add('overlay'); mode.over = true; let ign = null; const pass = (v) => { if (v !== ign) { ign = v; d.window.setIgnoreMouseEvents(v, v ? { forward: true } : undefined).catch(() => { ign = null; }); } }; pass(true); d.window.setVisibleOnAllWorkspaces(true).catch(() => { });
+      let busy = false, lt = 0; mode.tick = (t) => { if (t - lt < 30 || busy) return; lt = t; busy = true; d.screen.getCursorScreenPoint().then((p) => { busy = false; const x = p.x - mode.o.x, y = p.y - mode.o.y; if (!b.press) st.point(x, y, t); const m = mode.menu && (() => { const r = menu.getBoundingClientRect(); return x > r.left - 8 && x < r.right + 8 && y > r.top - 8 && y < r.bottom + 8; })(); const g = grip.classList.contains('on') && Math.hypot(x - (b.x + b.u * 1.18), y - (b.y - b.u * 0.55)) < 24; pass(!(b.press || b.drag || b.maskHeld || b.pull || gs || m || g || st.hit(x, y))); if (mode.menu && !m && b.cur.still < 0.05 && Math.hypot(x - menu.offsetLeft - 116, y - menu.offsetTop - 150) > 420) closeMenu(); hover(x, y); }, () => { busy = false; pass(true); }); };
+      mode.exit = async () => { mode.tick = null; pass(false); await d.window.setOptions({ width: 1100, height: 760 }).catch(console.error); }; mode.hide = () => d.window.hide().catch(console.error);
+      const T = () => d.tray.set({ icon: st.icon(64), iconIsTemplate: false, toolTip: 'Rona', menu: [{ label: T('Panggil Rona', 'Call Rona'), click: () => { d.window.show().catch(() => { }); CMD.panggil[1](); } }, { label: L('camilan'), click: () => run('camilan') }, { label: L('viral'), click: () => run('viral') }, { label: L('main'), click: () => run('main') }, { label: L('mainH'), click: () => run('mainH') }, { label: L('jelajah'), click: () => run('jelajah') }, { label: L('campur'), click: () => run('campur') }, { label: T('Tidurkan / bangunkan', 'Sleep / wake'), click: () => run('tidur') }, ...(ds.length > 1 ? [{ label: T('Pindah layar', 'Next screen'), click: () => { n = (n + 1) % ds.length; place(n).catch(console.error); } }] : []), { type: 'separator' }, { label: T('Sembunyikan', 'Hide'), click: () => mode.hide() }, { label: T('Kembali ke jendela', 'Back to window'), click: () => mode.exit() }] }).catch(() => { }); setTimeout(T, 1200); b.setAct('datang');
+    };
+    const o = await d.window.getOptions().catch(() => null); if (o && o.applied && o.applied.transparent && (await d.permissions.state('overlay').catch(() => '')) === 'granted') { start().catch((e) => { console.error(e); document.documentElement.classList.remove('overlay'); mode.over = false; }); }
+    else { btn(B, 'Lepas Rona ke desktop', 'Let Rona out'); say(''); B.onclick = () => enter().catch((e) => { console.error(e); { const t = String(e.message || e).slice(0, 80); say('Belum bisa melayang: ' + t, 'Cannot float yet: ' + t); } }); }
+  })();
+/*selesai*/
 })();

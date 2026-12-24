@@ -223,6 +223,13 @@ FN(n_extent) { float *P = ta(v[0], NULL), m[16], *e = ta(v[4], NULL); size_t nb 
 // ------------------------------------------------------------------ data model, jendela, dan perangkat
 static uint8_t *mesh; static size_t meshN; static char *meshj; static size_t meshjN; static uint8_t *hurufB, *hurufC; static size_t hurufN, hurufM;
 FN(n_meshBin) { return JS_NewArrayBuffer(c, mesh, meshN, 0, NULL, NULL, 0); }
+static void *lepasIsi(JSRuntime *r, void *o, void *p, size_t n) { if (!n) { free(p); return NULL; } return realloc(p, n); }
+// isi berkas kostum, dilepas sendiri sesudah tidak dipakai
+FN(n_kos) { const char *t = JS_ToCString(c, v[0]); char b[80]; snprintf(b, sizeof b, "kos-%.40s.bin", t ? t : ""); JS_FreeCString(c, t); size_t z = 0; uint8_t *p = layar_aset(b, &z); if (!p) return JS_ThrowTypeError(c, "berkas %s tidak ada", b); return JS_NewArrayBuffer(c, p, z, 0, lepasIsi, NULL, 0); }
+// teks dari sepotong isi berkas
+FN(n_teks) { size_t z = 0; uint8_t *p = JS_GetArrayBuffer(c, &z, v[0]); size_t o = (size_t)I(1), n = (size_t)I(2); if (!p || o > z || n > z - o) return JS_ThrowRangeError(c, "di luar berkas"); return JS_NewStringLen(c, (char*)p + o, n); }
+// membuang satu bentuk dari kartu grafis: larik simpul beserta kedua penyangganya
+FN(n_buang) { GLuint a = (GLuint)I(0), q[2] = {0, 0}; if (!a) return JS_UNDEFINED; GLint x = 0; glBindVertexArray(a); glGetIntegerv(GL_ELEMENT_ARRAY_BUFFER_BINDING, &x); q[0] = (GLuint)x; glGetVertexAttribiv(0, GL_VERTEX_ATTRIB_ARRAY_BUFFER_BINDING, &x); q[1] = (GLuint)x; glBindVertexArray(0); glDeleteVertexArrays(1, &a); glDeleteBuffers(2, q); return JS_UNDEFINED; }
 FN(n_meshJson) { return JS_NewStringLen(c, meshj, meshjN); }
 FN(n_soft) { const char *r = (const char*)glGetString(GL_RENDERER); return JS_NewBool(c, r && (strstr(r, "llvmpipe") || strstr(r, "SwiftShader") || strstr(r, "softpipe"))); }
 FN(n_arg) { return JS_NewFloat64(c, layar_nilai(I(0))); }
@@ -238,7 +245,7 @@ FN(n_now) { return JS_NewFloat64(c, inti_jam()); }
 FN(n_catat) { const char *a = JS_ToCString(c, v[0]); layar_catat(a ? a : "?"); JS_FreeCString(c, a); return JS_UNDEFINED; }
 static const struct { const char *n; JSCFunction *f; int a; } NF[] = {
 #define E(n, a) { #n, n_##n, a }
-  E(target, 4), E(rapikan, 5), E(tempel, 3), E(bening, 1), E(extent, 5), E(soft, 0), E(c2new, 2), E(c2save, 1), E(c2restore, 1), E(c2set, 7), E(c2mul, 7), E(c2begin, 1), E(c2close, 1), E(c2move, 3), E(c2line, 3), E(c2quad, 5), E(c2cubic, 7), E(c2ell, 8), E(c2color, 5), E(c2grad, 5), E(c2fill, 1), E(c2stroke, 4), E(c2clip, 1), E(c2rect, 5), E(c2clear, 1), E(c2measure, 2), E(c2text, 5), E(faceTex, 2), E(lapis, 3), E(lapisTex, 4), E(phys, 4), E(xform, 4), E(rows, 4), E(jauh, 3), E(cepat, 1), E(meshBin, 0), E(meshJson, 0), E(arg, 1), E(signNew, 2), E(signTex, 1), E(bunyi, 1), E(getar, 1), E(wall, 0), E(buka, 6), E(tutup, 1), E(siap, 1), E(letak, 2), E(kabari, 2), E(now, 0), E(catat, 1),
+  E(target, 4), E(rapikan, 5), E(tempel, 3), E(bening, 1), E(extent, 5), E(soft, 0), E(c2new, 2), E(c2save, 1), E(c2restore, 1), E(c2set, 7), E(c2mul, 7), E(c2begin, 1), E(c2close, 1), E(c2move, 3), E(c2line, 3), E(c2quad, 5), E(c2cubic, 7), E(c2ell, 8), E(c2color, 5), E(c2grad, 5), E(c2fill, 1), E(c2stroke, 4), E(c2clip, 1), E(c2rect, 5), E(c2clear, 1), E(c2measure, 2), E(c2text, 5), E(faceTex, 2), E(lapis, 3), E(lapisTex, 4), E(phys, 4), E(xform, 4), E(rows, 4), E(jauh, 3), E(cepat, 1), E(meshBin, 0), E(meshJson, 0), E(kos, 1), E(teks, 3), E(buang, 1), E(arg, 1), E(signNew, 2), E(signTex, 1), E(bunyi, 1), E(getar, 1), E(wall, 0), E(buka, 6), E(tutup, 1), E(siap, 1), E(letak, 2), E(kabari, 2), E(now, 0), E(catat, 1),
 #undef E
 };
 

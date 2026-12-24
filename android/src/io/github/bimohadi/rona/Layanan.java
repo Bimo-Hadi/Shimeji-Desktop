@@ -180,6 +180,9 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         if (t == lalu && !dipilih) return; batasKini = t; int kabar = dipilih ? t == mau ? 1 : sedikit ? 20 : 0 : lalu < 0 ? 0 : t == 3 ? 10 : sedikit && lalu < 2 ? 20 : lalu == 3 && dicas ? 2 : 0; if (p != null) p.angka("batas", t, kabar, persen);
     }
     void batas(int v) { s.batas(v); sesuaikan(true); }
+    /** pilihan kostum atau tanggal ulang tahunnya berubah. lihat = Bimo baru memilihnya, jadi dipakai sekarang juga */
+    void kostum(boolean lihat) { if (p != null) try { p.teks("kostum", new JSONObject().put("cara", Kostum.pilihan(s)).put("ultah", Kostum.ultah(s)).put("lihat", lihat ? 1 : 0).toString()); } catch (JSONException e) { android.util.Log.w("Rona", e); } kabarkan(); }
+    void kostumKini(final Jawaban r) { if (p != null) p.lihat(() -> { final String t = Inti.tanya("kostumKini", ""); h.post(() -> r.isi(t == null ? "" : t)); }); }
 
     static void zona() { long n = System.currentTimeMillis(); Inti.zona(TimeZone.getDefault().getOffset(n)); }
 
@@ -193,7 +196,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private String atur() {
         try {
             JSONObject o = letak(); boolean tab = Math.min(o.getInt("w"), o.getInt("h")) / o.getDouble("d") >= 600; int bit = s.bit();
-            o.put("en", s.inggris()).put("f", bit).put("tinggi", s.tinggi() > 0 ? s.tinggi() : o.getInt("dasar")).put("x", s.letak()).put("papan", tab ? 230 : 185).put("lahir", 1).put("batas", Math.max(batasKini, 0)).put("nama", namanya());
+            o.put("en", s.inggris()).put("f", bit).put("tinggi", s.tinggi() > 0 ? s.tinggi() : o.getInt("dasar")).put("x", s.letak()).put("papan", tab ? 230 : 185).put("lahir", 1).put("batas", Math.max(batasKini, 0)).put("nama", namanya()).put("kostum", Kostum.pilihan(s)).put("ultah", Kostum.ultah(s));
             o.put("ss", new JSONArray(o.getDouble("d") >= 2.4 ? "[[1.25,1.25,1,1,1],[1,1,1,1,1],[1,1,1,1,1],[1,1,1,1,1]]" : "[[2,1.5,1.25,1,1],[1.5,1.25,1,1,1],[1.25,1,1,1,1],[1,1,1,1,1]]"));
             o.put("ok", new JSONArray(s.isi("ok", "[]"))).put("lihat", new JSONObject(s.isi("lihat", "{}"))); String k = Pengingat.semua(s); if (!k.isEmpty()) o.put("kabar", k); return o.toString();
         } catch (JSONException e) { throw new IllegalStateException(e); }
@@ -214,7 +217,9 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private int dimensi(String n) { int id = getResources().getIdentifier(n, "dimen", "android"); return id > 0 ? getResources().getDimensionPixelSize(id) : 0; }
 
     void letakBerubah() { if (p == null) return; p.layar(layar.getRefreshRate()); try { String o = letak().toString(); if (o.equals(letakKini)) return; letakKini = o; p.teks("atur", o); } catch (JSONException e) { throw new IllegalStateException(e); } }
-    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); if (menu != null) menu.tutup(); letakBerubah(); }
+    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); boolean m = menu != null && menu.terbuka(); if (menu != null) menu.tutup(); letakBerubah(); if (m) { h.removeCallbacks(menuLagi); h.postDelayed(menuLagi, 320); } }
+    /** di tablet, menutup panel notifikasi juga mengubah ukuran layarnya. Menu yang baru dibuka dari notifikasi harus tetap ada sesudahnya */
+    private final Runnable menuLagi = this::bukaMenu;
     @Override public void onDisplayAdded(int id) { } @Override public void onDisplayRemoved(int id) { }
     @Override public void onDisplayChanged(int id) { if (id != Display.DEFAULT_DISPLAY) return; letakBerubah(); cekLayar(); }
 
@@ -538,7 +543,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     /** nomor perintah sama dengan versi Windows */
     /** tingkah yang bisa diminta lewat suara atau tulisan, atau null kalau tidak dikenal */
     private Runnable tingkah(String t) {
-        final int n; switch (t.trim().toLowerCase(Locale.ROOT)) { case "joget": n = 12; break; case "gerak": n = 1; break; case "jelajah": n = 17; break; case "lab": n = 3; break; case "boneka": n = 11; break; case "husky": n = 13; break; case "bola": n = 16; break; case "camilan": n = 4; break; case "tulang": n = 15; break; case "kacamata": n = 5; break; case "papan": n = 18; break; case "sembunyi": n = 50; break;
+        final String k = t.trim().toLowerCase(Locale.ROOT); if (k.startsWith("kostum") || k.equals("jas lab")) { final String q = k.equals("kostum") ? Kostum.berikut(Kostum.pilihan(s)) : Kostum.cari(k); return q == null ? null : () -> { s.tulis("kostum", q); kostum(true); }; }
+        final int n; switch (k) { case "joget": n = 12; break; case "gerak": n = 1; break; case "jelajah": n = 17; break; case "lab": n = 3; break; case "boneka": n = 11; break; case "husky": n = 13; break; case "bola": n = 16; break; case "camilan": n = 4; break; case "tulang": n = 15; break; case "kucing": n = 41; break; case "ikan": n = 42; break; case "kacamata": n = 5; break; case "papan": n = 18; break; case "sembunyi": n = 50; break;
             case "tidur": return () -> { if (!s.ada(Setelan.TIDUR)) suruh(7); }; case "bangun": return () -> { if (s.ada(Setelan.TIDUR)) suruh(7); }; case "transparan": return () -> { if (!hantu()) suruh(95); }; case "padat": return () -> { if (hantu()) suruh(95); }; case "hemat": n = 31; break; case "sedang": n = 32; break; case "bebas": n = 30; break; default: return null; }
         return () -> suruh(n);
     }
@@ -546,6 +552,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         if (n == 50) { s.aktif(false); pulang = false; hentikanMusik(); segarkan(); tutupSemua(); return; }
         if (n == 95) { s.pilih("hantu", !hantu()); segarkanHantu(); if (hantu()) jawabRona(s.t("Sekarang aku transparan dan nggak bisa disentuh. Kembalikan lewat notifikasi atau halamanku ya.", "I am see-through and untouchable now. Turn it back in the notification or on my page."), "senang", false); return; }
         if (n == 96) { diamkan(); Obrolan.jalan(() -> { final Gemini.Jawaban j = Luring.jawab(this, s.inggris() ? "what's my schedule" : "jadwalku apa aja", false); h.post(() -> { if (p == null || !tampil || j == null) return; mulaiTanya(); p.angka("tanyaPikir"); sampaikan(j, true); }); }); return; }
+        if (n == 43) { s.tulis("kostum", Kostum.berikut(Kostum.pilihan(s))); kostum(true); return; }
         if (n >= 30 && n < 33) { batas(n == 30 ? 0 : n == 31 ? 2 : 1); return; }
         if (n >= 90 && n < 94) { String q = Musik.NAMA[n - 90]; if (q.equals(lagu())) hentikanMusik(); else if (setelMusik(q, 0) && volume() == 0) jawabRona(s.t("Musiknya sudah kusetel, tapi volume medianya masih nol.", "The music is on, but the media volume is at zero."), "bingung", false); return; }
         if (n == 12 && s.pilih("musikJoget") && lagu().isEmpty() && !laguLain && volume() > 0 && pemusik().putar("joget", 64 * 60000L / 140, true)) return; // 64 ketukan, jadi berhentinya pas di akhir bagian lagunya
