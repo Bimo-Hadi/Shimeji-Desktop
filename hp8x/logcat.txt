@@ -1,0 +1,388 @@
+12-24 14:41:05.313  4510  4510 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:05.374  4510  4510 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:05.384  4510  4510 D AndroidRuntime: Shutting down VM
+12-24 14:41:10.687  4856  4856 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:10.910  4856  4856 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:41:11.982  4856  4856 D AndroidRuntime: Shutting down VM
+12-24 14:41:12.203  4888  4888 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:12.247  4888  4888 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:12.255  4888  4888 D AndroidRuntime: Shutting down VM
+12-24 14:41:13.838  4596  4899 I RonaUji : GERAK datang
+12-24 14:41:23.878  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:26.497  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:41:34.513  4596  4899 I RonaUji : hasil 0
+12-24 14:41:34.513  4596  4899 I RonaUji : GERAK diam
+12-24 14:41:34.514  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:41:34.815  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,788.5484320557491,30.243902439024392
+12-24 14:41:35.180  4596  4899 I RonaUji : GERAK udara
+12-24 14:41:35.797  5017  5017 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:35.853  5017  5017 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:35.898  5017  5017 D AndroidRuntime: Shutting down VM
+12-24 14:41:36.517  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,624.163406674479,30.243902439024392
+12-24 14:41:37.341  5039  5039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:37.391  5039  5039 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:37.409  5039  5039 D AndroidRuntime: Shutting down VM
+12-24 14:41:37.822  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,517.3246581309396,30.243902439024392
+12-24 14:41:38.905  5059  5059 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:38.984  5059  5059 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:39.012  5059  5059 D AndroidRuntime: Shutting down VM
+12-24 14:41:39.143  4596  4899 I RonaUji : GERAK mendarat
+12-24 14:41:39.297  4596  4899 I RonaUji : GERAK lompat
+12-24 14:41:39.429  4596  4899 I RonaUji : GERAK geli
+12-24 14:41:39.681  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:41:40.301  4596  4899 I RonaUji : hasil 0
+12-24 14:41:40.301  4596  4899 I RonaUji : GERAK diam
+12-24 14:41:41.772  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:41:42.918  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:43.498  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:41:43.657  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:41:44.648  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:41:45.695  5142  5142 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:45.743  5142  5142 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:45.754  5142  5142 D AndroidRuntime: Shutting down VM
+12-24 14:41:45.890  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:41:46.426  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:41:46.857  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:41:47.315  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:41:47.457  5160  5160 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:47.537  5160  5160 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:47.559  5160  5160 D AndroidRuntime: Shutting down VM
+12-24 14:41:47.779  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:48.044  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:48.093  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:41:48.366  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:48.534  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:41:48.947  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 6 lines
+12-24 14:41:49.126  5178  5178 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:49.212  5178  5178 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:49.240  5178  5178 D AndroidRuntime: Shutting down VM
+12-24 14:41:49.616  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 6 lines
+12-24 14:41:49.694  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:41:50.380  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 7 lines
+12-24 14:41:50.637  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:41:50.724  5199  5199 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:50.794  5199  5199 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:50.804  5199  5199 D AndroidRuntime: Shutting down VM
+12-24 14:41:50.890  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:41:51.244  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:41:52.313  5219  5219 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:52.369  5219  5219 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:52.379  5219  5219 D AndroidRuntime: Shutting down VM
+12-24 14:41:54.222  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:41:54.358  4596  4899 I RonaUji : GERAK ambilMakan
+12-24 14:41:54.740  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:55.181  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:55.298  5262  5262 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:55.368  5262  5262 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:55.387  5262  5262 D AndroidRuntime: Shutting down VM
+12-24 14:41:55.787  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:55.796  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:41:56.735  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 12 lines
+12-24 14:41:56.903  5280  5280 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:56.963  5280  5280 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:56.978  5280  5280 D AndroidRuntime: Shutting down VM
+12-24 14:41:57.238  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:41:57.423  4596  4899 I RonaUji : hasil TANYA 216.8645298037703,506.64367015098725,30.243902439024392
+12-24 14:41:57.688  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:58.143  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:41:58.408  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:41:58.463  5298  5298 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:41:58.540  5298  5298 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:41:58.552  5298  5298 D AndroidRuntime: Shutting down VM
+12-24 14:41:58.631  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:41:59.008  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:41:59.089  4596  4899 I RonaUji : hasil TANYA 253.1819589503744,506.64367015098725,30.243902439024392
+12-24 14:41:59.340  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:41:59.652  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-24 14:42:00.093  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-24 14:42:00.192  5320  5320 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:00.241  5320  5320 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:00.255  5320  5320 D AndroidRuntime: Shutting down VM
+12-24 14:42:00.620  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 6 lines
+12-24 14:42:00.662  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:01.611  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 13 lines
+12-24 14:42:01.757  5339  5339 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:01.878  5339  5339 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:01.903  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:01.905  5339  5339 D AndroidRuntime: Shutting down VM
+12-24 14:42:02.141  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:42:02.396  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:02.753  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:03.403  5357  5357 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:03.454  5357  5357 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:03.463  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:03.466  5357  5357 D AndroidRuntime: Shutting down VM
+12-24 14:42:03.656  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:42:03.952  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:03.952  4596  4899 I RonaUji : GERAK campur
+12-24 14:42:04.956  5379  5379 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:05.042  5379  5379 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:05.055  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:05.062  5379  5379 D AndroidRuntime: Shutting down VM
+12-24 14:42:05.570  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:06.550  5398  5398 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:06.623  5398  5398 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:06.625  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:06.625  5398  5398 D AndroidRuntime: Shutting down VM
+12-24 14:42:07.020  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:08.101  5417  5417 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:08.162  5417  5417 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:08.165  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:08.166  5417  5417 D AndroidRuntime: Shutting down VM
+12-24 14:42:08.685  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:08.685  4596  4899 I RonaUji : GERAK lambai
+12-24 14:42:09.082  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:09.647  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:09.759  5439  5439 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:09.807  5439  5439 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:09.814  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:09.815  5439  5439 D AndroidRuntime: Shutting down VM
+12-24 14:42:10.256  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:10.283  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:10.957  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-24 14:42:11.375  5457  5457 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:11.439  5457  5457 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:11.445  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:11.451  5457  5457 D AndroidRuntime: Shutting down VM
+12-24 14:42:11.907  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:13.029  5478  5478 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:13.091  5478  5478 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:13.107  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:13.110  5478  5478 D AndroidRuntime: Shutting down VM
+12-24 14:42:13.642  4596  4899 I RonaUji : GERAK set
+12-24 14:42:13.642  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:14.701  5505  5505 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:14.754  5505  5505 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:14.763  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:14.766  5505  5505 D AndroidRuntime: Shutting down VM
+12-24 14:42:15.319  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:16.307  5525  5525 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:16.363  5525  5525 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:16.369  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:16.372  5525  5525 D AndroidRuntime: Shutting down VM
+12-24 14:42:16.835  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:17.509  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:17.839  5543  5543 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:17.897  5543  5543 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:17.899  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:17.901  5543  5543 D AndroidRuntime: Shutting down VM
+12-24 14:42:18.406  4596  4899 I RonaUji : GERAK pasangTopeng
+12-24 14:42:18.406  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:18.931  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:19.218  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:42:19.396  5565  5565 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:19.462  5565  5565 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:19.470  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:19.475  5565  5565 D AndroidRuntime: Shutting down VM
+12-24 14:42:19.562  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:42:19.867  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:20.926  5583  5583 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:20.968  5583  5583 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:20.977  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:20.985  5583  5583 D AndroidRuntime: Shutting down VM
+12-24 14:42:21.429  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:22.494  5601  5601 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:22.575  5601  5601 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:22.595  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:22.609  5601  5601 D AndroidRuntime: Shutting down VM
+12-24 14:42:23.062  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:23.423  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:24.022  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:24.187  5623  5623 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:24.282  5623  5623 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:24.295  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:24.296  5623  5623 D AndroidRuntime: Shutting down VM
+12-24 14:42:24.781  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:25.877  5642  5642 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:25.974  5642  5642 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:25.987  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:25.993  5642  5642 D AndroidRuntime: Shutting down VM
+12-24 14:42:26.063  4596  4899 I RonaUji : GERAK h_tos
+12-24 14:42:26.422  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:27.518  5660  5660 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:27.572  5660  5660 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:27.606  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:27.608  5660  5660 D AndroidRuntime: Shutting down VM
+12-24 14:42:28.055  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:28.057  4596  4899 I RonaUji : GERAK lambai
+12-24 14:42:28.595  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:29.096  5683  5683 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:29.163  5683  5683 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:29.186  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:29.195  5683  5683 D AndroidRuntime: Shutting down VM
+12-24 14:42:29.451  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:42:29.645  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:30.738  5701  5701 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:30.818  5701  5701 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:30.874  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:30.885  5701  5701 D AndroidRuntime: Shutting down VM
+12-24 14:42:31.332  4596  4899 I RonaUji : hasil TANYA 286.0463901955034,506.64367015098725,30.243902439024392
+12-24 14:42:32.372  5721  5721 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:32.428  5721  5721 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:32.431  4949  4949 I RonaUji : SAMPAI 375,629 tertutup=true
+12-24 14:42:32.432  5721  5721 D AndroidRuntime: Shutting down VM
+12-24 14:42:33.258  4596  4899 I RonaUji : GERAK diam
+12-24 14:42:37.055  4596  4899 I RonaUji : hasil 0
+12-24 14:42:37.438  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:37.989  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:38.211  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:42:39.426  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:42:40.515  5774  5774 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:40.610  5774  5774 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:40.645  5774  5774 D AndroidRuntime: Shutting down VM
+12-24 14:42:40.866  4596  4899 I RonaUji : GERAK bleh
+12-24 14:42:41.129  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:42:42.169  5793  5793 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:42.233  5793  5793 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:42.251  5793  5793 D AndroidRuntime: Shutting down VM
+12-24 14:42:42.515  4596  4899 I RonaUji : GERAK gerak
+12-24 14:42:42.649  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:42:43.771  5811  5811 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:43.857  5811  5811 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:43.868  5811  5811 D AndroidRuntime: Shutting down VM
+12-24 14:42:44.051  4596  4899 I RonaUji : GERAK joget
+12-24 14:42:45.272  4596  4899 I RonaUji : hasil 0
+12-24 14:42:45.385  4596  4899 I RonaUji : GERAK diam
+12-24 14:42:46.211  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:46.762  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:42:46.925  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:42:47.448  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:42:48.472  5850  5850 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:48.530  5850  5850 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:48.542  4949  4949 I RonaUji : SAMPAI 270,333 tertutup=false
+12-24 14:42:48.559  5850  5850 D AndroidRuntime: Shutting down VM
+12-24 14:42:48.938  5860  5860 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:48.985  5860  5860 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:49.004  4949  4949 I RonaUji : SAMPAI 180,355 tertutup=false
+12-24 14:42:49.007  5860  5860 D AndroidRuntime: Shutting down VM
+12-24 14:42:49.424  5870  5870 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:49.510  5870  5870 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:49.527  4949  4949 I RonaUji : SAMPAI 270,377 tertutup=false
+12-24 14:42:49.543  5870  5870 D AndroidRuntime: Shutting down VM
+12-24 14:42:50.436  5880  5880 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:50.510  5880  5880 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:42:50.546  5880  5880 D AndroidRuntime: Shutting down VM
+12-24 14:42:50.706  4596  4899 I RonaUji : GERAK lompat
+12-24 14:42:51.422  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:52.110  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-24 14:42:53.191  4596  4899 I RonaUji : GERAK lambai
+12-24 14:42:57.389  4596  4899 I RonaUji : GERAK udara
+12-24 14:42:58.430  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:42:58.947  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:42:59.764  5913  5913 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:42:59.874  5913  5913 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:43:00.563  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:00.727  4596  4899 I RonaUji : GERAK mendarat
+12-24 14:43:00.977  5913  5913 D AndroidRuntime: Shutting down VM
+12-24 14:43:01.245  5926  5926 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:01.304  5926  5926 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:01.934  5926  5926 D AndroidRuntime: Shutting down VM
+12-24 14:43:02.101  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:03.349  5943  5943 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:03.444  5943  5943 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:43:03.489  4596  4899 I RonaUji : GERAK gerak
+12-24 14:43:03.642  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:03.958  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:04.571  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 6 lines
+12-24 14:43:04.917  5943  5943 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e501; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 1585 - 494, 1047); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Jatah suara Gemini gratis terbatas tiap hari. Kalau habis, Rona memakai suara HP.; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 14:43:04.926  5943  5943 D AndroidRuntime: Shutting down VM
+12-24 14:43:05.186  5957  5957 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:05.272  5957  5957 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:43:05.678  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-24 14:43:05.963  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:06.236  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:06.592  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:06.851  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:07.145  5957  5957 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e510; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 1585 - 494, 1047); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Jatah suara Gemini gratis terbatas tiap hari. Kalau habis, Rona memakai suara HP.; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 14:43:07.180  5957  5957 D AndroidRuntime: Shutting down VM
+12-24 14:43:07.438  5970  5970 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:07.503  5970  5970 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:07.521  5970  5970 D AndroidRuntime: Shutting down VM
+12-24 14:43:09.219  5980  5980 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:09.291  5980  5980 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:43:10.432  5980  5980 D AndroidRuntime: Shutting down VM
+12-24 14:43:10.696  5993  5993 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:10.776  5993  5993 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 14:43:10.814  4596  4899 I RonaUji : GERAK salto
+12-24 14:43:11.076  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:11.421  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:11.893  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:43:12.206  5993  5993 D AndroidRuntime: Shutting down VM
+12-24 14:43:12.479  6006  6006 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:12.548  6006  6006 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:12.602  6006  6006 D AndroidRuntime: Shutting down VM
+12-24 14:43:13.332  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:13.386  4596  4899 I RonaUji : GERAK udara
+12-24 14:43:13.697  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:43:14.247  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:14.668  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:14.797  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:16.734  6033  6033 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:16.804  6033  6033 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:17.142  6033  6033 D AndroidRuntime: Shutting down VM
+12-24 14:43:18.247  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:19.566  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:43:20.603  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:21.164  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:43:21.432  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:21.560  4596  4899 I RonaUji : GERAK mendarat
+12-24 14:43:21.880  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:22.596  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:23.216  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:24.269  4596  4899 I RonaUji : GERAK udara
+12-24 14:43:24.683  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-24 14:43:25.530  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:25.851  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:43:26.957  4596  4899 I RonaUji : GERAK mendarat
+12-24 14:43:27.255  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:27.681  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:28.001  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-24 14:43:28.156  4596  4899 I RonaUji : hasil 0
+12-24 14:43:28.276  4596  4899 I RonaUji : GERAK diam
+12-24 14:43:28.568  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:29.288  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-24 14:43:29.806  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:30.429  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:43:30.693  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:31.629  6107  6107 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:31.698  6107  6107 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:31.718  6107  6107 D AndroidRuntime: Shutting down VM
+12-24 14:43:31.871  4596  4899 I RonaUji : GERAK joget
+12-24 14:43:32.142  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:32.208  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:43:32.709  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:43:32.918  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:43:33.377  6125  6125 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:33.441  6125  6125 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:33.452  6125  6125 D AndroidRuntime: Shutting down VM
+12-24 14:43:33.744  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:33.782  4596  4899 I RonaUji : GERAK bleh
+12-24 14:43:33.939  4596  4899 I RonaUji : hasil TANYA 205.71428571428572,506.64367015098725,30.243902439024392
+12-24 14:43:34.465  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-24 14:43:35.187  6143  6143 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 14:43:35.240  6143  6143 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 14:43:35.262  6143  6143 D AndroidRuntime: Shutting down VM
+12-24 14:43:35.444  4596  4899 I RonaUji : GERAK gerak
+12-24 14:43:36.786  4596  4899 I RonaUji : hasil 0
+12-24 14:43:36.786  4596  4899 I RonaUji : GERAK diam
+12-24 14:43:37.180  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:43:37.735  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-24 14:43:39.474  4596  4899 I RonaUji : GERAK jelajah
+12-24 14:43:42.204  4596  4899 I RonaUji : GERAK atap
+12-24 14:43:43.898  4596  4899 I RonaUji : GERAK pasangTopeng
+12-24 14:43:48.510  4596  4899 I RonaUji : GERAK lambai
+12-24 14:43:53.048  4596  4899 I RonaUji : GERAK viral
+12-24 14:43:57.715  4596  4899 I RonaUji : GERAK campur
+12-24 14:44:02.156  4596  4899 I RonaUji : GERAK jelajah
+12-24 14:44:03.577  4596  4899 I RonaUji : GERAK merosot
+12-24 14:44:18.401  1434  1434 W libEGL  : EGLNativeWindowType 0x79fc1921c010 disconnect failed
+12-24 14:44:19.631  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:44:20.097  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:44:20.236  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:44:22.197  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:44:22.567  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:44:22.740  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:44:23.218  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:44:23.626  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-24 14:44:23.819  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-24 14:44:24.215  4596  4899 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
