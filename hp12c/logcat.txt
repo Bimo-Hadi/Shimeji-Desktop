@@ -1,0 +1,266 @@
+12-24 22:47:13.361  3566  3591 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:13.362  3566  3591 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:13.373  3566  3591 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:13.487   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10145 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:17.031   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10095 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:17.057  3845  3845 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:47:17.060  3845  3845 I AndroidRuntime: Using default boot image
+12-24 22:47:17.060  3845  3845 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:47:17.430  3845  3845 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:47:18.342  3979  4006 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:18.343  3979  4006 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:18.372  3979  4006 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:18.504  3845  3845 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b3a; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:47:18.504  3845  3845 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13efb; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:47:18.515  3845  3845 D AndroidRuntime: Shutting down VM
+12-24 22:47:18.720   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=78, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.maps] ]
+12-24 22:47:19.194   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=81, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:21.507  3566  4068 I RonaUji : GERAK datang
+12-24 22:47:21.905   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=83, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 22:47:23.841   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=86, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:25.931   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=88, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 22:47:26.023   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=90, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:35.473   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=92, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:35.495   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=94, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.photos] ]
+12-24 22:47:36.350   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=96, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-24 22:47:37.069   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=99, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:37.202   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:37.493   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=104, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:37.651   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:38.542   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10116 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:47:40.677   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=110, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 22:47:46.613   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:47.085   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:47.200   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:47.636   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:47:48.393  5332  5358 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 22:47:48.394  5332  5358 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 22:47:48.455  5332  5358 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 22:47:48.629   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.maps] ]
+12-24 22:47:48.945  5388  5409 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 22:47:52.856  5556  5573 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 22:47:59.224   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=125, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:47:59.374   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:48:00.005   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 22:48:02.849  3566  4068 I RonaUji : GERAK kedip
+12-24 22:48:12.857  3566  4068 I RonaUji : GERAK tiru
+12-24 22:48:15.829  3566  3566 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+12-24 22:48:27.243   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=133, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:48:27.393   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=135, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:48:27.480   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=137, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 22:48:28.557   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=140, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10096 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:48:30.041   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 22:48:44.112   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10108 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:48:46.804  3566  4068 I RonaUji : GERAK gerak
+12-24 22:48:52.384   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 22:49:02.035  3566  3566 I RonaUji : simpanan ok=[] lihat={} alarm=-1798152542 aktif=true layanan=true
+12-24 22:49:08.277  3566  4068 I RonaUji : GERAK ingat
+12-24 22:49:12.568  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 
+12-24 22:49:14.180  3566  4068 I RonaUji : hasil 0
+12-24 22:49:14.180  3566  4068 I RonaUji : GERAK diam
+12-24 22:49:28.828  3566  4068 I RonaUji : GERAK ingat
+12-24 22:49:37.942   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=149, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 22:51:01.079  3566  4068 I RonaUji : hasil TANYA true
+12-24 22:51:02.900  3566  4068 I RonaUji : hasil TANYA Halo Bimo! Besok jam 09.30 ada bimbingan Pak Rizal. Jangan lupa ya!
+12-24 22:51:04.066  3566  4068 I RonaUji : hasil TANYA false
+12-24 22:51:05.459  3566  4068 I RonaUji : hasil TANYA true
+12-24 22:51:08.115  3566  4068 I RonaUji : hasil TANYA Guk! Tidurnya jangan malam-malam ya!
+12-24 22:51:09.322  3566  4068 I RonaUji : hasil TANYA 0
+12-24 22:51:20.263  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 
+12-24 22:51:21.998  3566  4068 I RonaUji : hasil undefined
+12-24 22:51:28.990  3566  4068 I RonaUji : GERAK diam
+12-24 22:51:31.612  3566  4068 I RonaUji : GERAK ingat
+12-24 22:51:37.283   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.photos] ]
+12-24 22:52:00.535  3566  3566 I RonaUji : simpanan ok=["2@1798191000000@besok"] lihat={} alarm=261 aktif=true layanan=true
+12-24 22:52:10.834  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 ab48-g-3870.wav:280844 
+12-24 22:52:14.367   549   618 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+12-24 22:52:37.256   549   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.photos] ]
+12-24 22:54:08.113  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 ab48-g-3870.wav:280844 
+12-24 22:54:17.468  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 ab48-g-3870.wav:280844 
+12-24 22:54:25.015  3566  4068 I RonaUji : hasil undefined
+12-24 22:54:31.384  3566  4068 I RonaUji : GERAK diam
+12-24 22:54:32.535  9038  9038 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:54:32.671  9038  9038 I AndroidRuntime: Using default boot image
+12-24 22:54:32.671  9038  9038 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:54:33.759  9038  9038 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:54:35.298  9038  9038 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b48; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1096 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:54:35.300  9038  9038 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f09; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1112 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:54:35.363  9038  9038 D AndroidRuntime: Shutting down VM
+12-24 22:54:36.769   549  2364 W InputManager-JNI: Input channel object '569cf52 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-24 22:54:36.774   549  2364 W InputManager-JNI: Input channel object '2c20d7f Rona 1 (client)' was disposed without first being removed with the input manager!
+12-24 22:54:36.775   549  2364 W InputManager-JNI: Input channel object 'cf4029b Rona 2 (client)' was disposed without first being removed with the input manager!
+12-24 22:54:36.785   549  2364 W InputManager-JNI: Input channel object '9862d77 Rona 3 (client)' was disposed without first being removed with the input manager!
+12-24 22:54:36.791   549  1138 W InputManager-JNI: Input channel object '4cfca5 Rona 4 (client)' was disposed without first being removed with the input manager!
+12-24 22:54:36.792   549  1138 W InputManager-JNI: Input channel object 'eb5be21 Rona 5 (client)' was disposed without first being removed with the input manager!
+12-24 22:54:36.885   549  1757 W InputManager-JNI: Input channel object '5aa8fb8 Rona intip (client)' was disposed without first being removed with the input manager!
+12-24 22:55:01.840  3566  3566 I RonaUji : simpanan ok=["2@1798191000000@besok","1@1798152660000"] lihat={"1@1798152840000":{"n":1,"at":1798153140012}} alarm=239 aktif=false layanan=false
+12-24 22:55:11.938  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu=- obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 ab48-g-3870.wav:280844 193f-g-3870.wav:280844 
+12-24 22:57:00.555  3566  9589 I RonaUji : GERAK datang
+12-24 22:57:07.954  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 ab48-g-3870.wav:280844 193f-g-3870.wav:280844 
+12-24 22:57:34.025  3566  9589 I RonaUji : hasil undefined
+12-24 22:57:35.105  3566  9589 I RonaUji : GERAK ingat
+12-24 22:57:39.826  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 ab48-g-3870.wav:280844 193f-g-3870.wav:280844 
+12-24 22:57:44.446  9674  9674 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:57:44.450  9674  9674 I AndroidRuntime: Using default boot image
+12-24 22:57:44.450  9674  9674 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:57:44.694  9674  9674 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:57:45.745  9674  9674 D AndroidRuntime: Shutting down VM
+12-24 22:57:49.181  9723  9723 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:57:49.184  9723  9723 I AndroidRuntime: Using default boot image
+12-24 22:57:49.184  9723  9723 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:57:49.343  9723  9723 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:57:50.424  9723  9723 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b68; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:57:50.424  9723  9723 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f29; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:57:50.433  9723  9723 D AndroidRuntime: Shutting down VM
+12-24 22:57:53.254  9757  9757 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:57:53.258  9757  9757 I AndroidRuntime: Using default boot image
+12-24 22:57:53.258  9757  9757 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:57:53.365  9757  9757 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:57:54.434  9757  9757 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b7a; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:57:54.437  9757  9757 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f3b; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:57:54.522  9757  9757 D AndroidRuntime: Shutting down VM
+12-24 22:57:54.614  3566  9589 I RonaUji : GERAK diam
+12-24 22:57:55.667  3566  9589 I RonaUji : GERAK jalan
+12-24 22:57:55.806   549  2369 W InputManager-JNI: Input channel object '3d30a20 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-24 22:57:55.810   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.810   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.810   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.811   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.811   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.811   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.812   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.813   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.814   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.815   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.816   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.816   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.816   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.816   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.816   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.816   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.817   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.817   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.817   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.818   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.819   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.820   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.821   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.821   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.821   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.821   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.821   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.821   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.822   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.822   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.822   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.822   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.822   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.822   549   669 W InputDispatcher: Window 3d30a20 Rona 0 already unregistered input channel
+12-24 22:57:55.823   549  2369 W InputManager-JNI: Input channel object '62ea84c Rona 1 (client)' was disposed without first being removed with the input manager!
+12-24 22:57:55.827   549  2145 W InputManager-JNI: Input channel object 'ec3fd38 Rona 2 (client)' was disposed without first being removed with the input manager!
+12-24 22:57:55.830   549   882 W InputManager-JNI: Input channel object 'b57b4e4 Rona 3 (client)' was disposed without first being removed with the input manager!
+12-24 22:57:55.854   549  2369 W InputManager-JNI: Input channel object 'f4d3b50 Rona 4 (client)' was disposed without first being removed with the input manager!
+12-24 22:57:55.858   549  2145 W InputManager-JNI: Input channel object 'ed2bc7c Rona 5 (client)' was disposed without first being removed with the input manager!
+12-24 22:57:55.881   549  2145 W InputManager-JNI: Input channel object '5934567 Rona intip (client)' was disposed without first being removed with the input manager!
+12-24 22:57:57.198  9792  9792 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:57:57.200  9792  9792 I AndroidRuntime: Using default boot image
+12-24 22:57:57.200  9792  9792 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:57:57.272  9792  9792 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:57:58.292  9792  9792 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b80; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:57:58.292  9792  9792 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f41; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:57:58.296  9792  9792 D AndroidRuntime: Shutting down VM
+12-24 22:58:00.931  9817  9817 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:58:00.933  9817  9817 I AndroidRuntime: Using default boot image
+12-24 22:58:00.933  9817  9817 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:58:01.004  9817  9817 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:58:02.017  9817  9817 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8ee0; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 145 - 518, -107); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:58:02.017  9817  9817 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@92a1; boundsInParent: Rect(0, 0 - 112, 80); boundsInScreen: Rect(21, 145 - 133, -6); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:58:02.017  9817  9817 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9a23; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 145 - 518, 118); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tampilkan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:58:02.034  9817  9817 D AndroidRuntime: Shutting down VM
+12-24 22:58:03.107  9841  9841 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 22:58:03.110  9841  9841 I AndroidRuntime: Using default boot image
+12-24 22:58:03.110  9841  9841 I AndroidRuntime: Leaving lock profiling enabled
+12-24 22:58:03.179  9841  9841 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 22:58:04.193  9841  9841 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8ee7; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 145 - 518, -107); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:58:04.193  9841  9841 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@92a8; boundsInParent: Rect(0, 0 - 112, 80); boundsInScreen: Rect(21, 145 - 133, -6); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:58:04.193  9841  9841 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9a2a; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 145 - 518, 118); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tampilkan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-24 22:58:04.208  9841  9841 D AndroidRuntime: Shutting down VM
+12-24 22:58:09.262  3566  3625 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo lagu=- obrolan=0 hantu=false ucap=true langsung=siap, cara 0.0 rekaman=b61c-g-3870.wav:280844 b10a-g-3870.wav:280844 ab48-g-3870.wav:280844 193f-g-3870.wav:280844 a416-g-3870.wav:280844 

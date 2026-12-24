@@ -1,0 +1,5 @@
+POST gemini-3.8-flash-lite-tts generateContent 757 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam sepuluh lewat lima puluh satu malam ada seminar proposal skripsi. Yuk, siap-siap!' / 'Guk! Ayo, aku temani!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 749 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam setengah sepuluh pagi ada bimbingan Pak Rizal. Yuk, siap-siap!' / 'Guk guk! Jangan sampai telat ya!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 750 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam sepuluh lewat lima puluh empat malam ada ganti medium sel. Yuk, siap-siap!' / 'Guk! Kamu pasti bisa!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 745 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Bimo, waktunya kirim laporan QC! Jadwalnya jam sepuluh lewat lima puluh tujuh malam.' / 'Guk! Ayo, aku temani!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 727 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam sembilan pagi ada seminar proposal. Yuk, siap-siap!' / 'Guk! Kamu pasti bisa!', bentuk BENAR
