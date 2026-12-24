@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengingat Rona</title>
+<meta name="description" content="Isi kegiatan pentingmu, dan Rona mengingatkannya dengan papan kayu di web dan di desktop Windows.">
+<meta property="og:title" content="Pengingat Rona"><meta property="og:description" content="Teman desktop 3D yang mengingatkan kegiatan dengan papan kayu."><meta property="og:image" content="https://bimo-hadi.github.io/Shimeji-Desktop/gambar/pengingat.jpg">
+<link rel="icon" type="image/png" href="gambar/ikon.png">
+<script>window.RONA_INGAT = true;</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--biru:#1f55cf;--biru2:#2f72e6;--langit:#7cbcff;--es:#eaf5ff;--tinta:#17306b;--garis:#bcd6f7}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;font:500 16px/1.45 "Baloo 2","Nunito","Segoe UI",sans-serif;color:var(--tinta)}
+#desk{position:fixed;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;background:radial-gradient(60vmax 46vmax at 72% 8%,#fff 0,#ffffff00 70%),linear-gradient(#e4f2ff,#b5d8ff 62%,#8fc1ff)}
+#desk>svg.alas{position:absolute;inset:0;width:100%;height:100%}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible{outline:3px solid #ffb02e;outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="desk">
+<svg class="alas" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1600 900" aria-hidden="true">
+<defs><pattern id="hx" width="112" height="194" patternUnits="userSpaceOnUse" patternTransform="scale(1.1)"><path d="M56 2l54 31v62l-54 31L2 95V33zM56 126v66M110 95l2 1M2 95l-2 1" fill="none" stroke="#fff" stroke-width="2.4" opacity=".5"/></pattern><linearGradient id="fd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="mk"><rect width="1600" height="900" fill="url(#fd)"/></mask></defs>
+<rect width="1600" height="900" fill="url(#hx)" mask="url(#mk)"/>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+<path d="M0 846h1600"/><path d="M118 700h44M126 700v52l-56 82q-6 12 8 12h124q14 0 8-12l-56-82v-52M96 800h88"/><path d="M286 846V690M286 690h118M320 690v110q0 16 16 16t16-16V690M320 744h32M372 690v110q0 16 16 16t16-16V690M372 770h32M404 846V690"/>
+<path d="M1210 846h170M1240 846q-6-60 50-84M1296 636l58 100M1270 650l52-30M1322 724l64 22-18 34M1236 790h96"/><path d="M1452 846v-96q0-18 18-18h52q18 0 18 18v96M1540 760h22v44h-22M1470 792h52M1470 812h52"/>
+<path d="M560 846v-60M530 846h60M560 786a44 44 0 1 1 1 0M536 742h48" /></g>
+<g fill="#fff" opacity=".45"><path d="M80 828l24-34h72l24 34z"/><path d="M322 746h28v52q0 14-14 14t-14-14zM374 772h28v26q0 14-14 14t-14-14z"/><path d="M518 744h84a42 42 0 0 1-84 0z"/></g>
+</svg>
+
+<style>
+.win{position:absolute;width:min(340px,calc(100vw - 24px));background:#fff;border-radius:16px;box-shadow:0 2px 0 #fff inset,0 18px 40px #1f55cf38;overflow:hidden}
+.win header{display:flex;align-items:center;gap:8px;padding:8px 14px;background:var(--biru);color:#fff;font-weight:700;cursor:grab;touch-action:none}
+.win header i{width:11px;height:11px;border-radius:50%;background:#ffffff66}.win header i:first-of-type{margin-left:auto}
+.win .isi{padding:12px 16px 16px;touch-action:pan-y}
+#w1{left:4vw;top:7vh}#w2{right:4vw;top:9vh}.win[hidden]{display:none}
+#w1 h1{margin:0 0 4px;font-size:34px;line-height:1.05;font-weight:800;color:var(--biru)}
+#w1 p{margin:0 0 8px}#w1 dl{margin:0;display:grid;gap:6px}#w1 dt{font-weight:700;color:var(--biru)}#w1 dd{margin:0;line-height:1.35}
+</style>
+<section class="win" id="w1" aria-label="Cara main"><header><span data-t="cara">Cara main</span><i></i><i></i></header><div class="isi">
+<h1 data-t="h1">Halo, aku Rona</h1><p data-t="p1">Aku jalan sendiri di layar ini. Kamu boleh ganggu.</p>
+<dl><div><dt data-t="a1">Goyangkan kursor di dekatku</dt><dd data-t="b1">Rambut dan jasku tersibak. Kadang kukejar, kadang kutepis.</dd></div>
+<div><dt data-t="a2">Usap kepalaku</dt><dd data-t="b2">Gerakkan kursor bolak-balik tanpa klik.</dd></div>
+<div><dt data-t="a3">Tarik, lalu lempar</dt><dd data-t="b3">Kacamataku juga bisa kamu tarik.</dd></div>
+<div><dt data-t="a4">Mainkan bonekaku</dt><dd data-t="b4">Klik, elus, angkat tinggi-tinggi, atau tarik sampai aku ikut keseret.</dd></div>
+<div><dt data-t="a7">Lempar bola ke husky</dt><dd data-t="b7">Tekan Lempar bola, lalu tarik dan lempar bolanya. Dia yang mengejar.</dd></div>
+<div><dt data-t="a5">Scroll di atasku</dt><dd data-t="b5">Aku mengecil sampai seukuran huruf, atau membesar setinggi layar.</dd></div>
+<div><dt data-t="a6">Klik kanan</dt><dd data-t="b6">Semua menu ada di sana.</dd></div></dl></div></section>
+
+<style>
+#w2 .angka{white-space:nowrap;display:flex;align-items:baseline;gap:8px;margin:0 0 8px;font-weight:600}#w2 .angka b{font-size:34px;line-height:1;font-weight:800;color:var(--biru);font-variant-numeric:tabular-nums}
+#w2 .mimik{margin:0 0 2px;font-weight:600}#w2 .mimik b{color:var(--biru);font-weight:800}#w2 label{display:grid;grid-template-columns:auto 1fr 56px;align-items:center;gap:10px;font-weight:700}#w2 output{text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;background:none;margin:0;touch-action:none}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:var(--garis)}input[type=range]::-moz-range-track{height:10px;border-radius:9px;background:var(--garis)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-8px;border-radius:50%;background:var(--biru2);border:4px solid #fff;box-shadow:0 2px 6px #17306b66}input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--biru2);border:4px solid #fff;box-shadow:0 2px 6px #17306b66}
+.win h2{margin:12px 0 0;font-size:15px;line-height:1.2;font-weight:700;color:var(--tinta)}.tombol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:5px}.tombol button{min-height:44px;padding:4px 6px;border-radius:12px;background:var(--es);font-weight:700;font-size:15px;line-height:1.12;color:var(--biru)}
+#w3{left:4vw;top:9vh}#w3 form{display:grid;gap:4px;margin:0}#w3 label{font-weight:700;color:var(--biru);font-size:15px;line-height:1.25}#w3 input,#w3 select{width:100%;height:44px;padding:0 12px;border:2px solid var(--garis);border-radius:12px;background:#fff;color:var(--tinta);font:inherit;font-weight:600}#w3 input:focus,#w3 select:focus{border-color:var(--biru2);outline:3px solid #ffb02e;outline-offset:1px}#w3 .dua{display:grid;grid-template-columns:1fr 1fr;gap:8px}#w3 .aksi{display:flex;gap:8px;margin-top:8px}#w3 .aksi button{flex:1;min-height:46px;padding:4px 10px;border-radius:13px;background:var(--es);font-weight:700;line-height:1.12;color:var(--biru)}#w3 .aksi .utama{flex:1.25;background:var(--biru2);color:#fff}#w3 .aksi .utama:hover{background:var(--biru)}#w3 .aksi button:hover:not(.utama){background:#d3e8ff}#fnote,#kosong{margin:6px 0 0;font-size:14px;line-height:1.3}#kosong[hidden]{display:none}
+#daftar{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px;max-height:31vh;overflow:auto}#daftar li{display:flex;align-items:center;gap:10px;padding:7px 8px 7px 12px;border-radius:12px;background:var(--es)}#daftar div{flex:1}#daftar b{display:block;font-weight:700;line-height:1.2;overflow-wrap:anywhere}#daftar span{font-size:14px;line-height:1.25}#daftar a{flex:none;display:grid;place-items:center;min-height:40px;padding:0 12px;border-radius:10px;background:#fff;color:var(--biru);font-weight:700;font-size:15px;text-decoration:none}#daftar a:hover{background:var(--biru2);color:#fff}#daftar .lewat span{opacity:.8}.tombol button:hover{background:#d3e8ff}.tombol button[aria-pressed=true]{background:var(--biru2);color:#fff}
+</style>
+<section class="win" id="w3" aria-label="Pengingat" hidden><header><span data-t="r0">Pengingat</span><i></i><i></i></header><div class="isi">
+<form id="fi"><label for="fk" data-t="r1">Kegiatan</label><input id="fk" type="text" maxlength="80" required autocomplete="off">
+<div class="dua"><div><label for="ft" data-t="r2">Tanggal</label><input id="ft" type="date" required></div><div><label for="fj" data-t="r3">Jam</label><input id="fj" type="time"></div></div>
+<label for="fu" data-t="r4">Ulangi</label><select id="fu"><option value="" data-id="Tidak" data-en="No">Tidak</option><option value="hari" data-id="Tiap hari" data-en="Daily">Tiap hari</option><option value="minggu" data-id="Tiap minggu" data-en="Weekly">Tiap minggu</option><option value="bulan" data-id="Tiap bulan" data-en="Monthly">Tiap bulan</option></select>
+<div class="aksi"><button type="submit" class="utama" data-t="r5">Simpan ke GitHub</button><button type="button" id="coba" data-t="r6">Lihat papannya</button></div><p id="fnote"></p></form>
+<h2 data-t="r7">Berikutnya</h2><ul id="daftar"></ul><p id="kosong"></p></div></section>
+<section class="win" id="w2" aria-label="Kontrol"><header><span data-t="kontrol">Kontrol</span><i></i><i></i></header><div class="isi">
+<p class="angka"><span data-t="g1">Gerakan</span><b id="no">0</b><span data-t="g2">dari 10.000</span></p>
+<p class="mimik"><span data-t="mimik">Mimik</span> <b id="wajah">senang</b></p>
+<label for="size"><span data-t="ukuran">Ukuran</span><input id="size" type="range" min="0" max="1000" step="1" value="600"><output id="sz" for="size">270 px</output></label>
+<div id="btn"></div></div></section>
+
+<style>
+#bar{position:absolute;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:12px;padding:0 14px;background:#ffffffd9;box-shadow:0 -1px 0 #ffffff}
+#bar b{font-weight:800;font-size:19px;color:var(--biru)}#pasang{margin-left:auto;min-height:44px;padding:4px 18px;border-radius:14px;background:var(--biru2);color:#fff;font-weight:700}#pasang:hover{background:var(--biru)}#pasang[hidden]{display:none}#info{margin-left:auto;font-size:14px;line-height:1.2;text-align:right}#info:empty{display:none}#info:empty+#bahasa{margin-left:auto}#pasang:not([hidden])~#bahasa{margin-left:0}#bahasa{display:flex;flex:none;border-radius:12px;background:var(--es);overflow:hidden}#bahasa button{min-width:44px;min-height:44px;padding:0 8px;font-weight:700;font-size:15px;color:var(--biru);background:none}#bahasa button[aria-pressed=true]{background:var(--biru2);color:#fff}@media(max-width:760px){#pasang.unduh{display:none}.ingat #info+#bahasa{margin-left:auto}}@media(max-width:560px){#info{display:none}#info+#bahasa{margin-left:auto}}#jam{font-weight:700;font-variant-numeric:tabular-nums}
+#lapis{position:absolute;inset:0;pointer-events:none;z-index:5}
+#grip{position:absolute;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#fff;box-shadow:0 2px 8px #17306b55;color:var(--biru2);display:grid;place-items:center;opacity:0;transition:opacity .18s;cursor:nwse-resize;z-index:6;pointer-events:none;touch-action:none}#grip.on{opacity:1;pointer-events:auto}
+#menu{position:absolute;z-index:9;width:232px;padding:6px;border-radius:16px;background:#fff;box-shadow:0 14px 36px #17306b4d;display:none}#menu.on{display:block}#menu{max-height:calc(100vh - 12px);overflow:auto}#menu button{display:flex;width:100%;min-height:32px;align-items:center;padding:4px 12px;border-radius:10px;font-weight:600;text-align:left}#menu button:hover,#menu button:focus-visible{background:var(--es);color:var(--biru)}#menu hr{border:0;border-top:1px solid var(--garis);margin:4px 8px}#menu .uk{display:flex;align-items:center;gap:4px;padding:0 4px 0 12px;font-weight:600}#menu .uk span{flex:1}#menu .uk button{width:40px;justify-content:center;font-weight:800;font-size:20px}#menu .uk output{min-width:58px;white-space:nowrap;text-align:center;font-variant-numeric:tabular-nums}
+#gagal{position:absolute;inset:auto 16px 72px;margin:auto;max-width:520px;padding:14px 18px;border-radius:14px;background:#fff;display:none}
+.overlay,.overlay body{background:transparent!important}.overlay #desk{background:none}.overlay .win,.overlay #bar,.overlay svg.alas{display:none}
+@media(max-width:760px){#w1{left:12px;top:10px}#w1 dl{display:none}#w1 p{margin:0}#w1 h1{font-size:26px}#w2{right:12px;top:152px}#w2 .angka b{font-size:26px}#info{font-size:12px}.ingat #w2{display:none}#w3{left:12px;right:12px;top:10px;width:auto}#daftar{max-height:24vh}}
+@media(max-height:820px) and (min-width:761px){#w3{top:12px}#w2{top:12px}#w3 input,#w3 select,.tombol button{min-height:38px;height:38px}#daftar{max-height:24vh}}@media(max-height:700px) and (min-width:761px){#w1{top:12px}#w2{top:12px}#w1 dl{gap:4px}#w1 h1{font-size:28px}}
+</style>
+<div id="lapis"></div>
+<div id="grip" role="presentation" title="Tarik untuk mengubah ukuran"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5M3 3l12 12M15 10v5h-5"/></svg></div>
+<div id="menu" role="menu"></div>
+<p id="gagal" role="alert"></p>
+<footer id="bar"><b>Rona</b><button id="pasang" hidden></button><span id="info"></span><span id="bahasa" role="group" aria-label="Bahasa, language"><button type="button" data-l="id" lang="id" aria-label="Bahasa Indonesia">ID</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></span><time id="jam"></time></footer>
+</div>
+
+<script src="js/m.js?v=d9b11e2a"></script>
+<script src="js/mesh.js?v=d9b11e2a"></script>
+<script src="js/gl.js?v=d9b11e2a"></script>
+<script src="js/face.js?v=d9b11e2a"></script>
+<script src="js/phys.js?v=d9b11e2a"></script>
+<script src="js/model.js?v=d9b11e2a"></script>
+<script src="js/rona.js?v=d9b11e2a"></script><script src="js/husky3d.js?v=d9b11e2a"></script><script src="js/papan3d.js?v=d9b11e2a"></script>
+<script src="js/expr.js?v=d9b11e2a"></script>
+<script src="js/moves.js?v=d9b11e2a"></script>
+<script src="js/brain.js?v=d9b11e2a"></script><script src="js/boneka.js?v=d9b11e2a"></script><script src="js/viral.js?v=d9b11e2a"></script><script src="js/husky.js?v=d9b11e2a"></script><script src="js/adegan.js?v=d9b11e2a"></script><script src="js/jelajah.js?v=d9b11e2a"></script><script src="js/ingat.js?v=d9b11e2a"></script><script src="js/bahasa.js?v=d9b11e2a"></script>
+<script src="js/overlay.js?v=d9b11e2a"></script>
+<script src="js/gov.js?v=d9b11e2a"></script><script src="js/stage.js?v=d9b11e2a"></script><script src="js/webingat.js?v=d9b11e2a"></script>
+<script src="js/app.js?v=d9b11e2a"></script>
+</body>
+</html>

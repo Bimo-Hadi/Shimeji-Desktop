@@ -1,0 +1,9 @@
+Rona.exe memakai karya terbuka berikut:
+
+- PlutoVG (lisensi MIT) untuk menggambar balon ucapan dan wajah.
+  PlutoVG memuat bagian dari FreeType. Portions of this software are copyright (c) The FreeType
+  Project (www.freetype.org). All rights reserved. Juga stb_truetype dan stb_image (domain publik).
+- QuickJS-ng (lisensi MIT) untuk menjalankan otak Rona.
+- Huruf Baloo 2 (SIL Open Font License 1.1).
+
+Karakter, model 3D, gerakan, dan gambar Rona dibuat khusus untuk program ini.

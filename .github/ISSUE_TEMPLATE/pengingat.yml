@@ -1,0 +1,32 @@
+name: Pengingat baru
+description: Rona akan mengingatkanmu dengan papan kayu pada waktunya.
+labels: ["pengingat"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tulis nama kegiatannya di **judul**. Repo ini publik, jadi jangan tulis hal rahasia.
+  - type: input
+    id: tanggal
+    attributes:
+      label: Tanggal
+      description: Misalnya 2026-12-28, 28/12/2026, atau 28 Desember 2026
+      placeholder: 28/12/2026
+    validations:
+      required: true
+  - type: input
+    id: jam
+    attributes:
+      label: Jam
+      description: Misalnya 09.00. Kalau kosong, Rona mengingatkan jam 08.00.
+      placeholder: "09.00"
+  - type: dropdown
+    id: ulangi
+    attributes:
+      label: Ulangi
+      options:
+        - Tidak
+        - Tiap hari
+        - Tiap minggu
+        - Tiap bulan
+      default: 0

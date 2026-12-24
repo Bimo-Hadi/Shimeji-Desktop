@@ -1,0 +1,9 @@
+windows/obj/
+windows/third/
+windows/*.res
+windows/mesh.*
+windows/app.js
+windows/*.exe
+windows/*.pdb
+.DS_Store
+Thumbs.db
