@@ -1,0 +1,43 @@
+Success
+Success
+[17:24:54] ketuk 'Tampilkan Rona' di 207 422
+[17:25:08] 12-24 17:25:07.465  4341  4341 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[17:26:25] foto 01_joget
+[17:26:37] joget: h_dansa irama [66.40816810351322,2.3333333333333335]
+[17:26:39] joget: nama=Rona/Salju/Pip/Bimo lagu=joget sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:26:59] foto 01_fokus
+[17:27:01] fokus: amati irama [21.504004091025504,1.2333333333333334]
+[17:27:02] fokus: nama=Rona/Salju/Pip/Bimo lagu=fokus sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:27:19] foto 01_santai
+[17:27:21] santai: v_ayun irama [28.509541172207093,1.6666666666666667]
+[17:27:22] santai: nama=Rona/Salju/Pip/Bimo lagu=santai sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:27:38] foto 01_tidur
+[17:27:40] tidur: tidur irama [18.0440336845626,1.1]
+[17:27:41] tidur: nama=Rona/Salju/Pip/Bimo lagu=tidur sisa 30 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:28:03] layar mati: nama=Rona/Salju/Pip/Bimo lagu=tidur sisa 30 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+  PARTIAL_WAKE_LOCK              'rona:musik' ACQ=-1m55s313ms LONG (uid=10174 pid=4341)
+  12-24 17:26:07.923 - 10174 - ACQ rona:musik (partial)
+[17:28:13] foto 02_notifikasi
+[17:28:17] dijeda dari kontrol media: nama=Rona/Salju/Pip/Bimo lagu=tidur sisa 30 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:28:21] dilanjutkan: nama=Rona/Salju/Pip/Bimo lagu=tidur sisa 30 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:28:24] dihentikan dari kontrol media: nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:28:32] foto 03_menu
+[17:28:32] menu   Window #6 Window{5522fb5 u0 Rona menu}:     Frames: parent=[0,0][800,1280] display=[-100000,-100000][100000,100000] frame=[87,512][682,1004] last=[87,512][682,1004] 
+[17:28:33] tekan 'Musik santai': letak 501 898 Musik santai
+[17:28:38] foto 04_dari_menu
+[17:28:40] dari menu: nama=Rona/Salju/Pip/Bimo lagu=santai sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:28:45] foto 05_menu_menyala
+[17:28:46] tekan 'Musik santai': letak 504 895 Musik santai
+[17:28:50] ditekan lagi: nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:28:57] foto 06_joget_viral
+[17:28:59] joget viral: nama=Rona/Salju/Pip/Bimo lagu=joget sisa 1 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:29:26] joget viral selesai: nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:29:31] foto 07_halaman
+[17:29:42] foto 08_nama
+[17:29:44] ketuk 'Simpan nama' di 507 734
+[17:30:06] tidak ketemu: Simpan nama
+[17:30:18] ketuk 'Simpan nama' di 
+[17:30:22] foto 09_nama_baru
+[17:30:23] nama diganti: nama=Rona/Salju/Pip/Bimo lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[17:30:28] foto 10_atas_nama_baru
+[17:30:33] selesai, galat: 0, tersangka: 

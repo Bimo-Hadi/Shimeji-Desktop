@@ -1,0 +1,19 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{5648f28 u0 io.github.bimohadi.rona/.Layanan}
+    intent={act=tampil cmp=io.github.bimohadi.rona/.Layanan}
+    packageName=io.github.bimohadi.rona
+    processName=io.github.bimohadi.rona
+    baseDir=/data/app/~~WfmYxi7bMyWG6L7OfHWgEg==/io.github.bimohadi.rona-LQiBUu4Sf82UY_DGs3OpUw==/base.apk
+    dataDir=/data/user/0/io.github.bimohadi.rona
+    app=ProcessRecord{8e616a 4341:io.github.bimohadi.rona/u0a174}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=io.github.bimohadi.rona
+    recentCallingUid=10174
+    allowStartForeground=PROC_STATE_TOP
+    startForegroundCount=1
+    infoAllowStartForeground=[callingPackage: io.github.bimohadi.rona; callingUid: 10174; uidState: TOP ; intent: Intent { act=tampil cmp=io.github.bimohadi.rona/.Layanan }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+    isForeground=true foregroundId=1 foregroundNoti=Notification(channel=rona shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0xff2f72e6 actions=3 vis=PRIVATE)
+    createTime=-5m38s646ms startingBgTimeout=--
+    lastActivity=-5m38s646ms restartTime=-5m38s646ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
