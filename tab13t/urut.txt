@@ -1,0 +1,81 @@
+Success
+Success
+[14:57:25] ketuk 'Tampilkan Rona' di 207 422
+[14:57:37] 12-24 14:57:35.554  3986  3986 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 0
+[14:58:06] foto 01_pasang_kunci
+[14:58:09] ketuk 'Tempel kuncinya' di 207 1048
+[14:58:13] foto 01b_mengisi_kunci
+[14:58:30] tidak ketemu: Suara HP
+[14:58:42] ketuk 'Simpan' di 
+[14:58:47] foto 02_kunci_salah
+[14:58:59] ketuk '•' di 
+[14:59:23] tidak ketemu: Suara HP
+[14:59:37] ketuk 'Simpan' di 
+[14:59:41] foto 03_kunci_cocok
+[14:59:46] 12-24 14:59:45.280  3986  3986 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 0
+[14:59:47] KUNCI TIDAK TERSIMPAN LEWAT HALAMAN
+[14:59:49] 12-24 14:59:47.554  3986  3986 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[14:59:51] 12-24 14:59:49.160  3986  3986 I RonaUji : simpanan ok=[] lihat={} alarm=-1798124389 aktif=true layanan=true
+[14:59:57] ketuk dua kali di 400 1163
+[15:00:03] foto 04_mendengarkan
+[15:00:37] TIDAK TERCAPAI: pikir
+[15:00:38] foto 05_berpikir
+[15:00:40] foto 06_menjawab
+[15:00:45] foto 07_menjawab2
+[15:00:47] foto 08_selesai
+[15:00:50] ketuk dua kali di 400 1163
+[15:01:00] foto 09_panjang
+[15:01:01] panjang: Flow cytometry itu cara menghitung dan memilah sel satu per satu. Selnya dialirkan melewati laser, lalu cahaya yang dipantulkan dibaca alatnya. Jadi kamu bisa
+[15:01:08] foto 10_panjang2
+[15:01:09] ketuk balon di 400 965
+[15:01:11] foto 11_ditutup
+[15:01:20] foto 12_ketik
+[15:01:28] foto 13_ketik_isi
+[15:01:36] foto 14_jawab_ketikan
+[15:01:52] ketuk dua kali di 400 1163
+[15:02:02] foto 15_flash_habis
+[15:02:03] flashhabis: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[15:02:17] ketuk dua kali di 400 1163
+[15:02:28] foto 16_suara_habis
+[15:02:29] suarahabis: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[15:02:45] ketuk dua kali di 400 1163
+[15:02:54] foto 17_pikir
+[15:02:56] pikirsalah: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[15:03:10] ketuk dua kali di 400 1163
+[15:03:21] foto 18_semua_habis
+[15:03:22] semuahabis: Jatah gratis Gemini hari ini habis. Besok siang penuh lagi.
+[15:03:40] ketuk dua kali di 400 1163
+[15:03:50] foto 19_tanpa_internet
+[15:03:51] baik: Jatah gratis Gemini hari ini habis. Besok siang penuh lagi.
+[15:04:19] ketuk dua kali di 677 683
+[15:05:28] TIDAK TERCAPAI: dengar
+[15:05:29] foto 20_miring_dengar
+[15:05:31] foto 21_miring_jawab
+[15:05:41] ketuk dua kali di 400 1163
+[15:06:17] TIDAK TERCAPAI: dengar
+[15:06:21] ditutup dengan ketukan di luar: set, kartu 0
+[15:06:25] foto 22_menu
+POST gemini-3.8-flash generateContent 143610 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode panjang Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 143869 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.8-flash-tts streamGenerateContent 489 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 243 huruf, bentuk BENAR
+POST gemini-3.8-flash generateContent 3792 byte | giliran 5, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, tulisan 'apa itu ELISA'
+POST gemini-3.8-flash-tts streamGenerateContent 489 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 243 huruf, bentuk BENAR
+--- mode flashhabis Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 144657 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.5-flash-lite generateContent 144657 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode suarahabis Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 144916 byte | giliran 9, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+POST gemini-3.8-flash-lite-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode pikirsalah Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 145175 byte | giliran 11, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.5-flash-lite generateContent 145134 byte | giliran 11, pikir None, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+--- mode semuahabis Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 145434 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-flash-latest generateContent 145434 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-flash-lite-latest generateContent 145434 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+--- mode panjang Seminar proposal skripsi
+[15:06:31] selesai, galat: 1, tersangka: 

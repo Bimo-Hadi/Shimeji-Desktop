@@ -1,0 +1,23 @@
+POST gemini-3.8-flash generateContent 143610 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode panjang Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 143869 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.8-flash-tts streamGenerateContent 489 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 243 huruf, bentuk BENAR
+POST gemini-3.8-flash generateContent 3792 byte | giliran 5, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, tulisan 'apa itu ELISA'
+POST gemini-3.8-flash-tts streamGenerateContent 489 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 243 huruf, bentuk BENAR
+--- mode flashhabis Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 144657 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.5-flash-lite generateContent 144657 byte | giliran 7, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode suarahabis Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 144916 byte | giliran 9, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+POST gemini-3.8-flash-lite-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode pikirsalah Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 145175 byte | giliran 11, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-3.5-flash-lite generateContent 145134 byte | giliran 11, pikir None, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+--- mode semuahabis Seminar proposal skripsi
+POST gemini-3.5-flash-lite generateContent 145434 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-flash-latest generateContent 145434 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+POST gemini-flash-lite-latest generateContent 145434 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 2914 huruf, pengingat 1 baris, suara audio/wav RIFF 16000 Hz 2.95 detik, panjang di kepala cocok
+--- mode panjang Seminar proposal skripsi
