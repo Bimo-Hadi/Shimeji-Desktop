@@ -1,0 +1,31 @@
+[23:08:07] Android 13 API 33
+Success
+[23:08:15] foto 01_buka
+[23:08:17] ketuk 'Buka pengaturan izin' di 207 422
+[23:08:21] foto 02_izin_sistem
+[23:08:32] foto 03_kembali
+[23:08:42] foto 04_tampil
+[23:08:45] notifikasi diizinkan
+[23:08:51] foto 05_halaman
+[23:08:53] foto 06_gulir
+[23:08:56] foto 07_gulir
+[23:09:06] foto 08_layar_depan
+[23:09:06] jendela: 3 193 991 513 1264;1 192 991 522 1265;
+[23:09:15] foto 09_menu
+[23:09:15] menu: menu 187 513 782 1005
+[23:09:20] foto 10_ketuk_dua
+[23:09:28] foto 11_dilempar
+[23:09:36] foto 12_sesudah
+[23:09:45] ketuk 'Tambah pengingat' di 141 634
+[23:09:50] foto 13_isian
+[23:09:52] ketuk 'Misalnya' di 207 730
+[23:10:00] foto 14_ketik
+[23:10:11] ketuk 'Simpan di HP ini saja' di 207 796
+[23:10:16] foto 15_tersimpan
+[23:10:32] foto 16_miring
+[23:10:45] foto 17_tegak
+[23:10:49] foto 18_notifikasi
+[23:11:15] foto 19_akhir
+[23:11:15] layanan: 1
+[23:11:21] pulih sendiri: 
+[23:11:21] selesai, galat: 0, tersangka: 
