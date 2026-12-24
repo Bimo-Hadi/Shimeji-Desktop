@@ -1,0 +1,62 @@
+Linux runnervm0bzw9 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:19:17 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+Architecture:                            aarch64
+Model name:                              Neoverse-V3
+Note: switching to 'bbd91f0d06a71491691b36330f29dffa4af87ccf'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Note: switching to 'd7215b0ad3fc2c562e8317fd9bca058fd4863804'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+== gambar
+LAJU: 480 gambar dari 480 irama (60.0 per detik) | 60/dtk 100%
+detail 0 336x336 set boneka:diam husky:joget floor x=206 y=857 tinggi=120 pulih 0 pisah 0 jendela 100000 ganti 8 keluar 16 gagal 0 lambat 12 otak 1.33 gambar 185.21 ms laju 1 batas 0
+480 gambar, 186.60 ms per gambar | berbeda 0 dari 0, beda terbesar 0 | jendela dibuka 8 (60.0 per menit) | layar tertutup rata-rata 16.6%, terbesar 35%, selebar layar 0.0% waktu | pulih 0 | bunyi 0, dijawab 1, kena kosong 0
+{"f":0,"h":120,"x":0.5,"lihat":{}}
+catatan.txt
+rona_0000.raw.gz
+rona_0060.raw.gz
+rona_0120.raw.gz
+rona_0180.raw.gz
+rona_0240.raw.gz
+rona_0300.raw.gz
+rona_0360.raw.gz
+rona_0420.raw.gz
+rona_0479.raw.gz
+== cepat (otak dan fisika)
+KURANG: 20 gambar dari 2400 (Rona 20, husky 0), beruntun terlama 16
+detail 0 336x432 diangkat boneka:gantung husky:ikut drag x=223 y=407 tinggi=120 pulih 0 pisah 0 jendela 100000 ganti 45 keluar 28 gagal 0 lambat 65 otak 1.26 gambar 6.08 ms laju 1 batas 0 DIPEGANG
+2400 gambar, 11.41 ms per gambar | berbeda 0 dari 0, beda terbesar 0 | jendela dibuka 45 (67.5 per menit) | layar tertutup rata-rata 57.7%, terbesar 199%, selebar layar 38.0% waktu | pulih 0 | bunyi 0, dijawab 12, kena kosong 0
+{"f":0,"h":120,"x":0.08,"lihat":{}}
+== cepat tablet
+KURANG: 21 gambar dari 2400 (Rona 21, husky 0), beruntun terlama 10
+detail 0 1040x880 gerak boneka:diam husky:joget floor x=238 y=1141 tinggi=230 pulih 0 pisah 0 jendela 010000 ganti 55 keluar 32 gagal 0 lambat 77 otak 1.29 gambar 5.25 ms laju 1 batas 0
+2400 gambar, 11.56 ms per gambar | berbeda 0 dari 0, beda terbesar 0 | jendela dibuka 55 (82.5 per menit) | layar tertutup rata-rata 54.9%, terbesar 199%, selebar layar 34.5% waktu | pulih 0 | bunyi 0, dijawab 16, kena kosong 0
+{"f":1,"h":230,"x":0.32,"lihat":{}}
