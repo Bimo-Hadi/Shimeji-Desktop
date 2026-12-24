@@ -1,0 +1,14 @@
+name: Android
+on:
+  push:
+    branches: [uji-android]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  lihat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          echo "SDK $ANDROID_HOME | NDK $ANDROID_NDK_LATEST_HOME"; ls $ANDROID_HOME $ANDROID_HOME/platforms $ANDROID_HOME/build-tools $ANDROID_HOME/ndk; ls -la /dev/kvm; nproc; free -g | head -2; java -version
