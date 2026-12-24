@@ -169,7 +169,7 @@
     laju = W0.nanti || W1.nanti || W2.kini || W2.nanti || jari.on || tj.m || pisah === 1 ? 2 : b.act.n === 'tidur' ? 0 : gov.slow ? 3 : b.act.n === 'diam' || b.act.n === 'duduk' || b.act.n === 'fokus' ? 1 : 2; return laju; // seberapa sering perlu digambar
   };
   globalThis.TT = [0, 0, 0];
-  globalThis.sembunyi = function () { b.letAll(); if (tj.m) tjTutup(); jari.on = false; jari.w = null; tarik = 0; antre.length = 0; bersih(); return 0; };
+  globalThis.sembunyi = function () { b.letAll(); tjTutup(2); jari.on = false; jari.w = null; tarik = 0; antre.length = 0; bersih(); return 0; };
   globalThis.muncul = function () { b.bubble = null; b.fx = []; if (b.mode !== 'floor') { b.mode = 'floor'; b.y = b.py = st.floor; b.clipY = undefined; b.sp.roll.snap(0); b.vx = b.vy = 0; b.setGround(); } b.camo = 1; if (b.act.n !== 'ingat' && !b.pinSleep) b.setAct('datang', { react: 1 }); return 0; };
 
   // ------------------------------------------------------------ jari
@@ -195,7 +195,7 @@
     if (!antre.length) { if (jari.on) b.cursor(jari.x, jari.y, dt); else if (b.t - max(menyala, jari.sejak) > 2.2) { b.cur.seen = false; b.cur.sp = b.cur.vx = b.cur.vy = 0; } else if (b.cur.seen) b.cursor(b.cur.x, b.cur.y, dt); if (tarik && !b.press && !b.drag && !b.pull && !b.maskHeld && b.dog.mode !== 'drag' && !(b.dog.ball && b.dog.ball.user)) tarik = 0; return; }
     let lepas = null; for (const q of antre) { if (q[0] === 1) lepas = q; jari.x = q[1]; jari.y = q[2]; } const n = antre.length; antre.length = 0; void n; jari.sejak = b.t; b.cursor(jari.x, jari.y, dt); b.move(jari.x, jari.y);
     if (lepas && jari.w === 'balon') { jari.on = false; jari.w = null; tarik = 0; balonKetuk(); return; }
-    if (lepas && tj.m && b.press && !b.press.moved && b.press.w !== 'papan') { b.press = null; if (tj.m === 1) N.kabari('tanya', 'kirim'); else if (tj.m === 3) tjTutup(true); }
+    if (lepas && tj.m && b.press && !b.press.moved && b.press.w !== 'papan') { b.press = null; if (tj.m === 1) N.kabari('tanya', 'kirim'); else if (tj.m === 3) tjTutup(1); }
     if (lepas) { jari.on = false; jari.w = null; // kecepatan lemparan dihitung dari jejak jarinya sendiri
       if (jejak.length > 1) { const a = jejak[0], z = jejak[jejak.length - 1], s = max(z[2] - a[2], 0.016), diam = lepas[3] - z[2] > 0.09; const vx = diam ? 0 : (z[0] - a[0]) / s, vy = diam ? 0 : (z[1] - a[1]) / s; b.cur.vx = vx; b.cur.vy = vy; if (b.drag) b.drag.hist = [[0, 0, 0], [vx * 0.05, vy * 0.05, 0.05]]; if (b.dog.mode === 'drag') { b.dog.vx = vx; b.dog.vy = vy; } }
       try { b.up(lepas[1], lepas[2]); } finally { b.letAll(); } tarik = 0; }
@@ -203,7 +203,7 @@
 
   // ------------------------------------------------------------ tanya jawab
   // m: 0 = tidak ada, 1 = mendengarkan, 2 = berpikir, 3 = menjawab. Suaranya diputar aplikasinya; ke sini hanya dikirim keras lemahnya, untuk gerak mulut dan pindah halaman balon
-  const tj = { m: 0, t: 0, tulis: 0, mik: 0, ket: 0, ketT: 0, lv: 0, B: null, hal: [], bobot: [], i: 0, huruf: 0, suara: 0, mulai: 0, pos: 0, lama: -1, t0: 0, habis: 0, sisa: 0, s: 'senang' }, GERAK = { 1: 'dengar', 2: 'pikir', 3: 'jawab' }, sin = Math.sin;
+  const tj = { m: 0, t: 0, tulis: 0, mik: 0, ket: 0, ketT: 0, lv: 0, B: null, hal: [], bobot: [], i: 0, huruf: 0, suara: 0, mulai: 0, pos: 0, lama: -1, t0: 0, habis: 0, sisa: 0, s: 'senang', papan: null, lanjut: 0 }, GERAK = { 1: 'dengar', 2: 'pikir', 3: 'jawab' }, sin = Math.sin;
   Object.assign(R.SAY, { pikir1: ['Hmm...', 'Coba kupikir...', 'Sebentar ya...'], pikir2: ['Dikit lagi...', 'Lagi kucari...', 'Hampir ketemu!'], pikir3: ['Agak lama ya, sabar...'] }); Object.assign(R.EN.EN, { pikir1: ['Hmm...', 'Let me think...', 'One moment...'], pikir2: ['Almost there...', 'Looking it up...', 'Nearly got it!'], pikir3: ['Taking a while, hang on...'] });
   R.Overlay.tulisUkuran = (z) => Math.round(z.scale * 100) + '%';
   const raut = (q, s, t) => { if (s === 'semangat') { q.iris = 1.10; q.blush = 0.8; q.pel[1] += abs(sin(t * 6)) * 0.03; q.open = 1.06; } else if (s === 'bingung') { q.hd[2] += 0.12; q.bh = 0.35; q.ba = -0.2; } else if (s === 'kaget') { if (t < 0.9) { q.open = 1.12; q.iris = 0.78; q.bh = 0.6; } } else if (s === 'sedih') { q.bh = 0.35; q.ba = -0.6; q.open = 0.86; q.iris = 1.06; q.hd[0] += 0.06; } else if (s === 'senang') q.blush = 0.75; };
@@ -212,7 +212,11 @@
   R.ACT.jawab = { start(z, a) { a.g = 0; a.gt = 1.2; }, run(z, a, q, dt) { const k = tj.lv, s = sin(a.t * 5.2), w = 0.04 + k * 0.08; a.gt -= dt; if (a.gt < 0) { a.gt = 1.3 + Math.random() * 1.5; a.g = (a.g + 1 + Math.floor(Math.random() * 4)) % 5; }
     if (a.g === 0) { q.hR = [0.80, 1.56 + s * w, 0.74]; q.oR = 1; q.thR = [0, 1, 0.3]; } else if (a.g === 1) { q.hL = [-0.74, 1.46 + s * w, 0.70]; q.hR = [0.74, 1.46 - s * w, 0.70]; q.oL = q.oR = 1; } else if (a.g === 2) { q.hL = [-0.60, 1.98 + s * w, 0.74]; q.hd[2] -= 0.05; } else if (a.g === 3) { q.hL = [-0.18, 1.36, 0.94]; q.hR = [0.18, 1.36 + s * 0.02, 0.94]; } else { q.hL = [-0.80, 1.56 + s * w, 0.74]; q.oL = 1; q.thL = [0, 1, 0.3]; }
     q.hd[0] += k * 0.07; q.hd[2] += sin(a.t * 1.3) * 0.07; q.pel[1] += k * 0.02; q.look = 0.6; raut(q, tj.s, a.t); return tj.m === 3; } };
-  const tjTutup = (jari) => { if (!tj.m) return; const m = tj.m; tj.m = 0; tj.ket = 0; if (tj.B) { tj.B.d = min(tj.B.d, tj.B.t + 0.18); tj.B = null; } if (jari && m === 3) N.kabari('tanya', 'tutup'); const P = tj.papan; tj.papan = null; if (m === 3 && P) { globalThis.coba(JSON.stringify(P)); if (GERAK[m] === b.act.n) b.setAct('diam', { react: 1 }); } else if (GERAK[m] === b.act.n) b.next(); };
+  // cara: 1 = ditutup dengan ketukan, 2 = diganti yang lain, jadi tanpa lanjutan
+  const tjTutup = (cara) => {
+    if (!tj.m) return; const m = tj.m, P = cara === 2 ? null : tj.papan, lagi = !cara && !P && m === 3 && tj.lanjut; tj.m = 0; tj.ket = 0; tj.papan = null; tj.lanjut = 0; if (tj.B) { tj.B.d = min(tj.B.d, tj.B.t + 0.18); tj.B = null; } if (cara === 1 && m === 3) N.kabari('tanya', 'tutup');
+    if (P) { globalThis.coba(JSON.stringify(P)); if (GERAK[m] === b.act.n) b.setAct('diam', { react: 1 }); } else if (GERAK[m] === b.act.n) b.next(); if (lagi) N.kabari('tanya', 'lanjut'); // pengingat baru ditunjukkan di papan; atau Rona menunggu jawaban
+  };
   const tjStep = (dt) => {
     if (N.now() - tj.ketT > 0.16) tj.ket = 0; tj.lv += (tj.ket - tj.lv) * (1 - Math.exp(-dt * 26)); if (!tj.m) return; tj.t += dt; b.touch = b.t; const g = GERAK[tj.m]; if (b.act.n !== g && b.act.n !== 'ingat' && !b.drag && b.mode !== 'drag') b.order(g);
     if (tj.m === 1 && tj.t > 120) return tjTutup();
@@ -224,21 +228,21 @@
     if (f >= 1) { tj.sisa += dt; if (tj.sisa > 1.1 && tj.t - tj.tHal > 1.3 + tj.hal[tj.i].join('').length * 0.03) tjTutup(); }
     if (tj.B && b.bubble !== tj.B) b.bubble = tj.B;
   };
-  globalThis.tanyaMulai = function (suara) { tjTutup(); tj.m = 1; tj.t = 0; tj.mik = 0; tj.tulis = suara ? 0 : 1; b.pinSleep = false; b.bubble = null; return 0; };
+  globalThis.tanyaMulai = function (suara) { tjTutup(2); tj.m = 1; tj.t = 0; tj.mik = 0; tj.tulis = suara ? 0 : 1; b.pinSleep = false; b.bubble = null; return 0; };
   globalThis.tanyaMik = function (v) { tj.mik += (v - tj.mik) * 0.5; return 0; };
-  globalThis.tanyaPikir = function () { if (tj.m === 3) tjTutup(); tj.m = 2; tj.t = 0; tj.i = 0; return 0; };
+  globalThis.tanyaPikir = function () { if (tj.m === 3) tjTutup(2); tj.m = 2; tj.t = 0; tj.i = 0; return 0; };
   globalThis.tanyaBatal = function () { if (tj.m === 1 || tj.m === 2) tjTutup(); return 0; };
   globalThis.tanyaSuara = function (k, pos, lama) { tj.ket = k; tj.ketT = N.now(); if (tj.m === 3) { if (!tj.mulai) { tj.mulai = 1; tj.t0 = tj.t; } tj.suara = 1; tj.pos = pos; tj.lama = lama; } return 0; };
   globalThis.tanyaHabis = function (bunyi) { tj.ket = 0; if (tj.m === 3) { if (bunyi && tj.mulai) tj.habis = 1; else { tj.suara = 0; tj.t0 = tj.t; } } return 0; };
-  // jawaban = {t: tulisannya, s: suasana, suara: 1 kalau suaranya menyusul}
+  // jawaban = {t: tulisannya, s: suasana, suara: 1 kalau suaranya menyusul, papan: pengingat yang baru dicatat, lanjut: 1 kalau menunggu jawaban Bimo}
   globalThis.tanyaJawab = function (txt) {
-    const o = JSON.parse(txt), besar = min(L.w, L.h) / D >= 600, fs = besar ? 17 : 15, lebar = min(besar ? 330 : 246, (st.r - st.l) * 0.84 - fs * 1.5), brs = M.clamp(Math.floor((st.floor - st.t - b.u * 4.2 - fs * 2.6) / (fs * 1.24)), 2, besar ? 6 : 5); if (tj.m === 3) tjTutup();
+    const o = JSON.parse(txt), besar = min(L.w, L.h) / D >= 600, fs = besar ? 17 : 15, lebar = min(besar ? 330 : 246, (st.r - st.l) * 0.84 - fs * 1.5), brs = M.clamp(Math.floor((st.floor - st.t - b.u * 4.2 - fs * 2.6) / (fs * 1.24)), 2, besar ? 6 : 5); if (tj.m === 3) tjTutup(2);
     const G = R.Overlay.bungkus(og, o.t, fs, lebar), H = [], per = Math.ceil(G.length / Math.ceil(G.length / brs)); for (let i = 0; i < G.length; i += per) H.push(G.slice(i, i + per)); /* isi tiap halaman dibagi rata */ const n = o.t.length || 1; let W = 0; for (const l of G) W = max(W, og.measureText(l).width);
-    Object.assign(tj, { m: 3, t: 0, t0: 0, tHal: 0, hal: H, bobot: H.map((h) => h.join(' ').length / n), i: 0, huruf: n, suara: o.suara ? 1 : 0, mulai: 0, pos: 0, lama: -1, habis: 0, sisa: 0, s: o.s || 'senang', papan: o.papan || null, B: { s: '', L: H[0], W, N: H[0].length, hal: [0, H.length], fs, t: 0, d: 1e9 } }); b.pinSleep = false; b.bubble = tj.B; return 'ok';
+    Object.assign(tj, { m: 3, t: 0, t0: 0, tHal: 0, hal: H, bobot: H.map((h) => h.join(' ').length / n), i: 0, huruf: n, suara: o.suara ? 1 : 0, mulai: 0, pos: 0, lama: -1, habis: 0, sisa: 0, s: o.s || 'senang', papan: o.papan || null, lanjut: o.lanjut || 0, B: { s: '', L: H[0], W, N: H[0].length, hal: [0, H.length], fs, t: 0, d: 1e9 } }); b.pinSleep = false; b.bubble = tj.B; return 'ok';
   };
   // kotak balon jawabannya (piksel layar), supaya bisa diketuk
   const diBalon = (px, py) => { if (tj.m !== 3 || !tj.B) return false; const c = kotakB((z) => { z.bubble = tj.B; }); return !!c && px >= c[0] && py >= c[1] && px <= c[2] && py <= c[3]; };
-  const balonKetuk = () => { if (tj.i < tj.hal.length - 1 && !(tj.suara && tj.mulai && !tj.habis)) { let q = 0; for (let i = 0; i <= tj.i; i++) q += tj.bobot[i]; tj.suara = 0; tj.t0 = tj.t - (q + 1e-3) * (1.4 + tj.huruf * 0.058); } else tjTutup(true); };
+  const balonKetuk = () => { if (tj.i < tj.hal.length - 1 && !(tj.suara && tj.mulai && !tj.habis)) { let q = 0; for (let i = 0; i <= tj.i; i++) q += tj.bobot[i]; tj.suara = 0; tj.t0 = tj.t - (q + 1e-3) * (1.4 + tj.huruf * 0.058); } else tjTutup(1); };
 
   // ------------------------------------------------------------ perintah dari menu, sama nomornya dengan versi Windows
   const free = () => b.grounded() && !b.drag, wake = () => { b.pinSleep = false; }, H = R.HELP, dogOn = () => { if (!b.dog.on) b.dogToggle(true); };

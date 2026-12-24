@@ -25,12 +25,12 @@ import android.widget.TextView;
 
 /** Kartu kecil di bawah layar waktu Bimo bertanya. Latarnya tembus pandang, dan Rona berdiri di atas kartunya sambil mendengarkan. */
 public final class Tanya extends Activity {
-    private Setelan s; private Gaya g; private Dengar d; private boolean ketik, terkirim, izinDiminta; private String tulisan = "", catatan = "";
+    private Setelan s; private Gaya g; private Dengar d; private boolean ketik, lanjut, terkirim, izinDiminta; private String tulisan = "", catatan = "";
     private FrameLayout akar; private LinearLayout kartu; private Lingkar mik; private TextView atas, bawah; private EditText kotak;
     static Tanya ini;
 
     @Override protected void onCreate(Bundle b) {
-        super.onCreate(b); ini = this; s = new Setelan(this); overridePendingTransition(0, 0); getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE); if (b != null) { ketik = b.getBoolean("ketik"); tulisan = b.getString("tulisan", ""); izinDiminta = b.getBoolean("izin"); } else ketik = getIntent().getBooleanExtra("ketik", false);
+        super.onCreate(b); ini = this; s = new Setelan(this); overridePendingTransition(0, 0); getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE); if (b != null) { ketik = b.getBoolean("ketik"); tulisan = b.getString("tulisan", ""); izinDiminta = b.getBoolean("izin"); } else { ketik = getIntent().getBooleanExtra("ketik", false); lanjut = getIntent().getBooleanExtra("lanjut", false); }
         if (Layanan.ini == null || !Layanan.ini.kelihatan() || !Kunci.ada(s)) { finish(); return; } if (!ketik && !bolehMik()) { if (izinDiminta) { ketik = true; catatan = tolakan(); } else { izinDiminta = true; requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, 5); } } susun();
     }
     @Override protected void onSaveInstanceState(Bundle b) { super.onSaveInstanceState(b); b.putBoolean("ketik", ketik); b.putBoolean("izin", izinDiminta); b.putString("tulisan", tulisan); }
@@ -69,7 +69,7 @@ public final class Tanya extends Activity {
         d = new Dengar(new Dengar.Pendengar() {
             @Override public void keras(float v, boolean bicara) { mik.keras(v); if (Layanan.ini != null) Layanan.ini.mik(v); }
             @Override public void selesai(byte[] wav) { d = null; kirim(wav, null); }
-            @Override public void gagal(int sebab) { d = null; if (sebab == Dengar.MIKROFON) { ketik = true; catatan = t("Mikrofonnya sedang dipakai, jadi ketik saja.", "The microphone is busy, so just type."); susun(); mulai(); } else { atas.setText(t("Belum kedengaran", "I heard nothing")); bawah.setText(t("Ketuk lingkarannya untuk coba lagi.", "Tap the circle to try again.")); mik.keras(0); mik.setOnClickListener(v -> { susun(); mulai(); }); } }
+            @Override public void gagal(int sebab) { d = null; if (sebab == Dengar.MIKROFON) { ketik = true; catatan = t("Mikrofonnya sedang dipakai, jadi ketik saja.", "The microphone is busy, so just type."); susun(); mulai(); } else if (lanjut) finish(); else { atas.setText(t("Belum kedengaran", "I heard nothing")); bawah.setText(t("Ketuk lingkarannya untuk coba lagi.", "Tap the circle to try again.")); mik.keras(0); mik.setOnClickListener(v -> { susun(); mulai(); }); } }
         });
     }
     void cukup() { if (d != null) d.cukup(); }

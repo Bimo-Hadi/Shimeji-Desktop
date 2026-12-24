@@ -1,5 +1,5 @@
 #!/bin/bash
-# dijalankan di emulator: $1 = folder hasil, $2 = lebar, $3 = tinggi, $4 = dpi, $5 = skenario (dasar, ingat, tahan)
+# dijalankan di emulator: $1 = folder hasil, $2 = lebar, $3 = tinggi, $4 = dpi, $5 = skenario (dasar, ingat, tanya, suara, tahan)
 O=$1; W=${2:-1080}; H=${3:-2400}; D=${4:-420}; SK=${5:-dasar}; P=io.github.bimohadi.rona; mkdir -p $O; N0=0
 a() { timeout ${T:-60} adb "$@"; }
 log() { echo "[$(date +%T)] $*" | tee -a $O/urut.txt; }
@@ -11,12 +11,14 @@ titik() { a shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; a shell cat /s
 import re,sys
 s=open('/tmp/u.xml',encoding='utf-8',errors='replace').read()
 for pola in (r'text="'+re.escape(sys.argv[1])+r'"', r'text="[^"]*'+re.escape(sys.argv[1])+r'[^"]*"', r'content-desc="[^"]*'+re.escape(sys.argv[1])+r'[^"]*"'):
-    m=re.search(pola+r'[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s)
-    if m: print('%d %d'%((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2)); break
+    q=[m for m in re.finditer(pola+r'[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s) if int(m[3])-int(m[1])>4 and int(m[4])-int(m[2])>16]
+    if q: m=q[0]; print('%d %d'%((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2)); break
 PY
 }
 gulir() { a shell input swipe $((W*4/100)) $((H*$1/100)) $((W*4/100)) $((H*$2/100)) ${3:-400}; }
 ketuk() { local x; for i in 1 2 3; do x=$(titik "$1"); [ -n "$x" ] && break; sleep 1.5; done; log "ketuk '$1' di $x"; [ -n "$x" ] && a shell input tap $x; }
+cari() { local i x; for i in $(seq 1 ${2:-9}); do x=$(titik "$1"); [ -n "$x" ] && return 0; gulir 72 40; sleep 1.2; done; log "tidak ketemu: $1"; return 1; }
+tunggu_js() { local i; for i in $(seq 1 ${2:-24}); do [ "$(tanya "$1")" = true ] && return 0; sleep 0.6; done; log "TIDAK TERCAPAI: $1"; return 1; }
 diam() { js "brain.pinSleep=false;brain.mode='floor';brain.clipY=undefined;brain.setGround();brain.queue=[];brain.bubble=null;brain.sp.roll.snap(0);brain.x=brain.px=(brain.h.bounds().l+brain.h.bounds().r)*${1:-0.5};brain.setAct('diam',{react:1});brain.act.dur=40;brain.act.s=0"; sleep ${2:-3}; }
 # titik di badan Rona (piksel layar): kepala, badan, atau sudut kosong jendelanya
 badan() { local k; k=$(tanya "[brain.x,brain.y,brain.u].join()"); python3 -c "
@@ -36,6 +38,7 @@ siapkan() {
   a install -r -g android/keluar/rona-uji.apk 2>&1 | tail -1 | tee -a $O/urut.txt; }
 tampilkan() { a shell appops set $P SYSTEM_ALERT_WINDOW allow; a shell input keyevent 3; sleep 1; a shell am start -n $P/.Utama >/dev/null; sleep 4; [ -n "$1" ] && foto $1; ketuk "Tampilkan Rona"; sleep 10; }
 tutup() {
+  a root >/dev/null 2>&1; sleep 2; a shell "ls /data/anr 2>/dev/null" | tr -d '\r' | head -4 | while read n; do a shell "head -c 400000 /data/anr/$n" | grep -A60 '"main" prio' | head -70 > $O/macet_$n.txt < /dev/null; done
   a shell dumpsys meminfo $P > $O/memori.txt; a shell dumpsys activity services $P > $O/layanan.txt; a shell dumpsys activity exit-info $P > $O/keluar.txt 2>/dev/null; a shell dumpsys window windows > $O/window.txt; a logcat -d > /tmp/semua.txt; grep -E "Rona|AndroidRuntime|DEBUG  |libEGL|F libc|Untrusted|ANR in|am_crash|am_anr" /tmp/semua.txt | grep -v "fps |" > $O/logcat.txt; grep "fps |" /tmp/semua.txt > $O/fps.txt; tail -n 40000 /tmp/semua.txt | gzip > $O/logcat_semua.gz; log "selesai, galat: $(grep -cE 'FATAL|ANR in io.github|E AndroidRuntime' $O/logcat.txt), tersangka: $(grep -E 'bingkai tidak lengkap|gagal|GALAT|TypeError|ReferenceError|galat' $O/logcat.txt | sort | uniq -c | sort -rn | head -5)"; }
 
 skenario_dasar() {
@@ -80,17 +83,47 @@ skenario_ingat() {
   # 4. HP dinyalakan ulang: Rona kembali sendiri
   a shell svc wifi enable; a reboot; sleep 5; timeout 200 adb wait-for-device; for i in $(seq 1 80); do [ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 2; done; sleep 8; a shell input keyevent 82; a shell wm dismiss-keyguard; sleep 25; foto 13_nyala_ulang; simpanan; a shell dumpsys alarm | grep -B1 -A8 "$P" | head -40 > $O/alarm.txt; a shell dumpsys jobscheduler | grep -A12 "$P/.Kerja" | head -30 > $O/kerja.txt; tutup; }
 
-# bertanya ke Gemini. Servernya tiruan, jalan di komputer yang menjalankan emulator
+# server tiruan (Gemini dan GitHub) di komputer yang menjalankan emulator
+server() { pkill -f gemini_tiruan.py; (python3 "$(dirname "$0")/gemini_tiruan.py" 8321 $O/gemini.txt $1 > $O/gemini_galat.txt 2>&1 &); sleep 1.5; }
+atur() { curl -s "http://localhost:8321/atur?mode=$1" >/dev/null; }
+pasang() { a shell am broadcast -n $P/.UjiTerima --es gemini "http://10.0.2.2:8321/v1beta/" ${1:+--es kunci $1} --ez mik true >/dev/null; sleep 1; log "$(hasil | cut -c1-200)"; }
+dua() { local x; x=$(badan 0 0.9); a shell "(input tap $x &); sleep 0.12; input tap $x"; log "ketuk dua kali di $x"; }
+isi_daftar() { a shell am broadcast -n $P/.UjiTerima --ez daftar true >/dev/null; sleep 1; log "$1: $(hasil | sed 's/.*daftar//' | cut -c1-600)"; }
+segarkan() { a shell am broadcast -n $P/.UjiTerima --ez segar true >/dev/null; sleep ${1:-2.5}; }
+# bertanya ke Gemini
 skenario_tanya() {
-  pkill -f gemini_tiruan.py; (python3 "$(dirname "$0")/gemini_tiruan.py" 8321 $O/gemini.txt > $O/gemini_galat.txt 2>&1 &); sleep 1; atur() { curl -s "http://localhost:8321/atur?mode=$1" >/dev/null; }; pasang() { a shell am broadcast -n $P/.UjiTerima --es gemini "http://10.0.2.2:8321/v1beta/" ${1:+--es kunci $1} --ez mik true >/dev/null; sleep 1; log "$(hasil | cut -c1-200)"; }; dua() { local x; x=$(badan 0 0.9); a shell "(input tap $x &); sleep 0.12; input tap $x"; log "ketuk dua kali di $x"; }
-  siapkan; a shell am start -n $P/.Utama >/dev/null; sleep 5; tampilkan; pasang; gulir 70 20; sleep 1.5; for i in 1 2 3; do x=$(titik "Tempel kuncinya"); [ -n "$x" ] && break; gulir 60 35; sleep 1.5; done; foto 01_pasang_kunci
-  ketuk "Tempel kuncinya"; sleep 2; a shell input text "kuncisalahkuncisalah1"; a shell input keyevent 4; sleep 1; ketuk "Simpan"; sleep 3; foto 02_kunci_salah; ketuk "•"; for i in $(seq 1 24); do a shell input keyevent 67; done 2>/dev/null; a shell input text "abcdefghijklmnopqrstuvwx"; a shell input keyevent 4; sleep 1; ketuk "Simpan"; sleep 3.5; foto 03_kunci_cocok
-  kabar "Seminar proposal skripsi" "$(a shell date +%F -d @$(( $(a shell date +%s | tr -d '\r') + 86400 )) | tr -d '\r')" "09.00" Tidak; a shell pm grant $P android.permission.RECORD_AUDIO; a shell input keyevent 3; diam 0.5 2; (T=60 a shell screenrecord --time-limit 32 --bit-rate 20000000 /sdcard/t.mp4 &) ; sleep 1; dua; sleep 2.2; foto 04_mendengarkan; log "kartu: $(jendela | grep -c Tanya) $(a shell dumpsys activity activities | grep -c 'rona/.Tanya')"; sleep 3; foto 05_berpikir; sleep 3; foto 06_menjawab; sleep 3; foto 07_menjawab2; sleep 9; foto 08_selesai; a pull /sdcard/t.mp4 $O/tanya.mp4 >/dev/null 2>&1; log "$(hasil 3 | cut -c1-300)"
+  server
+  siapkan; a shell am start -n $P/.Utama >/dev/null; sleep 5; tampilkan; pasang; cari "Tempel kuncinya"; foto 01_pasang_kunci
+  ketuk "Tempel kuncinya"; sleep 2; a shell input text "kuncisalahkuncisalah1"; a shell input keyevent 4; sleep 1; ketuk "Simpan"; sleep 3; foto 02_kunci_salah; ketuk "•"; for i in $(seq 1 24); do a shell input keyevent 67; done 2>/dev/null; a shell input text "abcdefghijklmnopqrstuvwx"; a shell input keyevent 4; sleep 1; ketuk "Simpan"; sleep 3.5; foto 03_kunci_cocok; pasang; [ -z "$(hasil | grep 'kunci 24')" ] && { log "KUNCI TIDAK TERSIMPAN LEWAT HALAMAN"; pasang abcdefghijklmnopqrstuvwx; }
+  kabar "Seminar proposal skripsi" "$(a shell date +%F -d @$(( $(a shell date +%s | tr -d '\r') + 345600 )) | tr -d '\r')" "09.00" Tidak; a shell pm grant $P android.permission.RECORD_AUDIO; a shell input keyevent 3; diam 0.5 2; (T=60 a shell screenrecord --time-limit 32 --bit-rate 20000000 /sdcard/t.mp4 &) ; sleep 1; dua; sleep 2.2; foto 04_mendengarkan; log "kartu: $(jendela | grep -c Tanya) $(a shell dumpsys activity activities | grep -c 'rona/.Tanya')"; sleep 3; foto 05_berpikir; sleep 3; foto 06_menjawab; sleep 3; foto 07_menjawab2; sleep 9; foto 08_selesai; a pull /sdcard/t.mp4 $O/tanya.mp4 >/dev/null 2>&1; log "$(hasil 3 | cut -c1-300)"
   atur panjang; diam 0.5 2; dua; sleep 9; foto 09_panjang; sleep 4; foto 10_panjang2; X=$(badan 0 5.4); log "ketuk balon di $X"; a shell input tap $X; sleep 1.2; foto 11_ditutup
   diam 0.4 2; a shell am broadcast -a rona.uji --ei suruh 80 >/dev/null; sleep 2; ketuk "Ketik saja"; sleep 2.5; foto 12_ketik; a shell input text "apa%situ%sELISA"; sleep 1; foto 13_ketik_isi; ketuk "Kirim"; sleep 5; foto 14_jawab_ketikan; sleep 8
   atur flashhabis; diam 0.5 1; dua; sleep 10; foto 15_flash_habis; sleep 5; atur suarahabis; diam 0.5 1; dua; sleep 12; foto 16_suara_habis; sleep 6; atur pikirsalah; diam 0.5 1; dua; sleep 9; foto 17_pikir; sleep 5; atur semuahabis; diam 0.5 1; dua; sleep 9; foto 18_semua_habis; sleep 5; pkill -f gemini_tiruan.py; a shell am force-stop com.android.chrome; diam 0.5 1; dua; sleep 9; foto 19_tanpa_internet
   # mode miring dan izin mikrofon yang ditolak
   (python3 "$(dirname "$0")/gemini_tiruan.py" 8321 $O/gemini.txt >> $O/gemini_galat.txt 2>&1 &); sleep 1; atur panjang; aplikasi ketik miring 7; diam 0.5 2; dua; sleep 2.5; foto 20_miring_dengar; sleep 8; foto 21_miring_jawab; sleep 12; aplikasi ketik tegak 6; a shell input keyevent 3; a shell am broadcast -a rona.uji --ez menu true >/dev/null; sleep 2.5; foto 22_menu; a shell input tap 5 $((H/2)); log "$(hasil 2 | cut -c1-300)"; cat $O/gemini.txt | cut -c1-260 >> $O/urut.txt; tutup; }
+
+# pengingat lewat suara, dan menyimpannya ke GitHub (keduanya server tiruan)
+skenario_suara() {
+  server 4; siapkan; tampilkan; pasang abcdefghijklmnopqrstuvwx; a shell am broadcast -n $P/.UjiTerima --es github "http://10.0.2.2:8321/repos/Bimo-Hadi/Shimeji-Desktop" --es izin "''" >/dev/null; sleep 1; log "$(hasil | cut -c1-200)"; segarkan; a shell input keyevent 3; diam 0.4 2; B() { echo "brain.act.n==='$1'"; }
+  # 1. jamnya belum disebut: Rona bertanya balik, mikrofonnya menyala lagi sendiri, lalu dicatat dan papannya ditunjukkan
+  atur ingatjam; (T=70 a shell screenrecord --time-limit 50 --bit-rate 20000000 /sdcard/s.mp4 &); sleep 1; dua; tunggu_js "$(B dengar)"; sleep 1.5; foto 01_dengar; tunggu_js "$(B jawab)"; sleep 2.5; foto 02_bertanya_balik; tunggu_js "$(B dengar)" 40; sleep 1.5; foto 03_mendengar_lagi; tunggu_js "$(B jawab)" 40; sleep 2.5; foto 04_dicatat; isi_daftar "sesudah dicatat"; tunggu_js "$(B ingat)" 40; sleep 3; foto 05_papan; sleep 9; log "sekarang $(tanya brain.act.n), kartu $(tanya '!!brain.card')"; a pull /sdcard/s.mp4 $O/suara.mp4 >/dev/null 2>&1
+  # 2. pribadi, dua mingguan, waktu yang sudah lewat, dan catatan yang tidak lengkap
+  atur pribadi; diam 0.6 1; dua; tunggu_js "$(B jawab)" 40; sleep 2; foto 06_pribadi; isi_daftar "sesudah pribadi"; tunggu_js "!brain.bubble&&brain.act.n!=='jawab'" 40; atur dua; diam 0.4 1; dua; tunggu_js "$(B jawab)" 40; sleep 2; isi_daftar "sesudah dua mingguan"; tunggu_js "brain.act.n!=='jawab'" 40; sleep 8
+  for m in lewat bohong; do atur $m; diam 0.5 1; dua; tunggu_js "$(B jawab)" 40; sleep 1.5; foto 07_$m; log "balon $m: $(tanya "brain.bubble&&brain.bubble.L?brain.bubble.L.join(' '):''")"; a shell input tap $(badan 0 4.9); sleep 2; [ "$(tanya '!!brain.bubble&&!!brain.bubble.L')" = true ] && { tunggu_js "$(B dengar)" 40; a shell input keyevent 4; sleep 1.5; }; done
+  # 3. dihapus lewat suara
+  atur hapus; diam 0.5 1; dua; tunggu_js "$(B jawab)" 40; sleep 1.5; foto 08_hapus; isi_daftar "sesudah dihapus"; tunggu_js "brain.act.n!=='jawab'" 40
+  # 4. menyambungkan GitHub dari halamannya: izin salah, izin kurang, lalu yang benar
+  a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Sambungkan GitHub"; ketuk "Sambungkan GitHub"; sleep 1.5; cari "Tempel izinnya"; foto 09_sambungkan; for k in github_pat_salah0123456789 github_pat_kurang0123456789 github_pat_boleh0123456789; do x=$(titik "Tempel izinnya"); [ -z "$x" ] && x=$(titik "•"); a shell input tap $x; sleep 1.5; a shell input keyevent 123; a shell "input keyevent $(printf '67 %.0s' $(seq 1 32))"; a shell input text "$k"; sleep 0.5; a shell input keyevent 4; sleep 1.2; cari "Batal" 3; python3 - > /tmp/xy.txt <<'PY'
+import re
+s=open('/tmp/u.xml',encoding='utf-8',errors='replace').read(); t=[(int(m[2])+int(m[4]),int(m[1])+int(m[3])) for m in re.finditer(r'text="(?:Simpan)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s)]; b=re.search(r'text="Batal"[^>]*bounds="\[(\d+),(\d+)\]',s); y=int(b[2])*2 if b else 1e9; t=[q for q in t if q[0]<y]
+if t: print(max(t)[1]//2,max(t)[0]//2)
+PY
+  a shell input tap $(cat /tmp/xy.txt); log "simpan izin ${k:11:6} di $(cat /tmp/xy.txt)"; sleep 3; foto 10_izin_${k:11:6}; done; a shell am broadcast -n $P/.UjiTerima --es github "http://10.0.2.2:8321/repos/Bimo-Hadi/Shimeji-Desktop" >/dev/null; sleep 1; log "$(hasil | cut -c1-200)"; [ -z "$(hasil | grep 'izin true')" ] && { log "IZIN TIDAK TERSIMPAN LEWAT HALAMAN"; a shell am broadcast -n $P/.UjiTerima --es github "http://10.0.2.2:8321/repos/Bimo-Hadi/Shimeji-Desktop" --es izin github_pat_boleh0123456789 >/dev/null; }
+  a shell input keyevent 3; sleep 1; a shell am start -n $P/.Utama >/dev/null; sleep 2; gulir 20 90 200; gulir 20 90 200; sleep 1; cari "Pengingat" 3; gulir 70 45; sleep 1.5; foto 11_daftar; ketuk "Kirim"; sleep 3; foto 12_terkirim; isi_daftar "sesudah satu dikirim"
+  # 5. dengan izin: langsung ke GitHub, dan tidak hilang walaupun daftar GitHub telat beberapa detik
+  a shell input keyevent 3; atur ingat; diam 0.5 1; dua; tunggu_js "$(B jawab)" 40; sleep 1; segarkan; isi_daftar "baru dibuat, daftar GitHub masih telat"; sleep 9; segarkan; isi_daftar "sesudah GitHub menyusul"; tunggu_js "brain.act.n!=='jawab'" 40; sleep 8; atur hapus; diam 0.5 1; dua; tunggu_js "$(B jawab)" 40; segarkan; isi_daftar "ditutup, daftar GitHub masih telat"; sleep 9; segarkan; isi_daftar "ditutup, GitHub menyusul"; tunggu_js "brain.act.n!=='jawab'" 40
+  # 6. jawaban GitHub hilang di jalan: tidak boleh tercatat dua kali
+  curl -s "http://localhost:8321/atur?putus" >/dev/null; atur ingat; diam 0.5 1; dua; tunggu_js "$(B jawab)" 40; sleep 4; isi_daftar "jawaban GitHub hilang"; sleep 9; segarkan 4; isi_daftar "dikirim ulang"; sleep 2; a shell am start -n $P/.Utama >/dev/null; sleep 4; foto 13_halaman; cat $O/gemini.txt | cut -c1-300 >> $O/urut.txt; tutup; }
 
 # lama berjalan: gerakan dan sentuhan acak, dicatat pemakaian memorinya tiap menit
 skenario_tahan() {
