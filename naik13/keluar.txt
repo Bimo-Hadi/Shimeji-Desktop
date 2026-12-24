@@ -1,0 +1,8 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+  package: io.github.bimohadi.rona
+    Historical Process Exit for uid=10174
+        ApplicationExitInfo #0:
+          timestamp=2026-12-24 23:20:36.399 pid=4051 realUid=10174 packageUid=10174 definingUid=10174 user=0
+          process=io.github.bimohadi.rona reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=49MB rss=146MB description=stop io.github.bimohadi.rona due to installPackageLI state=empty trace=null
