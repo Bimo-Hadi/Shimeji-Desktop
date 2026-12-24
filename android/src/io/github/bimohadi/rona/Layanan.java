@@ -248,7 +248,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         switch (a) {
             case MotionEvent.ACTION_DOWN: case MotionEvent.ACTION_POINTER_DOWN:
                 q.dipegang = true; if (menu != null) menu.tutup(); jumlah = Math.min(jumlah + 1, 2);
-                if (jumlah == 1) { lepasDulu = geser = kena = false; x0 = x; y0 = y; dobel = SystemClock.uptimeMillis() - ketukLalu < 330 && Math.hypot(x - xk, y - yk) < 56 * getResources().getDisplayMetrics().density; titik[0] = new float[]{x, y, q.no * 16 + id}; h.postDelayed(lama, 460); final float fx = x, fy = y; p.post(() -> { final boolean kosong = Inti.panggil("sentuh", 0, fx, fy, t, 0) < 1; h.post(() -> { if (kosong) { h.removeCallbacks(lama); lepasDulu = true; } else { kena = true; } }); if (kosong) Inti.panggil("minggir", fx); }); }
+                if (jumlah == 1) { lepasDulu = geser = kena = false; x0 = x; y0 = y; dobel = e.getEventTime() - ketukLalu < 330 && Math.hypot(x - xk, y - yk) < 56 * getResources().getDisplayMetrics().density; titik[0] = new float[]{x, y, q.no * 16 + id}; h.postDelayed(lama, 460); final float fx = x, fy = y; p.post(() -> { final boolean kosong = Inti.panggil("sentuh", 0, fx, fy, t, 0) < 1; h.post(() -> { if (kosong) { h.removeCallbacks(lama); lepasDulu = true; } else { kena = true; } }); if (kosong) Inti.panggil("minggir", fx); }); }
                 else { h.removeCallbacks(lama); titik[1] = new float[]{x, y, q.no * 16 + id}; cubit = jarak(); }
                 break;
             case MotionEvent.ACTION_MOVE:
@@ -258,7 +258,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
                 break;
             case MotionEvent.ACTION_UP: case MotionEvent.ACTION_POINTER_UP: case MotionEvent.ACTION_CANCEL:
                 h.removeCallbacks(lama); boolean batal = a == MotionEvent.ACTION_CANCEL; boolean utama = titik[0] != null && titik[0][2] == q.no * 16 + id;
-                if (batal) { jumlah = 0; titik[0] = titik[1] = null; p.angka("sentuh", 3, 0, 0, t, 0); } else { jumlah = Math.max(jumlah - 1, 0); cubit = 0; if (utama && !lepasDulu) { p.angka("sentuh", 1, x, y, t, 0); ketuk(x, y); } else if (jumlah == 0) p.angka("sentuh", 3, 0, 0, t, 0); if (utama) { lepasDulu = true; titik[0] = null; } else titik[1] = null; if (jumlah == 0) titik[0] = titik[1] = null; }
+                if (batal) { jumlah = 0; titik[0] = titik[1] = null; p.angka("sentuh", 3, 0, 0, t, 0); } else { jumlah = Math.max(jumlah - 1, 0); cubit = 0; if (utama && !lepasDulu) { p.angka("sentuh", 1, x, y, t, 0); ketuk(x, y, e.getEventTime()); } else if (jumlah == 0) p.angka("sentuh", 3, 0, 0, t, 0); if (utama) { lepasDulu = true; titik[0] = null; } else titik[1] = null; if (jumlah == 0) titik[0] = titik[1] = null; }
                 if (a != MotionEvent.ACTION_POINTER_UP) q.dilepas(); break;
             default:
         }
@@ -266,7 +266,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     /** jendela yang sedang tampil di titik itu */
     Jendela jendelaDi(float x, float y) { for (int i = j.length - 1; i >= 0; i--) { Jendela q = j[i]; if (q != null && q.terbuka() && x >= q.lp.x && y >= q.lp.y && x < q.lp.x + q.lp.width && y < q.lp.y + q.lp.height) return q; } return null; }
     /** ketuk dua kali di badan Rona = bertanya */
-    private void ketuk(float x, float y) { if (geser) { ketukLalu = 0; return; } if (dobel && s.pilih("ketukTanya") && (Kunci.ada(s) || ajak())) { ketukLalu = 0; tanya(false); return; } ketukLalu = SystemClock.uptimeMillis(); xk = x; yk = y; }
+    private void ketuk(float x, float y, long kapan) { if (geser) { ketukLalu = 0; return; } if (dobel && s.pilih("ketukTanya") && (Kunci.ada(s) || ajak())) { ketukLalu = 0; tanya(false); return; } ketukLalu = kapan; xk = x; yk = y; }
     /** belum ada kunci Gemini: Rona mengajak memasangnya, paling banyak dua kali, sesudah itu ketukan cepat kembali jadi colekan biasa */
     private boolean ajak() { long n = s.waktu("ajakTanya"); if (n < 2) { s.waktu("ajakTanya", n + 1); jawabRona(s.t("Mau tanya-tanya? Pasang dulu kunci Gemini-mu di halaman pengaturanku ya.", "Want to ask me things? Add your Gemini key on my settings page first."), "senang", false); } return false; }
     private float jarak() { return titik[0] == null || titik[1] == null ? 0 : (float) Math.hypot(titik[0][0] - titik[1][0], titik[0][1] - titik[1][1]); }

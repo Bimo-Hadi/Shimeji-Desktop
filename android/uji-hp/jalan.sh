@@ -89,7 +89,7 @@ skenario_ingat() {
   # 3. tombol di panel cepat
   a shell cmd statusbar add-tile $P/.Ubin; sleep 2; a shell cmd statusbar expand-settings; sleep 3; foto 11_panel; a shell cmd statusbar click-tile $P/.Ubin; sleep 1; a shell cmd statusbar collapse; sleep 9; foto 12_dari_panel; simpanan
   # 4. HP dinyalakan ulang: Rona kembali sendiri
-  a shell svc wifi enable; a reboot; sleep 5; timeout 200 adb wait-for-device; for i in $(seq 1 80); do [ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 2; done; sleep 8; a shell input keyevent 82; a shell wm dismiss-keyguard; sleep 25; foto 13_nyala_ulang; simpanan; a shell dumpsys alarm | grep -B1 -A8 "$P" | head -40 > $O/alarm.txt; a shell dumpsys jobscheduler | grep -A12 "$P/.Kerja" | head -30 > $O/kerja.txt; tutup; }
+  a logcat -d | grep -aE " Rona *:|AndroidRuntime|FATAL|ANR in io.github" | cut -c1-900 > $O/logcat_sebelum.txt; a shell svc wifi enable; a reboot; sleep 5; timeout 200 adb wait-for-device; for i in $(seq 1 80); do [ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 2; done; sleep 8; a shell input keyevent 82; a shell wm dismiss-keyguard; sleep 25; foto 13_nyala_ulang; simpanan; a shell dumpsys alarm | grep -B1 -A8 "$P" | head -40 > $O/alarm.txt; a shell dumpsys jobscheduler | grep -A12 "$P/.Kerja" | head -30 > $O/kerja.txt; tutup; }
 
 # server tiruan (Gemini dan GitHub) di komputer yang menjalankan emulator
 server() { pkill -f gemini_tiruan.py; (python3 "$(dirname "$0")/gemini_tiruan.py" 8321 $O/gemini.txt $1 > $O/gemini_galat.txt 2>&1 &); sleep 1.5; }
@@ -123,7 +123,7 @@ skenario_suara() {
   # 3. dihapus lewat suara
   bicara hapus 0.5; sleep 1; foto 08_hapus; isi_daftar "sesudah dihapus"; selesai_bicara
   # 4. menyambungkan GitHub dari halamannya: izin salah, izin kurang, lalu yang benar
-  a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Sambungkan GitHub"; ketuk "Sambungkan GitHub"; sleep 1.5; cari "Tempel izinnya"; foto 09_sambungkan; for k in github_pat_salah0123456789 github_pat_kurang0123456789 github_pat_boleh0123456789; do x=$(titik "Tempel izinnya"); [ -z "$x" ] && x=$(titik "•"); a shell input tap $x; sleep 1.5; a shell input keyevent 123; a shell "input keyevent $(printf '67 %.0s' $(seq 1 32))"; a shell input text "$k"; sleep 0.5; a shell input keyevent 4; sleep 1.2; cari "Batal" 3; python3 - > /tmp/xy.txt <<'PY'
+  a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Sambungkan GitHub"; ketuk "Sambungkan GitHub"; sleep 1.5; cari "Tempel izinnya"; foto 09_sambungkan; for k in github_pat_salah0123456789 github_pat_kurang0123456789 github_pat_boleh0123456789; do x=$(titik "Tempel izinnya"); [ -z "$x" ] && x=$(titik "•"); a shell input tap $x; sleep 1.5; a shell input keyevent 123; a shell "input keyevent $(printf '67 %.0s' $(seq 1 32))"; a shell input text "$k"; sleep 0.5; a shell dumpsys input_method | grep -q "mInputShown=true" && a shell input keyevent 4; sleep 1.2; cari "Batal" 3; python3 - > /tmp/xy.txt <<'PY'
 import re
 s=open('/tmp/u.xml',encoding='utf-8',errors='replace').read(); t=[(int(m[2])+int(m[4]),int(m[1])+int(m[3])) for m in re.finditer(r'text="(?:Simpan)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s)]; b=re.search(r'text="Batal"[^>]*bounds="\[(\d+),(\d+)\]',s); y=int(b[2])*2 if b else 1e9; t=[q for q in t if q[0]<y]
 if t: print(max(t)[1]//2,max(t)[0]//2)
