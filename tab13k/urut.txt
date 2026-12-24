@@ -1,0 +1,77 @@
+Success
+Success
+[23:35:06] ketuk 'Tampilkan Rona' di 207 422
+[23:36:31] foto 01_awal
+[23:37:34] awal: natal | ada kucing | Awan | TOTAL 71070 | jendela 6
+[23:37:40] foto 02_halaman
+[23:38:11] foto 03_kartu_kostum
+[23:38:26] ketuk 'Halloween' di 508 679
+[23:38:34] dipilih Halloween: halloween | ada kucing | Awan
+[23:38:40] ketuk '17 Agustus' di 508 580
+[23:38:48] dipilih 17 Agustus: halloween | ada kucing | Awan
+[23:38:53] ketuk 'Lebaran' di 508 524
+[23:39:01] dipilih Lebaran: merdeka | ada kucing | Awan
+[23:39:01] foto 04_dipilih
+[23:39:08] foto 05_lebaran
+[23:39:18] ketuk 'Isi' di 734 695
+[23:39:21] foto 06_isi_ultah
+[23:39:24] ketuk 'Simpan' di 486 804
+[23:39:27] foto 07_ultah_tersimpan
+[23:39:30] ulang tahun: 560 695
+[23:39:36] ketuk 'Otomatis' di 508 352
+[23:39:40] foto 08_otomatis
+[23:39:41] otomatis lagi: natal | ada kucing | Awan
+[23:40:19] foto 101_kostum
+[23:40:20] kostum ke-01: natal | ada kucing | Awan
+[23:40:33] foto 102_kostum
+[23:40:34] kostum ke-02: tahunbaru | ada kucing | Awan
+[23:40:49] foto 103_kostum
+[23:40:50] kostum ke-03: imlek | ada kucing | Awan
+[23:41:08] foto 104_kostum
+[23:41:09] kostum ke-04: valentine | ada kucing | Awan
+[23:41:27] foto 105_kostum
+[23:41:57] kostum ke-05: lebaran | ada kucing | Awan
+[23:42:38] foto 106_kostum
+[23:42:39] kostum ke-06: kartini | ada kucing | Awan
+[23:42:58] foto 107_kostum
+[23:42:59] kostum ke-07: merdeka | ada kucing | Awan
+[23:43:16] foto 108_kostum
+[23:43:17] kostum ke-08: batik | ada kucing | Awan
+[23:43:33] foto 109_kostum
+[23:43:34] kostum ke-09: halloween | ada kucing | Awan
+[23:43:55] foto 110_kostum
+[23:43:56] kostum ke-10: ultah | ada kucing | Awan
+[23:44:15] foto 111_kostum
+[23:44:16] kostum ke-11: biasa | ada kucing | Awan
+[23:44:16] sesudah sebelas kali ganti: TOTAL 82534
+[23:44:33] diganti beruntun: halloween | ada kucing | Awan | TOTAL 79839
+[23:44:34] foto 20_beruntun
+[23:44:47] 'pakai kostum imlek' -> imlek | ada kucing | Awan | Barisan, jalan!
+[23:45:08] 'ganti kostum halloween dong' -> halloween | ada kucing | Awan | Fokus, fokus
+[23:45:29] 'pakai jas lab biasa' -> biasa | ada kucing | Awan | Balik ke jas lab~
+[23:45:44] 'kostumnya otomatis aja' -> natal | ada kucing | Awan | Jingle bells~
+[23:45:46] foto 21_diketik
+[23:45:52] foto 22_main_kucing
+[23:45:53] main kucing: k_gendong,duduk
+[23:46:00] foto 23_ikan
+[23:46:01] ikan: k_ikan,duduk
+[23:46:08] foto 24_menu
+[23:46:08] menu   Window #6 Window{eb4f963 u0 Rona menu}:     Frames: parent=[0,0][800,1280] display=[-100000,-100000][100000,100000] frame=[122,415][717,970] last=[122,415][717,970] 
+[23:46:19] foto 25_papan
+[23:46:33] foto 26_miring
+[23:46:45] foto 27_tegak
+[23:46:52] foto 28_tanpa_kucing
+[23:46:53] kucing dimatikan: natal | tanpa kucing | Awan
+[23:47:01] foto 29_kucing_lagi
+[23:47:03] kucing dinyalakan: natal | ada kucing | Awan
+[23:47:22] foto 30_nama
+[23:47:24] ketuk 'Awan' di 676 620
+[23:47:41] ketuk 'Simpan nama' di 507 776
+[23:47:45] foto 31_nama_mochi
+[23:47:46] nama kucing: natal | ada kucing | Awan
+[23:48:39] foto 32_mulai_ulang
+[23:48:41] sebelum: natal | ada kucing | Awan, sesudah dimulai ulang: natal | tanpa kucing | Awan | TOTAL 75915
+[23:50:38] foto 33_akhir
+[23:50:39] RonaUji : 5.0 fps | detail 5rh 216x216 campur boneka:gerak husky:ikut floor x=609 y=1132 tinggi=170 pulih 0 pisah 0 jendela 010000 ganti 7 keluar 10 gagal 0 lambat 21 otak 8.31 gambar 942.75 ms laju 2 batas 1
+[23:50:44] pulih sendiri: pulih 0
+[23:50:45] selesai, galat: 0, tersangka: 
