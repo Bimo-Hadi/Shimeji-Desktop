@@ -53,7 +53,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
 
     private final Handler h = new Handler(Looper.getMainLooper());
     private Setelan s;
-    private WindowManager wm;
+    private WindowManager wm, ukur; /* ukur hanya untuk menanyakan ukuran layar */
     private Display layar;
     private Context kj;
     private Panggung p;
@@ -77,7 +77,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         super.onCreate(); ini = this; s = new Setelan(this); Pengingat.siapkanKanal(this); depan();
         layar = getSystemService(DisplayManager.class).getDisplay(Display.DEFAULT_DISPLAY);
         Context d = createDisplayContext(layar); kj = Build.VERSION.SDK_INT >= 30 ? d.createWindowContext(WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, null) : d;
-        kj.setTheme(R.style.Tema); wm = (WindowManager) kj.getSystemService(WINDOW_SERVICE);
+        kj.setTheme(R.style.Tema); ukur = (WindowManager) kj.getSystemService(WINDOW_SERVICE);
+        wm = (WindowManager) d.getSystemService(WINDOW_SERVICE); // Android 12 salah menyusun jendela yang dipasang lewat konteks jendela: menunya berada di bawah Rona
         getSystemService(DisplayManager.class).registerDisplayListener(this, h);
         terang = new Penerang(); IntentFilter f = new IntentFilter(Intent.ACTION_SCREEN_OFF); f.addAction(Intent.ACTION_SCREEN_ON); f.addAction(Intent.ACTION_USER_PRESENT); f.addAction(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED); f.addAction(Intent.ACTION_TIMEZONE_CHANGED); f.addAction(Intent.ACTION_TIME_CHANGED); registerReceiver(terang, f);
         Inti.siapkan(getAssets()); zona(); layarMati = !getSystemService(PowerManager.class).isInteractive(); terkunci = getSystemService(KeyguardManager.class).isKeyguardLocked(); if (terkunci) h.postDelayed(cekLagi, 700);
@@ -179,7 +180,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     }
 
     private Rect tepi(DisplayMetrics m) {
-        if (Build.VERSION.SDK_INT >= 30) { WindowMetrics q = wm.getCurrentWindowMetrics(); android.graphics.Insets i = q.getWindowInsets().getInsetsIgnoringVisibility(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout()); return new Rect(i.left, i.top, i.right, i.bottom); }
+        if (Build.VERSION.SDK_INT >= 30) { WindowMetrics q = ukur.getCurrentWindowMetrics(); android.graphics.Insets i = q.getWindowInsets().getInsetsIgnoringVisibility(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout()); return new Rect(i.left, i.top, i.right, i.bottom); }
         Point u = new Point(); layar.getSize(u); Rect r = new Rect(0, dimensi("status_bar_height"), 0, 0); int dx = m.widthPixels - u.x, dy = m.heightPixels - u.y;
         if (dx > 0) { if (layar.getRotation() == android.view.Surface.ROTATION_270 && Build.VERSION.SDK_INT >= 25) r.left = dx; else r.right = dx; } if (dy > 0) r.bottom = Math.min(dy, Math.max(dimensi("navigation_bar_height"), 0)); return r;
     }
@@ -271,8 +272,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private float jarak() { return titik[0] == null || titik[1] == null ? 0 : (float) Math.hypot(titik[0][0] - titik[1][0], titik[0][1] - titik[1][1]); }
 
     // Bimo sedang sibuk mengetik atau menggulir di aplikasi lain: Rona jadi bening dan sentuhannya diteruskan, sampai jarinya tenang lagi.
-    // Android 12 ke atas hanya meneruskan sentuhan kalau jendela yang bertumpuk paling banyak menutupi 80%. Dua jendela 50% menutupi 75%
-    private static final float BENING = 0.5f;
+    // Android 12 ke atas hanya meneruskan sentuhan kalau jendela yang bertumpuk paling banyak menutupi 80%. Tiga jendela 40% menutupi 78%
+    private static final float BENING = 0.4f;
     private boolean tembus; private float alfa = 1; private final long[] luar = new long[3]; private int nLuar; private long luarTerakhir;
     private void sentuhLuar(long turun) {
         if (turun == luarTerakhir) return; luarTerakhir = turun; h.removeCallbacks(cekKibor); h.postDelayed(cekKibor, 120); if (!s.pilih("tembusOtomatis") || jumlah > 0 || menu != null && menu.terbuka()) return;
@@ -282,7 +283,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     void sopan(boolean v) { sopan = v; h.removeCallbacks(padat); if (v) tembus(true); else h.postDelayed(padat, 300); }
     private final Runnable padat = () -> { if (!sopan) tembus(false); };
     private void tembus(boolean v) { if (tembus == v) return; tembus = v; h.removeCallbacks(pudar); pudar.run(); }
-    private final Runnable pudar = new Runnable() { @Override public void run() { float t = tembus ? BENING : 1; alfa = Math.abs(t - alfa) < 0.11f ? t : alfa + Math.signum(t - alfa) * 0.1f; for (Jendela q : j) if (q != null) q.tembus(tembus || alfa < 1, alfa); if (alfa != t) h.postDelayed(this, 28); } };
+    private final Runnable pudar = new Runnable() { @Override public void run() { float t = tembus ? BENING : 1; alfa = Math.abs(t - alfa) < 0.11f ? t : alfa + Math.signum(t - alfa) * 0.1f; for (Jendela q : j) if (q != null) q.tembus(tembus || alfa < 1, alfa); if (p != null) p.angka("bening", alfa); if (alfa != t) h.postDelayed(this, 28); } };
 
     // ------------------------------------------------------------------ tanya jawab dengan Gemini
     private Suara suara; private int alas; private boolean diketik;
@@ -302,7 +303,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     void proses(byte[] wav, String tulisan) {
         diamkan(); if (p == null) return; diketik = wav == null; p.angka("tanyaPikir"); Gemini.tanya(this, wav, tulisan, j -> { if (p == null || !tampil) return; if (j.kode != Gemini.BAIK) { jawabRona(keluhan(j.kode), "sedih", false); return; }
             if (j.hapus.isEmpty()) { sampaikan(j); return; } final int[] sisa = {j.hapus.size(), 0}; // dihapus dulu, baru dijawab, supaya jawabannya tidak bohong kalau gagal
-            for (int n : j.hapus) Pengingat.tutup(this, n, ok -> { if (!ok) sisa[1]++; if (--sisa[0] > 0) return; if (sisa[1] > 0) { j.teks = s.t("Belum bisa kuhapus. Coba tekan Selesai di halamanku ya.", "I could not remove it. Please press Done on my page."); j.suasana = "sedih"; } sampaikan(j); }); });
+            for (int n : j.hapus) Pengingat.tutup(this, n, ok -> { if (!ok) sisa[1]++; if (--sisa[0] > 0) return; if (sisa[1] > 0) { j.teks = j.catat.isEmpty() ? s.t("Belum bisa kuhapus. Coba tekan Selesai di halamanku ya.", "I could not remove it. Please press Done on my page.") : s.t("Yang baru sudah kucatat, tapi yang lama belum bisa kuhapus. Tekan Selesai di halamanku ya.", "The new one is saved, but I could not remove the old one. Please press Done on my page."); j.suasana = "sedih"; } sampaikan(j); }); });
     }
     private void sampaikan(final Gemini.Jawaban j) {
         if (p == null || !tampil) return; final JSONObject papan = catat(j); String m = s.isi("suara", "gemini"); boolean bunyi = !m.equals("diam") && volume() > 0; jawabRona(j.teks, j.suasana, bunyi, papan, j.lanjut); if (!bunyi) return; final Suara q = suara = pemutar();

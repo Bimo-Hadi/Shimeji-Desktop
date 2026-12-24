@@ -120,7 +120,7 @@ FN(n_rapikan) { int k = I(0); Bingkai *b = &bk[k]; GLenum buang[2] = {GL_COLOR_A
   lb[k] = (Lembar){b->tex, b->w, b->h, I(1), I(2), I(3), I(4), 1}; return JS_UNDEFINED; }
 static int siapQuad(void) {
   if (qp) return 1; static const char *V = "#version 300 es\nlayout(location=0) in vec2 p; uniform vec4 uR; uniform float uF; out vec2 t; void main(){ t = vec2(p.x, uF > .5 ? 1. - p.y : p.y); gl_Position = vec4(mix(uR.xy, uR.zw, p), 0., 1.); }",
-    *G = "#version 300 es\nprecision highp float; uniform sampler2D uT; uniform float uD; in vec2 t; out vec4 o;\n// uD: dua jendela sedang menampilkan gambar yang sama. Masing-masing dibuat lebih tipis supaya jumlahnya tepat sama dengan satu\nvoid main(){ vec4 c = texture(uT, t); if (uD > .5) { float a = 1. - sqrt(max(1. - c.a, 0.)); c = c.a > .002 ? vec4(c.rgb*(a/c.a), a) : vec4(0.); } o = c; }";
+    *G = "#version 300 es\nprecision highp float; uniform sampler2D uT; uniform float uD; in vec2 t; out vec4 o;\n// uD > 0: dua jendela sedang menampilkan gambar yang sama. Masing-masing dibuat lebih tipis supaya jumlahnya tepat sama dengan satu. Nilainya = beningnya jendela (1 = padat)\nvoid main(){ vec4 c = texture(uT, t); if (uD > 0.) { float a = (1. - sqrt(max(1. - c.a*uD, 0.)))/uD; c = c.a > .002 ? vec4(c.rgb*(a/c.a), a) : vec4(0.); } o = c; }";
   GLuint v = glCreateShader(GL_VERTEX_SHADER), f = glCreateShader(GL_FRAGMENT_SHADER); glShaderSource(v, 1, &V, NULL); glCompileShader(v); glShaderSource(f, 1, &G, NULL); glCompileShader(f); qp = glCreateProgram(); glAttachShader(qp, v); glAttachShader(qp, f); glLinkProgram(qp); GLint ok = 0; glGetProgramiv(qp, GL_LINK_STATUS, &ok); glDeleteShader(v); glDeleteShader(f);
   if (!ok) { char b[600] = ""; glGetProgramInfoLog(qp, sizeof b, NULL, b); layar_catat(b); glDeleteProgram(qp); qp = 0; return 0; }
   quR = glGetUniformLocation(qp, "uR"); quT = glGetUniformLocation(qp, "uT"); quD = glGetUniformLocation(qp, "uD"); quF = glGetUniformLocation(qp, "uF"); static const float P[8] = {0, 0, 1, 0, 0, 1, 1, 1}; glGenVertexArrays(1, &qv); glBindVertexArray(qv); glGenBuffers(1, &qb); glBindBuffer(GL_ARRAY_BUFFER, qb); glBufferData(GL_ARRAY_BUFFER, sizeof P, P, GL_STATIC_DRAW); glEnableVertexAttribArray(0); glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE, 0, 0); glBindVertexArray(0); return 1; }
@@ -130,9 +130,11 @@ void uji_isi(int i, int m);
 #else
 #define uji_isi(i, m)
 #endif
+static float beningnya = 1.f; // bening(nilai): jendela-jendelanya sedang dibuat tembus pandang sekian
+FN(n_bening) { double q = num(v[0]); if (q > 0.05 && q <= 1) beningnya = (float)q; return JS_UNDEFINED; }
 FN(n_tempel) { int j = I(0), bit = I(1), dob = I(2), r[4]; uji_isi(j, bit); if (layar_siap(j, r) != 2 || !layar_mulai(j)) return JS_FALSE; glDisable(GL_SCISSOR_TEST); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SAMPLE_ALPHA_TO_COVERAGE); glColorMask(1, 1, 1, 1); glViewport(0, 0, r[2], r[3]); glClearColor(0, 0, 0, 0); glClear(GL_COLOR_BUFFER_BIT);
   if (bit && siapQuad()) { glUseProgram(qp); glBindVertexArray(qv); glEnable(GL_BLEND); glBlendFunc(GL_ONE, GL_ONE_MINUS_SRC_ALPHA); glUniform1i(quT, 3); glActiveTexture(GL_TEXTURE3);
-    for (int i = 0; i < 5; i++) { Lembar *l = &lb[i]; if (!(bit >> i & 1) || !l->tex) continue; glUniform1f(quD, dob >> i & 1 ? 1.f : 0.f); float x0 = l->x - r[0], y0 = l->y - r[1], x1 = x0 + l->w, y1 = y0 + l->h; glUniform4f(quR, x0 / r[2] * 2 - 1, 1 - y1 / r[3] * 2, x1 / r[2] * 2 - 1, 1 - y0 / r[3] * 2); glUniform1f(quF, l->balik ? 0.f : 1.f); glBindTexture(GL_TEXTURE_2D, l->tex); glDrawArrays(GL_TRIANGLE_STRIP, 0, 4); }
+    for (int i = 0; i < 5; i++) { Lembar *l = &lb[i]; if (!(bit >> i & 1) || !l->tex) continue; glUniform1f(quD, dob >> i & 1 ? beningnya : 0.f); float x0 = l->x - r[0], y0 = l->y - r[1], x1 = x0 + l->w, y1 = y0 + l->h; glUniform4f(quR, x0 / r[2] * 2 - 1, 1 - y1 / r[3] * 2, x1 / r[2] * 2 - 1, 1 - y0 / r[3] * 2); glUniform1f(quF, l->balik ? 0.f : 1.f); glBindTexture(GL_TEXTURE_2D, l->tex); glDrawArrays(GL_TRIANGLE_STRIP, 0, 4); }
     glBindTexture(GL_TEXTURE_2D, 0); glActiveTexture(GL_TEXTURE0); glBindVertexArray(0); glDisable(GL_BLEND); }
   layar_selesai(j); return JS_TRUE; }
 
@@ -232,7 +234,7 @@ FN(n_now) { return JS_NewFloat64(c, inti_jam()); }
 FN(n_catat) { const char *a = JS_ToCString(c, v[0]); layar_catat(a ? a : "?"); JS_FreeCString(c, a); return JS_UNDEFINED; }
 static const struct { const char *n; JSCFunction *f; int a; } NF[] = {
 #define E(n, a) { #n, n_##n, a }
-  E(target, 4), E(rapikan, 5), E(tempel, 3), E(extent, 5), E(soft, 0), E(c2new, 2), E(c2save, 1), E(c2restore, 1), E(c2set, 7), E(c2mul, 7), E(c2begin, 1), E(c2close, 1), E(c2move, 3), E(c2line, 3), E(c2quad, 5), E(c2cubic, 7), E(c2ell, 8), E(c2color, 5), E(c2grad, 5), E(c2fill, 1), E(c2stroke, 4), E(c2clip, 1), E(c2rect, 5), E(c2clear, 1), E(c2measure, 2), E(c2text, 5), E(faceTex, 2), E(lapis, 3), E(lapisTex, 4), E(phys, 4), E(xform, 4), E(rows, 4), E(meshBin, 0), E(meshJson, 0), E(arg, 1), E(signNew, 2), E(signTex, 1), E(bunyi, 1), E(getar, 1), E(wall, 0), E(buka, 6), E(tutup, 1), E(siap, 1), E(letak, 2), E(kabari, 2), E(now, 0), E(catat, 1),
+  E(target, 4), E(rapikan, 5), E(tempel, 3), E(bening, 1), E(extent, 5), E(soft, 0), E(c2new, 2), E(c2save, 1), E(c2restore, 1), E(c2set, 7), E(c2mul, 7), E(c2begin, 1), E(c2close, 1), E(c2move, 3), E(c2line, 3), E(c2quad, 5), E(c2cubic, 7), E(c2ell, 8), E(c2color, 5), E(c2grad, 5), E(c2fill, 1), E(c2stroke, 4), E(c2clip, 1), E(c2rect, 5), E(c2clear, 1), E(c2measure, 2), E(c2text, 5), E(faceTex, 2), E(lapis, 3), E(lapisTex, 4), E(phys, 4), E(xform, 4), E(rows, 4), E(meshBin, 0), E(meshJson, 0), E(arg, 1), E(signNew, 2), E(signTex, 1), E(bunyi, 1), E(getar, 1), E(wall, 0), E(buka, 6), E(tutup, 1), E(siap, 1), E(letak, 2), E(kabari, 2), E(now, 0), E(catat, 1),
 #undef E
 };
 

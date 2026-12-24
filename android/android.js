@@ -231,7 +231,7 @@
     if (f >= 1) { tj.sisa += dt; if (tj.sisa > 1.1 && tj.t - tj.tHal > 1.3 + tj.hal[tj.i].join('').length * 0.03) tjTutup(); }
     if (tj.B && b.bubble !== tj.B) b.bubble = tj.B;
   };
-  globalThis.tanyaMulai = function (suara) { tjTutup(2); tj.m = 1; tj.t = 0; tj.sejak = b.t; tj.mik = 0; tj.tulis = suara ? 0 : 1; b.pinSleep = false; b.bubble = null; return 0; };
+  globalThis.tanyaMulai = function (suara) { tjTutup(2); if (b.card && b.card.baru) { b.card = null; if (b.act.n === 'ingat') b.setAct('diam', { react: 1 }); } tj.m = 1; tj.t = 0; tj.sejak = b.t; tj.mik = 0; tj.tulis = suara ? 0 : 1; b.pinSleep = false; b.bubble = null; return 0; };
   globalThis.tanyaMik = function (v) { tj.mik += (v - tj.mik) * 0.5; return 0; };
   globalThis.tanyaPikir = function () { if (tj.m === 3) tjTutup(2); tj.m = 2; tj.t = 0; tj.i = 0; return 0; };
   globalThis.tanyaBatal = function () { if (tj.m === 1 || tj.m === 2) tjTutup(); return 0; };
@@ -260,6 +260,7 @@
   globalThis.kotak = function () { return (badan || [0, 0, 0, 0]).map(Math.round).join(); };
   // selama menunya terbuka dia menunggu di tempat
   // Jendelanya selebar layar sejak sebelum menunya muncul, jadi tidak ada jendela Rona yang baru dibuka lalu menutupi menunya
+  globalThis.bening = function (v) { N.bening(v); return 0; };
   globalThis.siapMenu = function () { return W0.kini && W0.kini.besar && !W0.nanti && !W1.kini && !W1.nanti ? 1 : 0; };
   globalThis.menunya = function (v) { menuBuka = v ? 1 : 0; if (v && free() && !tj.m && b.act.n !== 'ingat' && b.act.n !== 'tidur') { const q = b.bubble; b.queue = []; b.setAct('diam', { react: 1 }); b.act.dur = 60; b.act.s = 0; if (b.bubble !== q) b.bubble = null; diamMenu = 1; } else if (!v && diamMenu) { diamMenu = 0; if (b.act.n === 'diam') b.act.dur = min(b.act.dur, b.act.t + 0.4); } return 0; };
   globalThis.minggir = function (px) { if (!free() || b.act.n === 'ingat' || b.press || tj.m) return 0; const x = px / D, k = b.x >= x ? 1 : -1, u = b.u, to = b.x + k * u * 2.4, s = to < st.r - u && to > st.l + u ? to : b.x - k * u * 3.4; b.pinSleep = false; b.queue = []; b.setAct('jalan', { to: M.clamp(s, st.l + u, st.r - u), run: 1, react: 1 }); return 1; };
@@ -267,7 +268,10 @@
   let dulu = ''; const kabarkan = () => { const sc = b.act.n === 'ingat' && b.act.o !== null && b.act.o !== undefined ? b.act.o : b.scale, s = JSON.stringify({ f: flags(), h: Math.round(sc * b.baseH), x: Math.round((b.x - st.l) / max(st.r - st.l, 1) * 50) / 50, lihat: R.Ingat.seen }); if (s !== dulu) { dulu = s; N.kabari('keadaan', s); } };
 
   // ------------------------------------------------------------ pengingat
-  globalThis.kabar = function (t) { return b.kabar(t); };
+  // Daftarnya berubah: papan untuk kegiatan yang baru saja dihapus ikut ditutup, juga yang masih menunggu giliran
+  const beresKartu = () => { const c = b.card, a = b.act; if (!c) return; const ada = (q) => R.Ingat.list.some((e) => (q.e.id ? e.id === q.e.id : !c.baru || (e.judul === q.e.judul && e.w === q.e.w))) || (!q.e.id && !c.baru);
+    if (a.n === 'ingat') { if (a.st < 3 && !ada(c.L[c.i])) { a.st = 3; a.k = 0; a.quiet = 1; a.p3 = 0; } c.L = c.L.filter((q, i) => i <= c.i || ada(q)); return; } c.L = c.L.filter(ada); c.i = 0; if (!c.L.length) b.card = null; };
+  globalThis.kabar = function (t) { const n = b.kabar(t); beresKartu(); return n; };
   globalThis.jawab = function (k) { R.Ingat.ok[k] = 1; const c = b.card; if (c && b.act.n === 'ingat' && c.L[c.i] && c.L[c.i].k === k) b.ingatOk(); else if (c) { c.L = c.L.filter((q, i) => i <= c.i || q.k !== k); } return 0; };
   globalThis.nanti = function (t) { const o = JSON.parse(t); R.Ingat.seen[o.k] = { n: 0, at: o.at }; const c = b.card; if (c && b.act.n === 'ingat' && c.L[c.i] && c.L[c.i].k === o.k && b.act.st < 3) { b.act.st = 4; b.act.k = 0; b.say('ingatNanti'); } return 0; };
   // contoh papan dari halaman aplikasi
