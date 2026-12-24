@@ -1,0 +1,244 @@
+12-24 17:24:44.589   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 17:24:45.506   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.calendar UnderlyingNetworks: Null] ]
+12-24 17:24:46.261   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10106 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 17:24:47.167   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10151 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 17:24:47.177   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=109, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10151 RequestorUid: 10151 RequestorPkg: com.android.remoteprovisioner UnderlyingNetworks: Null] ]
+12-24 17:24:48.285  4568  4616 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:24:48.286  4568  4616 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:24:48.314  4568  4616 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:24:48.482   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 17:24:48.734  4570  4647 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:24:48.735  4570  4647 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:24:48.736  4570  4647 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:24:49.002   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10142 RequestorUid: 10142 RequestorPkg: com.google.android.apps.maps UnderlyingNetworks: Null] ]
+12-24 17:24:49.408   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10142 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 17:24:50.310   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-24 17:24:51.715  4812  4812 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:24:51.719  4812  4812 I AndroidRuntime: Using default boot image
+12-24 17:24:51.719  4812  4812 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:24:51.921  4812  4812 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:24:52.232   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 17:24:52.242   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 10138 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-24 17:24:52.864   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=124, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10121 RequestorUid: 10121 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-24 17:24:52.905   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 17:24:53.020  4812  4812 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@31bba; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1324 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-24 17:24:53.039  4812  4812 D AndroidRuntime: Shutting down VM
+12-24 17:24:53.132   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 10113 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 17:24:54.253   512  2824 D CoreBackPreview: Window{60c6b85 u0 Rona 0}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d509b94, mPriority=0}
+12-24 17:24:54.303   512  2824 D CoreBackPreview: Window{9b54939 u0 Rona 1}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@579e671, mPriority=0}
+12-24 17:24:54.313   512  2824 D CoreBackPreview: Window{c9747e2 u0 Rona 2}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@466002e, mPriority=0}
+12-24 17:24:54.351   512  1623 D CoreBackPreview: Window{4eceb48 u0 Rona 3}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5e8d0de, mPriority=0}
+12-24 17:24:54.364   512   885 D CoreBackPreview: Window{a68dcd5 u0 Rona 4}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@680cbdb, mPriority=0}
+12-24 17:24:54.371   512  2567 D CoreBackPreview: Window{fb81db6 u0 Rona 5}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@795f989, mPriority=0}
+12-24 17:24:54.544   512  2816 D CoreBackPreview: Window{85bca9d u0 Rona intip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1738336, mPriority=0}
+12-24 17:24:55.532   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-24 17:24:55.668  4568  5095 I RonaUji : GERAK datang
+12-24 17:25:04.632  5409  5432 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:25:04.634  5409  5432 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:25:04.636  5409  5432 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:25:22.466  4568  5095 I RonaUji : GERAK intipAtas
+12-24 17:25:23.258   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=133, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 10113 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 17:25:24.398  4722  4722 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:24.448  4568  5095 I RonaUji : hasil 0
+12-24 17:25:24.448  4568  5095 I RonaUji : GERAK diam
+12-24 17:25:24.689  5668  5668 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:25.379  5688  5688 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:25.512  5711  5711 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:25.751  5730  5730 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:26.193   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=135, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-24 17:25:26.217  5750  5750 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:26.587  5775  5775 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:26.851  5800  5800 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:27.111  5825  5825 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:27.362  5844  5844 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:27.496  5865  5865 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:27.739  5884  5884 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:28.270  5904  5904 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:28.593  5925  5925 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:28.698  5944  5944 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:29.281  5963  5963 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:29.387  5982  5982 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:29.550  6001  6001 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:30.010   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=137, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10121 RequestorUid: 10121 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-24 17:25:38.606  6182  6182 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:38.871  6203  6203 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:39.040  6222  6222 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:48.018  6282  6282 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:48.151  6301  6301 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:48.391  6320  6320 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:49.856   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-24 17:25:51.345   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-24 17:25:52.728  6442  6442 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:52.864  6461  6461 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:53.007  6480  6480 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:56.494  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:25:56.612  6571  6571 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:56.823  6590  6590 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:57.024  6609  6609 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:25:57.908  4568  5095 I RonaUji : GERAK joget
+12-24 17:26:00.459   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10104 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-24 17:26:01.860  6710  6710 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:26:02.043  6729  6729 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:26:11.618  4568  5095 I RonaUji : GERAK h_dansa
+12-24 17:26:18.838   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-24 17:26:19.867  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:26:21.170  4568  5095 I RonaUji : GERAK joget
+12-24 17:26:21.316  7152  7152 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:26:21.467   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-24 17:26:21.565  7171  7171 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:26:23.294  4568  5095 I RonaUji : GERAK colekKursor
+12-24 17:26:23.376   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 10113 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 17:26:29.568  4568  5095 I RonaUji : GERAK diam
+12-24 17:26:32.446  6946  7235 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:26:32.447  6946  7235 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:26:32.449  6946  7235 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:26:42.871  4568  5095 I RonaUji : GERAK v_membal
+12-24 17:27:00.342  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:27:01.998  7523  7523 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:27:02.052  4568  5095 I RonaUji : GERAK putar
+12-24 17:27:02.221  7550  7550 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:27:09.595  4568  5095 I RonaUji : GERAK gerak
+12-24 17:27:15.679  4568  5095 I RonaUji : GERAK duduk
+12-24 17:27:26.147  4568  5095 I RonaUji : hasil 0
+12-24 17:27:26.147  4568  5095 I RonaUji : GERAK diam
+12-24 17:27:26.259  7734  7734 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:27:26.399  7754  7754 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:27:30.364  7785  7785 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:27:30.530  7809  7809 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:27:30.662  7828  7828 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:27:48.139  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:27:49.622  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:27:50.042  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:27:51.216  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:27:51.682  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:27:52.875  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:27:53.358  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:27:54.472  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:27:54.981  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:27:55.900  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:27:59.245  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:27:59.245  4568  5095 I RonaUji : GERAK pasangTopeng
+12-24 17:28:00.366  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:28:00.723  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:01.921  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:28:02.343  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:03.494  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:28:03.978  4568  5095 I RonaUji : GERAK ambilMakan
+12-24 17:28:03.978  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:05.038  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:28:05.454  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:06.444  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:28:06.865  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:07.861  5409  5409 I RonaUji : SAMPAI 400,1163 tertutup=true
+12-24 17:28:08.298  4568  5095 I RonaUji : hasil TANYA 349.11413636024514,1132.2754662840746,41.463414634146346
+12-24 17:28:08.298  4568  5095 I RonaUji : GERAK h_elus
+12-24 17:28:09.461  5409  5409 I RonaUji : SAMPAI 370,1163 tertutup=true
+12-24 17:28:09.811  4568  5095 I RonaUji : hasil TANYA 349.11413636024514,1132.2754662840746,41.463414634146346
+12-24 17:28:10.954  5409  5409 I RonaUji : SAMPAI 370,1163 tertutup=true
+12-24 17:28:11.407  4568  5095 I RonaUji : hasil TANYA 349.11413636024514,1132.2754662840746,41.463414634146346
+12-24 17:28:12.377  5409  5409 I RonaUji : SAMPAI 370,1163 tertutup=true
+12-24 17:28:12.790   512   897 I MediaSessionStack: addSession to bottom of stack | record: io.github.bimohadi.rona/Rona (userId=0)
+12-24 17:28:12.801   512   897 I MediaSessionStack: onPlaybackStateChanged - Pushing session to top | record: io.github.bimohadi.rona/Rona (userId=0)
+12-24 17:28:12.823  4568  5095 I RonaUji : GERAK h_dansa
+12-24 17:28:12.981  4568  5095 I RonaUji : hasil TANYA 349.11413636024514,1132.2754662840746,41.463414634146346
+12-24 17:28:13.039   512   512 D MediaSessionService: Media button session is changed to io.github.bimohadi.rona/Rona (userId=0)
+12-24 17:28:13.907  5409  5409 I RonaUji : SAMPAI 370,1163 tertutup=true
+12-24 17:28:14.346  4568  5095 I RonaUji : hasil TANYA 349.11413636024514,1132.2754662840746,41.463414634146346
+12-24 17:28:15.365  5409  5409 I RonaUji : SAMPAI 370,1163 tertutup=true
+12-24 17:28:15.730  4568  5095 I RonaUji : hasil TANYA 349.11413636024514,1132.2754662840746,41.463414634146346
+12-24 17:28:16.821  5409  5409 I RonaUji : SAMPAI 370,1163 tertutup=true
+12-24 17:28:17.341  4568  5095 I RonaUji : GERAK ambilMakan
+12-24 17:28:17.341  4568  5095 I RonaUji : hasil TANYA 349.11413636024514,1132.2754662840746,41.463414634146346
+12-24 17:28:18.542  5409  5409 I RonaUji : SAMPAI 370,1163 tertutup=true
+12-24 17:28:19.168  4568  5095 I RonaUji : hasil TANYA 349.11413636024514,1132.2754662840746,41.463414634146346
+12-24 17:28:20.194  5409  5409 I RonaUji : SAMPAI 370,1163 tertutup=true
+12-24 17:28:20.537  4568  5095 I RonaUji : hasil TANYA 349.3293814961088,1132.2754662840746,41.463414634146346
+12-24 17:28:21.749  5409  5409 I RonaUji : SAMPAI 371,1163 tertutup=true
+12-24 17:28:22.389  4568  5095 I RonaUji : GERAK set
+12-24 17:28:22.587  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:23.515  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:23.541   512   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=157, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 10113 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-24 17:28:24.019  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:25.106  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:25.504  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:26.594  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:27.000  4568  5095 I RonaUji : GERAK jam
+12-24 17:28:27.000  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:28.118  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:28.587  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:29.606  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:30.003  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:31.114  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:31.570  4568  5095 I RonaUji : GERAK viral
+12-24 17:28:31.570  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:32.675  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:33.092  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:34.142  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:34.537  4568  5095 I RonaUji : hasil TANYA 364.4661921108631,1132.2754662840746,41.463414634146346
+12-24 17:28:35.562  5409  5409 I RonaUji : SAMPAI 387,1163 tertutup=true
+12-24 17:28:40.282   512   825 I MediaSessionStack: removeSession | record: io.github.bimohadi.rona/Rona (userId=0)
+12-24 17:28:40.451  4568  5095 I RonaUji : hasil 0
+12-24 17:28:40.451  4568  5095 I RonaUji : GERAK diam
+12-24 17:28:42.978  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:44.105  4568  5095 I RonaUji : GERAK gerak
+12-24 17:28:44.356  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:45.874  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:47.071  4568  5095 I RonaUji : GERAK geli
+12-24 17:28:48.922  4568  5095 I RonaUji : hasil 0
+12-24 17:28:49.034  4568  5095 I RonaUji : GERAK diam
+12-24 17:28:51.089  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:28:52.200  5409  5409 I RonaUji : SAMPAI 400,384 tertutup=false
+12-24 17:28:52.446  5409  5409 I RonaUji : SAMPAI 266,409 tertutup=false
+12-24 17:28:52.694  5409  5409 I RonaUji : SAMPAI 400,435 tertutup=false
+12-24 17:28:53.623  4568  5095 I RonaUji : GERAK joget
+12-24 17:29:02.864  8655  8655 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:29:03.098  8655  8655 I AndroidRuntime: Using default boot image
+12-24 17:29:03.098  8655  8655 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:29:03.527  8655  8655 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:29:04.638  8655  8655 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@31bd0; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1324 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-24 17:29:04.667  8655  8655 D AndroidRuntime: Shutting down VM
+12-24 17:29:05.671  8677  8677 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:29:05.678  8677  8677 I AndroidRuntime: Using default boot image
+12-24 17:29:05.678  8677  8677 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:29:05.805  8677  8677 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:29:07.681  4568  5095 I RonaUji : GERAK permen
+12-24 17:29:07.817  8677  8677 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@31be2; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1324 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-24 17:29:07.869  8677  8677 D AndroidRuntime: Shutting down VM
+12-24 17:29:10.409  8706  8706 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:29:10.413  8706  8706 I AndroidRuntime: Using default boot image
+12-24 17:29:10.413  8706  8706 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:29:10.533  8706  8706 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:29:11.718  8706  8706 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@31bf6; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1324 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-24 17:29:11.759  8706  8706 D AndroidRuntime: Shutting down VM
+12-24 17:29:12.856  8726  8726 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:29:12.860  8726  8726 I AndroidRuntime: Using default boot image
+12-24 17:29:12.863  8726  8726 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:29:12.995  8726  8726 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:29:14.206  8726  8726 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@31c09; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1324 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-24 17:29:14.228  8726  8726 D AndroidRuntime: Shutting down VM
+12-24 17:29:15.546  1622  1765 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 17:29:15.551  1622  1765 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 17:29:15.552  1622  1765 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 17:29:18.470  4568  5095 I RonaUji : GERAK udara
+12-24 17:29:26.530  4568  5095 I RonaUji : GERAK pusing
+12-24 17:29:30.866  4568  5095 I RonaUji : hasil 0
+12-24 17:29:30.866  4568  5095 I RonaUji : GERAK diam
+12-24 17:29:33.485  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:29:34.888  4568  5095 I RonaUji : GERAK geli
+12-24 17:29:35.054  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:29:36.614  4568  5095 I RonaUji : hasil TANYA 376.47058823529414,1132.2754662840746,41.463414634146346
+12-24 17:29:37.725  4568  5095 I RonaUji : GERAK bleh
+12-24 17:29:39.309  4568  5095 I RonaUji : hasil 0
+12-24 17:29:39.311  4568  5095 I RonaUji : GERAK diam
+12-24 17:29:42.314  4568  5095 I RonaUji : GERAK jelajah
+12-24 17:29:45.592  4568  5095 I RonaUji : GERAK atap
+12-24 17:29:46.797  4568  5095 I RonaUji : GERAK pasangTopeng
+12-24 17:29:51.485  4568  5095 I RonaUji : GERAK lambai
+12-24 17:29:55.866   512  2815 I MediaSessionStack: addSession to bottom of stack | record: io.github.bimohadi.rona/Rona (userId=0)
+12-24 17:29:55.866   512  2815 D MediaSessionService: Media button session is changed to io.github.bimohadi.rona/Rona (userId=0)
+12-24 17:29:55.871   512  2597 I MediaSessionStack: onPlaybackStateChanged - Pushing session to top | record: io.github.bimohadi.rona/Rona (userId=0)
+12-24 17:29:55.990  4568  5095 I RonaUji : GERAK v_robot
+12-24 17:30:00.707  4568  5095 I RonaUji : GERAK campur
+12-24 17:30:05.457  4568  5095 I RonaUji : GERAK jelajah
+12-24 17:30:07.279  4568  5095 I RonaUji : GERAK atap
+12-24 17:30:23.293   512  2815 I MediaSessionStack: removeSession | record: io.github.bimohadi.rona/Rona (userId=0)
