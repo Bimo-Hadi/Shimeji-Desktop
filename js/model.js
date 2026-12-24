@@ -157,7 +157,8 @@
     // ---------- boneka mini ----------
     const SOFT = M.hex('#ffe3cf'), hairD = (p) => S.smax(S.ell(p, [0, 0.035, -0.02], [0.345, 0.325, 0.335]), -(S.smax(S.ell(p, [0, -0.085, 0.30], [0.285, 0.225, 0.30]), -(p[2] - 0.02), 0.03)), 0.03);
     const dh = (p) => Math.min(S.ell(p, [0, 0, 0], [0.315, 0.29, 0.295]), hairD(p));
-    O.dollHead = G.merge([G.sdf(dh, [-0.42, -0.42, -0.42], [0.42, 0.44, 0.42], 0.022, (p) => { if (hairD(p) < 0.004) return { m: 9, ao: M.lerp(0.75, 1, M.smooth(-0.25, 0.1, p[1])) }; return { c: SOFT, m: 10 }; }),
+    const kepalaBoneka = G.sdf(dh, [-0.42, -0.42, -0.42], [0.42, 0.44, 0.42], 0.022, (p) => { if (hairD(p) < 0.004) return { m: 9, ao: M.lerp(0.75, 1, M.smooth(-0.25, 0.1, p[1])) }; return { c: SOFT, m: 10 }; }); O.dollPolos = kepalaBoneka.idx.length; // tanpa jambul, dipakai waktu bertopi
+    O.dollHead = G.merge([kepalaBoneka,
       G.sdf((p) => S.cap(p, [0.02, 0.34, 0], [0.10, 0.45, 0.02], 0.026, 0.02), [-0.1, 0.25, -0.1], [0.2, 0.55, 0.1], 0.016, () => ({ m: 9 })), G.sdf((p) => { const q = [p[0] - 0.135, p[1] - 0.445, p[2] - 0.02]; return Math.hypot(Math.hypot(q[0], q[1]) - 0.042, q[2]) - 0.018; }, [0.02, 0.33, -0.1], [0.26, 0.56, 0.12], 0.012, () => ({ m: 9 }))]);
     O.dollBody = G.sdf((p) => S.smin(S.ell(p, [0, -0.015, 0], [0.150, 0.165, 0.125]), S.cap(p, [0, 0.13, 0], [0, 0.17, 0], 0.07), 0.05), [-0.22, -0.26, -0.2], [0.22, 0.28, 0.2], 0.02, () => ({ c: CREAM, m: 19 }));
     O.dollSkirt = G.param((u, v) => { const a = u * Math.PI * 2, r = 0.125 + 0.115 * v + 0.016 * v * Math.sin(a * 9); return [Math.sin(a) * r, -0.10 - 0.105 * v, Math.cos(a) * r * 0.95]; }, 72, 6, true, () => ({ m: 9 }), true);
@@ -171,6 +172,7 @@
     O.rowBal = row++; O.balStr = G.ropes([{ row: O.rowBal, segs: 26, sides: 5, id: 0, w: () => 0.008, th: () => 0.008 }]);
     O.balloon = G.sdf((p) => { const q = [p[0], p[1] + 0.10 * Math.max(-p[1], 0), p[2]]; let d = S.ell(q, [0, 0.04, 0], [0.50, 0.545, 0.50]); return S.smin(d, S.cap(p, [0, -0.50, 0], [0, -0.60, 0], 0.030, 0.062), 0.05); }, [-0.6, -0.75, -0.6], [0.6, 0.7, 0.6], 0.04, () => ({}));
     if (R.buildDog) row = R.buildDog(O, row); // husky
+    if (R.buildCat) row = R.buildCat(O, row); // kucing
     if (R.buildSign) R.buildSign(O); // papan pengingat
     O.rowEnd = row; return O;
   };

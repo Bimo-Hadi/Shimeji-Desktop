@@ -110,12 +110,13 @@
   const home = (z, D) => { const b = z.h.bounds(), mv = z.vx0 || 0, u = z.u; let s = Math.abs(mv) > 0.2 ? -Math.sign(mv) : -(z.side || 1); const w = 2.05 * u; let x = z.x + s * w; if (x < b.l + 0.7 * u || x > b.r - 0.7 * u) { x = z.x - s * (z.noDoll ? w : 2.7 * u); if (x < b.l + 0.7 * u || x > b.r - 0.7 * u) x = z.x + s * w; } return room(z, x); };
 
   // ---------------------------------------------------------------- pegas untuk seluruh pose
-  const SK = { hop: [9, 0.95, 0], sq: [4.4, 0.42, 0], pitch: [3, 0.7, 0], roll: [2.6, 0.75, 0], earL: [4.8, 0.36, 0], earR: [4.8, 0.36, 0], earS: [4, 0.5, 0], tailE: [2.2, 0.6, 0], tailC: [1.8, 0.7, 0], tailY: [2.2, 0.7, 0], jaw: [9, 0.85, 0], tg: [4, 0.8, 0], gx: [5, 0.9, 0], gy: [5, 0.9, 0], brow: [5, 0.8, 0], blush: [1.6, 1, 0], cv: [6, 0.9, 0], FLr: [7, 0.9, 0], FRr: [7, 0.9, 0], BLr: [7, 0.9, 0], BRr: [7, 0.9, 0] };
+  const SK = { hop: [9, 0.95, 0], sq: [4.4, 0.42, 0], pitch: [3, 0.7, 0], roll: [2.6, 0.75, 0], earL: [4.8, 0.36, 0], earR: [4.8, 0.36, 0], earS: [4, 0.5, 0], tailE: [2.2, 0.6, 0], tailC: [1.8, 0.7, 0], tailY: [2.2, 0.7, 0], tailW: [2.0, 0.75, 0], jaw: [9, 0.85, 0], tg: [4, 0.8, 0], gx: [5, 0.9, 0], gy: [5, 0.9, 0], brow: [5, 0.8, 0], blush: [1.6, 1, 0], cv: [6, 0.9, 0], FLr: [7, 0.9, 0], FRr: [7, 0.9, 0], BLr: [7, 0.9, 0], BRr: [7, 0.9, 0] };
   const VK = { hip: [3.2, 0.68, 0.3, 4.5], hr: [3.0, 0.70, 0.3, 7], cr: [3.2, 0.66, 0.3, 9], hd: [3.0, 0.62, 0.5, 11], hp: [3.4, 0.8, 0, 4], FL: [11, 1, 0, 13], FR: [11, 1, 0, 13], BL: [11, 1, 0, 13], BR: [11, 1, 0, 13] };
-  B.dogNew = function () {
-    const D = this.dog = { on: true, x: this.x - 1.9 * this.u, y: this.y, vx: 0, vy: 0, v: 0, ph: 0, dir: 1, mode: 'floor', gid: 'floor', gx0: 0, yaw: new S(0, 2.3, 0.8, 0.2), sp: {}, sl: {}, act: null, hist: [], t: 0, wag: 0, wa: 0.3, bl: 2, blk: 0, rub: 0, pokes: [], deck: R.Moves.deck(), no: -1, nMoves: 0, bubble: null, ball: null, bone: 0, boneS: 0, z: 0.5, zs: 0.5, look: { x: 0, y: 0, until: 0 }, open: 1, cd: 0, next: null, do: null, there: false, still: 0 };
-    const p = R.DogPose(); for (const k in SK) D.sp[k] = new S(p[k], SK[k][0], SK[k][1], SK[k][2]); for (const k in VK) for (let i = 0; i < 3; i++) D.sp[k + i] = new S(p[k][i], VK[k][0], VK[k][1], VK[k][2]); this.dogAct('datang');
+  const baru = (z, x) => { const D = { on: true, x, y: z.y, vx: 0, vy: 0, v: 0, ph: 0, dir: 1, mode: 'floor', gid: 'floor', gx0: 0, yaw: new S(0, 2.3, 0.8, 0.2), sp: {}, sl: {}, act: null, hist: [], t: 0, wag: 0, wa: 0.3, bl: 2, blk: 0, rub: 0, pokes: [], deck: R.Moves.deck(), no: -1, nMoves: 0, bubble: null, ball: null, bone: 0, boneS: 0, z: 0.5, zs: 0.5, look: { x: 0, y: 0, until: 0 }, open: 1, cd: 0, next: null, do: null, there: false, still: 0 };
+    const p = R.DogPose(); for (const k in SK) D.sp[k] = new S(p[k], SK[k][0], SK[k][1], SK[k][2]); for (const k in VK) for (let i = 0; i < 3; i++) D.sp[k + i] = new S(p[k][i], VK[k][0], VK[k][1], VK[k][2]); return D;
   };
+  B.dogNew = function () { this.dog = baru(this, this.x - 1.9 * this.u); this.dogAct('datang'); };
+  R.PET = { V3, legs, gait, go, room, fx, spd, baru, akhir: (...a) => akhir(...a) };
   B.dogAct = function (n, o) { const D = this.dog; if (D.act && G[D.act.n].end) G[D.act.n].end(this, D, D.act); D.act = Object.assign({ n, t: 0, dur: 2 }, o || {}); if (!D.act.react) { D.hist.unshift(n); D.hist.length = Math.min(D.hist.length, 8); } if (G[n].start) G[n].start(this, D, D.act); };
   B.hsay = function (k, p, d) { if (this.h.quiet || !this.dog.on || !chance(p === undefined ? 1 : p)) return; const o = R.HSAYS ? R.HSAYS(k) : HSAY[k], s = R.isi(pick(o)); this.dog.bubble = { s, t: 0, d: d || (1.1 + s.length * 0.05) }; };
   B.dogNext = function () {
@@ -126,6 +127,23 @@
   };
   B.dogFloor = function () { const D = this.dog, b = this.h.bounds(); D.gid = 'floor'; D.y = b.floor; for (const p of this.h.platforms()) if (D.x > p.x0 && D.x < p.x1 && Math.abs(p.y - D.y0) < 6) { D.gid = p.id; D.y = p.y; D.gx0 = p.x0; } };
   B.dogJump = function (x, y) { const D = this.dog, g = 2300, H0 = Math.max(D.y - y, 0) + 0.7 * this.u, vy = Math.sqrt(2 * g * H0), T = vy / g + Math.sqrt(2 * Math.max(H0 - (D.y - y), 1) / g); D.vy = -vy; D.vx = (x - D.x) / T; D.mode = 'air'; D.v = 0; this.dogAct('udara', { react: 1 }); };
+
+  // langkah terakhir setiap gambar: arah hadap, pandangan, kedip, lalu semua sendi lewat pegas. Hasilnya arah hadap, posenya di D.P
+  const akhir = (z, D, q, dt, scene) => {
+    const u = z.u, c = z.cur;
+    // arah hadap: menyamping saat bergerak, sisanya menghadap penonton sedikit ke arah Rona
+    const X = (D.x - z.x) / u; let yt = q.yawT !== null ? q.yawT : cl(-X * 0.28, -0.45, 0.45) + (q.yawO || 0); const ys = D.yaw; if (!q.spin && D.spin) { ys.y += D.spin; D.spin = 0; } /* putaran yang terpotong dilanjutkan dengan halus, tidak langsung kembali menghadap depan */ { const n = Math.round((yt - ys.y) / (2 * PI)) * 2 * PI; if (n) { ys.y += n; ys.x += n; } } const yaw = ys.step(dt, yt), sv = D.spin || 0, sn = q.spin || 0; D.spin = Math.abs(sn - sv) > 3 ? sn : sv + cl(sn - sv, -14 * dt, 14 * dt);
+    // pandangan: bola, kursor, Rona, atau melihat-lihat
+    let gx = q.gx, gy = q.gy; if (q.look && !q.move) { let tx = null, ty = 0; const hx = D.x, hy = D.y - 0.9 * u; if (q.lookB && (q.lihat || D.ball)) { const o = q.lihat || D.ball; tx = o.x; ty = o.y; } else if (q.lookR || (scene && scene.lookR)) { tx = z.x + z.r.mats.hc[0] * u; ty = z.y - z.r.mats.hc[1] * u; } else if (c.seen && (q.lookC || (z.t - c.last < 6 && Math.hypot(c.x - hx, c.y - hy) < 8 * u))) { tx = c.x; ty = c.y; } if (tx !== null) { const dx = (tx - hx) / u, dy = (ty - hy) / u, n = Math.hypot(dx, dy) + 1.4; gx += dx / n; gy += -dy / n; } else { if (D.t > D.look.until) D.look = { x: chance(0.4) ? 0 : rnd(-0.8, 0.8), y: rnd(-0.3, 0.4), until: D.t + rnd(0.9, 3.4) }; gx += D.look.x; gy += D.look.y; } q.hd[1] += cl(gx * 0.75 - yaw * 0.35, -0.8, 0.8) * q.look; q.hd[0] -= cl(gy, -1, 1) * 0.34 * q.look; }
+    q.gx = cl(gx, -1, 1); q.gy = cl(gy, -1, 1);
+    // kedip
+    D.bl -= dt; if (D.bl < 0) { D.blk = 0.15; D.bl = chance(0.2) ? 0.25 : rnd(1.6, 5); } let bl = 1; if (D.blk > 0) { D.blk -= dt; bl = Math.max(1 - bump(1 - D.blk / 0.15) * 1.1, 0); } D.open += (q.open - D.open) * (1 - Math.exp(-dt * 16));
+    // semua lewat pegas dan pembatas laju, jadi tidak ada yang tersentak
+    const P = D.P || (D.P = R.DogPose()), sp = D.sp; for (const k in SK) P[k] = sp[k].step(dt, q[k]); for (const k in VK) { const sl = D.sl[k] || (D.sl[k] = q[k].slice()), t = q[k], x = t[0] - sl[0], y = t[1] - sl[1], z = t[2] - sl[2], L = Math.hypot(x, y, z), m = VK[k][3] * dt * (q.move > 3 ? 1.6 : 1), f = L > m ? m / L : 1; sl[0] += x * f; sl[1] += y * f; sl[2] += z * f; P[k][0] = sp[k + 0].step(dt, sl[0]); P[k][1] = sp[k + 1].step(dt, sl[1]); P[k][2] = sp[k + 2].step(dt, sl[2]); }
+    P.sq = cl(P.sq, 0.72, 1.25); P.jaw = cl(P.jaw, 0, 1); P.tg = cl(P.tg, 0, 1); P.earL = cl(P.earL, -0.3, 1.1); P.earR = cl(P.earR, -0.3, 1.1); P.blush = cl(P.blush, 0, 1.4); P.open = q.hap ? D.open : D.open * (q.open > 0.2 ? bl : 1); P.hap = q.hap && D.open > 0.2 ? 1 : 0; P.nose = q.nose; P.gx = cl(P.gx, -1, 1); P.gy = cl(P.gy, -1, 1); for (const n of ['FL', 'FR', 'BL', 'BR']) if (D.mode === 'floor' && Math.abs(P.roll) < 0.5) P[n][1] = Math.max(P[n][1], 0);
+    D.wa += (q.wagA - D.wa) * (1 - Math.exp(-dt * 6)); D.wf = (D.wf || 2) + (q.wagF - (D.wf || 2)) * (1 - Math.exp(-dt * 5)); D.wag += dt * 2 * PI * D.wf; D.zs += (D.z - D.zs) * (1 - Math.exp(-dt * 6));
+    return yaw;
+  };
 
   // ---------------------------------------------------------------- satu langkah
   B.dogStep = function (dt) {
@@ -162,17 +180,7 @@
     } else { const a = D.act; a.t += dt; G[a.n].run(this, D, a, q, dt); D.z = 0.5; }
     if (!(D.mode === 'floor' && q.move)) D.v *= Math.exp(-dt * 12); if (Math.abs(D.v) > 0.3) D.dir = Math.sign(D.v);
     this.dogReact(dt, q);
-    // arah hadap: menyamping saat bergerak, sisanya menghadap penonton sedikit ke arah Rona
-    const X = (D.x - this.x) / u, Y = (this.y - D.y) / u; let yt = q.yawT !== null ? q.yawT : cl(-X * 0.28, -0.45, 0.45) + (q.yawO || 0); const ys = D.yaw; if (!q.spin && D.spin) { ys.y += D.spin; D.spin = 0; } /* putaran yang terpotong dilanjutkan dengan halus, tidak langsung kembali menghadap depan */ { const n = Math.round((yt - ys.y) / (2 * PI)) * 2 * PI; if (n) { ys.y += n; ys.x += n; } } const yaw = ys.step(dt, yt), sv = D.spin || 0, sn = q.spin || 0; D.spin = Math.abs(sn - sv) > 3 ? sn : sv + cl(sn - sv, -14 * dt, 14 * dt);
-    // pandangan: bola, kursor, Rona, atau melihat-lihat
-    let gx = q.gx, gy = q.gy; if (q.look && !q.move) { let tx = null, ty = 0; const hx = D.x, hy = D.y - 0.9 * u; if (q.lookB && D.ball) { tx = D.ball.x; ty = D.ball.y; } else if (q.lookR || (scene && scene.lookR)) { tx = this.x + r.mats.hc[0] * u; ty = this.y - r.mats.hc[1] * u; } else if (c.seen && (q.lookC || (this.t - c.last < 6 && Math.hypot(c.x - hx, c.y - hy) < 8 * u))) { tx = c.x; ty = c.y; } if (tx !== null) { const dx = (tx - hx) / u, dy = (ty - hy) / u, n = Math.hypot(dx, dy) + 1.4; gx += dx / n; gy += -dy / n; } else { if (D.t > D.look.until) D.look = { x: chance(0.4) ? 0 : rnd(-0.8, 0.8), y: rnd(-0.3, 0.4), until: D.t + rnd(0.9, 3.4) }; gx += D.look.x; gy += D.look.y; } q.hd[1] += cl(gx * 0.75 - yaw * 0.35, -0.8, 0.8) * q.look; q.hd[0] -= cl(gy, -1, 1) * 0.34 * q.look; }
-    q.gx = cl(gx, -1, 1); q.gy = cl(gy, -1, 1);
-    // kedip
-    D.bl -= dt; if (D.bl < 0) { D.blk = 0.15; D.bl = chance(0.2) ? 0.25 : rnd(1.6, 5); } let bl = 1; if (D.blk > 0) { D.blk -= dt; bl = Math.max(1 - bump(1 - D.blk / 0.15) * 1.1, 0); } D.open += (q.open - D.open) * (1 - Math.exp(-dt * 16));
-    // semua lewat pegas dan pembatas laju, jadi tidak ada yang tersentak
-    const P = D.P || (D.P = R.DogPose()), sp = D.sp; for (const k in SK) P[k] = sp[k].step(dt, q[k]); for (const k in VK) { const sl = D.sl[k] || (D.sl[k] = q[k].slice()), t = q[k], x = t[0] - sl[0], y = t[1] - sl[1], z = t[2] - sl[2], L = Math.hypot(x, y, z), m = VK[k][3] * dt * (q.move > 3 ? 1.6 : 1), f = L > m ? m / L : 1; sl[0] += x * f; sl[1] += y * f; sl[2] += z * f; P[k][0] = sp[k + 0].step(dt, sl[0]); P[k][1] = sp[k + 1].step(dt, sl[1]); P[k][2] = sp[k + 2].step(dt, sl[2]); }
-    P.sq = cl(P.sq, 0.72, 1.25); P.jaw = cl(P.jaw, 0, 1); P.tg = cl(P.tg, 0, 1); P.earL = cl(P.earL, -0.3, 1.1); P.earR = cl(P.earR, -0.3, 1.1); P.blush = cl(P.blush, 0, 1.4); P.open = q.hap ? D.open : D.open * (q.open > 0.2 ? bl : 1); P.hap = q.hap && D.open > 0.2 ? 1 : 0; P.nose = q.nose; P.gx = cl(P.gx, -1, 1); P.gy = cl(P.gy, -1, 1); for (const n of ['FL', 'FR', 'BL', 'BR']) if (D.mode === 'floor' && Math.abs(P.roll) < 0.5) P[n][1] = Math.max(P[n][1], 0);
-    D.wa += (q.wagA - D.wa) * (1 - Math.exp(-dt * 6)); D.wf = (D.wf || 2) + (q.wagF - (D.wf || 2)) * (1 - Math.exp(-dt * 5)); D.wag += dt * 2 * PI * D.wf; D.zs += (D.z - D.zs) * (1 - Math.exp(-dt * 6));
+    const yaw = akhir(this, D, q, dt, scene), P = D.P, X = (D.x - this.x) / u, Y = (this.y - D.y) / u;
     // tulang dan bola
     D.boneS += (D.bone - D.boneS) * (1 - Math.exp(-dt * 10)); r.dogI.bone = D.boneS; this.dogBall(dt, b);
     r.dogSolve([X, Y, D.zs, yaw + D.spin], P, Math.sin(D.wag) * D.wa); if (D.fresh === undefined) { D.fresh = 1; r.dogReset(); }
