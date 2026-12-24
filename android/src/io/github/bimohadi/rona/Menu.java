@@ -70,7 +70,7 @@ final class Menu {
 
         WindowManager.LayoutParams p = new WindowManager.LayoutParams(lebar, tinggi, x, y, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, Jendela.BENDERA, PixelFormat.TRANSLUCENT); Jendela.dasar(p); p.setTitle("Rona menu");
         k.setAlpha(0); k.setScaleX(.92f); k.setScaleY(.92f); k.setPivotX(Math.min(Math.max(badan.centerX() - x, 0), lebar)); k.setPivotY(Math.min(Math.max(badan.centerY() - y, 0), tinggi));
-        try { wm.addView(akar, p); terbuka = true; k.animate().alpha(1).scaleX(1).scaleY(1).setDuration(130).start(); } catch (RuntimeException e) { akar = null; l.ditolak(e); }
+        try { wm.addView(akar, p); terbuka = true; k.animate().alpha(1).scaleX(1).scaleY(1).setDuration(130).start(); } catch (RuntimeException e) { akar = null; l.menuTertutup(); l.ditolak(e); }
     }
 
     private View pil(Object[] o, int bit) {

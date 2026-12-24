@@ -332,9 +332,12 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     void contohSuara() { if (p == null || !tampil) return; diamkan(); String t = s.t("Halo Bimo! Ini suaraku. Mau tanya apa hari ini?", "Hi Bimo! This is my voice. What would you like to ask today?"); jawabRona(t, "semangat", true); final Suara q = suara = pemutar(); if (s.isi("suara", "gemini").equals("hp") || !Kunci.ada(s)) Suara.hp(this, t, s.inggris(), q); else Gemini.bacakan(this, t, "semangat", q, (kode, r) -> { if (kode != Gemini.BAIK && suara == q) Suara.hp(this, t, s.inggris(), q); }); }
 
     // ------------------------------------------------------------------ menu
-    void bukaMenu() {
-        if (!tampil || p == null) return; sopan = false; tembus(false); if (menu == null) menu = new Menu(kj, wm, this, s);
-        p.post(() -> { Inti.panggil("menunya", 1); final String[] k = Inti.tanya("kotak", "").split(","); h.post(() -> { if (!tampil || menu == null) return; DisplayMetrics m = new DisplayMetrics(); layar.getRealMetrics(m); Rect r = tepi(m); int d = Math.round(4 * m.density); Rect aman = new Rect(r.left + d, r.top, m.widthPixels - r.right - d, m.heightPixels - r.bottom), badan = null; try { badan = new Rect(Integer.parseInt(k[0]), Integer.parseInt(k[1]), Integer.parseInt(k[2]), Integer.parseInt(k[3])); } catch (RuntimeException e) { /* belum pernah digambar */ } menu.buka(aman, badan, s.bit()); }); });
+    private boolean membuka;
+    void bukaMenu() { if (!tampil || p == null || membuka || menu != null && menu.terbuka()) return; sopan = false; tembus(false); if (menu == null) menu = new Menu(kj, wm, this, s); membuka = true; p.angka("menunya", 1); bukaMenu(0); }
+    /** menunya baru dipasang sesudah jendela Rona siap, supaya selalu berada di atasnya */
+    private void bukaMenu(final int n) {
+        if (!tampil || p == null) { membuka = false; return; } p.post(() -> { final boolean siap = n > 45 || Inti.panggil("siapMenu") > 0; final String[] k = siap ? Inti.tanya("kotak", "").split(",") : null; h.post(() -> { if (!siap) { h.postDelayed(() -> bukaMenu(n + 1), 16); return; } membuka = false; if (!tampil || menu == null) { menuTertutup(); return; }
+            DisplayMetrics m = new DisplayMetrics(); layar.getRealMetrics(m); Rect r = tepi(m); int d = Math.round(4 * m.density); Rect aman = new Rect(r.left + d, r.top, m.widthPixels - r.right - d, m.heightPixels - r.bottom), badan = null; try { badan = new Rect(Integer.parseInt(k[0]), Integer.parseInt(k[1]), Integer.parseInt(k[2]), Integer.parseInt(k[3])); } catch (RuntimeException e) { /* belum pernah digambar */ } menu.buka(aman, badan, s.bit()); }); });
     }
     void menuTertutup() { if (p != null) p.angka("menunya", 0); }
 

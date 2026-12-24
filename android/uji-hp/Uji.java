@@ -20,7 +20,8 @@ public final class Uji {
             String c2 = i.getStringExtra("cubit"); if (c2 != null) cubit(l, p, Float.parseFloat(c2)); int n = i.getIntExtra("suruh", 0); if (n > 0) l.suruh(n); if (i.hasExtra("menu")) l.bukaMenu();
         } };
         if (Build.VERSION.SDK_INT >= 33) l.registerReceiver(r, new IntentFilter("rona.uji"), Context.RECEIVER_EXPORTED); else l.registerReceiver(r, new IntentFilter("rona.uji"));
-        final Handler h = new Handler(Looper.getMainLooper()); h.postDelayed(new Runnable() { int n; long t = System.nanoTime(); @Override public void run() { if (Layanan.ini != l) return; h.postDelayed(this, 2000); int g = p.gambar; long w = System.nanoTime(); final double fps = (g - n) / ((w - t) / 1e9); n = g; t = w; p.post(() -> Log.i("RonaUji", String.format(java.util.Locale.ROOT, "%.1f fps | %s", fps, Inti.tanya("info", "")))); } }, 2000);
+        final String[] gerak = {""}; final Handler h = new Handler(Looper.getMainLooper()); h.postDelayed(new Runnable() { @Override public void run() { if (Layanan.ini != l) return; h.postDelayed(this, 90); p.post(() -> { String g = Inti.tanya("eval", "brain.act.n"); if (g != null && !g.equals(gerak[0])) { gerak[0] = g; Log.i("RonaUji", "GERAK " + g); } }); } }, 500);
+        h.postDelayed(new Runnable() { int n; long t = System.nanoTime(); @Override public void run() { if (Layanan.ini != l) return; h.postDelayed(this, 2000); int g = p.gambar; long w = System.nanoTime(); final double fps = (g - n) / ((w - t) / 1e9); n = g; t = w; p.post(() -> Log.i("RonaUji", String.format(java.util.Locale.ROOT, "%.1f fps | %s", fps, Inti.tanya("info", "")))); } }, 2000);
     }
 
     // dua jari tiruan di badan Rona, lewat jalur yang sama dengan sentuhan sungguhan

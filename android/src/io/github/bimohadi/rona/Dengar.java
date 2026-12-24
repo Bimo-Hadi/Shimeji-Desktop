@@ -31,7 +31,7 @@ final class Dengar {
             // batasnya mengikuti kebisingan ruangan
             double batas = Math.max(lantai + 10, -47); boolean ada = db > batas; if (!ada || mulai < 0) lantai += db < lantai ? (db - lantai) * 0.3 : Math.min(db - lantai, 6) * (mulai < 0 ? 0.03 : 0.008); ramai = ada ? Math.min(ramai + 1, 8) : Math.max(ramai - 1, 0); if (!bicara && ramai >= 5) { bicara = true; if (mulai < 0) mulai = Math.max(isi - N * 20, 0); } if (db > batas - 3) sunyi = 0; else sunyi++; if (bicara) { if (sunyi == 0) akhir = isi; if (sunyi > 25) bicara = false; }
             if (k % 2 == 0) { final float v = (float) Math.min(Math.max((db - Math.max(lantai, -62)) / 34, 0), 1); final boolean w = bicara; h.post(() -> { if (jalan) l.keras(v, w); }); }
-            if (kirim || mulai >= 0 && sunyi > 58 || mulai < 0 && isi > HZ * 7) break;
+            if (kirim && mulai < 0 && isi < HZ * 3 / 5) kirim = false; if (kirim || mulai >= 0 && sunyi > 58 || mulai < 0 && isi > HZ * 7) break;
         } } catch (RuntimeException e) { Log.w("Rona", "rekaman", e); } finally { s.tutup(); }
         if (!jalan) return; if (mulai < 0 && !(kirim && isi > HZ / 2)) { h.post(() -> { if (jalan) l.gagal(SEPI); }); return; } if (mulai < 0) { mulai = 0; akhir = isi; } final byte[] w = wav(semua, mulai, Math.min(Math.max(akhir + HZ / 4, mulai + HZ / 2), isi)); h.post(() -> { if (jalan) l.selesai(w); });
     }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Pengganti Gemini dan GitHub untuk percobaan: memeriksa bentuk permintaannya, lalu menjawab seperti yang ditulis di dokumentasi mereka
-import base64, datetime, json, math, re, struct, sys, time
+import base64, datetime, json, math, re, struct, sys, time, urllib.parse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 LOG = open(sys.argv[2] if len(sys.argv) > 2 else '/tmp/gemini.txt', 'a', buffering=1)
 KEADAAN = {'mode': 'baik'}
@@ -43,7 +43,7 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith(REPO): return self.github('GET')
         if self.path.startswith('/atur?putus'): KEADAAN['putus'] = 1; return self.kirim(200, {})
-        if self.path.startswith('/atur'): KEADAAN['mode'] = self.path.split('mode=')[1]; LOG.write('--- mode ' + KEADAAN['mode'] + '\n'); return self.kirim(200, {})
+        if self.path.startswith('/atur'): KEADAAN['mode'], _, KEADAAN['judul'] = urllib.parse.unquote_plus(self.path.split('mode=')[1]).partition(':'); KEADAAN['judul'] = KEADAAN['judul'] or 'Seminar proposal skripsi'; LOG.write('--- mode ' + KEADAAN['mode'] + ' ' + KEADAAN['judul'] + '\n'); return self.kirim(200, {})
         k = self.headers.get('x-goog-api-key', ''); LOG.write('GET %s kunci %d huruf\n' % (self.path, len(k)))
         if 'salah' in k or len(k) < 20: return self.kirim(*galat(400, 'INVALID_ARGUMENT', 'API key not valid. Please pass a valid API key.', [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com'}]))
         self.kirim(200, {'models': [{'name': 'models/gemini-3.8-flash', 'supportedGenerationMethods': ['generateContent']}]})
@@ -69,14 +69,14 @@ class H(BaseHTTPRequestHandler):
         if mode == 'pikirsalah' and 'thinkingConfig' in g: return self.kirim(*galat(400, 'INVALID_ARGUMENT', 'Thinking level is not supported for this model.'))
         time.sleep(1.6)
         kalau = lambda t: self.kirim(200, {'candidates': [{'content': {'parts': [{'text': t}], 'role': 'model'}, 'finishReason': 'STOP', 'index': 0}]})
-        if mode == 'ingat' or mode == 'ingatjam' and len(b['contents']) > 1 and 'LANJUT: ya' in b['contents'][-2]['parts'][0]['text']: return kalau('DENGAR: ingatkan aku besok jam sembilan ada seminar proposal\nSUASANA: semangat\nPENGINGAT: Seminar proposal skripsi | %s | 09.00 | sekali\nJAWAB: Siap, sudah kucatat. Besok jam sembilan pagi ada seminar proposal skripsi. Semangat ya!' % hari(s, 1))
+        if mode == 'ingat' or mode == 'ingatjam' and len(b['contents']) > 1 and 'LANJUT: ya' in b['contents'][-2]['parts'][0]['text']: return kalau('DENGAR: ingatkan aku besok jam sembilan ada seminar proposal\nSUASANA: semangat\nPENGINGAT: %s | %s | 09.00 | sekali\nJAWAB: Siap, sudah kucatat. Besok jam sembilan pagi ada %s. Semangat ya!' % (KEADAAN['judul'], hari(s, 1), KEADAAN['judul'].lower()))
         if mode == 'ingatjam': return kalau('DENGAR: ingatkan aku seminar dong\nSUASANA: senang\nLANJUT: ya\nJAWAB: Boleh! Seminarnya hari apa dan jam berapa?')
         if mode == 'dua': return kalau('DENGAR: ingatkan ganti medium tiap senin dan kamis jam dua siang\nSUASANA: senang\n**PENGINGAT:** Ganti medium sel | %s | 14:00 | tiap minggu\n**PENGINGAT:** Ganti medium sel | %s | 14:00 | tiap minggu\nHAPUS: -\nJAWAB: Beres! Tiap Senin dan Kamis jam dua siang kuingatkan ganti medium.' % (hari(s, 4), hari(s, 7)))
         if mode == 'pribadi': return kalau('DENGAR: ingatkan kontrol ke dokter gigi\nSUASANA: tenang\nPENGINGAT: Kontrol ke dokter gigi | %s | 16.30 | sekali | pribadi\nJAWAB: Kucatat ya, tiga hari lagi jam setengah lima sore. Yang ini kusimpan di HP ini saja.' % hari(s, 3))
         if mode == 'lewat': return kalau('DENGAR: ingatkan aku tadi pagi\nSUASANA: senang\nPENGINGAT: Rapat lab | 2026-01-05 | 08.00 | sekali\nJAWAB: Sudah kucatat!')
         if mode == 'bohong': return kalau('DENGAR: ingatkan rapat\nSUASANA: senang\nPENGINGAT: Rapat lab | besok | 8 pagi | sekali\nJAWAB: Sudah kucatat!')
         if mode == 'hapus':
-            k = re.search(r'\[(\d+)\] Seminar proposal', s); return kalau('DENGAR: seminarnya batal\nSUASANA: tenang\nHAPUS: %s\nJAWAB: Oke, pengingat seminar proposalnya sudah kuhapus.' % (k[1] if k else '77'))
+            k = re.search(r'\[(\d+)\] ' + re.escape(KEADAAN['judul']), s); return kalau('DENGAR: itu batal\nSUASANA: tenang\nHAPUS: %s\nJAWAB: Oke, pengingat %s sudah kuhapus.' % (k[1] if k else '77', KEADAAN['judul'].lower()))
         d, u, j = JAWAB['panjang' if mode == 'panjang' else 'pendek']; t = 'DENGAR: %s\nSUASANA: %s\nJAWAB: %s' % (d if 'inlineData' in p[0] else p[0]['text'], u, j)
         self.kirim(200, {'candidates': [{'content': {'parts': [{'text': 'pikiran', 'thought': True}, {'text': t}], 'role': 'model'}, 'finishReason': 'STOP', 'index': 0}], 'usageMetadata': {}})
 ThreadingHTTPServer(('0.0.0.0', int(sys.argv[1]) if len(sys.argv) > 1 else 8321), H).serve_forever()

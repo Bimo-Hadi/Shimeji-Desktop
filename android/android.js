@@ -50,9 +50,9 @@
         n.t += dt; const s = N.siap(n.i);
         if (s === 2) { if (!n.n++) { const x = N.letak(n.i, 0), y = N.letak(n.i, 1); n.q = [x, y, x + N.letak(n.i, 2), y + N.letak(n.i, 3)]; }
           if (!k) { N.tempel(n.i, bit, dob); this.kini = n; this.nanti = null; }
-          else if (n.isi && n.n >= 7 && n.t > 0.10) { N.tempel(n.i, bit, dob); this.lepas(k); this.kini = n; this.nanti = null; this.longgar = 0; }
+          else if (n.isi && n.t > 0.10 && (n.n >= 7 || n.n >= 4 && n.t > 0.30)) { N.tempel(n.i, bit, dob); this.lepas(k); this.kini = n; this.nanti = null; this.longgar = 0; }
           // jendela baru dibiarkan kosong sampai pasti sudah tampil, lalu satu gambar ditampilkan di keduanya, baru yang lama ditutup. Kalau isinya mau keluar, langsung ditampilkan di keduanya
-          else if (n.isi || n.n >= 6 && n.t > 0.085 || !muat(k.q, C, D)) { n.isi = 1; N.tempel(k.i, bit, bit); N.tempel(n.i, bit, bit); } else { N.tempel(k.i, bit, dob); N.tempel(n.i, 0, 0); } }
+          else if (n.isi || n.t > 0.085 && (n.n >= 6 || n.n >= 3 && n.t > 0.22) || !muat(k.q, C, D)) { n.isi = 1; N.tempel(k.i, bit, bit); N.tempel(n.i, bit, bit); } else { N.tempel(k.i, bit, dob); N.tempel(n.i, 0, 0); } }
         else { if (k) N.tempel(k.i, bit, dob); if (s === 0 || n.t > 2.5) { this.lepas(n); this.nanti = null; this.tunda = 0.4; catat.gagal++; } }
       } else if (k) {
         if (N.siap(k.i) !== 2) { this.lepas(k); this.kini = null; if (this.tunda <= 0) this.minta(besar ? layar() : P, besar); return true; }
@@ -66,6 +66,7 @@
       return true;
     }
   }
+  const adaJendela = () => { for (let i = 0; i < NJ; i++) if (J[i] === 1 && N.siap(i) === 2) return true; return false; };
   const S_ = [null, null], layar = () => [0, 0, L.w, L.h], W0 = new Jendela(), W1 = new Jendela(), W2 = new Jendela();
   // satu bagian yang bergerak: kotaknya, kecepatannya, dan kecepatan tiap tepinya ke arah luar. Dari situ ditebak tempat yang akan ditempatinya sebentar lagi
   class Bagian { constructor() { this.e0 = this.e1 = null; this.et = 0; this.T = null; this.v = [0, 0, 0, 0]; this.vx = this.vy = 0; this.x = null; }
@@ -94,7 +95,8 @@
   const kotakIsi = (A, e, X, Y, ax, ay, dt) => { const H = R.VIEW / 2 * b.u * D, fy = r.vp[13] / r.vp[15], a = A.fit(e[0] * H + X - ax - 8, (fy - e[3]) * H + Y - ay - 8, e[2] * H + X - ax + 8, (fy - e[1]) * H + Y - ay + 8, dt); return [ax + a[0], ay + a[1], ax + a[2], ay + a[3]]; };
   // kotak yang benar-benar terisi, tanpa pembulatan ukuran bingkai
   const kotakPas = (e, X, Y) => { const H = R.VIEW / 2 * b.u * D, fy = r.vp[13] / r.vp[15]; return [e[0] * H + X - 2, (fy - e[3]) * H + Y - 2, e[2] * H + X + 2, (fy - e[1]) * H + Y + 2]; };
-  const lukis = (no, K, X, Y) => { const w = K[2] - K[0], h = K[3] - K[1], ss = R.qualSS(b.u * D * 4.1, w * h, gov.level), qw = max(Math.round(w * ss), 8), qh = max(Math.round(h * ss), 8); r.E.w = qw; r.E.h = qh; r.E.target = N.target(no, qw, qh, R.QUAL[gov.level].ms); r.ppu = b.u * D * ss; r.view(K[0], K[1], K[2], K[3], X, Y, b.u * D, b.clipY === undefined ? undefined : b.clipY * D); r.ready = true; r.render(null); N.rapikan(no, K[0], K[1], w, h); };
+  let kosong = false; // belum ada jendela yang siap (layar baru berputar): gambarnya tidak perlu dihitung
+  const lukis = (no, K, X, Y) => { if (kosong) return; const w = K[2] - K[0], h = K[3] - K[1], ss = R.qualSS(b.u * D * 4.1, w * h, gov.level), qw = max(Math.round(w * ss), 8), qh = max(Math.round(h * ss), 8); r.E.w = qw; r.E.h = qh; r.E.target = N.target(no, qw, qh, R.QUAL[gov.level].ms); r.ppu = b.u * D * ss; r.view(K[0], K[1], K[2], K[3], X, Y, b.u * D, b.clipY === undefined ? undefined : b.clipY * D); r.ready = true; r.render(null); N.rapikan(no, K[0], K[1], w, h); };
   // lapisan 2D: balon ucapan, hati, bintang, jam. z = yang punya, kv = nomor kanvas, no = nomor lembar
   const lapis = (g, kv, no, A, z, dt, ax, ay) => { const u = b.u, lim = { l: st.l - b.x, r: st.r - b.x, t: st.t - b.y }; g.reset(); const x = R.Overlay.extent(g, z, u, lim), q = A.fit((x[0] - 4 + b.x) * D - ax, (x[1] - 4 + b.y) * D - ay, (x[2] + 4 + b.x) * D - ax, (x[3] + 4 + b.y) * D - ay, dt), w = q[2] - q[0], h = q[3] - q[1], ox = ax + q[0], oy = ay + q[1]; if (w * h > 9e6 || !N.lapis(kv, w, h)) return null; g.reset(); N.c2set(kv, 1, 0, 0, 1, 0, 0); N.c2clear(kv); N.c2set(kv, D, 0, 0, D, 0, 0); R.Overlay.draw(g, z, w / D, h / D, u, b.y - oy / D, { l: st.l - ox / D, r: st.r - ox / D, t: st.t - oy / D }, b.x - ox / D); N.lapisTex(kv, no, ox, oy); return [(x[0] + b.x) * D, (x[1] + b.y) * D, (x[2] + b.x) * D, (x[3] + b.y) * D]; };
   // Balon dan hiasan yang baru muncul menunggu sampai jendelanya cukup lebar (beberapa gambar saja), jadi tidak pernah tampil terpotong. nantiQ = tempat yang akan mereka pakai
@@ -123,7 +125,7 @@
   globalThis.atur = function (txt) { const o = JSON.parse(txt), putar = o.w !== L.w || o.h !== L.h, k = (b.x - st.l) / max(st.r - st.l, 1), y0 = st.floor; letak(o); if (!putar) lompatLantai(y0); if (o.dasar && o.dasar !== b.baseH) { b.scale *= b.baseH / o.dasar; b.baseH = o.dasar; b.scaleT.snap(b.scale); } if (putar) { bersih(); b.letAll(); b.resize(b.scale); b.bubble = null; b.x = b.px = M.clamp(st.l + k * (st.r - st.l), st.l + b.u, st.r - b.u); b.y = b.py = st.floor; b.mode = 'floor'; b.vx = b.vy = 0; b.clipY = undefined; b.sp.roll.snap(0); b.queue = []; b.fx = []; b.setGround(); b.dogFix(); b.setAct('lambai', { react: 1 }); } return ''; };
 
   // ------------------------------------------------------------ satu gambar
-  let balLalu = null, laju = 2, tepi = 0, badan = null, diamMenu = 0;
+  let balLalu = null, laju = 2, tepi = 0, badan = null, diamMenu = 0, menuBuka = 0;
   globalThis.frame = function (dt, cpu, real, step) {
     waktu(); st.floor = lantai(b.u); if (b.act.n !== 'tidur') gov.push(cpu, NaN, real * 1000, step * 1000); b.sub = gov.sub; r.E.shSize(gov.sh);
     jariTick(dt); tjStep(dt * rem); const t0 = N.now(); if (rem < 1) catat.lambat++; b.step(dt * rem); rem = 1; W0.vT = B0.v; W1.vT = B1.v; const t1 = N.now(); for (let i = 0; i < NJ; i++) if (J[i] === 2 && N.siap(i) === 0) J[i] = 0;
@@ -134,7 +136,7 @@
     let K0; if (satu && T1) { const q = [min(e[0], eh[0]), min(e[1], eh[1]), max(e[2], eh[2]), max(e[3], eh[3])]; K0 = kotakIsi(A0, q, X, Y, ax, ay, dt); } else K0 = kotakIsi(A0, e, X, Y, ax, ay, dt);
     // wajah dan tulisan papan
     const fw = u < 62 ? 448 : u < 115 ? 544 : u < 170 ? 704 : 960; if (fw !== R.Face.W) { R.Face.size(fw); N.c2new(R.Face.W, R.Face.H); fkey = ''; } if (r.sign) { if (!sg) sg = new Ctx2D(N.signNew(R.SignDim.W, R.SignDim.H)); r.signSync(sg, () => r.E.setSign()); } const k = R.Face.key(r.faceSt); if (k !== fkey && (fkey === '' || b.t - fT > 0.026)) { fT = b.t; fkey = ''; R.Face.paint(fg, r.faceSt); r.E.setFace(fc); fkey = k; }
-    const muncul = r.alpha === undefined || r.alpha > 0.01; let bit = 0, S0 = null, S1 = null, hb = 0; mana = satu ? 0 : 1; lukis(0, K0, X, Y); bit |= 1; S0 = potong(T0);
+    kosong = !adaJendela(); let bit = 0, S0 = null, S1 = null, hb = 0; mana = satu ? 0 : 1; lukis(0, K0, X, Y); bit |= 1; S0 = potong(T0);
     if (T1 && !satu) { mana = 2; const K1 = kotakIsi(A1, eh, X, Y, ax, ay, dt); lukis(1, K1, X, Y); hb |= 2; } else A1.a = null; mana = 0; if (T1) S1 = potong(T1);
     // balon dan hiasan. Kalau husky digambar terpisah, balon dan hiasan di dekatnya ikut lembarnya
     const semuaFx = b.fx, q1 = b.bubble, q2 = b.bubbleD, q3 = b.dog.bubble, terpisah = !satu && !!T1, WH = pisah === 0 ? W0 : W1, F0 = [], F1 = [], dx = (b.dog.x - b.x) / b.u, dy = (b.y - b.dog.y) / b.u; nantiQ = nantiH = null;
@@ -148,7 +150,7 @@
     if (b.mode !== 'air' || b.drag) lin0 = null; else if (!lin0 || !muat(lin0, T0, -2 * D)) lin0 = lintasan(T0, b, b.glide ? 900 : 2300, b.glide ? 1.4 : 0.35, b.glide ? 330 : 1e9, b.u * 0.95, u * (b.spin ? 0.8 : 0.3));
     if (!T1 || b.dog.mode !== 'air') lin1 = null; else if (!lin1 || !muat(lin1, T1, -2 * D)) lin1 = lintasan(T1, b.dog, 2300, 0, 1e9, 0.62 * b.u, u * 0.25);
     const V = 620, B = b.dog.ball; if (!T1 || !B || B.gone || B.held || B.user || Math.hypot(B.vx, B.vy) < 60) linB = null; else { const q = 0.16 * u, X = B.x * D, Y = B.y * D, t = [X - q, Y - q, X + q, Y + q]; if (!linB || !muat(linB, t, 0)) linB = lintasan(t, B, 2300, 0, 1e9, 0.125 * b.u, u * 0.2, 1); }
-    const  bola = !!(B && !B.gone && !B.held && (B.user || Math.hypot(B.vx, B.vy) > V * 2)), be0 = tarik > 0 || b.mode === 'drag' || !!b.pull || !!b.maskHeld || (b.mode === 'air' ? lempar && B0.laju > V : B0.laju > V * 1.5), be1 = !!T1 && (b.dog.mode === 'drag' || (b.dog.mode === 'air' && lemparH && B1.laju > V) || bola || tarik > 0 && (jari.w === 'husky' || jari.w === 'bola'));
+    const  bola = !!(B && !B.gone && !B.held && (B.user || Math.hypot(B.vx, B.vy) > V * 2)), be0 = menuBuka > 0 || tarik > 0 || b.mode === 'drag' || !!b.pull || !!b.maskHeld || (b.mode === 'air' ? lempar && B0.laju > V : B0.laju > V * 1.5), be1 = !!T1 && (b.dog.mode === 'drag' || (b.dog.mode === 'air' && lemparH && B1.laju > V) || bola || tarik > 0 && (jari.w === 'husky' || jari.w === 'bola'));
     const lebih = (S, c, nq) => gab(potong(c.maju(gab(S || c.T, c.amplop), 0.55, 13 * D)), nq), segera = (S, c, nq) => S && gab(potong(c.maju(S, 0.17, 4 * D)), nq); let P0 = lebih(S0, B0, nantiQ), C0 = segera(S0, B0, nantiQ); const PHa = T1 && lebih(S1, B1, nantiH), CH1 = segera(S1, B1, nantiH);
     if (lin0 && !be0) { const q = potong(gab(S0, lin0)); P0 = gab(q, nantiQ); if (C0 && q) C0 = gab(potong(iris(C0, q)) || S0, nantiQ); }
     let PH = PHa, CH = CH1; if ((lin1 || linB) && !be1) { const q = potong(gab(lin1 || S1 || T1, linB)); PH = lin1 ? gab(gab(q, S1), nantiH) : gab(PHa, q); if (lin1 && CH && q) CH = gab(potong(iris(CH, gab(q, S1))) || S1, nantiH); }
@@ -169,7 +171,7 @@
     laju = W0.nanti || W1.nanti || W2.kini || W2.nanti || jari.on || tj.m || pisah === 1 ? 2 : b.act.n === 'tidur' ? 0 : gov.slow ? 3 : b.act.n === 'diam' || b.act.n === 'duduk' || b.act.n === 'fokus' ? 1 : 2; return laju; // seberapa sering perlu digambar
   };
   globalThis.TT = [0, 0, 0];
-  globalThis.sembunyi = function () { b.letAll(); tjTutup(2); jari.on = false; jari.w = null; tarik = 0; antre.length = 0; bersih(); return 0; };
+  globalThis.sembunyi = function () { b.letAll(); tjTutup(2); menuBuka = 0; jari.on = false; jari.w = null; tarik = 0; antre.length = 0; bersih(); return 0; };
   globalThis.muncul = function () { b.bubble = null; b.fx = []; if (b.mode !== 'floor') { b.mode = 'floor'; b.y = b.py = st.floor; b.clipY = undefined; b.sp.roll.snap(0); b.vx = b.vy = 0; b.setGround(); } b.camo = 1; if (b.act.n !== 'ingat' && !b.pinSleep) b.setAct('datang', { react: 1 }); return 0; };
 
   // ------------------------------------------------------------ jari
@@ -195,7 +197,7 @@
     if (!antre.length) { if (jari.on) b.cursor(jari.x, jari.y, dt); else if (b.t - max(menyala, jari.sejak) > 2.2) { b.cur.seen = false; b.cur.sp = b.cur.vx = b.cur.vy = 0; } else if (b.cur.seen) b.cursor(b.cur.x, b.cur.y, dt); if (tarik && !b.press && !b.drag && !b.pull && !b.maskHeld && b.dog.mode !== 'drag' && !(b.dog.ball && b.dog.ball.user)) tarik = 0; return; }
     let lepas = null; for (const q of antre) { if (q[0] === 1) lepas = q; jari.x = q[1]; jari.y = q[2]; } const n = antre.length; antre.length = 0; void n; jari.sejak = b.t; b.cursor(jari.x, jari.y, dt); b.move(jari.x, jari.y);
     if (lepas && jari.w === 'balon') { jari.on = false; jari.w = null; tarik = 0; balonKetuk(); return; }
-    if (lepas && tj.m && b.press && !b.press.moved && b.press.w !== 'papan') { b.press = null; if (tj.m === 1) N.kabari('tanya', 'kirim'); else if (tj.m === 3) tjTutup(1); }
+    if (lepas && tj.m && b.press && !b.press.moved && b.press.w !== 'papan') { const baru = b.press.t > tj.sejak; b.press = null; if (!baru) ; else if (tj.m === 1) N.kabari('tanya', 'kirim'); else if (tj.m === 3) tjTutup(1); }
     if (lepas) { jari.on = false; jari.w = null; // kecepatan lemparan dihitung dari jejak jarinya sendiri
       if (jejak.length > 1) { const a = jejak[0], z = jejak[jejak.length - 1], s = max(z[2] - a[2], 0.016), diam = lepas[3] - z[2] > 0.09; const vx = diam ? 0 : (z[0] - a[0]) / s, vy = diam ? 0 : (z[1] - a[1]) / s; b.cur.vx = vx; b.cur.vy = vy; if (b.drag) b.drag.hist = [[0, 0, 0], [vx * 0.05, vy * 0.05, 0.05]]; if (b.dog.mode === 'drag') { b.dog.vx = vx; b.dog.vy = vy; } }
       try { b.up(lepas[1], lepas[2]); } finally { b.letAll(); } tarik = 0; }
@@ -203,8 +205,9 @@
 
   // ------------------------------------------------------------ tanya jawab
   // m: 0 = tidak ada, 1 = mendengarkan, 2 = berpikir, 3 = menjawab. Suaranya diputar aplikasinya; ke sini hanya dikirim keras lemahnya, untuk gerak mulut dan pindah halaman balon
-  const tj = { m: 0, t: 0, tulis: 0, mik: 0, ket: 0, ketT: 0, lv: 0, B: null, hal: [], bobot: [], i: 0, huruf: 0, suara: 0, mulai: 0, pos: 0, lama: -1, t0: 0, habis: 0, sisa: 0, s: 'senang', papan: null, lanjut: 0 }, GERAK = { 1: 'dengar', 2: 'pikir', 3: 'jawab' }, sin = Math.sin;
-  Object.assign(R.SAY, { pikir1: ['Hmm...', 'Coba kupikir...', 'Sebentar ya...'], pikir2: ['Dikit lagi...', 'Lagi kucari...', 'Hampir ketemu!'], pikir3: ['Agak lama ya, sabar...'] }); Object.assign(R.EN.EN, { pikir1: ['Hmm...', 'Let me think...', 'One moment...'], pikir2: ['Almost there...', 'Looking it up...', 'Nearly got it!'], pikir3: ['Taking a while, hang on...'] });
+  const tj = { m: 0, t: 0, tulis: 0, mik: 0, ket: 0, ketT: 0, lv: 0, B: null, hal: [], bobot: [], i: 0, huruf: 0, suara: 0, mulai: 0, pos: 0, lama: -1, t0: 0, habis: 0, sisa: 0, s: 'senang', papan: null, lanjut: 0, sejak: 0 }, GERAK = { 1: 'dengar', 2: 'pikir', 3: 'jawab' }, sin = Math.sin;
+  Object.assign(R.SAY, { pikir1: ['Hmm...', 'Coba kupikir...', 'Sebentar ya...'], pikir2: ['Dikit lagi...', 'Lagi kucari...', 'Hampir ketemu!'], pikir3: ['Agak lama ya, sabar...'], ingatBaru: ['Kutulis di papan ya!', 'Sudah kucatat!', 'Nanti kuingatkan!'] }); Object.assign(R.EN.EN, { pikir1: ['Hmm...', 'Let me think...', 'One moment...'], pikir2: ['Almost there...', 'Looking it up...', 'Nearly got it!'], pikir3: ['Taking a while, hang on...'], ingatBaru: ['Written on the sign!', 'Noted!', 'I will remind you!'] });
+  { const say0 = R.Brain.prototype.say; R.Brain.prototype.say = function (k, d, p) { return say0.call(this, k === 'ingatLihat' && this.card && this.card.baru ? 'ingatBaru' : k, d, p); }; } // papan untuk pengingat yang baru saja dicatat
   R.Overlay.tulisUkuran = (z) => Math.round(z.scale * 100) + '%';
   const raut = (q, s, t) => { if (s === 'semangat') { q.iris = 1.10; q.blush = 0.8; q.pel[1] += abs(sin(t * 6)) * 0.03; q.open = 1.06; } else if (s === 'bingung') { q.hd[2] += 0.12; q.bh = 0.35; q.ba = -0.2; } else if (s === 'kaget') { if (t < 0.9) { q.open = 1.12; q.iris = 0.78; q.bh = 0.6; } } else if (s === 'sedih') { q.bh = 0.35; q.ba = -0.6; q.open = 0.86; q.iris = 1.06; q.hd[0] += 0.06; } else if (s === 'senang') q.blush = 0.75; };
   R.ACT.dengar = { run(z, a, q) { const n = sin(a.t * 2.1); if (tj.tulis) { q.hL = [-0.16, 1.02, -0.42]; q.hR = [0.16, 1.02, -0.42]; q.hd[0] += 0.10; q.look = 0; q.gy = 0.75; q.gx = sin(a.t * 0.9) * 0.25; } else { q.hR = [1.00, 2.44 + n * 0.02, 0.40]; q.oR = 1; q.thR = [-0.3, 0.2, 1]; q.hL = [-0.44, 1.10, 0.36]; q.hd[2] += 0.14; q.hd[1] += 0.10; q.hd[0] += max(sin(a.t * 1.6), 0) * 0.05 + tj.mik * 0.06; q.look = 0.4; q.gx = 0; q.gy = 0.05; q.open = 1.05; } q.pel[0] += sin(a.t * 1.1) * 0.03; q.iris = 1.06; q.bh = 0.30; q.blush = 0.65; return tj.m === 1; } };
@@ -215,7 +218,7 @@
   // cara: 1 = ditutup dengan ketukan, 2 = diganti yang lain, jadi tanpa lanjutan
   const tjTutup = (cara) => {
     if (!tj.m) return; const m = tj.m, P = cara === 2 ? null : tj.papan, lagi = !cara && !P && m === 3 && tj.lanjut; tj.m = 0; tj.ket = 0; tj.papan = null; tj.lanjut = 0; if (tj.B) { tj.B.d = min(tj.B.d, tj.B.t + 0.18); tj.B = null; } if (cara === 1 && m === 3) N.kabari('tanya', 'tutup');
-    if (P) { globalThis.coba(JSON.stringify(P)); if (GERAK[m] === b.act.n) b.setAct('diam', { react: 1 }); } else if (GERAK[m] === b.act.n) b.next(); if (lagi) N.kabari('tanya', 'lanjut'); // pengingat baru ditunjukkan di papan; atau Rona menunggu jawaban
+    if (P) { globalThis.coba(JSON.stringify(P)); if (b.card) b.card.baru = 1; if (GERAK[m] === b.act.n) b.setAct('diam', { react: 1 }); } else if (GERAK[m] === b.act.n) { if (lagi) b.setAct('diam', { react: 1 }); else b.next(); } if (lagi) N.kabari('tanya', 'lanjut'); // pengingat baru ditunjukkan di papan; atau Rona menunggu jawaban
   };
   const tjStep = (dt) => {
     if (N.now() - tj.ketT > 0.16) tj.ket = 0; tj.lv += (tj.ket - tj.lv) * (1 - Math.exp(-dt * 26)); if (!tj.m) return; tj.t += dt; b.touch = b.t; const g = GERAK[tj.m]; if (b.act.n !== g && b.act.n !== 'ingat' && !b.drag && b.mode !== 'drag') b.order(g);
@@ -228,7 +231,7 @@
     if (f >= 1) { tj.sisa += dt; if (tj.sisa > 1.1 && tj.t - tj.tHal > 1.3 + tj.hal[tj.i].join('').length * 0.03) tjTutup(); }
     if (tj.B && b.bubble !== tj.B) b.bubble = tj.B;
   };
-  globalThis.tanyaMulai = function (suara) { tjTutup(2); tj.m = 1; tj.t = 0; tj.mik = 0; tj.tulis = suara ? 0 : 1; b.pinSleep = false; b.bubble = null; return 0; };
+  globalThis.tanyaMulai = function (suara) { tjTutup(2); tj.m = 1; tj.t = 0; tj.sejak = b.t; tj.mik = 0; tj.tulis = suara ? 0 : 1; b.pinSleep = false; b.bubble = null; return 0; };
   globalThis.tanyaMik = function (v) { tj.mik += (v - tj.mik) * 0.5; return 0; };
   globalThis.tanyaPikir = function () { if (tj.m === 3) tjTutup(2); tj.m = 2; tj.t = 0; tj.i = 0; return 0; };
   globalThis.tanyaBatal = function () { if (tj.m === 1 || tj.m === 2) tjTutup(); return 0; };
@@ -238,7 +241,7 @@
   globalThis.tanyaJawab = function (txt) {
     const o = JSON.parse(txt), besar = min(L.w, L.h) / D >= 600, fs = besar ? 17 : 15, lebar = min(besar ? 330 : 246, (st.r - st.l) * 0.84 - fs * 1.5), brs = M.clamp(Math.floor((st.floor - st.t - b.u * 4.2 - fs * 2.6) / (fs * 1.24)), 2, besar ? 6 : 5); if (tj.m === 3) tjTutup(2);
     const G = R.Overlay.bungkus(og, o.t, fs, lebar), H = [], per = Math.ceil(G.length / Math.ceil(G.length / brs)); for (let i = 0; i < G.length; i += per) H.push(G.slice(i, i + per)); /* isi tiap halaman dibagi rata */ const n = o.t.length || 1; let W = 0; for (const l of G) W = max(W, og.measureText(l).width);
-    Object.assign(tj, { m: 3, t: 0, t0: 0, tHal: 0, hal: H, bobot: H.map((h) => h.join(' ').length / n), i: 0, huruf: n, suara: o.suara ? 1 : 0, mulai: 0, pos: 0, lama: -1, habis: 0, sisa: 0, s: o.s || 'senang', papan: o.papan || null, lanjut: o.lanjut || 0, B: { s: '', L: H[0], W, N: H[0].length, hal: [0, H.length], fs, t: 0, d: 1e9 } }); b.pinSleep = false; b.bubble = tj.B; return 'ok';
+    Object.assign(tj, { m: 3, t: 0, sejak: b.t, t0: 0, tHal: 0, hal: H, bobot: H.map((h) => h.join(' ').length / n), i: 0, huruf: n, suara: o.suara ? 1 : 0, mulai: 0, pos: 0, lama: -1, habis: 0, sisa: 0, s: o.s || 'senang', papan: o.papan || null, lanjut: o.lanjut || 0, B: { s: '', L: H[0], W, N: H[0].length, hal: [0, H.length], fs, t: 0, d: 1e9 } }); b.pinSleep = false; b.bubble = tj.B; return 'ok';
   };
   // kotak balon jawabannya (piksel layar), supaya bisa diketuk
   const diBalon = (px, py) => { if (tj.m !== 3 || !tj.B) return false; const c = kotakB((z) => { z.bubble = tj.B; }); return !!c && px >= c[0] && py >= c[1] && px <= c[2] && py <= c[3]; };
@@ -256,7 +259,9 @@
   // dia kelihatan menutupi sesuatu yang mau disentuh: minggir
   globalThis.kotak = function () { return (badan || [0, 0, 0, 0]).map(Math.round).join(); };
   // selama menunya terbuka dia menunggu di tempat
-  globalThis.menunya = function (v) { if (v && free() && !tj.m && b.act.n !== 'ingat' && b.act.n !== 'tidur') { const q = b.bubble; b.queue = []; b.setAct('diam', { react: 1 }); b.act.dur = 60; b.act.s = 0; if (b.bubble !== q) b.bubble = null; diamMenu = 1; } else if (!v && diamMenu) { diamMenu = 0; if (b.act.n === 'diam') b.act.dur = min(b.act.dur, b.act.t + 0.4); } return 0; };
+  // Jendelanya selebar layar sejak sebelum menunya muncul, jadi tidak ada jendela Rona yang baru dibuka lalu menutupi menunya
+  globalThis.siapMenu = function () { return W0.kini && W0.kini.besar && !W0.nanti && !W1.kini && !W1.nanti ? 1 : 0; };
+  globalThis.menunya = function (v) { menuBuka = v ? 1 : 0; if (v && free() && !tj.m && b.act.n !== 'ingat' && b.act.n !== 'tidur') { const q = b.bubble; b.queue = []; b.setAct('diam', { react: 1 }); b.act.dur = 60; b.act.s = 0; if (b.bubble !== q) b.bubble = null; diamMenu = 1; } else if (!v && diamMenu) { diamMenu = 0; if (b.act.n === 'diam') b.act.dur = min(b.act.dur, b.act.t + 0.4); } return 0; };
   globalThis.minggir = function (px) { if (!free() || b.act.n === 'ingat' || b.press || tj.m) return 0; const x = px / D, k = b.x >= x ? 1 : -1, u = b.u, to = b.x + k * u * 2.4, s = to < st.r - u && to > st.l + u ? to : b.x - k * u * 3.4; b.pinSleep = false; b.queue = []; b.setAct('jalan', { to: M.clamp(s, st.l + u, st.r - u), run: 1, react: 1 }); return 1; };
   const flags = () => (b.mask > 0.5 ? 1 : 0) | (b.noDoll ? 2 : 0) | (b.pinSleep ? 4 : 0) | (st.quiet ? 8 : 0) | (R.LANG === 'en' ? 16 : 0) | (gov.eco ? 32 : 0) | (b.dog.on ? 0 : 64) | (mute ? 128 : 0);
   let dulu = ''; const kabarkan = () => { const sc = b.act.n === 'ingat' && b.act.o !== null && b.act.o !== undefined ? b.act.o : b.scale, s = JSON.stringify({ f: flags(), h: Math.round(sc * b.baseH), x: Math.round((b.x - st.l) / max(st.r - st.l, 1) * 50) / 50, lihat: R.Ingat.seen }); if (s !== dulu) { dulu = s; N.kabari('keadaan', s); } };
