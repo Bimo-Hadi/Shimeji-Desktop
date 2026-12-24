@@ -7,3 +7,7 @@ windows/*.exe
 windows/*.pdb
 .DS_Store
 Thumbs.db
+android/rakit/
+android/bangunan/
+android/keluar/
+android/third/

@@ -1,14 +1,17 @@
 name: Android
 on:
-  push:
-    branches: [uji-android]
+  push: {branches: [uji-android]}
   workflow_dispatch:
-permissions:
-  contents: write
+permissions: {contents: write}
+concurrency: {group: android, cancel-in-progress: true}
 jobs:
-  lihat:
+  bangun:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
     steps:
-      - run: |
-          echo "SDK $ANDROID_HOME | NDK $ANDROID_NDK_LATEST_HOME"; ls $ANDROID_HOME $ANDROID_HOME/platforms $ANDROID_HOME/build-tools $ANDROID_HOME/ndk; ls -la /dev/kvm; nproc; free -g | head -2; java -version
+      - uses: actions/checkout@v4
+      - name: Bangun
+        run: |
+          set +e; mkdir -p /tmp/hasil; (cd android && ./bangun.sh) > /tmp/hasil/bangun.txt 2>&1; echo "kode $?" >> /tmp/hasil/bangun.txt; tail -40 /tmp/hasil/bangun.txt; cp android/keluar/*.apk /tmp/hasil/ 2>/dev/null; true
+      - name: Simpan hasil
+        run: |
+          set +e; cd /tmp && rm -rf kirim && mkdir kirim && cd kirim && git init -q -b hasil && cp -r /tmp/hasil/. . && git add -A && git -c user.name="Bimo Hadi" -c user.email=bihape123@gmail.com commit -q -m "Hasil bangun" && git push -q --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} hasil:uji-hasil; true

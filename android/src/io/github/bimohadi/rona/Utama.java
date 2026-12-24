@@ -1,0 +1,192 @@
+package io.github.bimohadi.rona;
+
+import android.Manifest;
+import android.annotation.SuppressLint;
+import android.app.Activity;
+import android.app.DatePickerDialog;
+import android.app.NotificationManager;
+import android.app.TimePickerDialog;
+import android.content.ActivityNotFoundException;
+import android.content.Context;
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.content.res.ColorStateList;
+import android.content.res.Configuration;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Bundle;
+import android.os.PowerManager;
+import android.provider.Settings;
+import android.text.Editable;
+import android.text.InputType;
+import android.text.TextWatcher;
+import android.view.Gravity;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.InputMethodManager;
+import android.widget.EditText;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.SeekBar;
+import android.widget.Switch;
+import android.widget.TextView;
+import android.widget.Toast;
+import java.text.SimpleDateFormat;
+import java.util.Calendar;
+import java.util.Date;
+import java.util.List;
+import java.util.Locale;
+
+/** Halaman aplikasi: memanggil Rona, mengisi pengingat, dan mengatur tampilannya. */
+public final class Utama extends Activity implements Layanan.Perubahan {
+    private static final String ISI = "isi";
+    private Setelan s;
+    private Gaya g;
+    private ScrollView gulir;
+    private LinearLayout kIzin, kDaftar, kNotif, kBaterai, formulir;
+    private TextView status, tombolUtama, statusBaca, tTanggal, tJam, tInfo, bukaFormulir;
+    private SeekBar bUkuran;
+    private TextView nUkuran;
+    private boolean menunggu, terbuka, menggeser;
+    private String judul = "";
+    private Calendar kapan;
+    private int ulang;
+    private final TextView[] pilUlang = new TextView[4];
+
+    static void bukaIsi(Context c, boolean isi) { Intent i = new Intent(c, Utama.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP).putExtra(ISI, isi); try { c.startActivity(i); } catch (RuntimeException e) { android.util.Log.w("Rona", e); } }
+
+    @Override protected void onCreate(Bundle b) {
+        super.onCreate(b); s = new Setelan(this); Pengingat.siapkanKanal(this); Pengingat.pasangKerja(this);
+        kapan = Calendar.getInstance(); kapan.add(Calendar.HOUR_OF_DAY, 1); kapan.set(Calendar.MINUTE, 0); if (b != null) { judul = b.getString("judul", ""); kapan.setTimeInMillis(b.getLong("kapan", kapan.getTimeInMillis())); ulang = b.getInt("ulang"); terbuka = b.getBoolean("terbuka"); menunggu = b.getBoolean("menunggu"); }
+        if (getIntent().getBooleanExtra(ISI, false)) terbuka = true; susun(); if (s.aktif() && Layanan.izin(this) && Layanan.ini == null) Layanan.perintah(this, Layanan.TAMPIL);
+    }
+    @Override protected void onSaveInstanceState(Bundle b) { super.onSaveInstanceState(b); b.putString("judul", judul); b.putLong("kapan", kapan.getTimeInMillis()); b.putInt("ulang", ulang); b.putBoolean("terbuka", terbuka); b.putBoolean("menunggu", menunggu); }
+    @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); setIntent(i); if (i.getBooleanExtra(ISI, false) && !terbuka) bukaForm(true); if (i.getBooleanExtra(ISI, false)) gulir.post(() -> gulir.smoothScrollTo(0, atas(formulir) - g.dp(60))); }
+    @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); int y = gulir.getScrollY(); susun(); gulir.post(() -> gulir.scrollTo(0, y)); }
+    @Override protected void onResume() { super.onResume(); Layanan.pendengar.add(this); if (menunggu && Layanan.izin(this)) { menunggu = false; tampilkan(true); } Pengingat.hitung(this, false); Pengingat.segarBilaLama(this, 1); berubah(); }
+    @Override protected void onPause() { Layanan.pendengar.remove(this); super.onPause(); }
+
+    private String t(String id, String en) { return s.t(id, en); }
+    private int atas(View v) { int y = 0; for (View q = v; q != null && q != gulir; q = (View) q.getParent()) y += q.getTop(); return y; }
+
+    // ------------------------------------------------------------------ susunan halaman
+    private void susun() {
+        g = new Gaya(this); getWindow().setStatusBarColor(Gaya.LATAR); getWindow().setNavigationBarColor(Gaya.LATAR); getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | (Build.VERSION.SDK_INT >= 27 ? View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR : 0));
+        float w = getResources().getConfiguration().screenWidthDp; boolean lebar = w >= 680; gulir = new ScrollView(this); gulir.setBackgroundColor(Gaya.LATAR); gulir.setFillViewport(true); gulir.setFocusableInTouchMode(true);
+        LinearLayout luar = g.tegak(); luar.setGravity(Gravity.CENTER_HORIZONTAL); int isi = (int) Math.min(w, lebar ? 1040 : 560); LinearLayout badan = lebar ? new LinearLayout(this) : g.tegak(); int p = g.dp(lebar ? 24 : 16); badan.setPadding(p, g.dp(8), p, g.dp(28)); luar.addView(badan, Gaya.lp(g.dp(isi), -2)); gulir.addView(luar, new ViewGroup.LayoutParams(-1, -2));
+        LinearLayout kiri = g.tegak(), kanan = lebar ? g.tegak() : kiri; if (lebar) { badan.addView(kiri, Gaya.bagi(1)); LinearLayout.LayoutParams q = Gaya.bagi(1); q.leftMargin = g.dp(20); badan.addView(kanan, q); } else badan.addView(kiri, Gaya.lp(-1, -2));
+        kepala(kiri); izin(kiri); pengingat(kiri); tampilan(kanan); perilaku(kanan); lain(kanan); setContentView(gulir); berubah();
+    }
+
+    private LinearLayout kartu(LinearLayout induk, String judul) { LinearLayout k = g.tegak(); k.setBackground(g.kotak(Gaya.PUTIH, 24, Gaya.GARIS)); int p = g.dp(18); k.setPadding(p, p, p, p); if (judul != null) { TextView j = g.judul(judul, 20); if (Build.VERSION.SDK_INT >= 28) j.setAccessibilityHeading(true); k.addView(j); } induk.addView(k, g.lp(-1, -2, 14)); return k; }
+
+    private void kepala(LinearLayout l) {
+        ImageView g1 = new ImageView(this); g1.setImageResource(R.drawable.sampul); g1.setAdjustViewBounds(true); g1.setScaleType(ImageView.ScaleType.FIT_CENTER); g1.setClipToOutline(true); g1.setBackground(g.kotak(0xffd5e8ff, 28)); g1.setContentDescription(t("Rona melambaikan tangan, ditemani boneka dan husky", "Rona waving, with her puppet and her husky")); l.addView(g1, g.lp(-1, -2, 6));
+        TextView j = g.judul("Rona", 38); if (Build.VERSION.SDK_INT >= 28) j.setAccessibilityHeading(true); l.addView(j, g.lp(-2, -2, 16)); status = g.teks("", 16, Gaya.TINTA2); l.addView(status, g.lp(-1, -2, 2));
+        tombolUtama = g.tombol("", true, v -> { if (!Layanan.izin(this)) mintaIzin(); else tampilkan(!(s.aktif() && Layanan.ini != null)); }); tombolUtama.setTextSize(18); tombolUtama.setMinHeight(g.dp(56)); l.addView(tombolUtama, g.lp(-1, -2, 14));
+    }
+
+    private void izin(LinearLayout l) {
+        kIzin = kartu(l, t("Butuh satu izin dulu", "One permission first")); kIzin.addView(g.teks(t("Supaya bisa berjalan di atas aplikasi lain, Rona perlu izin tampil di atas. Tekan tombol di atas, cari Rona di daftarnya, lalu nyalakan. Setelah itu kembali ke sini.", "To walk on top of your other apps, Rona needs the appear on top permission. Press the button above, find Rona in the list, turn it on, then come back here."), 15.5f, Gaya.TINTA2), g.lp(-1, -2, 6));
+    }
+
+    private void pengingat(LinearLayout l) {
+        LinearLayout k = kartu(l, t("Pengingat", "Reminders")); statusBaca = g.teks("", 14, Gaya.TINTA2); k.addView(statusBaca, g.lp(-1, -2, 4)); kDaftar = g.tegak(); k.addView(kDaftar, g.lp(-1, -2, 6));
+        kNotif = g.tegak(); kNotif.setBackground(g.kotak(0xfffff4e2, 16)); int p = g.dp(14); kNotif.setPadding(p, p, p, p); kNotif.addView(g.teks(t("Izinkan notifikasi supaya pengingat tetap bunyi waktu layar mati.", "Allow notifications so reminders still ring when the screen is off."), 15, 0xff5b3a10)); TextView b = g.tombol(t("Izinkan notifikasi", "Allow notifications"), true, v -> mintaNotif()); kNotif.addView(b, g.lp(-2, -2, 10)); k.addView(kNotif, g.lp(-1, -2, 12));
+        LinearLayout r = g.datar(); bukaFormulir = g.tombol("", false, v -> bukaForm(!terbuka)); r.addView(bukaFormulir, Gaya.bagi(1)); TextView u = g.tombol(t("Baca ulang", "Refresh"), false, v -> { statusBaca.setText(t("Membaca GitHub...", "Reading GitHub...")); Pengingat.segar(this, null); }); LinearLayout.LayoutParams q = Gaya.lp(-2, -2); q.leftMargin = g.dp(10); r.addView(u, q); k.addView(r, g.lp(-1, -2, 14)); form(k);
+    }
+
+    @SuppressLint("SetTextI18n") private void form(LinearLayout k) {
+        formulir = g.tegak(); k.addView(formulir, g.lp(-1, -2, 16)); formulir.addView(label(t("Kegiatan", "What")));
+        EditText e = new EditText(this); e.setText(judul); e.setHint(t("Misalnya: Seminar proposal", "For example: Thesis seminar")); e.setTextSize(17); e.setTextColor(Gaya.TINTA); e.setHintTextColor(0xff7d8fb0); e.setBackground(g.kotak(Gaya.LATAR, 14, 0xffb9d2f5)); e.setPadding(g.dp(14), g.dp(12), g.dp(14), g.dp(12)); e.setMinHeight(g.dp(50)); e.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES); e.setImeOptions(EditorInfo.IME_ACTION_DONE); e.setId(R.id.kegiatan);
+        e.addTextChangedListener(new TextWatcher() { @Override public void beforeTextChanged(CharSequence a, int b, int c, int d) { } @Override public void onTextChanged(CharSequence a, int b, int c, int d) { judul = a.toString(); } @Override public void afterTextChanged(Editable a) { } }); formulir.addView(e, g.lp(-1, -2, 4));
+        LinearLayout r = g.datar(); LinearLayout a = g.tegak(), b = g.tegak(); a.addView(label(t("Tanggal", "Date"))); tTanggal = isian(v -> new DatePickerDialog(this, (q, y, m, d) -> { kapan.set(y, m, d); tulisWaktu(); }, kapan.get(Calendar.YEAR), kapan.get(Calendar.MONTH), kapan.get(Calendar.DAY_OF_MONTH)).show()); a.addView(tTanggal, g.lp(-1, -2, 4)); b.addView(label(t("Jam", "Time"))); tJam = isian(v -> new TimePickerDialog(this, (q, h, m) -> { kapan.set(Calendar.HOUR_OF_DAY, h); kapan.set(Calendar.MINUTE, m); tulisWaktu(); }, kapan.get(Calendar.HOUR_OF_DAY), kapan.get(Calendar.MINUTE), true).show()); b.addView(tJam, g.lp(-1, -2, 4));
+        r.addView(a, Gaya.bagi(1.6f)); LinearLayout.LayoutParams p = Gaya.bagi(1); p.leftMargin = g.dp(10); r.addView(b, p); formulir.addView(r, g.lp(-1, -2, 12)); tulisWaktu();
+        formulir.addView(label(t("Ulangi", "Repeat")), g.lp(-2, -2, 12)); String[] n = {t("Sekali", "Once"), t("Tiap hari", "Daily"), t("Tiap minggu", "Weekly"), t("Tiap bulan", "Monthly")}; LinearLayout baris = null;
+        for (int i = 0; i < 4; i++) { if (i % 2 == 0) { baris = g.datar(); formulir.addView(baris, g.lp(-1, -2, i == 0 ? 4 : 8)); } final int m = i; TextView v = g.judul(n[i], 15); v.setGravity(Gravity.CENTER); v.setMinHeight(g.dp(44)); v.setBackground(g.dua(Gaya.MUDA, Gaya.BIRU, 14)); v.setTextColor(Gaya.duaWarna(Gaya.TINTA, Gaya.PUTIH)); v.setClickable(true); v.setOnClickListener(q -> { ulang = m; nyalakanUlang(); }); pilUlang[i] = v; LinearLayout.LayoutParams o = Gaya.bagi(1); if (i % 2 == 1) o.leftMargin = g.dp(8); baris.addView(v, o); } nyalakanUlang();
+        formulir.addView(g.tombol(t("Simpan ke GitHub", "Save to GitHub"), true, v -> simpan(e, null)), g.lp(-1, -2, 16)); formulir.addView(g.tombol(t("Coba lihat papannya", "Preview the sign"), false, v -> coba()), g.lp(-1, -2, 8)); if (ada(GITHUB)) formulir.addView(g.tombol(t("Simpan lewat aplikasi GitHub", "Save with the GitHub app"), false, v -> simpan(e, GITHUB)), g.lp(-1, -2, 8));
+        formulir.addView(g.teks(t("GitHub terbuka dengan isian yang sudah lengkap, tinggal tekan Create. Repo-mu publik, jadi jangan tulis hal rahasia.", "GitHub opens with everything filled in, just press Create. Your repo is public, so keep secrets out of it."), 14, Gaya.TINTA2), g.lp(-1, -2, 10)); bukaForm(terbuka);
+    }
+    private TextView label(String t) { return g.judul(t, 14); }
+    private TextView isian(View.OnClickListener k) { TextView v = g.teks("", 17, Gaya.TINTA); v.setGravity(Gravity.CENTER_VERTICAL); v.setMinHeight(g.dp(50)); v.setPadding(g.dp(14), g.dp(8), g.dp(14), g.dp(8)); v.setBackground(g.tekan(g.kotak(Gaya.LATAR, 14, 0xffb9d2f5), 14, 0x331f62d8)); v.setClickable(true); v.setFocusable(true); v.setOnClickListener(k); return v; }
+    private Locale bahasa() { return s.inggris() ? Locale.ENGLISH : new Locale("id", "ID"); }
+    private void tulisWaktu() { if (tTanggal == null || tJam == null) return; Date d = kapan.getTime(); tTanggal.setText(new SimpleDateFormat("EEE, d MMM yyyy", bahasa()).format(d)); tJam.setText(new SimpleDateFormat(s.inggris() ? "HH:mm" : "HH.mm", Locale.ROOT).format(d)); }
+    private void nyalakanUlang() { for (int i = 0; i < 4; i++) if (pilUlang[i] != null) pilUlang[i].setActivated(i == ulang); }
+    private void bukaForm(boolean v) { terbuka = v; formulir.setVisibility(v ? View.VISIBLE : View.GONE); bukaFormulir.setText(v ? t("Tutup isian", "Close form") : t("Tambah pengingat", "Add a reminder")); }
+
+    private void tampilan(LinearLayout l) {
+        LinearLayout k = kartu(l, t("Tampilan", "Look")); LinearLayout r = g.datar(); r.addView(g.teks(t("Ukuran", "Size"), 16, Gaya.TINTA), Gaya.bagi(1)); nUkuran = g.judul("", 15); r.addView(nUkuran); k.addView(r, g.lp(-1, -2, 10)); bUkuran = geser(1000, v -> { int dp = keDp(v); nUkuran.setText(dp + " dp"); s.tinggi(dp); if (Layanan.ini != null) Layanan.ini.ukuran(dp); }); bUkuran.setContentDescription(t("Ukuran Rona", "Rona size")); k.addView(bUkuran, g.lp(-1, -2, 2));
+        LinearLayout q = g.datar(); q.addView(g.teks(t("Tinggi lantai", "Floor height"), 16, Gaya.TINTA), Gaya.bagi(1)); TextView n = g.judul(s.angkat() + " dp", 15); q.addView(n); k.addView(q, g.lp(-1, -2, 10)); int maks = (int) (getResources().getConfiguration().screenHeightDp * 0.5f); SeekBar a = geser(maks, v -> { n.setText(v + " dp"); s.angkat(v); if (Layanan.ini != null) Layanan.ini.lantai(); }); a.setProgress(Math.min(s.angkat(), maks)); a.setContentDescription(t("Tinggi lantai", "Floor height")); k.addView(a, g.lp(-1, -2, 2)); k.addView(g.teks(t("Naikkan kalau Rona menutupi tombol di bawah layar.", "Raise it if Rona covers buttons at the bottom of the screen."), 14, Gaya.TINTA2));
+        garis(k); saklar(k, "Husky", null, !s.ada(Setelan.TANPA_HUSKY), v -> bit(Setelan.TANPA_HUSKY, !v, 14)); saklar(k, t("Boneka mini", "Mini puppet"), null, !s.ada(Setelan.TANPA_BONEKA), v -> bit(Setelan.TANPA_BONEKA, !v, 6)); saklar(k, t("Balon ucapan", "Speech bubbles"), null, !s.ada(Setelan.TANPA_BALON), v -> bit(Setelan.TANPA_BALON, !v, 8));
+    }
+    private void perilaku(LinearLayout l) {
+        LinearLayout k = kartu(l, t("Kebiasaan Rona", "How Rona behaves"));
+        saklar(k, t("Mengalah waktu kamu mengetik", "Step back while you type"), t("Rona jadi agak bening dan sentuhanmu tembus ke aplikasi di bawahnya.", "Rona turns slightly see-through and your taps go to the app below."), s.pilih("tembusOtomatis"), v -> s.pilih("tembusOtomatis", v));
+        saklar(k, t("Sembunyi waktu layar penuh", "Hide in full screen"), t("Untuk video dan gim.", "For videos and games."), s.pilih("layarPenuh"), v -> { s.pilih("layarPenuh", v); if (Layanan.ini != null) Layanan.ini.segarkan(); });
+        saklar(k, t("Muncul lagi setelah HP dinyalakan", "Come back after a restart"), null, s.pilih("otomatis"), v -> s.pilih("otomatis", v));
+        saklar(k, t("Keluar kalau ada pengingat", "Come out for reminders"), t("Walaupun sedang disembunyikan.", "Even while hidden."), s.pilih("keluar"), v -> s.pilih("keluar", v));
+        saklar(k, t("Bunyi pengingat", "Reminder sound"), null, !s.ada(Setelan.TANPA_BUNYI), v -> bit(Setelan.TANPA_BUNYI, !v, 19)); saklar(k, t("Tetap bunyi walau dibisukan", "Ring even when muted"), t("Seperti alarm.", "Like an alarm."), s.pilih("tetapBunyi"), v -> s.pilih("tetapBunyi", v));
+        saklar(k, t("Hemat baterai", "Battery saver"), t("Gerakannya 30 gambar per detik.", "Moves at 30 frames per second."), s.ada(Setelan.HEMAT), v -> { s.ubah(Setelan.HEMAT, v); if (Layanan.ini != null) Layanan.ini.suruh(v ? 31 : 30); });
+    }
+    private void lain(LinearLayout l) {
+        kBaterai = kartu(l, t("Supaya tidak dimatikan HP", "Keep Rona running")); kBaterai.addView(g.teks(t("Beberapa HP menutup aplikasi yang lama berjalan. Izinkan Rona jalan terus supaya pengingat selalu tepat waktu.", "Some phones close apps that run for a long time. Let Rona keep running so reminders stay on time."), 15, Gaya.TINTA2), g.lp(-1, -2, 6)); kBaterai.addView(g.tombol(t("Izinkan jalan terus", "Allow"), false, v -> baterai()), g.lp(-2, -2, 12));
+        LinearLayout k = kartu(l, t("Bahasa", "Language")), r = g.datar(); String[] n = {"Indonesia", "English"}; for (int i = 0; i < 2; i++) { final boolean en = i == 1; TextView v = g.judul(n[i], 16); v.setGravity(Gravity.CENTER); v.setMinHeight(g.dp(46)); v.setBackground(g.dua(Gaya.MUDA, Gaya.BIRU, 15)); v.setTextColor(Gaya.duaWarna(Gaya.TINTA, Gaya.PUTIH)); v.setActivated(en == s.inggris()); v.setClickable(true); v.setOnClickListener(q -> ganti(en)); LinearLayout.LayoutParams p = Gaya.bagi(1); if (i == 1) p.leftMargin = g.dp(8); r.addView(v, p); } k.addView(r, g.lp(-1, -2, 12));
+        LinearLayout m = kartu(l, t("Bantuan", "Help")); m.addView(g.teks(t("Tarik badan Rona untuk mengangkatnya, lepas sambil mengayun untuk melempar. Usap kepalanya, cubit dua jari untuk mengubah ukuran, dan tekan lama untuk membuka menu.", "Drag Rona to pick her up and swing to throw. Stroke her head, pinch to resize, and press and hold for the menu."), 15, Gaya.TINTA2), g.lp(-1, -2, 6));
+        m.addView(g.tombol(t("Info teknis", "Technical info"), false, v -> info()), g.lp(-2, -2, 12)); tInfo = g.teks("", 13, Gaya.TINTA2); tInfo.setTextIsSelectable(true); tInfo.setVisibility(View.GONE); m.addView(tInfo, g.lp(-1, -2, 10));
+    }
+
+    // ------------------------------------------------------------------ bagian kecil
+    private interface Angka { void isi(int v); } private interface Ya { void isi(boolean v); }
+    private SeekBar geser(int maks, Angka a) { SeekBar b = new SeekBar(this); b.setMax(maks); b.setMinimumHeight(g.dp(44)); b.setPadding(g.dp(16), g.dp(12), g.dp(16), g.dp(12)); b.setProgressTintList(ColorStateList.valueOf(Gaya.BIRU)); b.setThumbTintList(ColorStateList.valueOf(Gaya.BIRU)); b.setProgressBackgroundTintList(ColorStateList.valueOf(0xff9dbbe6)); b.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() { @Override public void onProgressChanged(SeekBar q, int v, boolean u) { if (u) a.isi(v); } @Override public void onStartTrackingTouch(SeekBar q) { menggeser = true; } @Override public void onStopTrackingTouch(SeekBar q) { menggeser = false; } }); return b; }
+    private void garis(LinearLayout k) { View v = new View(this); v.setBackgroundColor(Gaya.GARIS); k.addView(v, g.lp(-1, g.dp(1), 14)); }
+    @SuppressLint("UseSwitchCompatOrMaterialCode") private void saklar(LinearLayout k, String n, String ket, boolean v, Ya y) {
+        LinearLayout r = g.datar(), t = g.tegak(); t.addView(g.teks(n, 16, Gaya.TINTA)); if (ket != null) t.addView(g.teks(ket, 14, Gaya.TINTA2)); r.setMinimumHeight(g.dp(52)); r.setPadding(0, g.dp(6), 0, g.dp(6)); r.addView(t, Gaya.bagi(1)); Switch w = new Switch(this); w.setChecked(v); w.setContentDescription(n); w.setThumbTintList(new ColorStateList(new int[][]{{android.R.attr.state_checked}, {}}, new int[]{Gaya.BIRU, 0xfff4f6fa})); w.setTrackTintList(new ColorStateList(new int[][]{{android.R.attr.state_checked}, {}}, new int[]{0xff8db8f5, 0xff8a97ad})); w.setOnCheckedChangeListener((q, a) -> y.isi(a)); LinearLayout.LayoutParams p = Gaya.lp(-2, -2); p.leftMargin = g.dp(12); r.addView(w, p); r.setOnClickListener(q -> w.toggle()); k.addView(r, g.lp(-1, -2, k.getChildCount() == 1 ? 6 : 0)); }
+    /** perintah membalik keadaan, jadi hanya dikirim kalau keadaannya memang berbeda */
+    private void bit(int b, boolean v, int perintah) { boolean beda = s.ada(b) != v; s.ubah(b, v); if (beda && Layanan.ini != null) Layanan.ini.suruh(perintah); }
+    private int maksUkuran() { return (int) (getResources().getConfiguration().screenHeightDp * 0.92f); }
+    private int keDp(int v) { return (int) Math.round(16 * Math.pow(maksUkuran() / 16.0, v / 1000.0)); }
+    private int dariDp(int dp) { return (int) Math.round(1000 * Math.log(Math.max(dp, 16) / 16.0) / Math.log(maksUkuran() / 16.0)); }
+
+    // ------------------------------------------------------------------ keadaan terbaru
+    @Override public void berubah() {
+        if (status == null) return; boolean izin = Layanan.izin(this), a = s.aktif() && Layanan.ini != null && izin; String gagal = Layanan.ini != null ? Layanan.ini.sebabGagal : null; if (gagal == null && s.aktif() && !s.isi("galat", "").isEmpty() && Layanan.ini == null && izin) gagal = s.isi("galat", "");
+        kIzin.setVisibility(izin ? View.GONE : View.VISIBLE); tombolUtama.setText(!izin ? t("Buka pengaturan izin", "Open permission settings") : a ? t("Sembunyikan Rona", "Hide Rona") : t("Tampilkan Rona", "Show Rona"));
+        status.setText(gagal != null ? t("Rona gagal dimulai. Buka Info teknis di bawah, lalu kirim isinya ke Claude.", "Rona could not start. Open Technical info below and send it to Claude.") : !izin ? t("Teman kecil yang jalan-jalan di layarmu.", "A little friend who wanders around your screen.") : a ? t("Lagi jalan-jalan di layarmu. Tekan lama badannya untuk menu.", "Wandering around your screen. Press and hold her for the menu.") : t("Sedang sembunyi. Panggil kapan saja.", "Hiding right now. Call her any time."));
+        if (!menggeser) { int u = s.tinggi() > 0 ? s.tinggi() : bawaan(); bUkuran.setProgress(dariDp(u)); nUkuran.setText(u + " dp"); }
+        kNotif.setVisibility(bolehNotif() ? View.GONE : View.VISIBLE); kBaterai.setVisibility(getSystemService(PowerManager.class).isIgnoringBatteryOptimizations(getPackageName()) ? View.GONE : View.VISIBLE); daftar();
+    }
+    private int bawaan() { Configuration c = getResources().getConfiguration(); int d = c.smallestScreenWidthDp >= 600 ? 170 : 124; return c.screenHeightDp < 420 ? Math.min(d, 112) : d; }
+
+    private void daftar() {
+        List<Pengingat.Isi> l = Pengingat.daftar; kDaftar.removeAllViews(); long w = s.waktu("kabarWaktu"); int n = 0;
+        for (Pengingat.Isi x : l) { if (x.lewat || n >= 8) continue; n++; LinearLayout r = g.datar(), q = g.tegak(); TextView j = g.judul(x.judul, 17); q.addView(j); String u = x.ulang.equals("hari") ? t(", tiap hari", ", daily") : x.ulang.equals("minggu") ? t(", tiap minggu", ", weekly") : x.ulang.equals("bulan") ? t(", tiap bulan", ", monthly") : ""; q.addView(g.teks((x.sudah ? t("Sudah. ", "Done. ") : "") + x.waktu + u, 15, Gaya.TINTA2)); r.addView(q, Gaya.bagi(1)); TextView b = g.judul(t("Selesai", "Done"), 15); b.setTextColor(Gaya.BIRU_TUA); b.setPadding(g.dp(12), g.dp(12), g.dp(12), g.dp(12)); b.setBackground(g.tekan(g.kotak(0x00ffffff, 14), 14, 0x331f62d8)); b.setContentDescription(t("Selesai: ", "Done: ") + x.judul); b.setOnClickListener(v -> { Pengingat.rajin = System.currentTimeMillis() + 600000; buka(Uri.parse(x.url), null); }); r.addView(b); r.setPadding(0, g.dp(8), 0, g.dp(8)); if (kDaftar.getChildCount() > 0) { View v = new View(this); v.setBackgroundColor(Gaya.GARIS); kDaftar.addView(v, Gaya.lp(-1, g.dp(1))); } kDaftar.addView(r); }
+        String jam = w > 0 ? new SimpleDateFormat(s.inggris() ? "HH:mm" : "HH.mm", Locale.ROOT).format(new Date(w)) : ""; statusBaca.setText(Pengingat.sedang ? t("Membaca GitHub...", "Reading GitHub...") : Pengingat.galat == 2 ? t("GitHub sedang membatasi permintaan. Dicoba lagi nanti.", "GitHub is limiting requests. Trying again later.") : Pengingat.galat == 3 ? t("Repo pengingatnya belum bisa dibaca.", "The reminder repo cannot be read.") : Pengingat.galat == 1 ? t("Belum tersambung ke GitHub. Dicoba lagi otomatis.", "Not connected to GitHub. Trying again automatically.") : !Pengingat.terbaca ? t("Belum pernah dibaca.", "Not read yet.") : n == 0 ? t("Belum ada pengingat. Isi yang pertama, nanti Rona yang mengingatkan.", "No reminders yet. Add the first one and Rona will remind you.") : t("Dibaca dari GitHub pukul " + jam + ". Tekan Selesai untuk menutupnya di GitHub.", "Read from GitHub at " + jam + ". Press Done to close it on GitHub."));
+    }
+
+    // ------------------------------------------------------------------ tindakan
+    private void tampilkan(boolean v) { s.isi("galat", ""); s.aktif(v); Layanan.perintah(this, v ? Layanan.TAMPIL : Layanan.SEMBUNYI); if (v && !bolehNotif() && !s.pilih("sudahTanya")) { s.pilih("sudahTanya", true); mintaNotif(); } berubah(); }
+    private void mintaIzin() { menunggu = true; try { startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName()))); } catch (ActivityNotFoundException e) { startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION)); } }
+    private boolean bolehNotif() { return getSystemService(NotificationManager.class).areNotificationsEnabled(); }
+    private void mintaNotif() { if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED && s.waktu("tanyaNotif") < 2) { s.waktu("tanyaNotif", s.waktu("tanyaNotif") + 1); requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1); } else try { startActivity(new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, getPackageName())); } catch (ActivityNotFoundException e) { rincian(); } }
+    @Override public void onRequestPermissionsResult(int k, String[] p, int[] h) { super.onRequestPermissionsResult(k, p, h); berubah(); if (Layanan.ini != null) Layanan.perintah(this, s.aktif() ? Layanan.TAMPIL : Layanan.SEMBUNYI); }
+    @SuppressLint("BatteryLife") private void baterai() { try { startActivity(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:" + getPackageName()))); } catch (ActivityNotFoundException e) { rincian(); } }
+    private void rincian() { startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName()))); }
+    private void ganti(boolean en) { if (en == s.inggris()) return; s.ubah(Setelan.INGGRIS, en); if (Layanan.ini != null) Layanan.ini.bahasa(en); Pengingat.siapkanKanal(this); Pengingat.hitung(this, false); int y = gulir.getScrollY(); susun(); gulir.post(() -> gulir.scrollTo(0, y)); }
+
+    private static final String GITHUB = "com.github.android";
+    private boolean ada(String paket) { try { getPackageManager().getPackageInfo(paket, 0); return true; } catch (PackageManager.NameNotFoundException e) { return false; } }
+    private String peramban() { android.content.pm.ResolveInfo r = getPackageManager().resolveActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://example.com")).addCategory(Intent.CATEGORY_BROWSABLE), PackageManager.MATCH_DEFAULT_ONLY); return r == null || r.activityInfo == null || "android".equals(r.activityInfo.packageName) ? null : r.activityInfo.packageName; }
+    private void buka(Uri u, String paket) { Intent i = new Intent(Intent.ACTION_VIEW, u).addCategory(Intent.CATEGORY_BROWSABLE); if (paket != null) i.setPackage(paket); try { startActivity(i); } catch (ActivityNotFoundException e) { try { startActivity(new Intent(Intent.ACTION_VIEW, u)); } catch (ActivityNotFoundException x) { Toast.makeText(this, t("Tidak ada peramban di HP ini", "No browser on this phone"), Toast.LENGTH_LONG).show(); } } }
+    private void simpan(EditText e, String paket) {
+        String j = judul.trim(); if (j.isEmpty()) { e.requestFocus(); InputMethodManager m = getSystemService(InputMethodManager.class); m.showSoftInput(e, 0); Toast.makeText(this, t("Tulis dulu kegiatannya", "Write what it is first"), Toast.LENGTH_SHORT).show(); return; }
+        Date d = kapan.getTime(); Pengingat.rajin = System.currentTimeMillis() + 600000; String u = new String[]{"Tidak", "Tiap hari", "Tiap minggu", "Tiap bulan"}[ulang]; buka(Pengingat.alamat(j, new SimpleDateFormat("yyyy-MM-dd", Locale.ROOT).format(d), new SimpleDateFormat("HH.mm", Locale.ROOT).format(d), u), paket != null ? paket : peramban());
+    }
+    private void coba() { if (Layanan.ini == null || !s.aktif()) { Toast.makeText(this, t("Tampilkan Rona dulu", "Show Rona first"), Toast.LENGTH_SHORT).show(); return; } Date d = kapan.getTime(); Layanan.ini.coba(judul.trim().isEmpty() ? t("Contoh kegiatan", "Sample plan") : judul.trim(), new SimpleDateFormat("yyyy-MM-dd", Locale.ROOT).format(d), new SimpleDateFormat("HH.mm", Locale.ROOT).format(d)); }
+
+    private void info() {
+        if (tInfo.getVisibility() == View.VISIBLE) { tInfo.setVisibility(View.GONE); return; } String v; try { v = getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (PackageManager.NameNotFoundException e) { v = "?"; }
+        final String a = "Rona " + v + "\n" + Build.MANUFACTURER + " " + Build.MODEL + ", Android " + Build.VERSION.RELEASE + " (" + Build.VERSION.SDK_INT + ")\n" + Build.SUPPORTED_ABIS[0] + ", " + getResources().getDisplayMetrics().widthPixels + " x " + getResources().getDisplayMetrics().heightPixels + ", " + getResources().getDisplayMetrics().densityDpi + " dpi\n" + Riwayat.akhir(this) + (s.isi("galat", "").isEmpty() ? "" : t("Galat terakhir: ", "Last error: ") + s.isi("galat", "") + "\n"); tInfo.setText(a); tInfo.setVisibility(View.VISIBLE); if (Layanan.ini != null) Layanan.ini.info(q -> tInfo.setText(a + q));
+    }
+}
