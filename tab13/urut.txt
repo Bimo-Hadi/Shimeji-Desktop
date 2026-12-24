@@ -1,0 +1,67 @@
+Success
+Success
+[19:43:32] foto 01_halaman_izin
+[19:43:37] foto 02_halaman
+[19:43:40] ketuk 'Tampilkan Rona' di 207 422
+[19:43:54] foto 03_tampil
+[19:44:06] foto 04_gulir1
+[19:44:10] foto 05_gulir2
+[19:44:13] foto 06_gulir3
+[19:44:37] foto 07_lambai
+[19:44:42] foto 08_balon
+[19:44:42] rekam jalan
+[19:45:20] badan 400 1163
+[19:45:25] foto 09_menu
+[19:45:25] menu   Window #6 Window{a65b773 u0 Rona menu}:     Frames: parent=[0,0][800,1280] display=[-100000,-100000][100000,100000] frame=[118,512][713,1004] last=[118,512][713,1004] 
+[19:45:26] rona 336,1008,497,1218
+[19:45:26] tombol + di 666 956, - di 541 956
+[19:45:31] foto 10_menu_besar
+[19:45:32] sesudah + tiga kali: 164%
+[19:45:40] foto 11_menu_tertumpuk
+[19:45:40] urutan lapisan: (Rona 3#252) (Rona menu#255) 
+[19:45:45] sesudah - empat kali: 306%
+[19:45:46] foto 11a_menu_kecil
+[19:45:55] foto 11b_menu_bertumpuk
+[19:46:06] foto 12_dilempar
+[19:46:21] foto 13_sesudah
+[19:46:25] foto 14_cubit
+[19:46:25] 12-24 19:46:09.526  4261  5412 I RonaUji : hasil TANYA 222.99052939297417,1132.2754662840746,41.463414634146346
+12-24 19:46:21.293  4261  5412 I RonaUji : cubit selesai, tinggi 306.0000229605304
+[19:46:32] foto 15_aplikasi
+[19:46:35] ketuk 'ketik di sini' di 400 227
+[19:46:39] foto 16_papan_ketik
+[19:46:41] kotak rona dengan papan ketik 338,1005,500,1218
+[19:46:44] foto 17_mengalah
+[19:46:45] tembus: badan 416 1068, 6 I RonaUji : SAMPAI 120,576 tertutup=false 6 I RonaUji : SAMPAI 160,576 tertutup=false 6 I RonaUji : SAMPAI 680,576 tertutup=false 6 I RonaUji : SAMPAI 656,576 tertutup=false 6 I RonaUji : SAMPAI 136,576 tertutup=false 6 I RonaUji : SAMPAI 704,576 tertutup=false 
+[19:46:45] ditolak sistem: 
+[19:46:49] foto 18_padat_lagi
+[19:46:51] ketuk badan waktu padat (416 1071) sampai ke aplikasi: 0
+[19:46:52] ketuk di luar sampai ke aplikasi: 1
+[19:46:56] foto 19_papan_tertutup
+[19:47:05] sudut 342 1014: x 376 -> 471
+[19:47:10] foto 20_layar_penuh
+[19:47:10] tampil waktu layar penuh: 6 jendela, 2 I RonaUji : 0.0 fps | detail 5rh 264x192 gerak boneka:duduk
+[19:47:16] foto 21_kembali
+[19:47:19] berputar dalam 838 ms, bergerak lagi 2195 ms kemudian
+[19:47:24] foto 22_miring
+[19:47:26] foto 23_miring_lambai
+[19:47:33] foto 24_miring_menu
+[19:47:33] menu   Window #6 Window{e305c58 u0 Rona menu}:     Frames: parent=[0,0][1280,800] display=[-100000,-100000][100000,100000] frame=[366,29][961,521] last=[366,29][961,521] 
+[19:47:34] rona 580,525,745,738
+[19:47:42] foto 25_miring_menu2
+[19:47:50] foto 26_miring_papan
+[19:48:00] foto 27_miring_halaman
+[19:48:03] foto 28_miring_halaman2
+[19:48:10] foto 29_miring_balik
+[19:48:18] foto 30_tegak_lagi
+[19:49:53] foto 31_perintah
+[19:49:53] sesudah semua perintah: RonaUji : 8.0 fps | detail 5rh 216x192 jawab boneka:gerak husky:gerak floor x=275 y=1132 tinggi=170 pulih 0 pisah 0 jendela 001000 ganti 127 keluar 87 gagal 0 lambat 196 otak 5.05 gambar 154.49 ms laju 2 batas 1
+[19:50:05] foto 32_bangun
+[19:50:05] bangun: 6
+[19:50:13] ketuk 'English' di 675 878
+[19:50:17] foto 33_inggris
+[19:50:28] ketuk 'Technical info' di 501 1141
+[19:50:34] foto 34_info
+[19:50:39] ketuk 'Indonesia' di 508 920
+[19:50:45] pulih sendiri: pulih 0
+[19:50:45] selesai, galat: 0, tersangka: 
