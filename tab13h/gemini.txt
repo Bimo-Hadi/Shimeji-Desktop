@@ -1,0 +1,28 @@
+--- live simpan:Skripsi Bimo tentang exosome
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 3968 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 16.31 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Skripsi Bimo tentang exosome"} -> f1 {"result": "berhasil diingat, nomornya i1"}
+LIVE dijawab: Oke, kuingat ya!
+POST gemini-3.8-flash generateContent 23150 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5957 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- live simpan:Bimo magang di ProSTEM
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4531 huruf, ingatan ['Skripsi Bimo tentang exosome']
+LIVE giliran 1: suara 3.58 detik, diterima selama 2.63 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f1 {"result": "berhasil diingat, nomornya i2"}
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.33 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f2 {"result": "berhasil: itu memang sudah kamu ingat, nomornya i2"}
+--- live lupa:prostem
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 3: suara 3.58 detik, diterima selama 3.25 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 2} -> f3 {"result": "berhasil dilupakan"}
+LIVE dijawab: Oke, sudah kulupakan.
+LIVE giliran 4: suara 3.58 detik, diterima selama 3.41 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 2} -> f4 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+LIVE giliran 5: tulisan 'inget ya, aku suka matcha', mode lupa
+LIVE tugas hapus_ingatan {"nomor": 2} -> f5 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+LIVE giliran 6: tulisan 'inget ya, dospemku Pak Rizal', mode lupa
+LIVE tugas hapus_ingatan {"nomor": 2} -> f6 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.

@@ -1,0 +1,88 @@
+Success
+Success
+[19:07:13] ketuk 'Tampilkan Rona' di 207 422
+[19:07:25] 12-24 19:07:23.651  4085  4085 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[19:07:30] ketuk dua kali di 400 1163
+[19:08:25] langsung simpan:Skripsi Bimo tentang exosome: balon Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[19:08:38] sesudah langsung simpan:Skripsi Bimo tentang exosome: ingatan nyala | 1 Skripsi Bimo tentang exosome
+[19:08:41] ketuk dua kali di 400 1163
+[19:08:52] langsung simpan:Bimo magang di ProSTEM: balon Oke, kuingat ya!
+[19:08:59] sesudah langsung simpan:Bimo magang di ProSTEM: ingatan nyala | 1 Skripsi Bimo tentang exosome | 2 Bimo magang di ProSTEM
+[19:09:03] ketuk dua kali di 400 1163
+[19:09:24] langsung lupa:prostem: balon Itu nggak ada di ingatanku.
+[19:09:28] sesudah langsung lupa:prostem: ingatan nyala | 1 Skripsi Bimo tentang exosome
+[19:10:11] sebelum halaman: ingatan nyala | 1 Skripsi Bimo tentang exosome | 3 Aku suka matcha | 4 Dospemku Pak Rizal
+[19:10:41] foto 01_kartu
+[19:10:43] ketuk 'Buka ingatan' di 312 983
+[19:10:46] foto 02_halaman
+[19:10:48] ketuk 'Misalnya: aku' di 400 203
+[19:10:54] foto 03_ketik
+[19:10:57] ketuk 'Tambah ingatan' di 400 266
+[19:11:00] foto 04_ditambah
+[19:11:01] ditambah di halaman: ingatan nyala | 1 Skripsi Bimo tentang exosome | 3 Aku suka matcha | 4 Dospemku Pak Rizal | 5 Aku lebih suka jawaban singkat
+[19:11:03] ketuk 'Misalnya: aku' di 400 203
+[19:11:09] ketuk 'Tambah ingatan' di 400 266
+[19:11:11] foto 05_ditolak
+[19:11:12] rahasia di halaman: ingatan nyala | 1 Skripsi Bimo tentang exosome | 3 Aku suka matcha | 4 Dospemku Pak Rizal | 5 Aku lebih suka jawaban singkat
+[19:11:16] ketuk 'Buka ingatan' di 312 983
+[19:11:21] ketuk 'Ubah' di 613 427
+[19:11:24] foto 06_ubah
+[19:11:28] ketuk 'Simpan' di 675 805
+[19:11:30] foto 07_diubah
+[19:11:32] diubah: ingatan nyala | 1 Skripsi Bimo tentang exosome | 3 Aku suka matcha | 4 Dospemku Pak Rizal | 5 Aku lebih suka jawaban singkat sekali
+[19:11:34] dua kali 'Hapus' di 679 427
+[19:11:37] foto 08_dihapus
+[19:11:38] dihapus satu: ingatan nyala | 1 Skripsi Bimo tentang exosome | 3 Aku suka matcha | 4 Dospemku Pak Rizal
+[19:11:43] foto 09_miring
+[19:11:51] ketuk 'Ingat hal tentang kamu' di 176 878
+[19:11:53] foto 10_dimatikan
+[19:11:54] dimatikan: ingatan mati | 1 Skripsi Bimo tentang exosome | 3 Aku suka matcha | 4 Dospemku Pak Rizal
+[19:12:11] sesudah aplikasinya dimatikan: ingatan mati | 1 Skripsi Bimo tentang exosome | 3 Aku suka matcha | 4 Dospemku Pak Rizal
+[19:12:30] ketuk 'Buka ingatan' di 312 744
+[19:12:33] foto 11_mati
+[19:12:35] ketuk 'Nyalakan' di 400 250
+[19:12:38] dinyalakan: ingatan nyala | 1 Skripsi Bimo tentang exosome | 3 Aku suka matcha | 4 Dospemku Pak Rizal
+[19:12:42] ketuk 'Hapus semua' di 400 722
+[19:12:45] foto 12_hapus_semua
+[19:12:47] ya di 626 698
+[19:12:49] foto 13_kosong
+[19:12:50] dihapus semua: ingatan nyala
+[19:12:53] sebelum hapus obrolan: nama=Rona/Salju/Pip/Bimo lagu=- obrolan=10 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | ketik inget ya, dospemku Pak Rizal => Oke, kuingat ya! | ketik inget ya, aku suka matcha => Oke, kuingat ya!
+[19:12:55] ketuk 'Buka obrolan' di 311 889
+[19:12:58] foto 14_obrolan
+[19:13:00] dua kali 'Hapus' di 675 488
+[19:13:05] satu obrolan dihapus: nama=Rona/Salju/Pip/Bimo lagu=- obrolan=9 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | ketik inget ya, aku suka matcha => Oke, kuingat ya! | ketik lupain aja => Itu nggak ada di ingatanku.
+[19:13:05] foto 15_satu_dihapus
+[19:13:07] ketuk 'Hapus semua' di 564 265
+[19:13:11] ya di 626 698
+[19:13:13] foto 16_obrolan_kosong
+[19:13:14] semua obrolan dihapus: nama=Rona/Salju/Pip/Bimo lagu=- obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+--- live simpan:Skripsi Bimo tentang exosome
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 3968 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 16.31 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Skripsi Bimo tentang exosome"} -> f1 {"result": "berhasil diingat, nomornya i1"}
+LIVE dijawab: Oke, kuingat ya!
+POST gemini-3.8-flash generateContent 23150 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5957 huruf, pengingat 0 baris, ingatan ['Skripsi Bimo tentang exosome'], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- live simpan:Bimo magang di ProSTEM
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4531 huruf, ingatan ['Skripsi Bimo tentang exosome']
+LIVE giliran 1: suara 3.58 detik, diterima selama 2.63 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f1 {"result": "berhasil diingat, nomornya i2"}
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.33 detik, mode simpan
+LIVE tugas simpan_ingatan {"isi": "Bimo magang di ProSTEM"} -> f2 {"result": "berhasil: itu memang sudah kamu ingat, nomornya i2"}
+--- live lupa:prostem
+LIVE dijawab: Oke, kuingat ya!
+LIVE giliran 3: suara 3.58 detik, diterima selama 3.25 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 2} -> f3 {"result": "berhasil dilupakan"}
+LIVE dijawab: Oke, sudah kulupakan.
+LIVE giliran 4: suara 3.58 detik, diterima selama 3.41 detik, mode lupa
+LIVE tugas hapus_ingatan {"nomor": 2} -> f4 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+LIVE giliran 5: tulisan 'inget ya, aku suka matcha', mode lupa
+LIVE tugas hapus_ingatan {"nomor": 2} -> f5 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+LIVE giliran 6: tulisan 'inget ya, dospemku Pak Rizal', mode lupa
+LIVE tugas hapus_ingatan {"nomor": 2} -> f6 {"result": "gagal: nomornya tidak ada di daftar yang kamu ingat"}
+LIVE dijawab: Itu nggak ada di ingatanku.
+[19:13:19] selesai, galat: 0, tersangka: 
