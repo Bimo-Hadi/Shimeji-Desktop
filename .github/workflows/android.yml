@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Bangun
         run: |
-          set +e; mkdir -p /tmp/hasil; (cd android && ./bangun.sh) > /tmp/hasil/bangun.txt 2>&1; echo "kode $?" >> /tmp/hasil/bangun.txt; tail -40 /tmp/hasil/bangun.txt; cp android/keluar/*.apk /tmp/hasil/ 2>/dev/null; true
+          set +e; mkdir -p /tmp/hasil; (cd android && ./bangun.sh) > /tmp/hasil/bangun.txt 2>&1; echo "kode $?" >> /tmp/hasil/bangun.txt; (cd android/uji-lain && ../uji-hp/lain.sh) >> /tmp/hasil/bangun.txt 2>&1; echo "kode aplikasi lain $?" >> /tmp/hasil/bangun.txt; tail -40 /tmp/hasil/bangun.txt; cp android/keluar/*.apk /tmp/hasil/ 2>/dev/null; true
       - uses: actions/upload-artifact@v4
         with: {name: apk, path: /tmp/hasil, retention-days: 1}
       - name: Simpan hasil

@@ -1,0 +1,4 @@
+#!/bin/bash
+# membuat uji-lain.apk: aplikasi tiruan yang bukan bagian dari Rona, untuk menguji sentuhan yang tembus. Dijalankan di folder uji-lain
+set -euo pipefail; SDK=${ANDROID_HOME:-/usr/local/lib/android/sdk}; BT=$(ls -d "$SDK"/build-tools/3[4-9]* | grep -v rc | sort -V | tail -1); PF=$(ls -d "$SDK"/platforms/android-3[56] | sort -V | head -1); B=../bangunan/lain; rm -rf $B; mkdir -p $B/kelas
+"$BT/aapt2" link -o $B/dasar.apk -I "$PF/android.jar" --manifest AndroidManifest.xml; javac -nowarn -encoding UTF-8 -source 8 -target 8 -bootclasspath "$PF/android.jar" -classpath "$BT/core-lambda-stubs.jar" -Xlint:-options -d $B/kelas *.java; "$BT/d8" --release --min-api 26 --lib "$PF/android.jar" --output $B $(find $B/kelas -name '*.class'); (cd $B && zip -q -X dasar.apk classes.dex); "$BT/zipalign" -f 4 $B/dasar.apk ../keluar/uji-lain.apk; "$BT/apksigner" sign --ks ../bangunan/uji.jks --ks-pass pass:ronauji ../keluar/uji-lain.apk; ls -la ../keluar/uji-lain.apk

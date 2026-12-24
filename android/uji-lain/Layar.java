@@ -1,4 +1,4 @@
-package io.github.bimohadi.rona;
+package io.github.bimohadi.ujilain;
 
 import android.app.Activity;
 import android.content.pm.ActivityInfo;
@@ -12,8 +12,8 @@ import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-/** Hanya untuk APK percobaan: aplikasi lain tiruan untuk mencoba mengetik, layar penuh, dan sentuhan yang tembus. */
-public final class UjiLayar extends Activity {
+/** Aplikasi lain tiruan (bukan bagian dari Rona), untuk mencoba mengetik, layar penuh, dan sentuhan yang tembus. */
+public final class Layar extends Activity {
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b); String m = String.valueOf(getIntent().getStringExtra("mode")); LinearLayout l = new LinearLayout(this); l.setOrientation(LinearLayout.VERTICAL); l.setBackgroundColor(m.startsWith("penuh") ? 0xff101820 : 0xfffffdf6);
         if (getIntent().hasExtra("arah")) setRequestedOrientation("miring".equals(getIntent().getStringExtra("arah")) ? ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE : ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);

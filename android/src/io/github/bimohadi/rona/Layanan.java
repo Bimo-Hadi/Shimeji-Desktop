@@ -66,7 +66,10 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private String letakKini = "";
     private Penerang terang;
 
-    static boolean izin(Context c) { return Settings.canDrawOverlays(c); }
+    /** Android 8.0 kadang telat mengaku izinnya sudah menyala, jadi di sana dicoba langsung dengan jendela kosong */
+    static boolean izin(Context c) {
+        if (Settings.canDrawOverlays(c)) return true; if (Build.VERSION.SDK_INT > 27) return false; WindowManager w = (WindowManager) c.getSystemService(WINDOW_SERVICE); View v = new View(c); try { w.addView(v, new WindowManager.LayoutParams(1, 1, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE, android.graphics.PixelFormat.TRANSPARENT)); w.removeViewImmediate(v); return true; } catch (RuntimeException e) { return false; }
+    }
     static void perintah(Context c, String apa) {
         Intent i = new Intent(c, Layanan.class).setAction(apa);
         try { c.startForegroundService(i); } catch (RuntimeException e) { android.util.Log.w("Rona", "layanan belum bisa dimulai", e); }

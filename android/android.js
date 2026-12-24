@@ -48,11 +48,11 @@
       if (n && k && n.n < 2 && !besar && !n.besar && !muat(n.q, this.C1 || C, 0) && this.tunda <= 0) { const lama = n; this.nanti = null; if (this.minta(P, false)) { this.lepas(lama); this.tunda = 0.05; n = this.nanti; } else n = this.nanti = lama; }
       if (n) {
         n.t += dt; const s = N.siap(n.i);
-        if (s === 2) { if (!n.n++) { const x = N.letak(n.i, 0), y = N.letak(n.i, 1); n.q = [x, y, x + N.letak(n.i, 2), y + N.letak(n.i, 3)]; }
+        if (s === 2) { if (!n.n++) { n.s = n.t + min(n.t * 1.2, 0.6); /* sistem yang sedang sibuk juga lebih lama menampilkannya */ const x = N.letak(n.i, 0), y = N.letak(n.i, 1); n.q = [x, y, x + N.letak(n.i, 2), y + N.letak(n.i, 3)]; }
           if (!k) { N.tempel(n.i, bit, dob); this.kini = n; this.nanti = null; }
-          else if (n.isi && n.t > 0.10 && (n.n >= 7 || n.n >= 4 && n.t > 0.30)) { N.tempel(n.i, bit, dob); this.lepas(k); this.kini = n; this.nanti = null; this.longgar = 0; }
+          else if (n.isi && n.t > max(0.10, n.s) && (n.n >= 7 || n.n >= 4 && n.t > 0.30)) { N.tempel(n.i, bit, dob); this.lepas(k); this.kini = n; this.nanti = null; this.longgar = 0; }
           // jendela baru dibiarkan kosong sampai pasti sudah tampil, lalu satu gambar ditampilkan di keduanya, baru yang lama ditutup. Kalau isinya mau keluar, langsung ditampilkan di keduanya
-          else if (n.isi || n.t > 0.085 && (n.n >= 6 || n.n >= 3 && n.t > 0.22) || !muat(k.q, C, D)) { n.isi = 1; N.tempel(k.i, bit, bit); N.tempel(n.i, bit, bit); } else { N.tempel(k.i, bit, dob); N.tempel(n.i, 0, 0); } }
+          else if (n.isi || n.t > max(0.085, n.s) && (n.n >= 6 || n.n >= 3 && n.t > 0.22) || !muat(k.q, C, D)) { n.isi = 1; N.tempel(k.i, bit, bit); N.tempel(n.i, bit, bit); } else { N.tempel(k.i, bit, dob); N.tempel(n.i, 0, 0); } }
         else { if (k) N.tempel(k.i, bit, dob); if (s === 0 || n.t > 2.5) { this.lepas(n); this.nanti = null; this.tunda = 0.4; catat.gagal++; } }
       } else if (k) {
         if (N.siap(k.i) !== 2) { this.lepas(k); this.kini = null; if (this.tunda <= 0) this.minta(besar ? layar() : P, besar); return true; }

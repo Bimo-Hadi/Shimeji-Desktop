@@ -1,41 +1,41 @@
 package io.github.bimohadi.rona;
 
-import android.annotation.SuppressLint;
+import android.app.Dialog;
 import android.content.Context;
 import android.graphics.PixelFormat;
 import android.os.Build;
 import android.view.Gravity;
 import android.view.MotionEvent;
 import android.view.SurfaceHolder;
-import android.view.SurfaceView;
 import android.view.View;
 import android.view.WindowManager;
-import android.widget.FrameLayout;
 
-/** Satu jendela melayang kecil. Dibuka di satu letak, dipakai, lalu ditutup; tidak pernah digeser waktu sedang tampil. Semua di benang utama. */
-final class Jendela implements SurfaceHolder.Callback {
+/**
+ * Satu jendela melayang kecil. Dibuka di satu letak, dipakai, lalu ditutup; tidak pernah digeser waktu sedang tampil. Semua di benang utama.
+ * Rona menggambar langsung di permukaan jendelanya (takeSurface), tanpa SurfaceView. Permukaan SurfaceView dihitung terpisah oleh Android 12 ke atas dan selalu menahan sentuhan,
+ * jadi waktu Rona bening, aplikasi di bawahnya malah tidak bisa disentuh. Sekalian lebih ringan: satu jendela cukup satu lapisan.
+ */
+final class Jendela implements SurfaceHolder.Callback2 {
     interface Induk { Panggung panggung(); void sentuh(Jendela j, MotionEvent e); void ditolak(RuntimeException e); }
 
     final int no;
     private final Induk induk;
     private final WindowManager wm;
-    private final FrameLayout akar;
-    private final SurfaceView sv;
+    private final View akar;
     final WindowManager.LayoutParams lp;
     private boolean ditambah, buka, menutup, adaMuka;
     /** ada jari yang mulai menyentuh di jendela ini dan belum diangkat */
     boolean dipegang;
 
-    @SuppressLint("ClickableViewAccessibility")
-    Jendela(Context c, WindowManager wm, int no, Induk induk) {
+    Jendela(Context c, WindowManager wm, int no, final Induk induk) {
         this.no = no; this.induk = induk; this.wm = wm;
         lp = new WindowManager.LayoutParams(1, 1, 0, 0, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, BENDERA, PixelFormat.TRANSLUCENT); dasar(lp); lp.setTitle("Rona " + no);
-        akar = new FrameLayout(c) {
+        // dialognya tidak pernah ditampilkan, hanya dipinjam jendelanya, karena cuma jendela seperti itu yang permukaannya boleh diambil alih
+        Dialog d = new Dialog(c, android.R.style.Theme_Translucent_NoTitleBar) {
             @Override public boolean dispatchTouchEvent(MotionEvent e) { induk.sentuh(Jendela.this, e); return true; }
-            @Override public boolean dispatchHoverEvent(MotionEvent e) { induk.sentuh(Jendela.this, e); return true; }
+            @Override public boolean dispatchGenericMotionEvent(MotionEvent e) { int a = e.getActionMasked(); if (a == MotionEvent.ACTION_HOVER_MOVE || a == MotionEvent.ACTION_HOVER_ENTER || a == MotionEvent.ACTION_HOVER_EXIT) induk.sentuh(Jendela.this, e); return true; }
         };
-        akar.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS);
-        sv = new SurfaceView(c); sv.setZOrderOnTop(true); sv.getHolder().setFormat(PixelFormat.TRANSLUCENT); sv.getHolder().addCallback(this); akar.addView(sv, new FrameLayout.LayoutParams(-1, -1));
+        d.getWindow().setFormat(PixelFormat.TRANSLUCENT); d.getWindow().takeSurface(this); akar = d.getWindow().getDecorView(); akar.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS);
     }
 
     static final int BENDERA = WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL | WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS | WindowManager.LayoutParams.FLAG_HARDWARE_ACCELERATED | WindowManager.LayoutParams.FLAG_WATCH_OUTSIDE_TOUCH;
@@ -70,6 +70,8 @@ final class Jendela implements SurfaceHolder.Callback {
     boolean terbuka() { return buka; }
 
     @Override public void surfaceCreated(SurfaceHolder s) { adaMuka = true; }
-    @Override public void surfaceChanged(SurfaceHolder s, int f, int w, int h) { Panggung p = induk.panggung(); if (!buka || menutup || p == null) return; int[] o = new int[2]; sv.getLocationOnScreen(o); p.jendelaAda(no, s.getSurface(), o[0], o[1], w, h); }
-    @Override public void surfaceDestroyed(SurfaceHolder s) { adaMuka = false; Panggung p = induk.panggung(); if (p == null) return; p.jendelaHilang(no); if (!buka) bebas(); }
+    @Override public void surfaceChanged(SurfaceHolder s, int f, int w, int h) { Panggung p = induk.panggung(); if (!buka || menutup || p == null) return; int[] o = new int[2]; akar.getLocationOnScreen(o); p.jendelaAda(no, s.getSurface(), o[0], o[1], w, h); }
+    @Override public void surfaceRedrawNeeded(SurfaceHolder s) { /* gambarnya datang sendiri dari benang gambar */ }
+    /** ditutup oleh Rona sendiri: benang gambar sudah melepasnya lebih dulu. Diambil sistem di tengah jalan: ditunggu sampai benang gambar melepasnya */
+    @Override public void surfaceDestroyed(SurfaceHolder s) { adaMuka = false; if (!buka) bebas(); else { Panggung p = induk.panggung(); if (p != null) p.jendelaHilang(no); } }
 }

@@ -1,6 +1,6 @@
 #!/bin/bash
 # dijalankan di emulator: $1 = folder hasil, $2 = lebar, $3 = tinggi, $4 = dpi, $5 = skenario (dasar, ingat, tanya, suara, tahan)
-O=$1; W=${2:-1080}; H=${3:-2400}; D=${4:-420}; SK=${5:-dasar}; P=io.github.bimohadi.rona; mkdir -p $O; N0=0
+O=$1; W=${2:-1080}; H=${3:-2400}; D=${4:-420}; SK=${5:-dasar}; P=io.github.bimohadi.rona; Q=io.github.bimohadi.ujilain; mkdir -p $O; N0=0
 a() { timeout ${T:-60} adb "$@"; }
 log() { echo "[$(date +%T)] $*" | tee -a $O/urut.txt; }
 foto() { a exec-out screencap -p > $O/$1.png; log "foto $1"; }
@@ -32,7 +32,8 @@ x,y,u=map(float,'$k'.split(',')); k=$D/160; print(int((x+u*${1:-0})*k),int((y-u*
 jendela() { a shell dumpsys window windows | tr -d '\r' | awk '/Window #|  Window\{/{n=$0} /mFrame=|frame=/{if(n~/Rona/){print n" "$0; n=""}}' | sed 's/insetsChanged.*//' | head -14; }
 # letak tombol + dan - di menu, dihitung dari kotak jendelanya
 menuxy() { read PLUS MINUS <<< "$(jendela | grep menu | grep -oE 'rame=\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]' | head -1 | tr -c '0-9\n' ' ' | awk -v d=$D '{k=d/160; printf "%d,%d %d,%d", $3-44*k, $4-45*k, $3-161*k, $4-45*k}')"; PLUS=${PLUS/,/ }; MINUS=${MINUS/,/ }; log "tombol + di $PLUS, - di $MINUS"; }
-aplikasi() { a shell am start -n $P/.UjiLayar --es mode "$1" ${2:+--es arah $2} >/dev/null 2>&1; sleep ${3:-4}; }
+# aplikasi lain sungguhan (UID-nya beda), karena Android 12 ke atas memperlakukan jendela milik aplikasi yang sama lebih longgar
+aplikasi() { a shell am start -n $Q/.Layar --es mode "$1" ${2:+--es arah $2} >/dev/null 2>&1; sleep ${3:-4}; }
 kabar() { python3 - "$@" > /tmp/kabar.b64 <<'PY'
 import sys,json,base64
 o=[]; A=sys.argv[1:]
@@ -43,10 +44,10 @@ a shell am broadcast -n $P/.UjiTerima --es kabar "$(cat /tmp/kabar.b64)" >/dev/n
 simpanan() { a shell am broadcast -n $P/.UjiTerima >/dev/null; sleep 1.2; log "$(hasil | cut -c1-500)"; }
 siapkan() {
   a shell wm size ${W}x${H}; a shell wm density $D; a shell settings put system accelerometer_rotation 0; a shell settings put system user_rotation 0; a shell settings put secure show_ime_with_hard_keyboard 1; a shell settings put system screen_off_timeout 1800000; a shell svc power stayon true; [ -n "$ZONA" ] && a shell "su 0 setprop persist.sys.timezone $ZONA" 2>/dev/null; sleep 3; a logcat -G 16M 2>/dev/null; a logcat -c
-  a install -r -g android/keluar/rona-uji.apk 2>&1 | tail -1 | tee -a $O/urut.txt; }
+  a install -r -g android/keluar/rona-uji.apk 2>&1 | tail -1 | tee -a $O/urut.txt; a install -r android/keluar/uji-lain.apk 2>&1 | tail -1 | tee -a $O/urut.txt; }
 tampilkan() { a shell appops set $P SYSTEM_ALERT_WINDOW allow; a shell input keyevent 3; sleep 1; a shell am start -n $P/.Utama >/dev/null; sleep 4; [ -n "$1" ] && foto $1; ketuk "Tampilkan Rona"; sleep 10; }
 tutup() {
-  a root >/dev/null 2>&1; sleep 2; a shell "ls /data/anr 2>/dev/null" | tr -d '\r' | head -4 | while read n; do a shell "head -c 400000 /data/anr/$n" | grep -A60 '"main" prio' | head -70 > $O/macet_$n.txt < /dev/null; done
+  a root >/dev/null 2>&1; sleep 3; timeout 30 adb wait-for-device; for n in $(a shell "ls /data/anr 2>/dev/null" | tr -d '\r' | tail -5); do a pull /data/anr/$n /tmp/anr_$n >/dev/null 2>&1; awk '/^----- pid /{p=0;h=$0} /^Cmd line: io.github.bimohadi.rona/{p=1;print h} p' /tmp/anr_$n | head -900 > $O/macet_$n.txt; [ -s $O/macet_$n.txt ] || echo "bukan Rona: $(grep -m1 '^Cmd line' /tmp/anr_$n)" > $O/macet_$n.txt; done
   a shell dumpsys meminfo $P > $O/memori.txt; a shell dumpsys activity services $P > $O/layanan.txt; a shell dumpsys activity exit-info $P > $O/keluar.txt 2>/dev/null; a shell dumpsys window windows > $O/window.txt; a logcat -d > /tmp/semua.txt; grep -E "Rona|AndroidRuntime|DEBUG  |libEGL|F libc|Untrusted|ANR in|am_crash|am_anr" /tmp/semua.txt | grep -v "fps |" > $O/logcat.txt; grep "fps |" /tmp/semua.txt > $O/fps.txt; tail -n 40000 /tmp/semua.txt | gzip > $O/logcat_semua.gz; log "selesai, galat: $(grep -cE 'FATAL|ANR in io.github|E AndroidRuntime' $O/logcat.txt), tersangka: $(grep -E 'bingkai tidak lengkap|gagal|GALAT|TypeError|ReferenceError|galat' $O/logcat.txt | sort | uniq -c | sort -rn | head -5)"; }
 
 skenario_dasar() {
@@ -67,7 +68,7 @@ skenario_dasar() {
   # layar penuh
   aplikasi penuh "" 5; foto 20_layar_penuh; log "tampil waktu layar penuh: $(jendela | grep -c 'Rona [0-5]' ) jendela, $(a logcat -d -s RonaUji | tail -1 | cut -c30-90)"; a shell input keyevent 3; sleep 5; foto 21_kembali
   # miring
-  T0=$(date +%s%N); a shell am start -n $P/.UjiLayar --es mode ketik --es arah miring >/dev/null 2>&1; for i in $(seq 1 80); do R=$(a shell dumpsys window displays | grep -m1 -o 'mCurrentRotation=ROTATION_[0-9]*' | tr -d '\r'); [ -n "$R" ] && [ "$R" != "mCurrentRotation=ROTATION_0" ] && break; sleep 0.3; done; T1=$(date +%s%N); N1=$(a logcat -d -s RonaUji | grep -c 'fps |'); for i in $(seq 1 120); do [ "$(a logcat -d -s RonaUji | grep -c 'fps |')" -gt $((N1+1)) ] && break; sleep 0.3; done; log "berputar dalam $(( (T1-T0)/1000000 )) ms, bergerak lagi $(( ($(date +%s%N)-T1)/1000000 )) ms kemudian"; sleep 4; foto 22_miring; js "brain.setAct('lambai',{react:1})"; sleep 2; foto 23_miring_lambai; diam 0.5 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 24_miring_menu; log "menu $(jendela | grep menu)"; log "rona $(tanya 'kotak()')"; a shell dumpsys SurfaceFlinger > $O/sf_menu.txt; a shell dumpsys window windows > $O/window_menu.txt; a shell input tap 5 $((W/2)); sleep 1; diam 0.12 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 25_miring_menu2; a shell input tap $((H-5)) $((W/2)); sleep 1
+  T0=$(date +%s%N); a shell am start -n $Q/.Layar --es mode ketik --es arah miring >/dev/null 2>&1; for i in $(seq 1 80); do R=$(a shell dumpsys window displays | grep -m1 -o 'mCurrentRotation=ROTATION_[0-9]*' | tr -d '\r'); [ -n "$R" ] && [ "$R" != "mCurrentRotation=ROTATION_0" ] && break; sleep 0.3; done; T1=$(date +%s%N); N1=$(a logcat -d -s RonaUji | grep -c 'fps |'); for i in $(seq 1 120); do [ "$(a logcat -d -s RonaUji | grep -c 'fps |')" -gt $((N1+1)) ] && break; sleep 0.3; done; log "berputar dalam $(( (T1-T0)/1000000 )) ms, bergerak lagi $(( ($(date +%s%N)-T1)/1000000 )) ms kemudian"; sleep 4; foto 22_miring; js "brain.setAct('lambai',{react:1})"; sleep 2; foto 23_miring_lambai; diam 0.5 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 24_miring_menu; log "menu $(jendela | grep menu)"; log "rona $(tanya 'kotak()')"; a shell dumpsys SurfaceFlinger > $O/sf_menu.txt; a shell dumpsys window windows > $O/window_menu.txt; a shell input tap 5 $((W/2)); sleep 1; diam 0.12 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 25_miring_menu2; a shell input tap $((H-5)) $((W/2)); sleep 1
   js "coba(JSON.stringify({judul:'Seminar proposal skripsi',isi:'Tanggal: 2026-12-28\nJam: 09.00'}))"; sleep 6; foto 26_miring_papan; a shell settings put system user_rotation 1; a shell am start -n $P/.Utama >/dev/null; sleep 9; foto 27_miring_halaman; a shell input swipe $((H*5/100)) $((W*80/100)) $((H*5/100)) $((W*20/100)) 400; sleep 2; foto 28_miring_halaman2
   a shell settings put system user_rotation 3; sleep 7; foto 29_miring_balik; a shell settings put system user_rotation 0; sleep 7; foto 30_tegak_lagi
   # semua perintah menu
@@ -128,7 +129,7 @@ import re
 s=open('/tmp/u.xml',encoding='utf-8',errors='replace').read(); t=[(int(m[2])+int(m[4]),int(m[1])+int(m[3])) for m in re.finditer(r'text="(?:Simpan)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s)]; b=re.search(r'text="Batal"[^>]*bounds="\[(\d+),(\d+)\]',s); y=int(b[2])*2 if b else 1e9; t=[q for q in t if q[0]<y]
 if t: print(max(t)[1]//2,max(t)[0]//2)
 PY
-  a shell input tap $(cat /tmp/xy.txt); log "simpan izin ${k:11:6} di $(cat /tmp/xy.txt)"; sleep 3; foto 10_izin_${k:11:6}; done; a shell am broadcast -n $P/.UjiTerima --es github $GH >/dev/null; sleep 1; log "$(hasil | cut -c1-200)"; [ -z "$(hasil | grep 'izin true')" ] && { log "IZIN TIDAK TERSIMPAN LEWAT HALAMAN"; a shell am broadcast -n $P/.UjiTerima --es github $GH --es izin github_pat_boleh0123456789 >/dev/null; }
+  K0=$(grep -c "GITHUB POST /issues izin\|GITHUB GET.*izin boleh" $O/gemini.txt); for i in 1 2 3; do a shell input tap $(cat /tmp/xy.txt); log "simpan izin ${k:11:6} di $(cat /tmp/xy.txt)"; sleep 3; [ "$(grep -c "GITHUB POST /issues izin\|GITHUB GET.*izin boleh" $O/gemini.txt)" -gt "$K0" ] && break; log "ketukannya tidak sampai ke tombol: $(tanya "[Math.round(brain.x),Math.round(brain.y),brain.act.n].join()")"; done; foto 10_izin_${k:11:6}; done; a shell am broadcast -n $P/.UjiTerima --es github $GH >/dev/null; sleep 1; log "$(hasil | cut -c1-200)"; [ -z "$(hasil | grep 'izin true')" ] && { log "IZIN TIDAK TERSIMPAN LEWAT HALAMAN"; a shell am broadcast -n $P/.UjiTerima --es github $GH --es izin github_pat_boleh0123456789 >/dev/null; }
   a shell input keyevent 3; sleep 1; a shell am start -n $P/.Utama >/dev/null; sleep 2; gulir 20 90 200; gulir 20 90 200; sleep 1; cari "Kirim" 4; foto 11_daftar; ketuk "Kirim"; sleep 3; foto 12_terkirim; isi_daftar "sesudah satu dikirim"
   # 5. dengan izin: langsung ke GitHub, dan tidak hilang walaupun daftar GitHub telat beberapa detik
   a shell input keyevent 3; bicara "ingat:Kirim laporan QC"; sleep 1; segarkan; isi_daftar "baru dibuat, daftar GitHub masih telat"; sleep 9; segarkan; isi_daftar "sesudah GitHub menyusul"; selesai_bicara; sleep 8; bicara "hapus:Kirim laporan QC"; sleep 1; segarkan; isi_daftar "ditutup, daftar GitHub masih telat"; sleep 9; segarkan; isi_daftar "ditutup, GitHub menyusul"; selesai_bicara
@@ -158,4 +159,23 @@ for q in o: print(*q)"; }
   K=$(kotakR | awk '$1!="menu"{w=$4-$2;h=$5-$3;if(w*h>m){m=w*h;b=$0}}END{print b}'); set -- $K; a shell input swipe $(( ($2+$4)/2 )) $(( $3+($5-$3)*6/10 )) $((W*7/10)) $((H*3/10)) 260; sleep 0.5; foto 11_dilempar; sleep 6; foto 12_sesudah
   a shell am start -n $P/.Utama >/dev/null; sleep 3; gulir 20 90 200; gulir 20 90 200; cari "Tambah pengingat" 4; ketuk "Tambah pengingat"; sleep 1.5; cari "Misalnya" 3; foto 13_isian; ketuk "Misalnya"; sleep 1.5; a shell input text "Seminar%sproposal"; sleep 1; foto 14_ketik; a shell input keyevent 4; sleep 1; cari "Simpan di HP ini saja" 4; ketuk "Simpan di HP ini saja"; sleep 3; gulir 25 75; sleep 1.5; foto 15_tersimpan
   a shell input keyevent 3; a shell settings put system user_rotation 1; sleep 14; foto 16_miring; a shell settings put system user_rotation 0; sleep 12; foto 17_tegak; a shell cmd statusbar expand-notifications; sleep 3; foto 18_notifikasi; a shell cmd statusbar collapse; sleep 25; foto 19_akhir; log "layanan: $(a shell dumpsys activity services $P | grep -c 'ServiceRecord.*Layanan')"; tutup; }
+# bening: sentuhan di badan Rona harus sampai ke aplikasi lain, juga waktu dia bergerak dan jendelanya berganti
+skenario_tembus() {
+  siapkan; tampilkan; aplikasi ketik tegak 6; sampai() { a logcat -d -s RonaUji | grep -c SAMPAI; }; tolak() { a logcat -d | grep -c "Dropping untrusted touch"; }
+  sopan() { a shell am broadcast -n $P/.UjiTerima --ez sopan $1 >/dev/null; sleep ${2:-1.5}; }; jen() { a shell dumpsys window windows | tr -d '\r' | python3 -c "
+import re,sys
+o=[]
+for b in re.split(r'\n(?=  Window #)',sys.stdin.read()):
+    m=re.match(r'\s*Window #\d+ Window\{\S+ \S+ Rona (\d)\}',b)
+    if m and 'mHasSurface=true' in b: o.append(m[1]+' alpha='+(re.search(r'alpha=([0-9.]+)',b) or ['','1'])[1]+(' tembus' if 'NOT_TOUCHABLE' in b.split('mAttrs')[1][:900] else ''))
+print('; '.join(o))"; }
+  # ketuk n kali di badannya, sambil menyuruhnya bergerak kalau diminta
+  coba() { local n=$2 s=$(sampai) t=$(tolak) i X; for i in $(seq 1 $n); do [ -n "$3" ] && [ $((i%3)) = 1 ] && a shell am broadcast -a rona.uji --ei suruh $(shuf -n1 -e 1 2 3 4 5 6 10 11 12 13 14 15 16 17 18) >/dev/null; X=$(badan 0 0.9); [ -n "$X" ] && a shell input tap $X; sleep 0.3; done; sleep 0.6; log "$1: sampai ke aplikasi lain $(( $(sampai)-s )) dari $n, ditahan Android $(( $(tolak)-t )) | $(jen)"; }
+  diam 0.5 2; coba "padat (harusnya 0)" 3; diam 0.5 2; sopan true; foto 01_bening; a shell dumpsys input > $O/input_bening.txt; coba "bening, diam" 5; foto 02_bening; coba "bening, bergerak" 24 ya; a shell dumpsys input > $O/input_gerak.txt; foto 03_bening_gerak; sopan false 2.5; diam 0.5 2; coba "padat lagi (harusnya 0)" 3
+  # cara sungguhan: tiga ketukan cepat di aplikasi lain, lalu mengetuk di tempat Rona berdiri
+  diam 0.5 2; s=$(sampai); X=$(badan 0 0.9); a shell "input tap $((W/2)) $((H*30/100)); sleep 0.2; input tap $((W/3)) $((H*32/100)); sleep 0.2; input tap $((W/2)) $((H*34/100)); sleep 0.7; input tap $X"; sleep 0.6; log "tiga ketukan cepat lalu di badannya: sampai $(( $(sampai)-s )) dari 4 | $(jen)"; sleep 4; log "sesudah tenang: $(jen)"
+  # keluar dari halaman Rona sewaktu papan ketiknya terbuka: dia harus padat lagi
+  a shell am start -n $P/.Utama >/dev/null; sleep 4; cari "Tambah pengingat" 4; ketuk "Tambah pengingat"; sleep 1.5; cari "Misalnya" 3; ketuk "Misalnya"; sleep 3; foto 04_mengetik_di_halaman; log "mengetik di halamannya: $(jen)"; a shell input keyevent 3; sleep 5; foto 05_pulang; log "pulang sambil mengetik: $(jen)"; aplikasi ketik tegak 5; diam 0.5 2; coba "padat sesudah pulang (harusnya 0)" 3
+  # pergantian jendela direkam di latar polos, nanti dilihat apakah Rona pernah berkedip
+  diam 0.2 1; (T=60 a shell screenrecord --time-limit 40 --bit-rate 24000000 /sdcard/g.mp4 &); sleep 1.5; for n in 17 5 18 12 3 17 14 6; do a shell am broadcast -a rona.uji --ei suruh $n >/dev/null; sleep 4.5; done; sleep 4; a pull /sdcard/g.mp4 $O/gerak.mp4 >/dev/null 2>&1; log "$(a logcat -d -s RonaUji | grep 'fps |' | tail -1 | cut -c34-300)"; tutup; }
 skenario_$SK

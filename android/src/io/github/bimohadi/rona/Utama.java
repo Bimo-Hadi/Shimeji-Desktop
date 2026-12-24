@@ -49,7 +49,7 @@ public final class Utama extends Activity implements Layanan.Perubahan {
     private TextView status, tombolUtama, statusBaca, tTanggal, tJam, tInfo, bukaFormulir;
     private SeekBar bUkuran;
     private TextView nUkuran;
-    private boolean menunggu, terbuka, menggeser, mengetik;
+    private boolean menunggu, terbuka, menggeser, mengetik, didepan;
     private String judul = "";
     private Calendar kapan;
     private int ulang;
@@ -62,30 +62,34 @@ public final class Utama extends Activity implements Layanan.Perubahan {
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b); s = new Setelan(this); Pengingat.siapkanKanal(this); Pengingat.pasangKerja(this);
         kapan = Calendar.getInstance(); kapan.add(Calendar.HOUR_OF_DAY, 1); kapan.set(Calendar.MINUTE, 0); if (b != null) { judul = b.getString("judul", ""); kapan.setTimeInMillis(b.getLong("kapan", kapan.getTimeInMillis())); ulang = b.getInt("ulang"); terbuka = b.getBoolean("terbuka"); menunggu = b.getBoolean("menunggu"); }
-        if (getIntent().getBooleanExtra(ISI, false)) terbuka = true; susun(); if (b == null) tujuan(getIntent()); if (s.aktif() && Layanan.izin(this) && Layanan.ini == null) Layanan.perintah(this, Layanan.TAMPIL);
+        if (getIntent().getBooleanExtra(ISI, false)) terbuka = true; susun(); getWindow().getDecorView().getViewTreeObserver().addOnGlobalLayoutListener(this::cekKetik); if (b == null) tujuan(getIntent()); if (s.aktif() && Layanan.izin(this) && Layanan.ini == null) Layanan.perintah(this, Layanan.TAMPIL);
     }
     @Override protected void onSaveInstanceState(Bundle b) { super.onSaveInstanceState(b); b.putString("judul", judul); b.putLong("kapan", kapan.getTimeInMillis()); b.putInt("ulang", ulang); b.putBoolean("terbuka", terbuka); b.putBoolean("menunggu", menunggu); }
     @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); setIntent(i); if (i.getBooleanExtra(ISI, false) && !terbuka) bukaForm(true); tujuan(i); }
     /** langsung ke bagian yang diminta dari menu Rona */
     private void tujuan(Intent i) { final View v = i.getBooleanExtra(KE_TANYA, false) ? kTanya : i.getBooleanExtra(ISI, false) ? formulir : null; if (v != null) gulir.postDelayed(() -> gulir.smoothScrollTo(0, Math.max(atas(v) - g.dp(v == kTanya ? 14 : 60), 0)), 120); }
     @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); int y = gulir.getScrollY(); susun(); gulir.post(() -> gulir.scrollTo(0, y)); }
-    @Override protected void onResume() { super.onResume(); Layanan.pendengar.add(this); if (menunggu && Layanan.izin(this)) { menunggu = false; tampilkan(true); } Pengingat.hitung(this, false); Pengingat.segarBilaLama(this, 1); berubah(); }
-    @Override protected void onPause() { mengetik = false; if (Layanan.ini != null) Layanan.ini.sopan(false); Layanan.pendengar.remove(this); super.onPause(); }
+    @Override protected void onResume() { super.onResume(); didepan = true; Layanan.pendengar.add(this); if (menunggu && Layanan.izin(this)) { menunggu = false; tampilkan(true); } Pengingat.hitung(this, false); Pengingat.segarBilaLama(this, 1); berubah(); }
+    @Override protected void onPause() { didepan = mengetik = false; if (Layanan.ini != null) Layanan.ini.sopan(false); Layanan.pendengar.remove(this); super.onPause(); }
 
     private String t(String id, String en) { return s.t(id, en); }
     private int atas(View v) { int y = 0; for (View q = v; q != null && q != gulir; q = (View) q.getParent()) y += q.getTop(); return y; }
 
     // ------------------------------------------------------------------ susunan halaman
     private void susun() {
-        g = new Gaya(this); getWindow().setStatusBarColor(Gaya.LATAR); getWindow().setNavigationBarColor(Gaya.LATAR); getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | (Build.VERSION.SDK_INT >= 27 ? View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR : 0));
+        g = new Gaya(this); getWindow().setStatusBarColor(Gaya.LATAR); getWindow().setNavigationBarColor(Build.VERSION.SDK_INT >= 27 ? Gaya.LATAR : 0xff17345f); getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | (Build.VERSION.SDK_INT >= 27 ? View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR : 0));
         float w = getResources().getConfiguration().screenWidthDp; boolean lebar = w >= 680; gulir = new ScrollView(this); gulir.setBackgroundColor(Gaya.LATAR); gulir.setFillViewport(true); gulir.setFocusableInTouchMode(true);
         LinearLayout luar = g.tegak(); luar.setGravity(Gravity.CENTER_HORIZONTAL); int isi = (int) Math.min(w, lebar ? 1040 : 560); LinearLayout badan = lebar ? new LinearLayout(this) : g.tegak(); int p = g.dp(lebar ? 24 : 16); badan.setPadding(p, g.dp(8), p, g.dp(28)); luar.addView(badan, Gaya.lp(g.dp(isi), -2)); gulir.addView(luar, new ViewGroup.LayoutParams(-1, -2));
         // isi halaman menghindari lubang kamera waktu layarnya miring
-        gulir.setOnApplyWindowInsetsListener((v, i) -> { if (Build.VERSION.SDK_INT >= 28) { android.view.DisplayCutout c = i.getDisplayCutout(); luar.setPadding(c == null ? 0 : Math.max(c.getSafeInsetLeft() - i.getSystemWindowInsetLeft(), 0), 0, c == null ? 0 : Math.max(c.getSafeInsetRight() - i.getSystemWindowInsetRight(), 0), 0); }
-            // selama papan ketiknya terbuka untuk isian di halaman ini, Rona menyingkir jadi bening
-            boolean ketik = Build.VERSION.SDK_INT >= 30 ? i.isVisible(android.view.WindowInsets.Type.ime()) : i.getSystemWindowInsetBottom() > g.dp(160); if (ketik != mengetik) { mengetik = ketik; if (Layanan.ini != null) Layanan.ini.sopan(ketik); } return v.onApplyWindowInsets(i); });
+        if (Build.VERSION.SDK_INT >= 28) gulir.setOnApplyWindowInsetsListener((v, i) -> { android.view.DisplayCutout c = i.getDisplayCutout(); luar.setPadding(c == null ? 0 : Math.max(c.getSafeInsetLeft() - i.getSystemWindowInsetLeft(), 0), 0, c == null ? 0 : Math.max(c.getSafeInsetRight() - i.getSystemWindowInsetRight(), 0), 0); return v.onApplyWindowInsets(i); });
         LinearLayout kiri = g.tegak(), kanan = lebar ? g.tegak() : kiri; if (lebar) { badan.addView(kiri, Gaya.bagi(1)); LinearLayout.LayoutParams q = Gaya.bagi(1); q.leftMargin = g.dp(20); badan.addView(kanan, q); } else badan.addView(kiri, Gaya.lp(-1, -2));
         kepala(kiri); izin(kiri); pengingat(kiri); tanya(kiri); tampilan(kanan); perilaku(kanan); lain(kanan); setContentView(gulir); berubah();
+    }
+
+    /** Selama papan ketiknya terbuka untuk isian di halaman ini, Rona jadi bening dan tidak menghalangi. Dilihat dari jendelanya langsung, karena bagian dalamnya tidak selalu diberi tahu */
+    private void cekKetik() {
+        android.view.WindowInsets i = getWindow().getDecorView().getRootWindowInsets(); if (i == null || g == null) return; boolean k = didepan && (Build.VERSION.SDK_INT >= 30 ? i.isVisible(android.view.WindowInsets.Type.ime()) : i.getSystemWindowInsetBottom() > g.dp(160)) && getCurrentFocus() instanceof EditText;
+        if (k == mengetik) return; mengetik = k; if (Layanan.ini != null) Layanan.ini.sopan(k);
     }
 
     private LinearLayout kartu(LinearLayout induk, String judul) { LinearLayout k = g.tegak(); k.setBackground(g.kotak(Gaya.PUTIH, 24, Gaya.GARIS)); int p = g.dp(18); k.setPadding(p, p, p, p); if (judul != null) { TextView j = g.judul(judul, 20); if (Build.VERSION.SDK_INT >= 28) j.setAccessibilityHeading(true); k.addView(j); } induk.addView(k, g.lp(-1, -2, 14)); return k; }

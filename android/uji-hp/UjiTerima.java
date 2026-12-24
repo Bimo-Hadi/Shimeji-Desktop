@@ -11,6 +11,7 @@ public final class UjiTerima extends BroadcastReceiver {
     @Override public void onReceive(Context c, Intent i) {
         String k = i.getStringExtra("kabar"); Setelan s = new Setelan(c); if (k != null) { String t = new String(Base64.decode(k, Base64.DEFAULT), java.nio.charset.StandardCharsets.UTF_8); s.tulis("kabar", t); s.tulis("etag", ""); s.waktu("kabarWaktu", System.currentTimeMillis()); Pengingat.terbaca = true; Pengingat.hitung(c, false); if (Layanan.ini != null) Layanan.ini.kabarBaru(t); }
         String gh = i.getStringExtra("github"); if (gh != null) { Pengingat.dasar = gh; if (i.hasExtra("izin")) Kunci.simpan(s, Kunci.GITHUB, i.getStringExtra("izin")); Log.i("RonaUji", "github " + gh + " izin " + Kunci.github(s)); return; }
+        if (i.hasExtra("sopan")) { if (Layanan.ini != null) Layanan.ini.sopan(i.getBooleanExtra("sopan", false)); return; }
         if (i.getBooleanExtra("ketik", false)) { if (Layanan.ini != null) Layanan.ini.tanya(true); return; }
         if (i.getBooleanExtra("segar", false)) { Pengingat.segar(c, () -> Log.i("RonaUji", "GitHub dibaca, galat " + Pengingat.galat)); return; }
         if (i.getBooleanExtra("daftar", false)) { StringBuilder b = new StringBuilder("daftar"); for (Pengingat.Isi x : Pengingat.daftar) b.append(" | ").append(x.id).append(' ').append(x.judul).append(' ').append(x.lengkap).append(' ').append(x.ulang).append(x.tertunda ? " tertunda" : "").append(x.lewat ? " lewat" : ""); Log.i("RonaUji", b.toString()); return; }
