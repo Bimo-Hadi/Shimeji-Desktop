@@ -18,6 +18,9 @@ final class Setelan {
     boolean ada(int b) { return (bit() & b) != 0; }
     void ubah(int b, boolean v) { bit(v ? bit() | b : bit() & ~b); }
     boolean inggris() { return ada(INGGRIS); }
+    /** seberapa banyak Rona bergerak sendiri: 0 bebas, 1 sedang, 2 hemat. "Hemat baterai" yang menyala di versi sebelumnya menjadi hemat */
+    int batas() { return p.getInt("batas", ada(HEMAT) ? 2 : 1); }
+    void batas(int v) { p.edit().putInt("batas", v).apply(); }
     /** tinggi Rona dalam dp, 0 = ukuran bawaan */
     int tinggi() { return p.getInt("tinggi", 0); }
     void tinggi(int v) { p.edit().putInt("tinggi", v).apply(); }

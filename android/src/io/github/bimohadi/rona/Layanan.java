@@ -22,6 +22,7 @@ import android.media.MediaMetadata;
 import android.media.MediaPlayer;
 import android.media.session.MediaSession;
 import android.media.session.PlaybackState;
+import android.os.BatteryManager;
 import android.os.Build;
 import android.os.Handler;
 import android.os.IBinder;
@@ -89,10 +90,10 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         kj.setTheme(R.style.Tema); ukur = (WindowManager) kj.getSystemService(WINDOW_SERVICE);
         wm = (WindowManager) d.getSystemService(WINDOW_SERVICE); // Android 12 salah menyusun jendela yang dipasang lewat konteks jendela: menunya berada di bawah Rona
         getSystemService(DisplayManager.class).registerDisplayListener(this, h);
-        terang = new Penerang(); IntentFilter f = new IntentFilter(Intent.ACTION_SCREEN_OFF); f.addAction(Intent.ACTION_SCREEN_ON); f.addAction(Intent.ACTION_USER_PRESENT); f.addAction(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED); f.addAction(Intent.ACTION_TIMEZONE_CHANGED); f.addAction(Intent.ACTION_TIME_CHANGED); registerReceiver(terang, f);
+        terang = new Penerang(); IntentFilter f = new IntentFilter(Intent.ACTION_SCREEN_OFF); f.addAction(Intent.ACTION_SCREEN_ON); f.addAction(Intent.ACTION_USER_PRESENT); f.addAction(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED); for (String a : new String[]{Intent.ACTION_POWER_CONNECTED, Intent.ACTION_POWER_DISCONNECTED, Intent.ACTION_BATTERY_LOW, Intent.ACTION_BATTERY_OKAY}) f.addAction(a); f.addAction(Intent.ACTION_TIMEZONE_CHANGED); f.addAction(Intent.ACTION_TIME_CHANGED); registerReceiver(terang, f);
         Inti.siapkan(getAssets()); zona(); layarMati = !getSystemService(PowerManager.class).isInteractive(); terkunci = getSystemService(KeyguardManager.class).isKeyguardLocked(); if (terkunci) h.postDelayed(cekLagi, 700);
         if (!izin(this)) { sebabGagal = null; h.post(this::stopSelf); return; }
-        if (s.pilih("hantu")) { tembus = true; alfa = kadar(); } siapkanJendela(); p = new Panggung(this); if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) uji(); hemat(); p.mulai(this::atur); intip(); h.postDelayed(rutin, 60000); pantauLagu();
+        if (s.pilih("hantu")) { tembus = true; alfa = kadar(); } siapkanJendela(); p = new Panggung(this); if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) uji(); s.batas(s.batas()); bacaBaterai(); p.mulai(this::atur); intip(); h.postDelayed(rutin, 60000); pantauLagu();
     }
 
     @Override public int onStartCommand(Intent i, int f, int id) {
@@ -154,7 +155,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
             String a = String.valueOf(i.getAction());
             switch (a) {
                 case Intent.ACTION_SCREEN_OFF: case Intent.ACTION_SCREEN_ON: case Intent.ACTION_USER_PRESENT: cekLayar(); break;
-                case PowerManager.ACTION_POWER_SAVE_MODE_CHANGED: hemat(); break;
+                case PowerManager.ACTION_POWER_SAVE_MODE_CHANGED: bacaBaterai(); break;
+                case Intent.ACTION_POWER_CONNECTED: case Intent.ACTION_POWER_DISCONNECTED: case Intent.ACTION_BATTERY_LOW: case Intent.ACTION_BATTERY_OKAY: h.removeCallbacks(baterai); h.postDelayed(baterai, 1200); break;
                 default: zona(); Pengingat.hitung(Layanan.this, false);
             }
             if (Intent.ACTION_USER_PRESENT.equals(a) || Intent.ACTION_SCREEN_ON.equals(a)) Pengingat.segarBilaLama(Layanan.this, 15);
@@ -165,11 +167,24 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private void cekLayar() {
         h.removeCallbacks(cekLagi); layarMati = !getSystemService(PowerManager.class).isInteractive(); terkunci = getSystemService(KeyguardManager.class).isKeyguardLocked(); segarkan(); if (!layarMati && terkunci) h.postDelayed(cekLagi, 700);
     }
-    private void hemat() { if (p != null) p.hemat(getSystemService(PowerManager.class).isPowerSaveMode()); }
+
+    // ------------------------------------------------------------------ batas gerakan dan baterai
+    private int persen = 100, suhu; private volatile int batasKini = -1; private boolean dicas = true, sedikit, panas; private final Runnable baterai = this::bacaBaterai;
+    private void bacaBaterai() {
+        Intent i = registerReceiver(null, new IntentFilter(Intent.ACTION_BATTERY_CHANGED)); if (i != null) { int n = i.getIntExtra(BatteryManager.EXTRA_LEVEL, -1), m = i.getIntExtra(BatteryManager.EXTRA_SCALE, 100); persen = n < 0 || m <= 0 ? 100 : Math.round(n * 100f / m); dicas = i.getIntExtra(BatteryManager.EXTRA_PLUGGED, 0) != 0; suhu = i.getIntExtra(BatteryManager.EXTRA_TEMPERATURE, 0); } // suhunya sepersepuluh derajat
+        sesuaikan(false);
+    }
+    /** Rona bergerak sebanyak yang dipilih Bimo. Kalau baterainya tinggal sedikit, HP-nya panas, atau mode hemat HP menyala, dia ikut berhemat. Baterai tinggal 10%: tidur saja */
+    private void sesuaikan(boolean dipilih) {
+        sedikit = !dicas && persen <= (sedikit ? 22 : 20); panas = suhu >= (panas ? 410 : 430); int mau = s.batas(), t = mau, lalu = batasKini; if (sedikit || panas || getSystemService(PowerManager.class).isPowerSaveMode()) t = Math.max(t, 2); if (!dicas && persen <= 10) t = 3;
+        if (t == lalu && !dipilih) return; batasKini = t; int kabar = dipilih ? t == mau ? 1 : sedikit ? 20 : 0 : lalu < 0 ? 0 : t == 3 ? 10 : sedikit && lalu < 2 ? 20 : lalu == 3 && dicas ? 2 : 0; if (p != null) p.angka("batas", t, kabar, persen);
+    }
+    void batas(int v) { s.batas(v); sesuaikan(true); }
+
     static void zona() { long n = System.currentTimeMillis(); Inti.zona(TimeZone.getDefault().getOffset(n)); }
 
     private final Runnable rutin = new Runnable() { @Override public void run() {
-        h.postDelayed(this, 60000); zona(); if (!izin(Layanan.this)) { stopSelf(); return; } cekLayar(); Pengingat.segarBilaLama(Layanan.this, 15);
+        h.postDelayed(this, 60000); zona(); bacaBaterai(); if (!izin(Layanan.this)) { stopSelf(); return; } cekLayar(); Pengingat.segarBilaLama(Layanan.this, 15);
         // benang gambar macet lama: mulai ulang prosesnya, layanan ini dihidupkan lagi oleh Android
         if (tampil && p != null && siap && System.nanoTime() - p.detak > 25e9) { android.util.Log.e("Rona", "benang gambar macet"); android.os.Process.killProcess(android.os.Process.myPid()); }
     } };
@@ -178,7 +193,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private String atur() {
         try {
             JSONObject o = letak(); boolean tab = Math.min(o.getInt("w"), o.getInt("h")) / o.getDouble("d") >= 600; int bit = s.bit();
-            o.put("en", s.inggris()).put("f", bit).put("tinggi", s.tinggi() > 0 ? s.tinggi() : o.getInt("dasar")).put("x", s.letak()).put("papan", tab ? 230 : 185).put("lahir", 1).put("nama", namanya());
+            o.put("en", s.inggris()).put("f", bit).put("tinggi", s.tinggi() > 0 ? s.tinggi() : o.getInt("dasar")).put("x", s.letak()).put("papan", tab ? 230 : 185).put("lahir", 1).put("batas", Math.max(batasKini, 0)).put("nama", namanya());
             o.put("ss", new JSONArray(o.getDouble("d") >= 2.4 ? "[[1.25,1.25,1,1,1],[1,1,1,1,1],[1,1,1,1,1],[1,1,1,1,1]]" : "[[2,1.5,1.25,1,1],[1.5,1.25,1,1,1],[1.25,1,1,1,1],[1,1,1,1,1]]"));
             o.put("ok", new JSONArray(s.isi("ok", "[]"))).put("lihat", new JSONObject(s.isi("lihat", "{}"))); String k = Pengingat.semua(s); if (!k.isEmpty()) o.put("kabar", k); return o.toString();
         } catch (JSONException e) { throw new IllegalStateException(e); }
@@ -220,7 +235,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     }
     private final java.util.concurrent.ExecutorService pembaca = java.util.concurrent.Executors.newSingleThreadExecutor(r -> { Thread t = new Thread(r, "Kibor"); t.setDaemon(true); return t; }); private boolean dibaca;
     /** ditanyakan di benang lain, jadi kalau sistemnya sedang sibuk, Rona dan sentuhan tidak ikut tertahan */
-    private final Runnable cekKibor = new Runnable() { @Override public void run() { h.removeCallbacks(this); if (!tampil || dibaca || ini != Layanan.this) return; dibaca = true; pembaca.execute(() -> { final int k = bacaKibor(); h.post(() -> { dibaca = false; if (!tampil) return; if (k != kibor) { kibor = k; letakBerubah(); } if (tanyaKibor != null) h.postDelayed(cekKibor, 450); }); }); } };
+    private final Runnable cekKibor = new Runnable() { @Override public void run() { h.removeCallbacks(this); if (!tampil || dibaca || ini != Layanan.this) return; dibaca = true; pembaca.execute(() -> { final int k = bacaKibor(); h.post(() -> { dibaca = false; if (!tampil) return; if (k != kibor) { kibor = k; letakBerubah(); } if (tanyaKibor != null) h.postDelayed(cekKibor, p != null && p.tenang ? 1500 : 450); }); }); } };
 
     private void penuh(boolean v) { if (v == layarPenuh) return; layarPenuh = v; h.removeCallbacks(tunda); h.postDelayed(tunda, v ? 250 : 500); }
     private final Runnable tunda = this::segarkan;
@@ -447,7 +462,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
             case "setel_musik": Gemini.perintah("MUSIK: " + o.optString("musik").trim() + (o.optString("judul").isEmpty() ? o.optInt("menit") > 0 ? " | " + o.optInt("menit") : "" : " | " + o.optString("judul").replaceAll("[|\n]", " ")), j); if (j.musik.isEmpty()) { jawabTugas(q, id, nama, "gagal: musiknya tidak dikenal", ""); return; } Runnable lagu = laguDiminta(j); if (lagu != null) lalu(lagu); jawabTugas(q, id, nama, lagu == null ? "gagal: " + j.teks : "berhasil, mulai sesudah kamu selesai bicara", lagu == null ? "" : s.t("Siap!", "Sure!")); return;
             case "lakukan": Runnable r = tingkah(o.optString("tingkah")); if (r != null) lalu(r); jawabTugas(q, id, nama, r == null ? "gagal: itu tidak ada di daftar yang bisa kamu lakukan" : "berhasil, mulai sesudah kamu selesai bicara", r == null ? "" : s.t("Siap!", "Sure!")); return;
             case "ganti_nama": Gemini.perintah("NAMA: " + o.optString("siapa").trim() + " | " + o.optString("nama"), j); boolean ok = false; for (String[] x : j.nama) ok = Nama.simpan(s, Integer.parseInt(x[0]), x[1]); if (ok) { namaBaru(); kabarkan(); } jawabTugas(q, id, nama, ok ? "berhasil, sekarang namanya " + j.nama.get(0)[1] : "gagal: namanya harus memakai huruf Latin, paling panjang 16 huruf", ok ? s.t("Namanya sudah kuganti.", "The name is changed.") : ""); return;
-            case "simpan_ingatan": final String hal = o.optString("isi"); Obrolan.jalan(() -> { final int k = Ingatan.nyala(s) ? Ingatan.tambah(this, hal) : -1; h.post(() -> { if (k == Ingatan.RAHASIA && lgJ != null) lgJ.rahasia = true; kabarkan(); jawabTugas(q, id, nama, k == Ingatan.BAIK ? "berhasil diingat" : k == Ingatan.SUDAH ? "berhasil: itu memang sudah kamu ingat" : "gagal: " + (k < 0 ? Ingatan.mati(s) : Ingatan.kabar(s, k)), k == Ingatan.BAIK || k == Ingatan.SUDAH ? s.t("Oke, kuingat ya.", "Okay, I will remember.") : k < 0 ? Ingatan.mati(s) : Ingatan.kabar(s, k)); }); }); return;
+            case "simpan_ingatan": final String hal = o.optString("isi"); Obrolan.jalan(() -> { final int k = Ingatan.nyala(s) ? Ingatan.tambah(this, hal) : -1; final long nm = k == Ingatan.BAIK || k == Ingatan.SUDAH ? Ingatan.nomor(this, hal) : 0; h.post(() -> { if (k == Ingatan.RAHASIA && lgJ != null) lgJ.rahasia = true; kabarkan(); jawabTugas(q, id, nama, k == Ingatan.BAIK ? "berhasil diingat, nomornya i" + nm : k == Ingatan.SUDAH ? "berhasil: itu memang sudah kamu ingat, nomornya i" + nm : "gagal: " + (k < 0 ? Ingatan.mati(s) : Ingatan.kabar(s, k)), k == Ingatan.BAIK || k == Ingatan.SUDAH ? s.t("Oke, kuingat ya.", "Okay, I will remember.") : k < 0 ? Ingatan.mati(s) : Ingatan.kabar(s, k)); }); }); return;
             case "hapus_ingatan": final long no = o.optLong("nomor", -1); Obrolan.jalan(() -> { final boolean ya = Ingatan.hapus(this, no); h.post(() -> { kabarkan(); jawabTugas(q, id, nama, ya ? "berhasil dilupakan" : "gagal: nomornya tidak ada di daftar yang kamu ingat", ya ? s.t("Oke, sudah kulupakan.", "Okay, forgotten.") : ""); }); }); return;
             case "cari_obrolan": final String kata = o.optString("kata"); Obrolan.jalan(() -> { final String d = s.pilih("ingatObrolan") ? Obrolan.kutip(Obrolan.buka(this).mirip(kata, System.currentTimeMillis(), 6), s.inggris() ? Locale.ENGLISH : new Locale("id", "ID")) : ""; h.post(() -> jawabTugas(q, id, nama, d.isEmpty() ? "tidak ada obrolan lama yang cocok" : d.trim(), "")); }); return;
             default: jawabTugas(q, id, nama, "gagal: tidak dikenal", ""); }
@@ -524,13 +539,14 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     /** tingkah yang bisa diminta lewat suara atau tulisan, atau null kalau tidak dikenal */
     private Runnable tingkah(String t) {
         final int n; switch (t.trim().toLowerCase(Locale.ROOT)) { case "joget": n = 12; break; case "gerak": n = 1; break; case "jelajah": n = 17; break; case "lab": n = 3; break; case "boneka": n = 11; break; case "husky": n = 13; break; case "bola": n = 16; break; case "camilan": n = 4; break; case "tulang": n = 15; break; case "kacamata": n = 5; break; case "papan": n = 18; break; case "sembunyi": n = 50; break;
-            case "tidur": return () -> { if (!s.ada(Setelan.TIDUR)) suruh(7); }; case "bangun": return () -> { if (s.ada(Setelan.TIDUR)) suruh(7); }; case "transparan": return () -> { if (!hantu()) suruh(95); }; case "padat": return () -> { if (hantu()) suruh(95); }; default: return null; }
+            case "tidur": return () -> { if (!s.ada(Setelan.TIDUR)) suruh(7); }; case "bangun": return () -> { if (s.ada(Setelan.TIDUR)) suruh(7); }; case "transparan": return () -> { if (!hantu()) suruh(95); }; case "padat": return () -> { if (hantu()) suruh(95); }; case "hemat": n = 31; break; case "sedang": n = 32; break; case "bebas": n = 30; break; default: return null; }
         return () -> suruh(n);
     }
     void suruh(int n) {
         if (n == 50) { s.aktif(false); pulang = false; hentikanMusik(); segarkan(); tutupSemua(); return; }
         if (n == 95) { s.pilih("hantu", !hantu()); segarkanHantu(); if (hantu()) jawabRona(s.t("Sekarang aku transparan dan nggak bisa disentuh. Kembalikan lewat notifikasi atau halamanku ya.", "I am see-through and untouchable now. Turn it back in the notification or on my page."), "senang", false); return; }
         if (n == 96) { diamkan(); Obrolan.jalan(() -> { final Gemini.Jawaban j = Luring.jawab(this, s.inggris() ? "what's my schedule" : "jadwalku apa aja", false); h.post(() -> { if (p == null || !tampil || j == null) return; mulaiTanya(); p.angka("tanyaPikir"); sampaikan(j, true); }); }); return; }
+        if (n >= 30 && n < 33) { batas(n == 30 ? 0 : n == 31 ? 2 : 1); return; }
         if (n >= 90 && n < 94) { String q = Musik.NAMA[n - 90]; if (q.equals(lagu())) hentikanMusik(); else if (setelMusik(q, 0) && volume() == 0) jawabRona(s.t("Musiknya sudah kusetel, tapi volume medianya masih nol.", "The music is on, but the media volume is at zero."), "bingung", false); return; }
         if (n == 12 && s.pilih("musikJoget") && lagu().isEmpty() && !laguLain && volume() > 0 && pemusik().putar("joget", 64 * 60000L / 140, true)) return; // 64 ketukan, jadi berhentinya pas di akhir bagian lagunya
         if (n == 80) { tanya(false); return; } if (n == 60) { Utama.bukaIsi(this, true); return; } if (n == 70) { Utama.bukaIsi(this, false); return; }

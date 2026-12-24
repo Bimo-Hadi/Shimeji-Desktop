@@ -84,7 +84,7 @@ public final class Utama extends Activity implements Layanan.Perubahan {
         // isi halaman menghindari lubang kamera waktu layarnya miring
         if (Build.VERSION.SDK_INT >= 28) gulir.setOnApplyWindowInsetsListener((v, i) -> { android.view.DisplayCutout c = i.getDisplayCutout(); luar.setPadding(c == null ? 0 : Math.max(c.getSafeInsetLeft() - i.getSystemWindowInsetLeft(), 0), 0, c == null ? 0 : Math.max(c.getSafeInsetRight() - i.getSystemWindowInsetRight(), 0), 0); return v.onApplyWindowInsets(i); });
         LinearLayout kiri = g.tegak(), kanan = lebar ? g.tegak() : kiri; if (lebar) { badan.addView(kiri, Gaya.bagi(1)); LinearLayout.LayoutParams q = Gaya.bagi(1); q.leftMargin = g.dp(20); badan.addView(kanan, q); } else badan.addView(kiri, Gaya.lp(-1, -2));
-        kepala(kiri); izin(kiri); pengingat(kiri); tanya(kiri); ingatan(kiri); musik(kanan); nama(kanan); tampilan(kanan); perilaku(kanan); lain(kanan); setContentView(gulir); berubah();
+        kepala(kiri); izin(kiri); pengingat(kiri); tanya(kiri); ingatan(kiri); musik(kanan); nama(kanan); tampilan(kanan); gerakan(kanan); perilaku(kanan); lain(kanan); setContentView(gulir); berubah();
     }
 
     /** Selama papan ketiknya terbuka untuk isian di halaman ini, Rona jadi bening dan tidak menghalangi. Dilihat dari jendelanya langsung, karena bagian dalamnya tidak selalu diberi tahu */
@@ -228,6 +228,14 @@ public final class Utama extends Activity implements Layanan.Perubahan {
         LinearLayout q = g.datar(); q.addView(g.teks(t("Tinggi lantai", "Floor height"), 16, Gaya.TINTA), Gaya.bagi(1)); final int tinggiLayar = getResources().getConfiguration().screenHeightDp; TextView n = g.judul(Math.round(s.angkat() * 100f / tinggiLayar) + "%", 15); q.addView(n); k.addView(q, g.lp(-1, -2, 10)); int maks = (int) (getResources().getConfiguration().screenHeightDp * 0.5f); SeekBar a = geser(maks, v -> { n.setText(Math.round(v * 100f / tinggiLayar) + "%"); s.angkat(v); if (Layanan.ini != null) Layanan.ini.lantai(); }); a.setProgress(Math.min(s.angkat(), maks)); a.setContentDescription(t("Tinggi lantai", "Floor height")); k.addView(a, g.lp(-1, -2, 2)); k.addView(g.teks(t("Naikkan kalau Rona menutupi tombol di bawah layar.", "Raise it if Rona covers buttons at the bottom of the screen."), 14, Gaya.TINTA2));
         garis(k); kHantu = g.tegak(); k.addView(kHantu, g.lp(-1, -2, 8)); isiHantu(); garis(k); saklar(k, "Husky", null, !s.ada(Setelan.TANPA_HUSKY), v -> bit(Setelan.TANPA_HUSKY, !v, 14)); saklar(k, t("Boneka mini", "Mini puppet"), null, !s.ada(Setelan.TANPA_BONEKA), v -> bit(Setelan.TANPA_BONEKA, !v, 6)); saklar(k, t("Balon ucapan", "Speech bubbles"), null, !s.ada(Setelan.TANPA_BALON), v -> bit(Setelan.TANPA_BALON, !v, 8));
     }
+    private LinearLayout kBatas; private int batasLalu = -1;
+    /** seberapa banyak Rona bergerak sendiri */
+    private void gerakan(LinearLayout l) { LinearLayout k = kartu(l, t("Gerakan dan baterai", "Movement and battery")); kBatas = g.tegak(); k.addView(kBatas, g.lp(-1, -2, 8)); isiBatas(); }
+    private void isiBatas() {
+        kBatas.removeAllViews(); final int kini = batasLalu = s.batas(); pilihan(kBatas, new String[][]{{"2", t("Hemat", "Saver")}, {"1", t("Sedang", "Balanced")}, {"0", t("Bebas", "Free")}}, 3, String.valueOf(kini), v -> { int n = Integer.parseInt(v); s.batas(n); if (Layanan.ini != null) Layanan.ini.batas(n); isiBatas(); });
+        kBatas.addView(g.teks(kini == 2 ? t("Jarang bergerak dan lebih banyak tidur. Paling awet.", "Moves rarely and sleeps more. Lasts longest.") : kini == 1 ? t("Bergerak sebentar, lalu istirahat. Disentuh atau diajak bicara, mereka langsung aktif lagi.", "Moves for a while, then rests. A touch or a word wakes them right away.") : t("Bergerak terus tanpa istirahat. Baterai lebih cepat habis.", "Always moving, no rest. Uses more battery."), 15, Gaya.TINTA), g.lp(-1, -2, 12));
+        kBatas.addView(g.teks(t("Baterai tinggal 20% atau HP-nya panas: otomatis hemat. Tinggal 10%: mereka tidur sampai HP dicas.", "At 20% battery, or when the phone is hot: Saver by itself. At 10%: they sleep until you charge."), 14, Gaya.TINTA2), g.lp(-1, -2, 6));
+    }
     private LinearLayout kHantu; private boolean hantuLalu;
     /** mode transparan dan kadar beningnya */
     private void isiHantu() {
@@ -241,7 +249,6 @@ public final class Utama extends Activity implements Layanan.Perubahan {
         saklar(k, t("Muncul lagi setelah HP dinyalakan", "Come back after a restart"), null, s.pilih("otomatis"), v -> s.pilih("otomatis", v));
         saklar(k, t("Keluar kalau ada pengingat", "Come out for reminders"), t("Walaupun sedang disembunyikan.", "Even while hidden."), s.pilih("keluar"), v -> s.pilih("keluar", v));
         saklar(k, t("Bunyi pengingat", "Reminder sound"), null, !s.ada(Setelan.TANPA_BUNYI), v -> bit(Setelan.TANPA_BUNYI, !v, 19)); saklar(k, t("Tetap bunyi walau dibisukan", "Ring even when muted"), t("Seperti alarm.", "Like an alarm."), s.pilih("tetapBunyi"), v -> s.pilih("tetapBunyi", v));
-        saklar(k, t("Hemat baterai", "Battery saver"), t("Gerakannya 30 gambar per detik.", "Moves at 30 frames per second."), s.ada(Setelan.HEMAT), v -> { s.ubah(Setelan.HEMAT, v); if (Layanan.ini != null) Layanan.ini.suruh(v ? 31 : 30); });
     }
     private void lain(LinearLayout l) {
         kBaterai = kartu(l, t("Supaya tidak dimatikan HP", "Keep Rona running")); kBaterai.addView(g.teks(t("Beberapa HP menutup aplikasi yang lama berjalan. Izinkan Rona jalan terus supaya pengingat selalu tepat waktu.", "Some phones close apps that run for a long time. Let Rona keep running so reminders stay on time."), 15, Gaya.TINTA2), g.lp(-1, -2, 6)); kBaterai.addView(g.tombol(t("Izinkan jalan terus", "Allow"), false, v -> baterai()), g.lp(-2, -2, 12));
@@ -268,7 +275,7 @@ public final class Utama extends Activity implements Layanan.Perubahan {
         kIzin.setVisibility(izin ? View.GONE : View.VISIBLE); tombolUtama.setText(!izin ? t("Buka pengaturan izin", "Open permission settings") : a ? t("Sembunyikan Rona", "Hide Rona") : t("Tampilkan Rona", "Show Rona"));
         status.setText(gagal != null ? t("Rona gagal dimulai. Buka Info teknis di bawah, lalu salin isinya supaya bisa dicek.", "Rona could not start. Open Technical info below and copy it so it can be checked.") : !izin ? t("Teman kecil yang jalan-jalan di layarmu.", "A little friend who wanders around your screen.") : a ? t("Lagi jalan-jalan di layarmu. Tekan lama badannya untuk menu.", "Wandering around your screen. Press and hold her for the menu.") : t("Sedang sembunyi. Panggil kapan saja.", "Hiding right now. Call her any time."));
         if (!menggeser) { int u = s.tinggi() > 0 ? s.tinggi() : bawaan(); bUkuran.setProgress(dariDp(u)); nUkuran.setText(persen(u)); }
-        if (kHantu != null && hantuLalu != s.pilih("hantu")) isiHantu(); kNotif.setVisibility(bolehNotif() ? View.GONE : View.VISIBLE); kBaterai.setVisibility(getSystemService(PowerManager.class).isIgnoringBatteryOptimizations(getPackageName()) ? View.GONE : View.VISIBLE); isiMusik(); if (!hitungDijadwalkan) { hitungDijadwalkan = true; gulir.postDelayed(hitungan, Math.max(3000 - (android.os.SystemClock.uptimeMillis() - hitungLalu), 0)); } daftar();
+        if (kHantu != null && hantuLalu != s.pilih("hantu")) isiHantu(); if (kBatas != null && batasLalu != s.batas()) isiBatas(); kNotif.setVisibility(bolehNotif() ? View.GONE : View.VISIBLE); kBaterai.setVisibility(getSystemService(PowerManager.class).isIgnoringBatteryOptimizations(getPackageName()) ? View.GONE : View.VISIBLE); isiMusik(); if (!hitungDijadwalkan) { hitungDijadwalkan = true; gulir.postDelayed(hitungan, Math.max(3000 - (android.os.SystemClock.uptimeMillis() - hitungLalu), 0)); } daftar();
     }
     // jumlah obrolan dan rekaman dibaca dari berkas, jadi paling sering tiga detik sekali
     private boolean hitungDijadwalkan; private long hitungLalu = -9000; private final Runnable hitungan = () -> { hitungDijadwalkan = false; hitungLalu = android.os.SystemClock.uptimeMillis(); if (isDestroyed()) return; tulisObrolan(); tulisSiap(); };

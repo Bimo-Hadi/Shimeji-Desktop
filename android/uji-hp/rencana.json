@@ -1,6 +1,6 @@
-[{"nama": "hp12g", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "ingatan"},
-{"nama": "tab13g", "api": 33, "w": 800, "h": 1280, "d": 170, "sk": "ingatan"},
-{"nama": "hp12l", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "langsung"},
-{"nama": "hp12t", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "tanya"},
-{"nama": "hp12s", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "suara"},
-{"nama": "hp12", "api": 31, "w": 1080, "h": 2400, "d": 420, "sk": "dasar"}]
+[{"nama": "hp12b", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "baterai"},
+{"nama": "tab13b", "api": 33, "w": 800, "h": 1280, "d": 170, "sk": "baterai"},
+{"nama": "hp12h", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "halaman"},
+{"nama": "tab13h", "api": 33, "w": 800, "h": 1280, "d": 170, "sk": "halaman"},
+{"nama": "hp12", "api": 31, "w": 1080, "h": 2400, "d": 420, "sk": "dasar"},
+{"nama": "hp12t", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "tanya"}]

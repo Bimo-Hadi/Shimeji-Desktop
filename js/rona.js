@@ -2,6 +2,7 @@
 (function () {
   'use strict';
   const M = R.M, D = R.Dim, C = R.Col;
+  const EKOR = 0.127; // panjang satu ruas ekor Rona
   const BIT = { hair: 1, skirt: 2, tail: 4, coat: 8, doll: 16, floor: 256 };
   R.VIEW = 6.4; // tinggi kotak pandang dalam satuan model
   R.CY = 2.36; // tinggi titik tengah kotak pandang
@@ -46,9 +47,9 @@
       { const U = 28, V = 9, g = this.coat = { U, V, id: [], rest: [] }, a0 = 0.34; for (let j = 0; j < V; j++) for (let i = 0; i < U; i++) { const a = M.lerp(a0, 2 * Math.PI - a0, i / (U - 1)), t = j / (V - 1), r = 0.552 + 0.335 * Math.pow(t, 0.92), y = 0.985 - 0.665 * Math.pow(t, 1.03), f = 0.030 * t * Math.sin(a * 7); const p = [Math.sin(a) * (r + f), y, Math.cos(a) * (r + f) * M.lerp(0.825, 0.92, t)]; g.rest.push(p); g.id.push(ph.add(p, { w: j === 0 ? 0 : 1, k: j === 0 ? 0 : M.lerp(13, 4.2, Math.pow(t, 0.7)), z: 0.30, d: 1.0, g: 0.95, a: 1.5 * t, b: BIT.coat | BIT.floor, s: 0.02, u: 1 })); }
         const at = (i, j) => g.id[j * U + i]; for (let j = 0; j < V; j++) for (let i = 0; i < U; i++) { if (i < U - 1) ph.link(at(i, j), at(i + 1, j), 0.8); if (j) { ph.link(at(i, j - 1), at(i, j), 1); if (i < U - 1) { ph.link(at(i, j - 1), at(i + 1, j), 0.35); ph.link(at(i + 1, j - 1), at(i, j), 0.35); } if (i < U - 2) ph.link(at(i, j), at(i + 2, j), 0.12); } if (j > 1) ph.link(at(i, j - 2), at(i, j), 0.2); } }
       // ekor
-      this.tailN = 14; this.tail = []; for (let i = 0; i < this.tailN; i++) { const t = i / (this.tailN - 1); this.tail.push(ph.add([0, 0.9, -0.4 - t], { w: i < 2 ? 0 : 1, k: M.lerp(24, 10.5, t), z: 0.38, d: 0.6, g: 0.2, a: 0.35, b: i > 2 ? BIT.tail | BIT.floor : 0, s: 0.08 })); if (i) ph.link(this.tail[i - 1], this.tail[i], 0.5, 0.205 * (1 - 0.30 * (i - 1) / 13)); }
+      this.tailN = 14; this.tail = []; for (let i = 0; i < this.tailN; i++) { const t = i / (this.tailN - 1); this.tail.push(ph.add([0, 0.9, -0.4 - t], { w: i < 2 ? 0 : 1, k: M.lerp(24, 10.5, t), z: 0.38, d: 0.6, g: 0.2, a: 0.35, b: i > 2 ? BIT.tail | BIT.floor : 0, s: 0.08 })); if (i) ph.link(this.tail[i - 1], this.tail[i], 0.5, EKOR * (1 - 0.30 * (i - 1) / 13)); }
       // panjang rambut, kain, dan ekor tetap, jadi tidak melar saat dia ditarik atau dilempar
-      for (const l of O.locks) ph.chain(l.ids, l.kind === 'curl' ? 1.02 : 1.03); for (const g of [this.skirt, this.frill, this.coat]) for (let i = 0; i < g.U; i++) { const c = []; for (let j = 0; j < g.V; j++) c.push(g.id[j * g.U + i]); ph.chain(c, 1.05); } ph.chain(this.tail, 1.04);
+      for (const l of O.locks) ph.chain(l.ids, l.kind === 'curl' ? 1.02 : 1.03); for (const g of [this.skirt, this.frill, this.coat]) for (let i = 0; i < g.U; i++) { const c = []; for (let j = 0; j < g.V; j++) c.push(g.id[j * g.U + i]); ph.chain(c, 1.05); } ph.chain(this.tail, 1.04, (n) => EKOR * (1 - 0.30 * (n - 1) / 13)); // panjangnya sama dengan sambungannya. Kalau tidak, keduanya berebut dan ekornya bergetar
       // boneka: kepala, badan, dua tangan, dua kaki, digantung benang
       const dp = [[0, 0.62, 0], [0, 0.30, 0], [-0.24, 0.30, 0.02], [0.24, 0.30, 0.02], [-0.09, 0.05, 0.02], [0.09, 0.05, 0.02]]; this.dollRest = dp; this.doll = dp.map((p, i) => ph.add([1.5 + p[0], p[1], 0.5 + p[2]], { w: i === 0 ? 0.7 : i === 1 ? 0.8 : 1.3, k: [11, 9, 6.5, 6.5, 7, 7][i], z: 0.30, d: 1.2, g: 1, a: 0.5, b: BIT.doll | BIT.floor, s: [0.28, 0.16, 0.05, 0.05, 0.055, 0.055][i] }));
       const d = this.doll; ph.link(d[0], d[1], 1); for (const q of [[1, 2, 0.225], [1, 3, 0.225]]) ph.link(d[q[0]], d[q[1]], 1, q[2], 1); for (const q of [[1, 4], [1, 5]]) ph.link(d[q[0]], d[q[1]], 0.8, 0.265); ph.link(d[4], d[5], 0.5, 0.17); this.dollHF = [ph.link(d[0], d[4], 0.25, 0.575), ph.link(d[0], d[5], 0.25, 0.575)]; ph.link(d[2], d[3], 0.4, 0.20, 2); ph.link(d[0], d[2], 0.6, 0.27, 2); ph.link(d[0], d[3], 0.6, 0.27, 2);
@@ -82,7 +83,7 @@
       // sasaran pegas rambut
       const T = ph.T, H = m.H, B = m.B1; R.K.xform(H, this.hR, this.hI, T); R.K.xform(B, this.cR, this.cI, T);
       // ekor: pangkal ke belakang, naik, lalu menggulung menghadap penonton
-      const tl = q.tail; let p = [0, 0.93, -0.36]; let d = [tl[0] * 0.3, -0.10, -1]; const seg = 0.205; for (let i = 0; i < this.tailN; i++) { const w = M.pt(B, p), k = this.tail[i] * 3; T[k] = w[0]; T[k + 1] = w[1]; T[k + 2] = w[2]; const t = i / (this.tailN - 1); const a = tl[1] + tl[0] * 1.35 * M.smooth(0, 0.5, t); if (i < 5) d = M.norm(M.mix3(d, [tl[0] * 1.6, -0.12 + tl[2] * 0.45 + i * 0.05, -0.42 + i * 0.12], 0.50)); else { const c = Math.sign(tl[0] || 1) * tl[3] * (0.42 + (t - 0.35) * 1.30); const cs = Math.cos(c), sn = Math.sin(c); d = M.norm([d[0] * cs - d[1] * sn, d[0] * sn + d[1] * cs, d[2] * 0.62 + 0.02]); } p = M.mad(p, d, seg * (1 - 0.30 * t)); }
+      const tl = q.tail; let p = [0, 0.93, -0.36]; let d = [tl[0] * 0.3, -0.10, -1]; const seg = EKOR; for (let i = 0; i < this.tailN; i++) { const w = M.pt(B, p), k = this.tail[i] * 3; T[k] = w[0]; T[k + 1] = w[1]; T[k + 2] = w[2]; const t = i / (this.tailN - 1); const a = tl[1] + tl[0] * 1.35 * M.smooth(0, 0.5, t); if (i < 5) d = M.norm(M.mix3(d, [tl[0] * 1.6, -0.12 + tl[2] * 0.45 + i * 0.05, -0.42 + i * 0.12], 0.50)); else { const c = Math.sign(tl[0] || 1) * tl[3] * (0.42 + (t - 0.35) * 1.30); const cs = Math.cos(c), sn = Math.sin(c); d = M.norm([d[0] * cs - d[1] * sn, d[0] * sn + d[1] * cs, d[2] * 0.62 + 0.02]); } p = M.mad(p, d, seg * (1 - 0.30 * t)); }
       // kacamata lab: berputar di poros telinga, dari dahi turun ke mata
       const ms = this.maskS; m.gog = ms.world ? ms.m : M.matMul(H, M.trs([0, ms.y, ms.z], ms.a, 0, 0, ms.s)); m.gogC = M.pt(m.gog, [0, -0.145, 1.10]);
       // alat di tangan: posisi mengikuti telapak, arahnya tegak lurus lantai ditambah kemiringan dari aksi

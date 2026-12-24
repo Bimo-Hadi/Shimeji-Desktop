@@ -17,10 +17,10 @@ final class Panggung implements Choreographer.FrameCallback {
     private Choreographer c;
     private boolean hidup, jalan, dipasang;
     private long lalu, lahir;
-    private int laju = 2, ulang;
+    private int laju = 1, ulang; // digambar tiap berapa irama layar 60 Hz: 1 = 60 gambar per detik, 12 = 5 waktu tertidur
     private double cpu = 4;
     private volatile float hz = 60;
-    private volatile boolean hemat;
+    volatile boolean tenang;
     volatile long detak;
     volatile int gambar;
     private Jaga jaga;
@@ -48,13 +48,16 @@ final class Panggung implements Choreographer.FrameCallback {
     }
 
     /** true = bergerak, false = berhenti menggambar (layar mati, disembunyikan) */
-    void jalan(boolean v) { h.post(() -> { if (jalan == v) return; jalan = v; lalu = 0; pasang(0); }); }
+    void jalan(boolean v) { h.post(() -> { if (jalan == v) return; jalan = v; lalu = 0; laju = 1; tenang = false; pasang(0); }); }
 
     void sembunyi() { h.post(() -> { if (hidup) Inti.panggil("sembunyi"); }); }
     void muncul() { h.post(() -> { if (hidup) Inti.panggil("muncul"); }); }
     void layar(float hz) { this.hz = hz < 30 ? 60 : hz; }
-    void hemat(boolean v) { hemat = v; }
-    void post(Runnable r) { h.post(() -> { if (hidup) r.run(); }); }
+    void post(Runnable r) { h.post(() -> { if (!hidup) return; r.run(); segera(); }); }
+    /** melihat keadaannya saja, tanpa membangunkannya */
+    void lihat(Runnable r) { h.post(() -> { if (hidup) r.run(); }); }
+    /** yang baru diminta langsung terlihat, walaupun Rona sedang jarang digambar */
+    private void segera() { if (laju < 3 || !jalan) return; laju = 1; if (dipasang) { c.removeFrameCallback(this); dipasang = false; } pasang(0); }
     void angka(String fn, double... a) { post(() -> Inti.angka(fn, a)); }
     void teks(String fn, String isi) { post(() -> Inti.teks(fn, Inti.b(isi))); }
 
@@ -70,7 +73,7 @@ final class Panggung implements Choreographer.FrameCallback {
     void jendelaHilang(int i) { final CountDownLatch s = new CountDownLatch(1); h.postAtFrontOfQueue(() -> { try { if (hidup) Inti.jendelaHilang(i); } finally { s.countDown(); } }); try { s.await(600, TimeUnit.MILLISECONDS); } catch (InterruptedException e) { Thread.currentThread().interrupt(); } }
     void jendelaBebas(int i) { h.post(() -> { if (hidup) Inti.jendelaBebas(i); }); }
 
-    private int langkahVsync() { int k = Math.max(Math.round(hz / 60f), 1); int l = laju == 0 ? 4 : laju == 1 || laju == 3 ? 2 : hemat ? 2 : 1; return k * l; }
+    private int langkahVsync() { return Math.max(Math.round(hz / 60f), 1) * laju; }
     private void pasang(long tunda) { if (dipasang || !hidup || !jalan) return; dipasang = true; if (tunda > 0) c.postFrameCallbackDelayed(this, tunda); else c.postFrameCallback(this); }
 
     @Override public void doFrame(long t) {
@@ -79,10 +82,11 @@ final class Panggung implements Choreographer.FrameCallback {
         if (lalu != 0 && t - lalu < (k - 0.5) * p) { pasang(0); return; }
         double langkah = k / hz, nyata = lalu == 0 ? langkah : (t - lalu) / 1e9; lalu = t; detak = System.nanoTime();
         // jarak antar gambar dibulatkan ke irama layar, jadi gerakannya tidak bergetar karena pewaktu yang goyah
-        double dt = Math.min(Math.max(Math.rint(nyata * hz) / hz, 1 / hz), 0.05);
+        double dt = Math.min(Math.max(Math.rint(nyata * hz) / hz, 1 / hz), Math.max(0.05, langkah * 1.3));
         long a = System.nanoTime(); int r = Inti.bingkai(dt, cpu, nyata, langkah); cpu = (System.nanoTime() - a) / 1e6; gambar++;
         if (r < 0) { ulangi(); return; }
-        laju = r; k = langkahVsync(); pasang(k > 2 ? (long) ((k - 1) * p / 1e6) - 5 : 0);
+        // Sampai gambar berikutnya prosesornya boleh tidur, tidak dibangunkan di setiap irama layar
+        laju = Math.min(Math.max(r, 1), 12); tenang = laju > 4; k = langkahVsync(); pasang(k > 1 ? Math.max((long) ((k - 1) * p / 1e6 - (System.nanoTime() - t) / 1e6) - 5, 0) : 0);
     }
 
     // galat berulang: semuanya dimulai lagi di tempat yang sama. Kalau terlalu sering, Rona berhenti dan memberi tahu

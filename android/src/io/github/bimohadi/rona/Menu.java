@@ -38,8 +38,8 @@ final class Menu {
     private static final int TEPI = 10;
     /** tinggi bagian musik. Di menu yang sempit, tulisan Musik ada di atas tombolnya */
     private static int musik(int kolom) { return kolom > 2 ? 54 : 78; }
-    /** lebar menu dengan n tombol sebaris. Di HP, tiga tombol sebaris dirapatkan selebar layarnya, jadi semuanya terlihat tanpa digulir */
-    private int lebar(int n, int maks) { int w = g.dp(n * 128 + 28 + 2 * TEPI); return n == 3 && w > maks && maks >= g.dp(376) ? maks : w; }
+    /** lebar menu dengan n tombol sebaris. Di HP, tiga tombol sebaris (atau enam kalau layarnya miring) dirapatkan selebar layarnya, jadi lebih banyak yang terlihat tanpa digulir */
+    private int lebar(int n, int maks) { int w = g.dp(n * 128 + 28 + 2 * TEPI); return w > maks && (n == 3 && maks >= g.dp(376) || n == 6 && maks >= g.dp(700)) ? maks : w; }
 
     /** aman = bagian layar yang bebas dari bilah sistem, badan = kotak Rona, atau null kalau menu dibuka dari notifikasi */
     @SuppressLint("ClickableViewAccessibility")

@@ -41,6 +41,8 @@ final class Ingatan {
         String t = rapikan(isi); if (inti(t).isEmpty()) return GAGAL; if (rahasia(t)) return RAHASIA; List<Isi> l = semua(c); for (Isi x : l) if (inti(x.teks).equals(inti(t))) return SUDAH; if (l.size() >= MAKS) return PENUH;
         try { ContentValues v = new ContentValues(); v.put("w", System.currentTimeMillis()); v.put("isi", t); Obrolan.buka(c).getWritableDatabase().insertOrThrow("ingatan", null, v); kini = null; return BAIK; } catch (SQLiteException e) { Log.w("Rona", "ingatan tidak tersimpan", e); return GAGAL; }
     }
+    /** nomor sebuah ingatan, atau 0 */
+    static long nomor(Context c, String isi) { String t = inti(rapikan(isi)); for (Isi x : semua(c)) if (inti(x.teks).equals(t)) return x.id; return 0; }
     static synchronized int ubah(Context c, long id, String isi) {
         String t = rapikan(isi); if (inti(t).isEmpty()) return GAGAL; if (rahasia(t)) return RAHASIA; for (Isi x : semua(c)) if (x.id != id && inti(x.teks).equals(inti(t))) return SUDAH;
         try { ContentValues v = new ContentValues(); v.put("w", System.currentTimeMillis()); v.put("isi", t); int n = Obrolan.buka(c).getWritableDatabase().update("ingatan", v, "_id = ?", new String[]{String.valueOf(id)}); kini = null; return n == 1 ? BAIK : GAGAL; } catch (SQLiteException e) { Log.w("Rona", "ingatan tidak tersimpan", e); return GAGAL; }
