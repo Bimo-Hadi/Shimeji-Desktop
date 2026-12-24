@@ -1,0 +1,58 @@
+12-24 19:26:42.023  4268  4268 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:26:42.026  4268  4268 I AndroidRuntime: Using default boot image
+12-24 19:26:42.026  4268  4268 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:26:42.112  4268  4268 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:26:43.847  4268  4268 D AndroidRuntime: Shutting down VM
+12-24 19:26:51.346  4078  4838 I Rona    : frame: InternalError: interrupted
+12-24 19:26:51.346  4078  4838 I Rona    :     at dalamJ (rona.js:2774:221)
+12-24 19:26:51.346  4078  4838 I Rona    :     at tunggu (rona.js:2776:86)
+12-24 19:26:51.346  4078  4838 I Rona    :     at <anonymous> (rona.js:2833:79)
+12-24 19:26:54.377  5301  5318 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 19:27:08.951  5767  5786 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 19:29:15.519  4078  4120 I Rona    : GitHub belum terbaca: java.net.UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
+12-24 19:29:18.336  7087  7087 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:29:18.341  7087  7087 I AndroidRuntime: Using default boot image
+12-24 19:29:18.341  7087  7087 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:29:18.428  7087  7087 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:29:20.003  7087  7087 D AndroidRuntime: Shutting down VM
+12-24 19:29:21.050  7122  7122 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:29:21.055  7122  7122 I AndroidRuntime: Using default boot image
+12-24 19:29:21.055  7122  7122 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:29:21.147  7122  7122 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:29:22.284  7122  7122 D AndroidRuntime: Shutting down VM
+12-24 19:29:26.420  7155  7155 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:29:26.426  7155  7155 I AndroidRuntime: Using default boot image
+12-24 19:29:26.426  7155  7155 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:29:26.570  7155  7155 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:29:27.662  7155  7155 D AndroidRuntime: Shutting down VM
+12-24 19:29:28.648  7175  7175 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:29:28.651  7175  7175 I AndroidRuntime: Using default boot image
+12-24 19:29:28.651  7175  7175 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:29:28.756  7175  7175 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:29:29.813  7175  7175 D AndroidRuntime: Shutting down VM
+12-24 19:29:34.018  7200  7200 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:29:34.024  7200  7200 I AndroidRuntime: Using default boot image
+12-24 19:29:34.024  7200  7200 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:29:34.114  7200  7200 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:29:35.206  7200  7200 D AndroidRuntime: Shutting down VM
+12-24 19:29:36.248  7221  7221 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:29:36.250  7221  7221 I AndroidRuntime: Using default boot image
+12-24 19:29:36.250  7221  7221 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:29:36.366  7221  7221 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:29:37.485  7221  7221 D AndroidRuntime: Shutting down VM
+12-24 19:29:41.561  7249  7249 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:29:41.563  7249  7249 I AndroidRuntime: Using default boot image
+12-24 19:29:41.563  7249  7249 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:29:41.628  7249  7249 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:29:42.773  7249  7249 D AndroidRuntime: Shutting down VM
+12-24 19:31:11.411  4078  4120 I Rona    : GitHub belum terbaca: java.net.UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
+12-24 19:31:33.369  7670  7670 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:31:33.375  7670  7670 I AndroidRuntime: Using default boot image
+12-24 19:31:33.375  7670  7670 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:31:33.463  7670  7670 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:31:35.812  7670  7670 D AndroidRuntime: Shutting down VM
+12-24 19:31:40.880  7721  7721 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 19:31:40.883  7721  7721 I AndroidRuntime: Using default boot image
+12-24 19:31:40.884  7721  7721 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:31:40.998  7721  7721 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 19:31:42.228  7721  7721 D AndroidRuntime: Shutting down VM

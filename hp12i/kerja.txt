@@ -1,0 +1,17 @@
+  JOB #u0a145/7: c54bbfd io.github.bimohadi.rona/.Kerja
+    u0a145 tag=*job*/io.github.bimohadi.rona/.Kerja
+    Source: uid=u0a145 user=0 pkg=io.github.bimohadi.rona
+    JobInfo:
+      Service: io.github.bimohadi.rona/.Kerja
+      PERIODIC: interval=+30m0s0ms flex=+30m0s0ms
+      PERSISTED
+      Requires: charging=false batteryNotLow=false deviceIdle=false
+      Network type: NetworkRequest [ NONE id=0, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&VALIDATED&NOT_VCN_MANAGED Uid: 10145] ]
+      Backoff: policy=1 initial=+30s0ms
+      Has early constraint
+      Has late constraint
+    Required constraints: TIMING_DELAY DEADLINE CONNECTIVITY [0xd0000000]
+    Dynamic constraints:
+    Satisfied constraints: CONNECTIVITY DEVICE_NOT_DOZING BACKGROUND_NOT_RESTRICTED WITHIN_QUOTA [0x13400000]
+    Unsatisfied constraints: TIMING_DELAY DEADLINE [0xc0000000]
+    Constraint history:

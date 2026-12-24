@@ -1,0 +1,21 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+  package: io.github.bimohadi.rona
+    Historical Process Exit for uid=10145
+        ApplicationExitInfo #0:
+          timestamp=2026-12-24 19:32:53.527
+          pid=1470
+          realUid=10145
+          packageUid=10145
+          definingUid=10145
+          user=0
+          process=io.github.bimohadi.rona
+          reason=13 (OTHER KILLS BY SYSTEM)
+          subreason=3 (TOO MANY EMPTY PROCS)
+          status=0
+          importance=400
+          pss=15MB
+          rss=103MB
+          description=empty #17
+          state=empty
+          trace=null

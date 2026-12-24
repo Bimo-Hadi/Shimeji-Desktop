@@ -1,0 +1,94 @@
+12-24 19:32:28.912   339   339 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-24 19:32:28.919   422   431 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:32:28.919   339   339 I AndroidRuntime: Using default boot image
+12-24 19:32:28.919   339   339 I AndroidRuntime: Leaving lock profiling enabled
+12-24 19:32:28.919   422   431 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:32:28.921   422   431 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:32:34.311   744   744 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 19:32:36.079   444   460 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:32:36.080   444   460 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:32:36.081   444   460 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:32:36.197  1111  1173 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:32:36.201  1111  1173 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:32:36.215  1111  1173 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:32:36.671   706   884 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:32:36.674   706   884 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:32:36.675   706   884 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:32:46.765   539   646 D UntrustedWifiNetworkFactory: Registering NetworkFactory
+12-24 19:32:46.766   539   654 D ConnectivityService: Got NetworkProvider Messenger for UntrustedWifiNetworkFactory
+12-24 19:32:46.805   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=27, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.805   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=34, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1001 RequestorUid: 1001 RequestorPkg: com.android.phone] ]
+12-24 19:32:46.805   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=25, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.805   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.805   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=29, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1073 RequestorUid: 1073 RequestorPkg: com.google.android.networkstack] ]
+12-24 19:32:46.805   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=15, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10145 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.806   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.806   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=19, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.806   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10116 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.806   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.android.systemui] ]
+12-24 19:32:46.806   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=23, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.806   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=7, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:46.806   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.android.systemui] ]
+12-24 19:32:47.658   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=44, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:47.909  1143  1480 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:32:47.910  1143  1480 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:32:47.917  1143  1480 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:32:48.905   539   554 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:32:48.906   539   554 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:32:48.911   539   554 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:32:49.738   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=46, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-24 19:32:50.138  1603  1840 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:32:50.139  1603  1840 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:32:50.141  1603  1840 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:32:50.569   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=48, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:32:50.628   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:32:51.280   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=52, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10114 RequestorUid: 10114 RequestorPkg: com.google.android.inputmethod.latin] ]
+12-24 19:32:51.280   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=55, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:32:51.295   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=58, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:51.582   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=60, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10097 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:52.618   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:52.620   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:32:52.698   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=66, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:32:52.699   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=68, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:32:52.758   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=71, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-24 19:32:52.911   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:32:52.911   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 19:32:53.060   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=78, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:53.171   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=80, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-24 19:32:53.177   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=82, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10098 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:53.329   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=85, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10091 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:54.089   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=87, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:32:54.252   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=89, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 19:32:54.260  2749  2785 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:32:54.266  2749  2785 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:32:54.269  2749  2785 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:32:54.350   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=92, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.maps] ]
+12-24 19:32:54.439  2828  2845 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 19:32:54.911   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=95, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.photos] ]
+12-24 19:33:02.565   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=97, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:33:03.523   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=99, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10119 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:33:03.610   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:33:03.697   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:33:03.753   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:33:03.768   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-24 19:33:04.231  2858  3584 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:33:04.250  2858  3584 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:33:04.252  2858  3584 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:33:05.278  3637  3671 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:33:05.279  3637  3671 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:33:05.299  3637  3671 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:33:05.569   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=110, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.maps] ]
+12-24 19:33:05.631   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10108 RequestorUid: 1000 RequestorPkg: android] ]
+12-24 19:33:05.791  2858  3584 I RonaUji : GERAK datang
+12-24 19:33:07.433   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:33:07.497   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:33:07.717   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-24 19:33:08.326  1659  3588 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:33:08.379  1659  3588 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:33:08.387  1659  3588 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:33:08.463   539   646 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-24 19:33:09.946  3951  4094 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-24 19:33:09.951  3951  4094 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-24 19:33:09.953  3951  4094 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-24 19:33:27.534  2858  2858 I RonaUji : simpanan ok=["1@1798189200000@besok","1@1798140660000"] lihat={"2@1798140660000":{"n":0,"at":1798141303190},"1@1798140660000":{"n":1,"at":1798140960006}} alarm=495 aktif=true layanan=true
+12-24 19:33:30.513  2858  3584 I RonaUji : GERAK ngobrol
