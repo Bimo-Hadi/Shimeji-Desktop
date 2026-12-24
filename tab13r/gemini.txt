@@ -1,0 +1,8 @@
+--- mode pendek Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 5730 byte | giliran 1, pikir {'thinkingLevel': 'low'}, petunjuk 5511 huruf, pengingat 0 baris, ingatan [], tulisan 'apa itu ELISA'
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode pendek Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 23036 byte | giliran 3, pikir {'thinkingLevel': 'low'}, petunjuk 5814 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+POST gemini-3.8-flash generateContent 23295 byte | giliran 5, pikir {'thinkingLevel': 'low'}, petunjuk 5814 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
