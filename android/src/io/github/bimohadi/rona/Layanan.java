@@ -159,7 +159,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         try {
             JSONObject o = letak(); boolean tab = Math.min(o.getInt("w"), o.getInt("h")) / o.getDouble("d") >= 600; int bit = s.bit();
             o.put("en", s.inggris()).put("f", bit).put("tinggi", s.tinggi() > 0 ? s.tinggi() : o.getInt("dasar")).put("x", s.letak()).put("papan", tab ? 230 : 185).put("lahir", 1);
-            o.put("ss", new JSONArray(o.getDouble("d") >= 2.4 ? "[[1.5,1.25,1,1,1],[1.25,1,1,1,1],[1,1,1,1,1],[1,1,1,1,1]]" : "[[2,1.5,1.25,1,1],[1.5,1.25,1,1,1],[1.25,1,1,1,1],[1,1,1,1,1]]"));
+            o.put("ss", new JSONArray(o.getDouble("d") >= 2.4 ? "[[1.25,1.25,1,1,1],[1,1,1,1,1],[1,1,1,1,1],[1,1,1,1,1]]" : "[[2,1.5,1.25,1,1],[1.5,1.25,1,1,1],[1.25,1,1,1,1],[1,1,1,1,1]]"));
             o.put("ok", new JSONArray(s.isi("ok", "[]"))).put("lihat", new JSONObject(s.isi("lihat", "{}"))); String k = s.isi("kabar", ""); if (!k.isEmpty()) o.put("kabar", k); return o.toString();
         } catch (JSONException e) { throw new IllegalStateException(e); }
     }
