@@ -1,0 +1,55 @@
+Success
+Success
+[23:05:28] ketuk 'Tampilkan Rona' di 539 1053
+[23:07:37] padat (harusnya 0): sampai ke aplikasi lain 0 dari 3, ditahan Android 0 | 1 alpha=1.0; 0 alpha=1.0
+[23:07:50] foto 01_notifikasi
+[23:07:50] notifikasi 'Transparan' di 439 1687
+[23:07:57] foto 03_transparan
+[23:08:08] transparan, diam: sampai ke aplikasi lain 6 dari 6, ditahan Android 0 | 2 alpha=0.4 tembus
+[23:08:49] transparan, bergerak: sampai ke aplikasi lain 24 dari 24, ditahan Android 0 | 3 alpha=0.4 tembus; 1 alpha=0.4 tembus
+[23:08:49] foto 04_bergerak
+[23:08:57] ditarik: dari 206,855 ke 206,855 (harusnya tetap)
+[23:09:01] ditekan lama: menu 0 (harusnya 0)
+[23:09:11] notifikasi 'Menu' di 225 1738
+[23:09:16] foto 05_menu
+[23:09:16] menu: menu alpha=1.0; 3 alpha=0.4 tembus; 0 alpha=0.4 tembus
+[23:09:18] tekan 'Perbesar': letak 953 1770 Perbesar
+[23:09:21] tekan 'Perbesar': letak 953 1770 Perbesar
+[23:09:24] ukuran 100% -> 139%
+[23:09:25] tekan 'Gerakan acak': letak 220 789 Gerakan acak
+[23:09:28] sesudah menu: 2 alpha=0.4 tembus; 1 alpha=0.4 tembus; 0 alpha=0.4 tembus
+[23:09:39] sesudah menu: sampai ke aplikasi lain 5 dari 5, ditahan Android 0 | 2 alpha=0.4 tembus; 0 alpha=0.4 tembus
+[23:10:04] 12-24 23:10:02.241  3370  3370 I RonaUji : simpanan ok=[] lihat={} alarm=-1798153802 aktif=true layanan=true
+[23:11:10] foto 06_pengingat
+[23:11:13] papan: ingat,1, notifikasi pengingat 1
+[23:11:24] waktu papan pengingat: sampai ke aplikasi lain 5 dari 5, ditahan Android 0 | 4 alpha=0.4 tembus; 0 alpha=0.4 tembus
+[23:11:37] foto 07_sesudah_pengingat
+[23:13:18] foto 08_halaman
+[23:13:24] foto 09_paling_jelas
+[23:14:14] paling jelas, bergerak: sampai ke aplikasi lain 24 dari 24, ditahan Android 0 | 2 alpha=0.55 tembus; 1 alpha=0.55 tembus
+[23:14:15] foto 10_jelas
+[23:14:34] foto 11_samar
+[23:14:45] paling samar: sampai ke aplikasi lain 5 dari 5, ditahan Android 0 | 2 alpha=0.15 tembus; 0 alpha=0.15 tembus
+[23:14:55] foto 12_miring
+[23:14:55] miring: 1 alpha=0.15 tembus
+[23:15:28] sesudah layar mati: sampai ke aplikasi lain 5 dari 5, ditahan Android 0 | 3 alpha=0.15 tembus; 0 alpha=0.15 tembus
+[23:15:31] 12-24 23:15:30.301  3370  3370 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[23:15:37] foto 13_menjawab
+[23:15:49] waktu menjawab: sampai ke aplikasi lain 4 dari 4, ditahan Android 0 | 3 alpha=0.15 tembus; 1 alpha=0.15 tembus
+[23:16:07] foto 14_notifikasi
+[23:16:07] notifikasi 'Bisa disentuh' di 456 2074
+[23:16:15] foto 15_padat
+[23:16:23] padat lagi (harusnya 0): sampai ke aplikasi lain 0 dari 3, ditahan Android 0 | 3 alpha=1.0; 1 alpha=1.0
+[23:16:31] foto 16_menu_lagi
+[23:16:31] ditekan lama: menu 1 (harusnya 1)
+[23:16:37] asisten: io.github.bimohadi.rona/.Panggil peran: Unknown command: get-role-holders
+[23:17:05] TIDAK TERCAPAI: dengar
+[23:17:06] foto 17_asisten
+[23:17:09] foto 18_asisten_jawab
+[23:17:10] asisten: balon Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[23:17:37] foto 19_asisten_waktu_sembunyi
+[23:18:01] foto 20_jawab
+[23:19:04] tidak ketemu: asisten HP ini
+[23:19:05] foto 21_halaman_asisten
+[23:19:10] pulih sendiri: pulih 1
+[23:19:10] selesai, galat: 0, tersangka: 
