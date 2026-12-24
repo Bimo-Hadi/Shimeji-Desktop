@@ -104,7 +104,7 @@ final class Pengingat {
         Layanan l = Layanan.ini; if (l != null && l.kelihatan()) { double t = now + 5 * 60000; return next == 0 || t < next ? t : next; }
         NotificationManager n = c.getSystemService(NotificationManager.class);
         for (int i = 0; i < Math.min(due.length(), 5); i++) { JSONObject d = due.getJSONObject(i); String k = d.getString("k"); int kali = seen.optJSONObject(k) == null ? 0 : seen.getJSONObject(k).optInt("n"); n.notify(k, 2, notif(c, s, d, k)); double at = now + 5 * 60000; seen.put(k, new JSONObject().put("n", kali + 1).put("at", at)); if (kali < 2 && (next == 0 || at < next)) next = at; }
-        s.isi("lihat", rapikan(seen, now).toString()); utama.post(() -> { if (new Setelan(c).pilih("keluar") && Layanan.izin(c)) Layanan.perintah(c, Layanan.INGAT); }); return next;
+        s.tulis("lihat", rapikan(seen, now).toString()); utama.post(() -> { if (new Setelan(c).pilih("keluar") && Layanan.izin(c)) Layanan.perintah(c, Layanan.INGAT); }); return next;
     }
 
     private static Notification notif(Context c, Setelan s, JSONObject d, String k) throws JSONException {

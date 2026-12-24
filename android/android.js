@@ -101,23 +101,27 @@
 
   globalThis.mulai = function (txt) {
     const o = JSON.parse(txt); if (o.en) R.LANG = 'en'; letak(o); waktu(); R.QUAL.forEach((q, i) => { if (i <= R.HD) q.ss = o.ss[i]; });
-    r = new R.Rona(gl, 640, 640); fc = N.c2new(R.Face.W, R.Face.H); gov = new R.Gov(!!N.soft()); if (o.uji) { gov.lv = 0; gov.lite = 0; gov.soft = false; gov.push = () => false; } b = new R.Brain(r, host); globalThis.brain = b; b.baseH = o.dasar; b.papanMin = o.papan; b.cur.x = (st.l + st.r) / 2; b.cur.y = st.floor / 2;
+    r = new R.Rona(gl, 640, 640); fc = N.c2new(R.Face.W, R.Face.H); gov = new R.Gov(!!N.soft()); globalThis.penjaga = gov; if (o.uji) { gov.lv = 0; gov.lite = 0; gov.soft = false; gov.push = () => false; } b = new R.Brain(r, host); globalThis.brain = b; b.baseH = o.dasar; b.papanMin = o.papan; b.cur.x = (st.l + st.r) / 2; b.cur.y = st.floor / 2;
     b.limits = function () { return [16 / this.baseH, max((L.b - angkat - L.t) / D / 1.066 / this.baseH, 0.3)]; }; b.resize((o.tinggi || o.dasar) / b.baseH); b.sizeT = 0; b.bubble = null; b.scaleT.snap(b.scale); b.u = b.baseH / 4.1 * b.scale; st.floor = lantai(b.u); b.y = b.py = st.floor;
     if (o.x >= 0 && o.x <= 1) b.x = b.px = M.clamp(st.l + o.x * (st.r - st.l), st.l + b.u, st.r - b.u); const f = o.f || 0; if (f & 1) b.mask = 1; if (f & 2) b.noDoll = true; if (f & 4) b.pinSleep = true; if (f & 8) st.quiet = true; if (f & 32) gov.eco = 1; if (f & 64) b.dog.on = false; if (f & 128) mute = true;
     if (o.ok) for (const k of o.ok) R.Ingat.ok[k] = 1; if (o.lihat) Object.assign(R.Ingat.seen, o.lihat); if (o.kabar) b.kabar(o.kabar); if (o.lagi) { b.bubble = null; b.fx = []; b.setAct('regang', { react: 1 }); }
     siapkanKode(); return 'ok';
   };
   // layar berputar, bilah navigasi berubah, atau lantainya digeser
-  globalThis.atur = function (txt) { const o = JSON.parse(txt), putar = o.w !== L.w || o.h !== L.h, k = (b.x - st.l) / max(st.r - st.l, 1); letak(o); if (o.dasar && o.dasar !== b.baseH) { b.scale *= b.baseH / o.dasar; b.baseH = o.dasar; b.scaleT.snap(b.scale); } if (putar) { bersih(); b.letAll(); b.resize(b.scale); b.bubble = null; b.x = b.px = M.clamp(st.l + k * (st.r - st.l), st.l + b.u, st.r - b.u); b.y = b.py = st.floor; b.mode = 'floor'; b.vx = b.vy = 0; b.clipY = undefined; b.sp.roll.snap(0); b.queue = []; b.fx = []; b.setGround(); b.dogFix(); b.setAct('lambai', { react: 1 }); } return ''; };
+  // Lantainya naik atau turun jauh (papan ketik muncul, bilah bawah berubah): Rona dan huskynya melompat ke lantai yang baru, tidak tiba-tiba ada di sana
+  const lompatLantai = (y0) => { const y1 = st.floor, D0 = b.dog; if (abs(y0 - y1) < b.u * 0.35) return;
+    if (b.mode === 'floor' && !b.drag && b.act.n !== 'ingat') { b.y = y0; b.vy = -Math.sqrt(4600 * (max(y0 - y1, 0) + max(0.55 * b.u, 46))); b.vx = 0; b.mode = 'air'; b.glide = false; b.ground = null; b.spin = 0; b.nice = 0; b.passP = undefined; b.sp.sq.v += 4; b.sp.hop.snap(0); b.puff('dust', 4, 0, 0.1, { vy: 0.3 }); b.setAct('udara', { react: 1 }); }
+    if (D0 && D0.on && D0.mode === 'floor') { D0.y = y0; b.dogJump(D0.x, y1); } };
+  globalThis.atur = function (txt) { const o = JSON.parse(txt), putar = o.w !== L.w || o.h !== L.h, k = (b.x - st.l) / max(st.r - st.l, 1), y0 = st.floor; letak(o); if (!putar) lompatLantai(y0); if (o.dasar && o.dasar !== b.baseH) { b.scale *= b.baseH / o.dasar; b.baseH = o.dasar; b.scaleT.snap(b.scale); } if (putar) { bersih(); b.letAll(); b.resize(b.scale); b.bubble = null; b.x = b.px = M.clamp(st.l + k * (st.r - st.l), st.l + b.u, st.r - b.u); b.y = b.py = st.floor; b.mode = 'floor'; b.vx = b.vy = 0; b.clipY = undefined; b.sp.roll.snap(0); b.queue = []; b.fx = []; b.setGround(); b.dogFix(); b.setAct('lambai', { react: 1 }); } return ''; };
 
   // ------------------------------------------------------------ satu gambar
-  let laju = 2, tepi = 0;
+  let laju = 2, tepi = 0, badan = null, diamMenu = 0;
   globalThis.frame = function (dt, cpu, real, step) {
     waktu(); st.floor = lantai(b.u); if (b.act.n !== 'tidur') gov.push(cpu, NaN, real * 1000, step * 1000); b.sub = gov.sub; r.E.shSize(gov.sh);
     jariTick(dt); const t0 = N.now(); if (rem < 1) catat.lambat++; b.step(dt * rem); rem = 1; W0.vT = B0.v; W1.vT = B1.v; const t1 = N.now(); for (let i = 0; i < NJ; i++) if (J[i] === 2 && N.siap(i) === 0) J[i] = 0;
     const u = b.u * D, X = b.x * D, Y = b.y * D, ax = Math.round(X), ay = Math.round(Y); r.spu = u; r.prep();
     // Rona dan bonekanya, lalu husky
-    const adaH = r.show.dog > 0.01 && !!r.mats.gH; r.dogExtent = null; const e = r.extent(); delete r.dogExtent; const T0 = kotakPas(e, X, Y); let eh = null, T1 = null; if (adaH) { eh = batasHusky(); if (eh) T1 = kotakPas(eh, X, Y); } B0.gerak(b.x, b.y, T0, dt); if (T1) B1.gerak(b.dog.x, b.dog.y, T1, dt); else B1.lupa();
+    const adaH = r.show.dog > 0.01 && !!r.mats.gH; r.dogExtent = null; const e = r.extent(); delete r.dogExtent; const T0 = badan = kotakPas(e, X, Y); let eh = null, T1 = null; if (adaH) { eh = batasHusky(); if (eh) T1 = kotakPas(eh, X, Y); } B0.gerak(b.x, b.y, T0, dt); if (T1) B1.gerak(b.dog.x, b.dog.y, T1, dt); else B1.lupa();
     const g0 = T1 ? jarak(T0, T1) / D : 0; if (pisah !== 0) satu = false; else if (!T1) satu = true; else if (satu ? g0 > 22 : g0 < 9) satu = !satu;
     let K0; if (satu && T1) { const q = [min(e[0], eh[0]), min(e[1], eh[1]), max(e[2], eh[2]), max(e[3], eh[3])]; K0 = kotakIsi(A0, q, X, Y, ax, ay, dt); } else K0 = kotakIsi(A0, e, X, Y, ax, ay, dt);
     // wajah dan tulisan papan
@@ -189,6 +193,9 @@
   globalThis.tinggi = function () { return b.scale * b.baseH; };
   globalThis.ukuran = function (dp) { b.resize(dp / b.baseH); kabarkan(); return Math.round(b.scale * b.baseH); };
   // dia kelihatan menutupi sesuatu yang mau disentuh: minggir
+  globalThis.kotak = function () { return (badan || [0, 0, 0, 0]).map(Math.round).join(); };
+  // selama menunya terbuka dia menunggu di tempat
+  globalThis.menunya = function (v) { if (v && free() && b.act.n !== 'ingat' && b.act.n !== 'tidur') { const q = b.bubble; b.queue = []; b.setAct('diam', { react: 1 }); b.act.dur = 60; b.act.s = 0; if (b.bubble !== q) b.bubble = null; diamMenu = 1; } else if (!v && diamMenu) { diamMenu = 0; if (b.act.n === 'diam') b.act.dur = min(b.act.dur, b.act.t + 0.4); } return 0; };
   globalThis.minggir = function (px) { if (!free() || b.act.n === 'ingat' || b.press) return 0; const x = px / D, k = b.x >= x ? 1 : -1, u = b.u, to = b.x + k * u * 2.4, s = to < st.r - u && to > st.l + u ? to : b.x - k * u * 3.4; b.pinSleep = false; b.queue = []; b.setAct('jalan', { to: M.clamp(s, st.l + u, st.r - u), run: 1, react: 1 }); return 1; };
   const flags = () => (b.mask > 0.5 ? 1 : 0) | (b.noDoll ? 2 : 0) | (b.pinSleep ? 4 : 0) | (st.quiet ? 8 : 0) | (R.LANG === 'en' ? 16 : 0) | (gov.eco ? 32 : 0) | (b.dog.on ? 0 : 64) | (mute ? 128 : 0);
   let dulu = ''; const kabarkan = () => { const sc = b.act.n === 'ingat' && b.act.o !== null && b.act.o !== undefined ? b.act.o : b.scale, s = JSON.stringify({ f: flags(), h: Math.round(sc * b.baseH), x: Math.round((b.x - st.l) / max(st.r - st.l, 1) * 50) / 50, lihat: R.Ingat.seen }); if (s !== dulu) { dulu = s; N.kabari('keadaan', s); } };

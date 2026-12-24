@@ -1,0 +1,2 @@
+        <activity android:name=".UjiLayar" android:exported="true" android:launchMode="singleTask" android:taskAffinity="rona.uji" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation"/>
+        <receiver android:name=".UjiTerima" android:exported="true"/>

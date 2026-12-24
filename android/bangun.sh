@@ -16,7 +16,12 @@ for a in $ABI; do
 done; wait; ls -la bangunan/isi/lib/*/
 "$BT/aapt2" compile --dir res -o bangunan/res.zip
 # $1 = nama, $2 = sumber tambahan, sisanya = pilihan aapt2
-rangkai() { local n=$1 x=$2; shift 2; rm -rf bangunan/$n; mkdir -p bangunan/$n/{kelas,gen}; "$BT/aapt2" link -o bangunan/$n/dasar.apk -I "$PF/android.jar" --manifest AndroidManifest.xml --java bangunan/$n/gen -A rakit bangunan/res.zip --auto-add-overlay "$@"
+rangkai() { local n=$1 x=$2; shift 2; rm -rf bangunan/$n; mkdir -p bangunan/$n/{kelas,gen}; cp AndroidManifest.xml bangunan/$n/; if [ -n "$x" ] && [ -f "$x/manifes.xml" ]; then python3 - bangunan/$n/AndroidManifest.xml "$x/manifes.xml" <<'PY'
+import sys
+s=open('AndroidManifest.xml',encoding='utf-8').read(); open(sys.argv[1],'w',encoding='utf-8').write(s.replace('</application>',open(sys.argv[2],encoding='utf-8').read()+'    </application>'))
+PY
+fi
+  "$BT/aapt2" link -o bangunan/$n/dasar.apk -I "$PF/android.jar" --manifest bangunan/$n/AndroidManifest.xml --java bangunan/$n/gen -A rakit bangunan/res.zip --auto-add-overlay "$@"
   javac -nowarn -encoding UTF-8 -source 8 -target 8 -bootclasspath "$PF/android.jar" -classpath "$BT/core-lambda-stubs.jar" -Xlint:-options -d bangunan/$n/kelas $(find bangunan/$n/gen src $x -name '*.java')
   "$BT/d8" --release --min-api 26 --lib "$PF/android.jar" --output bangunan/$n $(find bangunan/$n/kelas -name '*.class'); cp bangunan/$n/dasar.apk bangunan/$n/semua.apk; (cd bangunan/$n && zip -q -X ../$n/semua.apk classes.dex); (cd bangunan/isi && zip -q -X -r ../$n/semua.apk lib); "$BT/zipalign" -f -p 4 bangunan/$n/semua.apk keluar/$n.apk; }
 rangkai rona-polos ""; [ -d uji-hp ] && rangkai rona-uji uji-hp --debug-mode || cp keluar/rona-polos.apk keluar/rona-uji.apk

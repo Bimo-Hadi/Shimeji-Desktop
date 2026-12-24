@@ -1,24 +1,86 @@
 #!/bin/bash
-# dijalankan di emulator: $1 = folder hasil, $2 = lebar, $3 = tinggi, $4 = dpi
-O=$1; W=${2:-1080}; H=${3:-2400}; D=${4:-420}; P=io.github.bimohadi.rona; mkdir -p $O; a() { timeout ${T:-60} adb "$@"; }; foto() { a exec-out screencap -p > $O/$1.png; }; log() { echo "[$(date +%T)] $*" | tee -a $O/urut.txt; }
-js() { a shell "am broadcast -a rona.uji --es js \"$1\"" >/dev/null; }
-tekan() { a shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; a shell cat /sdcard/u.xml > /tmp/u.xml; python3 - "$1" <<'PY'
+# dijalankan di emulator: $1 = folder hasil, $2 = lebar, $3 = tinggi, $4 = dpi, $5 = skenario (dasar, ingat, tahan)
+O=$1; W=${2:-1080}; H=${3:-2400}; D=${4:-420}; SK=${5:-dasar}; P=io.github.bimohadi.rona; mkdir -p $O; N0=0
+a() { timeout ${T:-60} adb "$@"; }
+log() { echo "[$(date +%T)] $*" | tee -a $O/urut.txt; }
+foto() { a exec-out screencap -p > $O/$1.png; log "foto $1"; }
+js() { a shell "am broadcast -a rona.uji --es js \"$1\"" >/dev/null 2>&1; }
+hasil() { a logcat -d -s RonaUji 2>/dev/null | grep -v "fps |" | tail -${1:-1}; }
+tanya() { js "'TANYA '+($1)"; sleep 0.8; a logcat -d -s RonaUji | grep -o "TANYA .*" | tail -1 | cut -c7- | tr -d '\r'; }
+titik() { a shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; a shell cat /sdcard/u.xml > /tmp/u.xml 2>/dev/null; python3 - "$1" <<'PY'
 import re,sys
-s=open('/tmp/u.xml',encoding='utf-8',errors='replace').read(); m=re.search(r'text="[^"]*'+re.escape(sys.argv[1])+r'[^"]*"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s)
-print('' if not m else '%d %d'%((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2))
+s=open('/tmp/u.xml',encoding='utf-8',errors='replace').read()
+for pola in (r'text="'+re.escape(sys.argv[1])+r'"', r'text="[^"]*'+re.escape(sys.argv[1])+r'[^"]*"', r'content-desc="[^"]*'+re.escape(sys.argv[1])+r'[^"]*"'):
+    m=re.search(pola+r'[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s)
+    if m: print('%d %d'%((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2)); break
 PY
 }
-kotak() { a shell dumpsys window windows | tr -d '\r' | awk '/Window #|  Window\{/{n=$0} /mFrame=|frame=/{if(n~/Rona [0-9]/){print n" "$0; n=""}}' | head -12; }
-a shell wm size ${W}x${H}; a shell wm density $D; a shell settings put global window_animation_scale 1; a shell settings put system accelerometer_rotation 0; a shell settings put system user_rotation 0; a shell settings put secure show_ime_with_hard_keyboard 1; sleep 3
-a logcat -c; a install -r -g android/keluar/rona-uji.apk 2>&1 | tail -1 | tee -a $O/urut.txt; a shell am start -n $P/.Utama >/dev/null; sleep 6; foto 01_halaman_izin
-a shell appops set $P SYSTEM_ALERT_WINDOW allow; a shell input keyevent 3; sleep 1; a shell am start -n $P/.Utama >/dev/null; sleep 3; foto 02_halaman; x=$(tekan "Tampilkan Rona"); log "tombol di $x"; a shell input tap $x; sleep 12; foto 03_tampil; kotak > $O/kotak1.txt
-a shell input swipe $((W/2)) $((H*7/10)) $((W/2)) $((H*2/10)) 400; sleep 2; foto 04_gulir1; a shell input swipe $((W/2)) $((H*7/10)) $((W/2)) $((H*2/10)) 400; sleep 2; foto 05_gulir2; a shell input swipe $((W/2)) $((H*7/10)) $((W/2)) $((H*1/10)) 400; sleep 2; foto 06_gulir3
-a shell input keyevent 3; sleep 3; foto 07_layar_depan; js "brain.setAct('lambai',{react:1})"; sleep 2; foto 08_lambai; js "brain.say('halo',4)"; sleep 1.5; foto 09_balon
-log "rekam jalan"; (T=40 a shell screenrecord --time-limit 24 --bit-rate 16000000 /sdcard/a.mp4 &) ; sleep 1; js "brain.setAct('jalan',{to:brain.h.bounds().l+60,react:1})"; sleep 6; js "brain.setAct('jalan2',{react:1})"; sleep 6; js "brain.order('jelajah')"; sleep 14; a pull /sdcard/a.mp4 $O/jalan.mp4 >/dev/null 2>&1
-js "brain.mode='floor';brain.setGround();brain.queue=[];brain.setAct('diam',{react:1});brain.act.dur=30;brain.x=brain.px=(brain.h.bounds().l+brain.h.bounds().r)/2"; sleep 3; js "'POS '+[brain.x,brain.y,brain.u].join()"; sleep 1; R=$(a logcat -d -s RonaUji | grep -o "POS [0-9.,-]*" | tail -1 | cut -d' ' -f2); log "letak $R"; X=$(python3 -c "x,y,u=map(float,'$R'.split(','));k=$D/160;print(int(x*k),int((y-u*0.9)*k))" 2>/dev/null); log "badan $X"
-set -- $X; (T=30 a shell screenrecord --time-limit 14 --bit-rate 16000000 /sdcard/b.mp4 &); sleep 1; a shell input swipe $1 $2 $((W*3/10)) $((H*35/100)) 700; sleep 0.3; foto 10_dilempar; sleep 4; js "brain.mode='floor';brain.setGround();brain.queue=[];brain.setAct('diam',{react:1});brain.act.dur=30;brain.x=brain.px=(brain.h.bounds().l+brain.h.bounds().r)/2"; sleep 2; a shell input tap $1 $2; sleep 5; a pull /sdcard/b.mp4 $O/tarik.mp4 >/dev/null 2>&1
-js "brain.mode='floor';brain.setGround();brain.queue=[];brain.setAct('diam',{react:1});brain.act.dur=30;brain.x=brain.px=(brain.h.bounds().l+brain.h.bounds().r)/2"; sleep 2.5; a shell input swipe $1 $2 $1 $2 900; sleep 1.5; foto 11_menu; a shell input keyevent 3; a shell input tap 20 $((H/2)); sleep 1
-js "brain.ingatkan([{k:'',e:{judul:'Seminar proposal skripsi',jam:true,ulang:''},w:N.wall(),kind:'kini'}],false)"; sleep 5; foto 12_papan
-a shell settings put system user_rotation 1; sleep 7; foto 13_miring; js "brain.setAct('lambai',{react:1})"; sleep 2; foto 14_miring2; a shell am start -n $P/.Utama >/dev/null; sleep 4; foto 15_halaman_miring; a shell settings put system user_rotation 0; sleep 6; foto 16_tegak_lagi
-a shell input keyevent 3; a shell input keyevent 26; sleep 5; a shell input keyevent 26; sleep 1; a shell wm dismiss-keyguard; sleep 5; foto 17_bangun; kotak > $O/kotak2.txt
-a shell dumpsys meminfo $P > $O/memori.txt; a shell dumpsys activity services $P > $O/layanan.txt; a shell dumpsys alarm | grep -A6 $P | head -30 > $O/alarm.txt; a shell dumpsys jobscheduler | grep -A4 "$P/.Kerja" | head -20 > $O/kerja.txt; a shell dumpsys window windows > $O/window.txt; a logcat -d > $O/logcat_semua.txt; grep -E "Rona|AndroidRuntime|DEBUG  |libEGL|F libc|Untrusted" $O/logcat_semua.txt > $O/logcat.txt; tail -n 30000 $O/logcat_semua.txt | gzip > $O/logcat_semua.gz; rm $O/logcat_semua.txt; log selesai
+ketuk() { local x; for i in 1 2 3; do x=$(titik "$1"); [ -n "$x" ] && break; sleep 1.5; done; log "ketuk '$1' di $x"; [ -n "$x" ] && a shell input tap $x; }
+diam() { js "brain.pinSleep=false;brain.mode='floor';brain.clipY=undefined;brain.setGround();brain.queue=[];brain.bubble=null;brain.sp.roll.snap(0);brain.x=brain.px=(brain.h.bounds().l+brain.h.bounds().r)*${1:-0.5};brain.setAct('diam',{react:1});brain.act.dur=40;brain.act.s=0"; sleep ${2:-3}; }
+# titik di badan Rona (piksel layar): kepala, badan, atau sudut kosong jendelanya
+badan() { local k; k=$(tanya "[brain.x,brain.y,brain.u].join()"); python3 -c "
+x,y,u=map(float,'$k'.split(',')); k=$D/160; print(int((x+u*${1:-0})*k),int((y-u*${2:-0.9})*k))" 2>/dev/null; }
+jendela() { a shell dumpsys window windows | tr -d '\r' | awk '/Window #|  Window\{/{n=$0} /mFrame=|frame=/{if(n~/Rona/){print n" "$0; n=""}}' | sed 's/insetsChanged.*//' | head -14; }
+aplikasi() { a shell am start -n $P/.UjiLayar --es mode "$1" ${2:+--es arah $2} >/dev/null 2>&1; sleep ${3:-4}; }
+kabar() { python3 - "$@" > /tmp/kabar.b64 <<'PY'
+import sys,json,base64
+o=[]; A=sys.argv[1:]
+for i in range(0,len(A),4): o.append(dict(number=i//4+1,title=A[i],body='Tanggal: %s\nJam: %s\nUlangi: %s'%(A[i+1],A[i+2],A[i+3]),state='open',created_at='2026-12-01T00:00:00Z',html_url='https://github.com/Bimo-Hadi/Shimeji-Desktop/issues/%d'%(i//4+1),user=dict(login='Bimo-Hadi')))
+print(base64.b64encode(json.dumps(o,ensure_ascii=False).encode()).decode())
+PY
+a shell am broadcast -n $P/.UjiTerima --es kabar "$(cat /tmp/kabar.b64)" >/dev/null; sleep 2; log "$(hasil | cut -c1-400)"; }
+simpanan() { a shell am broadcast -n $P/.UjiTerima >/dev/null; sleep 1.2; log "$(hasil | cut -c1-500)"; }
+siapkan() {
+  a shell wm size ${W}x${H}; a shell wm density $D; a shell settings put system accelerometer_rotation 0; a shell settings put system user_rotation 0; a shell settings put secure show_ime_with_hard_keyboard 1; a shell settings put system screen_off_timeout 1800000; a shell svc power stayon true; [ -n "$ZONA" ] && a shell "su 0 setprop persist.sys.timezone $ZONA" 2>/dev/null; sleep 3; a logcat -G 16M 2>/dev/null; a logcat -c
+  a install -r -g android/keluar/rona-uji.apk 2>&1 | tail -1 | tee -a $O/urut.txt; }
+tampilkan() { a shell appops set $P SYSTEM_ALERT_WINDOW allow; a shell input keyevent 3; sleep 1; a shell am start -n $P/.Utama >/dev/null; sleep 4; [ -n "$1" ] && foto $1; ketuk "Tampilkan Rona"; sleep 10; }
+tutup() {
+  a shell dumpsys meminfo $P > $O/memori.txt; a shell dumpsys activity services $P > $O/layanan.txt; a shell dumpsys activity exit-info $P > $O/keluar.txt 2>/dev/null; a shell dumpsys window windows > $O/window.txt; a logcat -d > /tmp/semua.txt; grep -E "Rona|AndroidRuntime|DEBUG  |libEGL|F libc|Untrusted|ANR in|am_crash|am_anr" /tmp/semua.txt | grep -v "fps |" > $O/logcat.txt; grep "fps |" /tmp/semua.txt > $O/fps.txt; tail -n 40000 /tmp/semua.txt | gzip > $O/logcat_semua.gz; log "selesai, galat: $(grep -cE 'FATAL|ANR in io.github|E AndroidRuntime' $O/logcat.txt), tersangka: $(grep -E 'bingkai tidak lengkap|gagal|GALAT|TypeError|ReferenceError|galat' $O/logcat.txt | sort | uniq -c | sort -rn | head -5)"; }
+
+skenario_dasar() {
+  siapkan; a shell am start -n $P/.Utama >/dev/null; sleep 6; foto 01_halaman_izin; tampilkan 02_halaman; foto 03_tampil
+  for i in 1 2 3; do a shell input swipe $((W/2)) $((H*70/100)) $((W/2)) $((H*20/100)) 400; sleep 2; foto 0$((3+i))_gulir$i; done
+  a shell input keyevent 3; sleep 2; js "brain.setAct('lambai',{react:1})"; sleep 2; foto 07_lambai; js "brain.say('halo',4)"; sleep 1.5; foto 08_balon
+  log "rekam jalan"; (T=40 a shell screenrecord --time-limit 22 --bit-rate 20000000 /sdcard/a.mp4 &) ; sleep 1; js "brain.setAct('jalan',{to:brain.h.bounds().l+60,react:1})"; sleep 6; js "brain.setAct('jalan2',{react:1})"; sleep 5; js "brain.order('jelajah')"; sleep 13; a pull /sdcard/a.mp4 $O/jalan.mp4 >/dev/null 2>&1
+  # menu: ditekan lama di badannya, tidak boleh menutupi Rona
+  diam; X=$(badan 0 0.9); log "badan $X"; a shell input swipe $X $X 900; sleep 2; foto 09_menu; log "menu $(jendela | grep menu)"; log "rona $(tanya 'kotak()')"; ketuk "Perbesar"; ketuk "Perbesar"; sleep 1.5; foto 10_menu_besar; ketuk "Percobaan lab"; sleep 4; foto 11_lab; js "ukuran(brain.baseH)"; sleep 1.5
+  # tarik dan lempar
+  diam; X=$(badan 0 0.9); (T=40 a shell screenrecord --time-limit 12 --bit-rate 20000000 /sdcard/b.mp4 &); sleep 1; a shell input swipe $X $((W*3/10)) $((H*35/100)) 700; sleep 0.4; foto 12_dilempar; sleep 3; X=$(badan 0 0.9); a shell input swipe $X $((W*8/10)) $((H*30/100)) 180; sleep 9; a pull /sdcard/b.mp4 $O/tarik.mp4 >/dev/null 2>&1; foto 13_sesudah
+  a shell am broadcast -a rona.uji --es cubit 1.8 >/dev/null; sleep 2.5; foto 14_cubit; log "$(hasil 2)"; js "ukuran(brain.baseH)"; sleep 1
+  # mengetik di aplikasi lain
+  aplikasi ketik tegak; diam 0.5 2; foto 15_aplikasi; ketuk "ketik di sini"; sleep 4; foto 16_papan_ketik; log "kotak rona dengan papan ketik $(tanya 'kotak()')"; a logcat -c; a shell "input tap $((W*15/100)) $((H*45/100)); input tap $((W*20/100)) $((H*45/100)); input tap $((W*85/100)) $((H*45/100)); input tap $((W*80/100)) $((H*45/100))"; sleep 0.5; X=$(python3 -c "k=[float(v) for v in '$(tanya 'kotak()')'.split(',')]; print(int((k[0]+k[2])/2),int(k[1]*.7+k[3]*.3))"); a shell "input tap $((W*15/100)) $((H*45/100)); input tap $((W*20/100)) $((H*45/100)); input tap $((W*85/100)) $((H*45/100)); input tap $X"; sleep 0.3; foto 17_mengalah; log "tembus: badan $X, $(a logcat -d -s RonaUji | grep SAMPAI | tail -3 | cut -c30- | tr '\n' ' ')"; log "ditolak sistem: $(a logcat -d | grep -c 'Untrusted touch')"
+  sleep 4; foto 18_padat_lagi; a logcat -c; X=$(python3 -c "k=[float(v) for v in '$(tanya 'kotak()')'.split(',')]; print(int((k[0]+k[2])/2),int(k[1]*.7+k[3]*.3))"); a shell input tap $X; sleep 1; log "ketuk badan waktu padat ($X) sampai ke aplikasi: $(a logcat -d -s RonaUji | grep -c SAMPAI)"; a shell input tap $((W/2)) $((H*20/100)); sleep 0.5; log "ketuk di luar sampai ke aplikasi: $(a logcat -d -s RonaUji | grep -c SAMPAI)"; a shell input keyevent 4; sleep 3; foto 19_papan_tertutup
+  # sudut kosong jendelanya: Rona minggir
+  diam 0.5 3; K0=$(tanya 'Math.round(brain.x)'); X=$(python3 -c "k=[float(v) for v in '$(tanya 'kotak()')'.split(',')]; print(int(k[0]+6),int(k[1]+6))"); a shell input tap $X; sleep 3; log "sudut $X: x $K0 -> $(tanya 'Math.round(brain.x)')"
+  # layar penuh
+  aplikasi penuh "" 5; foto 20_layar_penuh; log "tampil waktu layar penuh: $(jendela | grep -c 'Rona [0-5]' ) jendela, $(a logcat -d -s RonaUji | tail -1 | cut -c30-90)"; a shell input keyevent 3; sleep 5; foto 21_kembali
+  # miring
+  aplikasi ketik miring 6; foto 22_miring; js "brain.setAct('lambai',{react:1})"; sleep 2; foto 23_miring_lambai; diam 0.5 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 24_miring_menu; log "menu $(jendela | grep menu)"; log "rona $(tanya 'kotak()')"; a shell input tap 5 $((W/2)); sleep 1; diam 0.12 2; X=$(badan 0 0.9); a shell input swipe $X $X 900; sleep 2.5; foto 25_miring_menu2; a shell input tap $((H-5)) $((W/2)); sleep 1
+  js "coba(JSON.stringify({judul:'Seminar proposal skripsi',isi:'Tanggal: 2026-12-28\nJam: 09.00'}))"; sleep 6; foto 26_miring_papan; a shell settings put system user_rotation 1; a shell am start -n $P/.Utama >/dev/null; sleep 9; foto 27_miring_halaman; a shell input swipe $((H/2)) $((W*80/100)) $((H/2)) $((W*20/100)) 400; sleep 2; foto 28_miring_halaman2
+  a shell settings put system user_rotation 3; sleep 7; foto 29_miring_balik; a shell settings put system user_rotation 0; sleep 7; foto 30_tegak_lagi
+  # semua perintah menu
+  a shell input keyevent 3; for n in 1 12 17 3 11 13 16 4 15 10 5 7 7 18 6 6 8 8 14 14 19 19 9 2; do a shell am broadcast -a rona.uji --ei suruh $n >/dev/null; sleep 3; done; foto 31_perintah; log "sesudah semua perintah: $(a logcat -d -s RonaUji | grep 'fps |' | tail -1 | cut -c34-)"
+  # layar mati lalu hidup
+  a shell input keyevent 26; sleep 5; a shell input keyevent 26; sleep 1; a shell wm dismiss-keyguard; sleep 4; foto 32_bangun; log "bangun: $(jendela | grep -c 'Rona [0-5]')"
+  # bahasa Inggris
+  a shell am start -n $P/.Utama >/dev/null; sleep 3; for i in 1 2 3 4; do x=$(titik English); [ -n "$x" ] && break; a shell input swipe $((W/2)) $((H*75/100)) $((W/2)) $((H*20/100)) 300; sleep 1.5; done; ketuk English; sleep 3; foto 33_inggris; ketuk "Technical info"; sleep 3; a shell input swipe $((W/2)) $((H*75/100)) $((W/2)) $((H*10/100)) 300; sleep 2; foto 34_info; ketuk Indonesia; sleep 2; tutup; }
+
+skenario_ingat() {
+  siapkan; tampilkan; hari() { a shell date +%F -d @$(( $(a shell date +%s | tr -d '\r') + ${1:-0} )) | tr -d '\r'; }; jam() { a shell date +%H.%M -d @$(( $(a shell date +%s | tr -d '\r') + $1 )) | tr -d '\r'; }; detik() { a shell date +%S | tr -d '\r' | sed 's/^0//'; }
+  kabar "Seminar proposal skripsi" "$(hari 86400)" "09.00" Tidak "Kontrol kontaminasi kultur" "$(hari 259200)" "14.30" "Tiap minggu" "Minum air" "$(hari)" "$(jam 7200)" "Tiap hari"; foto 01_daftar; a shell input swipe $((W/2)) $((H*75/100)) $((W/2)) $((H*45/100)) 300; sleep 1.5; foto 02_daftar
+  a shell input keyevent 3; a shell svc wifi disable; a shell svc data disable; diam 0.3 1
+  # 1. Rona sedang kelihatan: dia yang menancapkan papannya tepat waktu
+  while [ $(detik) -gt 25 ]; do sleep 2; done; J1=$(jam 60); log "pengingat pertama $J1"; kabar "Presentasi kasus RS Beeonic" "$(hari 60)" "$J1" Tidak; while [ $(detik) -gt 20 ] || [ "$(jam 0)" != "$J1" ]; do sleep 1; done; sleep 7; foto 03_papan; log "$(a logcat -d -s RonaUji | grep 'fps |' | tail -1 | cut -c34-160)"; log "notifikasi: $(a shell dumpsys notification --noredact | grep -c 'pkg=io.github.bimohadi.rona.*tag=1@')"; X=$(tanya '(()=>{const s=brain.r.mats.sign||null;const w=[];for(let y=0;y<5;y+=0.25)for(let x=-4;x<4;x+=0.25)if(brain.hit(brain.x+x*brain.u,brain.y-y*brain.u)===\"papan\")w.push([x,y]);return w.length?w[w.length>>1].join():\"\"})()'); log "papan di $X"; if [ -n "$X" ]; then X=$(badan ${X%,*} ${X#*,}); a shell input tap $X; fi; sleep 2.5; foto 04_dijawab; simpanan
+  # 2. Rona disembunyikan, layar mati: notifikasi berbunyi dan Rona keluar begitu layar dibuka
+  a shell am start -n $P/.Utama >/dev/null; sleep 3; for i in 1 2 3; do x=$(titik "Sembunyikan Rona"); [ -n "$x" ] && break; a shell input swipe $((W/2)) $((H*30/100)) $((W/2)) $((H*80/100)) 300; sleep 1.5; done; ketuk "Sembunyikan Rona"; sleep 3; foto 05_disembunyikan; simpanan; while [ $(detik) -gt 20 ]; do sleep 2; done; J1=$(jam 60); log "pengingat kedua $J1"; kabar "Ganti medium sel" "$(hari 60)" "$J1" "Tiap hari" "Kirim laporan QC" "$(hari 60)" "$J1" Tidak; a shell input keyevent 26; sleep 2; log "layar: $(a shell dumpsys power | grep -o 'mWakefulness=[A-Za-z]*' | head -1)"; while [ "$(jam 0)" != "$J1" ]; do sleep 1; done; sleep 9; log "notifikasi: $(a shell dumpsys notification --noredact | grep -c 'NotificationRecord.*io.github.bimohadi.rona.*tag=')"; a shell dumpsys notification --noredact | grep -A30 'NotificationRecord.*io.github.bimohadi.rona' | grep -E "NotificationRecord|android.title|android.text|channel=|sound" | head -20 >> $O/urut.txt; simpanan; a shell input keyevent 26; sleep 2; foto 06_kunci; a shell wm dismiss-keyguard; sleep 9; foto 07_keluar
+  a shell cmd statusbar expand-notifications; sleep 3; foto 08_notifikasi; ketuk "Sudah"; sleep 2; foto 09_sudah; simpanan; ketuk "10 menit lagi"; sleep 2; simpanan; a shell cmd statusbar collapse; sleep 4; foto 10_habis; log "layanan masih ada: $(a shell dumpsys activity services $P | grep -c 'ServiceRecord.*Layanan')"
+  # 3. tombol di panel cepat
+  a shell cmd statusbar add-tile $P/.Ubin; sleep 2; a shell cmd statusbar expand-settings; sleep 3; foto 11_panel; a shell cmd statusbar click-tile $P/.Ubin; sleep 1; a shell cmd statusbar collapse; sleep 9; foto 12_dari_panel; simpanan
+  # 4. HP dinyalakan ulang: Rona kembali sendiri
+  a shell svc wifi enable; a reboot; sleep 5; timeout 200 adb wait-for-device; for i in $(seq 1 80); do [ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 2; done; sleep 8; a shell input keyevent 82; a shell wm dismiss-keyguard; sleep 25; foto 13_nyala_ulang; simpanan; a shell dumpsys alarm | grep -B1 -A8 "$P" | head -40 > $O/alarm.txt; a shell dumpsys jobscheduler | grep -A12 "$P/.Kerja" | head -30 > $O/kerja.txt; tutup; }
+
+# lama berjalan: gerakan dan sentuhan acak, dicatat pemakaian memorinya tiap menit
+skenario_tahan() {
+  siapkan; tampilkan; a shell input keyevent 3; ingatan() { a shell dumpsys meminfo $P | tr -d '\r' | awk '/Native Heap/&&!n{n=$3} /Dalvik Heap/&&!d{d=$3} /EGL mtrack/{e=$3} /GL mtrack/&&!/EGL/{g=$3} /TOTAL PSS|TOTAL  /&&!t{for(i=1;i<=NF;i++)if($i~/^[0-9]+$/){t=$i;break}} END{print "native",n,"dalvik",d,"egl",e,"gl",g,"total",t}'; }
+  M=${MENIT:-10}; for m in $(seq 1 $M); do for k in $(seq 1 9); do n=$(shuf -n1 -e 1 2 3 4 5 6 10 11 12 13 14 15 16 17 17 18 7); a shell am broadcast -a rona.uji --ei suruh $n >/dev/null; sleep 2; X=$(badan 0 0.9); [ $((k%3)) = 0 ] && [ -n "$X" ] && a shell input swipe $X $((RANDOM%W)) $((H*20/100 + RANDOM%(H/2))) $((150+RANDOM%600)); [ $((k%4)) = 0 ] && { a shell settings put system user_rotation $((RANDOM%2)); }; sleep 3; done; log "menit $m: $(ingatan) | $(a logcat -d -s RonaUji | grep 'fps |' | tail -1 | cut -c34-) | utas $(a shell "ls /proc/\$(pidof $P)/task | wc -l" | tr -d '\r') berkas $(a shell "run-as $P ls /proc/\$(pidof $P)/fd | wc -l" | tr -d '\r')"; done; a shell settings put system user_rotation 0; sleep 4; foto 01_akhir; tutup; }
+skenario_$SK

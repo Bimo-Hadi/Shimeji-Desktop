@@ -1,0 +1,6 @@
+[{"nama":"hp12","api":31,"w":540,"h":1200,"d":210,"sk":"dasar"},
+{"nama":"tab13","api":33,"w":800,"h":1280,"d":170,"sk":"dasar"},
+{"nama":"hp12i","api":31,"w":540,"h":1200,"d":210,"sk":"ingat"},
+{"nama":"tab13i","api":33,"w":800,"h":1280,"d":170,"sk":"ingat"},
+{"nama":"hp12g","api":31,"w":540,"h":1200,"d":210,"sk":"dasar","gpu":"host"},
+{"nama":"tahan","api":31,"w":540,"h":1200,"d":210,"sk":"tahan","menit":10}]

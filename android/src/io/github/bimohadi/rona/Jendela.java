@@ -51,6 +51,9 @@ final class Jendela implements SurfaceHolder.Callback {
     private void sifat(boolean tembus, float bening) { if (tembus) lp.flags |= WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE; else lp.flags &= ~WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE; lp.alpha = bening; }
     void tembus(boolean v, float bening) { boolean dulu = (lp.flags & WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE) != 0; if (dulu == v && lp.alpha == bening) return; sifat(v, bening); if (ditambah && buka) pakai(); }
 
+    /** dipasang dalam keadaan tersembunyi */
+    void pasang() { akar.setVisibility(View.GONE); pakai(); }
+
     void buka(int x, int y, int w, int h) {
         lp.x = x; lp.y = y; lp.width = w; lp.height = h; buka = true; menutup = false; akar.setVisibility(View.VISIBLE); pakai();
     }

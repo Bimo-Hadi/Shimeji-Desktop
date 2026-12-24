@@ -80,9 +80,9 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         kj.setTheme(R.style.Tema); wm = (WindowManager) kj.getSystemService(WINDOW_SERVICE);
         getSystemService(DisplayManager.class).registerDisplayListener(this, h);
         terang = new Penerang(); IntentFilter f = new IntentFilter(Intent.ACTION_SCREEN_OFF); f.addAction(Intent.ACTION_SCREEN_ON); f.addAction(Intent.ACTION_USER_PRESENT); f.addAction(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED); f.addAction(Intent.ACTION_TIMEZONE_CHANGED); f.addAction(Intent.ACTION_TIME_CHANGED); registerReceiver(terang, f);
-        Inti.siapkan(getAssets()); zona(); layarMati = !getSystemService(PowerManager.class).isInteractive(); terkunci = getSystemService(KeyguardManager.class).isKeyguardLocked();
+        Inti.siapkan(getAssets()); zona(); layarMati = !getSystemService(PowerManager.class).isInteractive(); terkunci = getSystemService(KeyguardManager.class).isKeyguardLocked(); if (terkunci) h.postDelayed(cekLagi, 700);
         if (!izin(this)) { sebabGagal = null; h.post(this::stopSelf); return; }
-        p = new Panggung(this); if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) uji(); hemat(); p.mulai(this::atur); intip(); h.postDelayed(rutin, 60000);
+        siapkanJendela(); p = new Panggung(this); if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) uji(); hemat(); p.mulai(this::atur); intip(); h.postDelayed(rutin, 60000);
     }
 
     @Override public int onStartCommand(Intent i, int f, int id) {
@@ -91,12 +91,15 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         switch (a) {
             case SEMBUNYI: s.aktif(false); pulang = false; break;
             case TUTUP: s.aktif(false); pulang = false; tutupSemua(); return START_NOT_STICKY;
-            case MENU: s.aktif(true); h.postDelayed(() -> bukaMenu(-1, -1), tampil ? 0 : 900); break;
+            case MENU: s.aktif(true); h.postDelayed(this::bukaMenu, tampil ? 0 : 900); break;
             case INGAT: if (!s.aktif() && s.pilih("keluar")) pulang = true; break;
             default: if (i != null || s.aktif()) s.aktif(true); else { stopSelf(); return START_NOT_STICKY; } pulang = false;
         }
         segarkan(); if (!s.aktif() && !pulang) tutupSemua(); Ubin.perbarui(this); kabarkan(); return START_STICKY;
     }
+
+    // jendela Rona dipasang lebih dulu, tersembunyi. Jendela yang dipasang belakangan berada di atasnya, jadi menunya tidak pernah tertutup Rona
+    private void siapkanJendela() { for (int i = 0; i < 6; i++) if (j[i] == null) { j[i] = new Jendela(kj, wm, i, this); j[i].pasang(); } }
 
     // alat uji hanya ada di APK percobaan, tidak ikut di APK yang dibagikan
     private void uji() { try { Class.forName("io.github.bimohadi.rona.Uji").getMethod("pasang", Layanan.class, Panggung.class).invoke(null, this, p); } catch (ReflectiveOperationException e) { android.util.Log.i("Rona", "tanpa alat uji"); } }
@@ -124,7 +127,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     void segarkan() {
         boolean v = !berakhir && siap && sebabGagal == null && izin(this) && !layarMati && !terkunci && (s.aktif() || pulang) && !(layarPenuh && s.pilih("layarPenuh"));
         if (v == tampil || p == null) return; tampil = v;
-        if (v) { p.jalan(true); p.muncul(); } else { if (menu != null) menu.tutup(); if (layarMati || terkunci) p.jalan(false); else { p.sembunyi(); p.jalan(false); } }
+        if (v) { kibor = bacaKibor(); letakBerubah(); p.jalan(true); p.muncul(); h.removeCallbacks(cekKibor); h.postDelayed(cekKibor, 450); } else { if (menu != null) menu.tutup(); if (layarMati || terkunci) p.jalan(false); else { p.sembunyi(); p.jalan(false); } }
         if (v) h.postDelayed(cekPulang, 2500); kabarkan();
     }
     boolean kelihatan() { return tampil; }
@@ -134,22 +137,25 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
 
     private final class Penerang extends BroadcastReceiver {
         @Override public void onReceive(Context c, Intent i) {
-            String a = String.valueOf(i.getAction()); KeyguardManager k = getSystemService(KeyguardManager.class);
+            String a = String.valueOf(i.getAction());
             switch (a) {
-                case Intent.ACTION_SCREEN_OFF: layarMati = true; terkunci = k.isKeyguardLocked(); break;
-                case Intent.ACTION_SCREEN_ON: layarMati = false; terkunci = k.isKeyguardLocked(); break;
-                case Intent.ACTION_USER_PRESENT: layarMati = false; terkunci = false; break;
+                case Intent.ACTION_SCREEN_OFF: case Intent.ACTION_SCREEN_ON: case Intent.ACTION_USER_PRESENT: cekLayar(); break;
                 case PowerManager.ACTION_POWER_SAVE_MODE_CHANGED: hemat(); break;
                 default: zona(); Pengingat.hitung(Layanan.this, false);
             }
-            segarkan(); if (Intent.ACTION_USER_PRESENT.equals(a) || Intent.ACTION_SCREEN_ON.equals(a)) Pengingat.segarBilaLama(Layanan.this, 15);
+            if (Intent.ACTION_USER_PRESENT.equals(a) || Intent.ACTION_SCREEN_ON.equals(a)) Pengingat.segarBilaLama(Layanan.this, 15);
         }
+    }
+    // Layar menyala atau mati, terkunci atau tidak. Selama layarnya menyala tapi masih terkunci, dilihat lagi sebentar-sebentar, jadi Rona pasti muncul lagi begitu kuncinya dibuka
+    private final Runnable cekLagi = this::cekLayar;
+    private void cekLayar() {
+        h.removeCallbacks(cekLagi); layarMati = !getSystemService(PowerManager.class).isInteractive(); terkunci = getSystemService(KeyguardManager.class).isKeyguardLocked(); segarkan(); if (!layarMati && terkunci) h.postDelayed(cekLagi, 700);
     }
     private void hemat() { if (p != null) p.hemat(getSystemService(PowerManager.class).isPowerSaveMode()); }
     static void zona() { long n = System.currentTimeMillis(); Inti.zona(TimeZone.getDefault().getOffset(n)); }
 
     private final Runnable rutin = new Runnable() { @Override public void run() {
-        h.postDelayed(this, 60000); zona(); if (!izin(Layanan.this)) { stopSelf(); return; } Pengingat.segarBilaLama(Layanan.this, 15);
+        h.postDelayed(this, 60000); zona(); if (!izin(Layanan.this)) { stopSelf(); return; } cekLayar(); Pengingat.segarBilaLama(Layanan.this, 15);
         // benang gambar macet lama: mulai ulang prosesnya, layanan ini dihidupkan lagi oleh Android
         if (tampil && p != null && siap && System.nanoTime() - p.detak > 25e9) { android.util.Log.e("Rona", "benang gambar macet"); android.os.Process.killProcess(android.os.Process.myPid()); }
     } };
@@ -168,7 +174,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private JSONObject letak() throws JSONException {
         DisplayMetrics m = new DisplayMetrics(); layar.getRealMetrics(m); int w = m.widthPixels, t = m.heightPixels; Rect r = tepi(m); double d = getResources().getConfiguration().densityDpi / 160.0; if (d < 0.5) d = m.density;
         boolean tab = Math.min(w, t) / d >= 600; int dasar = tab ? 170 : 124; if (t / d < 440) dasar = Math.min(dasar, 112); int angkat = Math.max(s.angkat(), 0); angkat = (int) Math.min(angkat, t / d * 0.5);
-        return new JSONObject().put("d", d).put("w", w).put("h", t).put("l", r.left).put("t", r.top).put("r", w - r.right).put("b", t - Math.max(r.bottom, kibor)).put("angkat", kibor > r.bottom ? 0 : angkat).put("dasar", dasar);
+        return new JSONObject().put("d", d).put("w", w).put("h", t).put("l", r.left).put("t", r.top).put("r", w - r.right).put("b", t - r.bottom - kibor).put("angkat", kibor > 0 ? 0 : angkat).put("dasar", dasar);
     }
 
     private Rect tepi(DisplayMetrics m) {
@@ -181,7 +187,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     void letakBerubah() { if (p == null) return; p.layar(layar.getRefreshRate()); try { String o = letak().toString(); if (o.equals(letakKini)) return; letakKini = o; p.teks("atur", o); } catch (JSONException e) { throw new IllegalStateException(e); } }
     @Override public void onConfigurationChanged(Configuration c) { super.onConfigurationChanged(c); if (menu != null) menu.tutup(); letakBerubah(); }
     @Override public void onDisplayAdded(int id) { } @Override public void onDisplayRemoved(int id) { }
-    @Override public void onDisplayChanged(int id) { if (id == Display.DEFAULT_DISPLAY) letakBerubah(); }
+    @Override public void onDisplayChanged(int id) { if (id != Display.DEFAULT_DISPLAY) return; letakBerubah(); cekLayar(); }
 
     // Jendela kosong selebar satu piksel di tepi layar, hanya untuk tahu kapan bilah status hilang (video, gim) dan kapan ukuran bilah berubah
     private void intip() {
@@ -190,14 +196,23 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         if (Build.VERSION.SDK_INT < 30) pengintip.setOnSystemUiVisibilityChangeListener(v -> penuh((v & (View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION)) == (View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION) || (v & View.SYSTEM_UI_FLAG_FULLSCREEN) != 0));
         try { wm.addView(pengintip, lp); } catch (RuntimeException e) { pengintip = null; ditolak(e); }
     }
-    private void bilah(WindowInsets i) { if (Build.VERSION.SDK_INT >= 30) { penuh(!i.isVisible(WindowInsets.Type.statusBars())); int k = i.isVisible(WindowInsets.Type.ime()) ? i.getInsets(WindowInsets.Type.ime()).bottom : 0; if (k != kibor) kibor = k; } h.post(this::letakBerubah); }
+    private void bilah(WindowInsets i) { if (Build.VERSION.SDK_INT >= 30) { penuh(!i.isVisible(WindowInsets.Type.statusBars())); } h.post(this::letakBerubah); }
+
+    // Tinggi papan ketik, supaya Rona berdiri di atasnya dan tidak menutupi hurufnya. Android 12 ke bawah masih mau memberi tahu; versi yang lebih baru selalu menjawab 0, dan di sana Rona mengalah jadi bening
+    private java.lang.reflect.Method tanyaKibor; private boolean kiborDicoba;
+    private int bacaKibor() {
+        if (!kiborDicoba) { kiborDicoba = true; try { tanyaKibor = android.view.inputmethod.InputMethodManager.class.getMethod("getInputMethodWindowVisibleHeight"); } catch (NoSuchMethodException | RuntimeException e) { tanyaKibor = null; } } if (tanyaKibor == null) return 0;
+        try { Object o = tanyaKibor.invoke(getSystemService(android.view.inputmethod.InputMethodManager.class)); return o instanceof Integer ? Math.max((Integer) o, 0) : 0; } catch (ReflectiveOperationException | RuntimeException e) { tanyaKibor = null; return 0; }
+    }
+    private final Runnable cekKibor = new Runnable() { @Override public void run() { h.removeCallbacks(this); if (!tampil) return; int k = bacaKibor(); if (k != kibor) { kibor = k; letakBerubah(); } if (tanyaKibor != null) h.postDelayed(this, 450); } };
+
     private void penuh(boolean v) { if (v == layarPenuh) return; layarPenuh = v; h.removeCallbacks(tunda); h.postDelayed(tunda, v ? 250 : 500); }
     private final Runnable tunda = this::segarkan;
 
     // ------------------------------------------------------------------ permintaan dari benang gambar
     @Override public void siap() { h.post(() -> { siap = true; sebabGagal = null; letakBerubah(); segarkan(); }); }
     @Override public void gagal(String sebab) { h.post(() -> { sebabGagal = sebab == null ? "?" : sebab; s.tulis("galat", sebabGagal); segarkan(); kabarkan(); stopSelf(); }); }
-    @Override public void buka(int i, int x, int y, int w, int t) { h.post(() -> { if (p == null || berakhir && !tampil) return; if (j[i] == null) { j[i] = new Jendela(kj, wm, i, this); j[i].tembus(tembus, bening()); } j[i].buka(x, y, w, t); }); }
+    @Override public void buka(int i, int x, int y, int w, int t) { h.post(() -> { if (p == null || berakhir && !tampil) return; if (j[i] == null) j[i] = new Jendela(kj, wm, i, this); j[i].tembus(tembus, alfa); j[i].buka(x, y, w, t); }); }
     @Override public void tutup(int i) { h.post(() -> { if (j[i] != null) j[i].tutup(); else if (p != null) p.jendelaBebas(i); }); }
     @Override public Panggung panggung() { return p; }
     @Override public void ditolak(RuntimeException e) { android.util.Log.w("Rona", "jendela ditolak", e); if (!izin(this)) stopSelf(); }
@@ -205,7 +220,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     @Override public void kabari(String apa, String isi) { h.post(() -> { switch (apa) {
         case "keadaan": try { JSONObject o = new JSONObject(isi); int f = o.getInt("f"); s.bit(f); s.tinggi(o.getInt("h")); s.letak((float) o.getDouble("x")); JSONObject l = o.optJSONObject("lihat"); if (l != null && l.length() > 0) Pengingat.lihat(this, l); kabarkan(); } catch (JSONException e) { android.util.Log.w("Rona", e); } break;
         case "jawab": Pengingat.sudah(this, isi, false); break;
-        case "ulang": s.tulis("galat", isi); for (Jendela q : j) if (q != null) q.buang(); for (int i = 0; i < j.length; i++) j[i] = null; siap = tampil = false; break;
+        case "ulang": s.tulis("galat", isi); if (menu != null) menu.tutup(); for (Jendela q : j) if (q != null) q.buang(); for (int i = 0; i < j.length; i++) j[i] = null; siap = tampil = false; siapkanJendela(); break;
         default: } }); }
 
     private MediaPlayer lonceng;
@@ -217,11 +232,11 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
     private static float ax(MotionEvent e, int i) { return Build.VERSION.SDK_INT >= 29 ? e.getRawX(i) : e.getX(i) + e.getRawX() - e.getX(); }
     private static float ay(MotionEvent e, int i) { return Build.VERSION.SDK_INT >= 29 ? e.getRawY(i) : e.getY(i) + e.getRawY() - e.getY(); }
 
-    private final Runnable lama = () -> { if (p == null || geser) return; final float x = x0, y = y0; p.post(() -> { if (Inti.panggil("sentuh", 6, x, y, 0, 0) > 0) h.post(() -> { lepasDulu = true; getar(1); bukaMenu(x, y); }); }); };
+    private final Runnable lama = () -> { if (p == null || geser) return; final float x = x0, y = y0; p.post(() -> { if (Inti.panggil("sentuh", 6, x, y, 0, 0) > 0) h.post(() -> { lepasDulu = true; getar(1); bukaMenu(); }); }); };
 
     @Override public void sentuh(Jendela q, MotionEvent e) {
         if (p == null) return; int a = e.getActionMasked(), i = e.getActionIndex(), id = Math.min(e.getPointerId(i), 9); double t = e.getEventTime() / 1000.0;
-        if (a == MotionEvent.ACTION_OUTSIDE) { sentuhLuar(); return; }
+        if (a == MotionEvent.ACTION_OUTSIDE) { sentuhLuar(e.getDownTime()); return; }
         if (a == MotionEvent.ACTION_HOVER_MOVE || a == MotionEvent.ACTION_HOVER_ENTER) { p.angka("sentuh", 5, e.getRawX(), e.getRawY(), t, 0); return; }
         float x = ax(e, i), y = ay(e, i);
         switch (a) {
@@ -242,20 +257,28 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
             default:
         }
     }
+    /** jendela yang sedang tampil di titik itu */
+    Jendela jendelaDi(float x, float y) { for (int i = j.length - 1; i >= 0; i--) { Jendela q = j[i]; if (q != null && q.terbuka() && x >= q.lp.x && y >= q.lp.y && x < q.lp.x + q.lp.width && y < q.lp.y + q.lp.height) return q; } return null; }
     private float jarak() { return titik[0] == null || titik[1] == null ? 0 : (float) Math.hypot(titik[0][0] - titik[1][0], titik[0][1] - titik[1][1]); }
 
-    // Bimo sedang sibuk mengetik atau menggulir di aplikasi lain: Rona jadi agak bening dan sentuhannya diteruskan, sampai jarinya tenang lagi
-    private boolean tembus; private final long[] luar = new long[3]; private int nLuar;
-    private float bening() { return tembus ? 0.8f : 1f; }
-    private void sentuhLuar() { if (!s.pilih("tembusOtomatis") || jumlah > 0 || menu != null && menu.terbuka()) return; long n = SystemClock.uptimeMillis(); long lamaLuar = luar[nLuar % 3]; luar[nLuar++ % 3] = n; if (tembus || n - lamaLuar < 2600) { atur(true); h.removeCallbacks(padat); h.postDelayed(padat, 2600); } }
-    private final Runnable padat = () -> atur(false);
-    private void atur(boolean v) { if (tembus == v) return; tembus = v; for (Jendela q : j) if (q != null) q.tembus(v, bening()); }
+    // Bimo sedang sibuk mengetik atau menggulir di aplikasi lain: Rona jadi bening dan sentuhannya diteruskan, sampai jarinya tenang lagi.
+    // Android 12 ke atas hanya meneruskan sentuhan kalau jendela yang bertumpuk paling banyak menutupi 80%. Dua jendela 50% menutupi 75%
+    private static final float BENING = 0.5f;
+    private boolean tembus; private float alfa = 1; private final long[] luar = new long[3]; private int nLuar; private long luarTerakhir;
+    private void sentuhLuar(long turun) {
+        if (turun == luarTerakhir) return; luarTerakhir = turun; h.removeCallbacks(cekKibor); h.postDelayed(cekKibor, 120); if (!s.pilih("tembusOtomatis") || jumlah > 0 || menu != null && menu.terbuka()) return;
+        long n = SystemClock.uptimeMillis(), lamaLuar = luar[nLuar % 3]; luar[nLuar++ % 3] = n; if (tembus || lamaLuar > 0 && n - lamaLuar < 2600) { tembus(true); h.removeCallbacks(padat); h.postDelayed(padat, 2600); }
+    }
+    private final Runnable padat = () -> tembus(false);
+    private void tembus(boolean v) { if (tembus == v) return; tembus = v; h.removeCallbacks(pudar); pudar.run(); }
+    private final Runnable pudar = new Runnable() { @Override public void run() { float t = tembus ? BENING : 1; alfa = Math.abs(t - alfa) < 0.11f ? t : alfa + Math.signum(t - alfa) * 0.1f; for (Jendela q : j) if (q != null) q.tembus(tembus || alfa < 1, alfa); if (alfa != t) h.postDelayed(this, 28); } };
 
     // ------------------------------------------------------------------ menu
-    void bukaMenu(float x, float y) {
-        if (!tampil || p == null) return; atur(false); if (menu == null) menu = new Menu(kj, wm, this, s); final float mx = x, my = y; p.post(() -> { final int f = keadaan(); h.post(() -> { if (tampil && menu != null) menu.buka(mx, my, f, layar); }); });
+    void bukaMenu() {
+        if (!tampil || p == null) return; tembus(false); if (menu == null) menu = new Menu(kj, wm, this, s);
+        p.post(() -> { Inti.panggil("menunya", 1); final String[] k = Inti.tanya("kotak", "").split(","); h.post(() -> { if (!tampil || menu == null) return; DisplayMetrics m = new DisplayMetrics(); layar.getRealMetrics(m); Rect r = tepi(m); int d = Math.round(4 * m.density); Rect aman = new Rect(r.left + d, r.top, m.widthPixels - r.right - d, m.heightPixels - r.bottom), badan = null; try { badan = new Rect(Integer.parseInt(k[0]), Integer.parseInt(k[1]), Integer.parseInt(k[2]), Integer.parseInt(k[3])); } catch (RuntimeException e) { /* belum pernah digambar */ } menu.buka(aman, badan, s.bit()); }); });
     }
-    private int keadaan() { return s.bit(); }
+    void menuTertutup() { if (p != null) p.angka("menunya", 0); }
 
     /** nomor perintah sama dengan versi Windows */
     void suruh(int n) {
