@@ -1,0 +1,51 @@
+Success
+Success
+[19:26:48] ketuk 'Tampilkan Rona' di 207 422
+[19:27:02] 12-24 19:27:00.179  4069  4069 I RonaUji : simpanan ok=[] lihat={} alarm=-1798140420 aktif=true layanan=true
+[19:27:09] foto 01_daftar
+[19:27:24] foto 02_daftar
+[19:28:02] pengingat pertama 19.29
+[19:28:04] 12-24 19:28:02.350  5744  5744 I RonaUji : simpanan ok=[] lihat={} alarm=244 aktif=true layanan=true
+[19:29:08] foto 03_papan
+[19:29:08] RonaUji : 6.5 fps | detail 5rh 360x240 ingat boneka:gerak husky:duduk floor x=226 y=1128 tinggi=230 pulih 1 pisah 0 jendela 000
+[19:29:08] notifikasi: 0
+[19:29:09] papan di 2.5,2.5
+[19:29:14] foto 04_dijawab
+[19:29:16] 12-24 19:29:14.555  5744  5744 I RonaUji : simpanan ok=["1@1798189200000@besok"] lihat={} alarm=296 aktif=true layanan=true
+[19:29:25] ketuk 'Sembunyikan Rona' di 207 445
+[19:29:30] foto 05_disembunyikan
+[19:29:31] 12-24 19:29:30.185  5744  5744 I RonaUji : simpanan ok=["1@1798189200000@besok"] lihat={} alarm=287 aktif=false layanan=true
+[19:30:01] pengingat kedua 19.31
+[19:30:04] 12-24 19:30:01.874  5744  5744 I RonaUji : simpanan ok=["1@1798189200000@besok"] lihat={} alarm=255 aktif=false layanan=false
+[19:30:06] layar: mWakefulness=Asleep
+[19:31:10] notifikasi: 4
+    NotificationRecord(0x06418a8c: pkg=io.github.bimohadi.rona user=UserHandle{0} id=2147483647 tag=ranker_group importance=4 key=0|io.github.bimohadi.rona|2147483647|ranker_group|10174|ranker_group: Notification(channel=pengingat shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x700 color=0xff2f72e6 groupKey=ranker_group vis=PRIVATE))
+    NotificationRecord(0x0b75ecdb: pkg=io.github.bimohadi.rona user=UserHandle{0} id=2 tag=1@1798140660000 importance=4 key=0|io.github.bimohadi.rona|2|1@1798140660000|10174: Notification(channel=pengingat shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0xff2f72e6 category=reminder actions=2 vis=PUBLIC))
+                android.title=String (Ganti medium sel)
+                android.text=String (Sekarang, 19.31)
+    NotificationRecord(0x0884ea8d: pkg=io.github.bimohadi.rona user=UserHandle{0} id=2 tag=2@1798140660000 importance=4 key=0|io.github.bimohadi.rona|2|2@1798140660000|10174: Notification(channel=pengingat shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0xff2f72e6 category=reminder actions=2 vis=PUBLIC))
+                android.title=String (Kirim laporan QC)
+                android.text=String (Sekarang, 19.31)
+    NotificationRecord(0x08fb228e: pkg=io.github.bimohadi.rona user=UserHandle{0} id=1 tag=null importance=2 key=0|io.github.bimohadi.rona|1|null|10174: Notification(channel=rona shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0xff2f72e6 actions=3 vis=PRIVATE))
+                android.title=String (Rona sedang sembunyi)
+    NotificationRecord(0x092f19c1: pkg=android user=UserHandle{0} id=0 tag=com.android.server.wm.AlertWindowNotification - io.github.bimohadi.rona importance=1 key=0|android|0|com.android.server.wm.AlertWindowNotification - io.github.bimohadi.rona|1000: Notification(channel=com.android.server.wm.AlertWindowNotification - io.github.bimohadi.rona shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x902 color=0x00000000 vis=PRIVATE))
+                android.title=String (Rona is displaying over other apps)
+                android.text=String (If you don’t want Rona to use this feature, tap to open settings and turn it off.)
+[19:31:20] 12-24 19:31:18.961  5744  5744 I RonaUji : simpanan ok=["1@1798189200000@besok"] lihat={"2@1798140660000":{"n":1,"at":1798140960012},"1@1798140660000":{"n":1,"at":1798140960012}} alarm=281 aktif=false layanan=true
+[19:31:33] foto 06_kunci
+[19:31:45] foto 07_keluar
+[19:31:49] foto 08_notifikasi
+[19:32:01] ketuk 'Sudah' di 
+[19:32:04] foto 09_sudah
+[19:32:05] 12-24 19:32:04.077  5744  5744 I RonaUji : simpanan ok=["1@1798189200000@besok"] lihat={"2@1798140660000":{"n":1,"at":1798140960012},"1@1798140660000":{"n":1,"at":1798140960012}} alarm=235 aktif=false layanan=true
+[19:32:17] ketuk '10 menit lagi' di 
+[19:32:20] 12-24 19:32:19.044  5744  5744 I RonaUji : simpanan ok=["1@1798189200000@besok"] lihat={"2@1798140660000":{"n":1,"at":1798140960012},"1@1798140660000":{"n":1,"at":1798140960012}} alarm=220 aktif=false layanan=true
+[19:32:25] foto 10_habis
+[19:32:25] layanan masih ada: 1
+[19:32:31] foto 11_panel
+[19:32:41] foto 12_dari_panel
+[19:32:43] 12-24 19:32:41.725  5744  5744 I RonaUji : simpanan ok=["1@1798189200000@besok"] lihat={"2@1798140660000":{"n":1,"at":1798140960012},"1@1798140660000":{"n":1,"at":1798140960012}} alarm=198 aktif=true layanan=true
+[19:33:52] foto 13_nyala_ulang
+[19:34:04] 12-24 19:33:51.977  2281  2281 I RonaUji : simpanan ok=["1@1798189200000@besok"] lihat={"2@1798140660000":{"n":1,"at":1798140960012},"1@1798140660000":{"n":1,"at":1798140960012}} alarm=128 aktif=true layanan=true
+[19:34:10] pulih sendiri: pulih 0
+[19:34:10] selesai, galat: 0, tersangka: 

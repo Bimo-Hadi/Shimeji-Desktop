@@ -1,0 +1,50 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 81815 Realtime: 81815
+
+** MEMINFO in pid 2281 [io.github.bimohadi.rona] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    33509    33496        0       24    35088    45320    37794     2525
+  Dalvik Heap     1280     1192        0       45     7096     4516     2258     2258
+ Dalvik Other     1195     1140        0        2     3536                           
+        Stack      472      472        0        0      480                           
+       Ashmem        9        0        0        0      524                           
+    Other dev        8        0        8        0      284                           
+     .so mmap     2904      292     1460        0    32436                           
+    .jar mmap     1537        0       72        0    32124                           
+    .apk mmap       43        0        0        0     1024                           
+    .dex mmap      417      412        0        0      968                           
+    .oat mmap       28        0        0        0     1980                           
+    .art mmap     6168     5996        0       23    18004                           
+   Other mmap       13        8        0        0      880                           
+      Unknown      503      500        0        0      828                           
+        TOTAL    48180    43508     1540       94   135252    49836    40052     4783
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:     7188                          25100
+         Native Heap:    33496                          35088
+                Code:     2236                          68648
+               Stack:      472                            480
+            Graphics:        0                              0
+       Private Other:     1656
+              System:     3132
+             Unknown:                                    5936
+ 
+           TOTAL PSS:    48180            TOTAL RSS:   135252       TOTAL SWAP PSS:       94
+ 
+ Objects
+               Views:       34         ViewRootImpl:        7
+         AppContexts:        7           Activities:        0
+              Assets:       16        AssetManagers:        0
+       Local Binders:       27        Proxy Binders:       38
+       Parcel memory:        5         Parcel count:       22
+    Death Recipients:        0      OpenSSL Sockets:        0
+            WebViews:        0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 

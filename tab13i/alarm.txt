@@ -1,0 +1,15 @@
+      listener=com.android.server.alarm.AlarmManagerService$3@1763552
+    RTC_WAKEUP #8: Alarm{2ffe023 type 0 origWhen 1798140960050 whenElapsed 192677 io.github.bimohadi.rona}
+      tag=*walarm*:io.github.bimohadi.rona.ALARM
+      type=RTC_WAKEUP origWhen=2026-12-24 19:36:00.050 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5
+      policyWhenElapsed: requester=+1m56s19ms app_standby=-32s751ms device_idle=-- battery_saver=-32s751ms tare=-32s751ms
+      whenElapsed=+1m56s19ms maxWhenElapsed=+1m56s19ms
+      operation=PendingIntent{b4f4920: PendingIntentRecord{7ca12d9 io.github.bimohadi.rona broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=false, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.is_alarm=true, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0}]
+    ELAPSED #9: Alarm{f9e549e type 3 origWhen 300000 whenElapsed 300000 com.google.android.gms}
+      tag=*alarm*:com.google.android.gms.platformconfigurator.POST_BOOT
+      type=ELAPSED origWhen=+3m43s342ms window=+2m56s358ms repeatInterval=0 count=0 flags=0x0
+      policyWhenElapsed: requester=+3m43s342ms app_standby=-290ms device_idle=-- battery_saver=-11s803ms tare=-11s803ms
+      whenElapsed=+3m43s342ms maxWhenElapsed=+6m39s700ms
+      operation=PendingIntent{4665b7f: PendingIntentRecord{2afd74c com.google.android.gms/com.google.android.gms.platformconfigurator startService}}
+    ELAPSED #10: Alarm{9400395 type 3 origWhen 339245 whenElapsed 339245 com.google.android.apps.maps}
