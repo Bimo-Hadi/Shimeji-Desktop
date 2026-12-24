@@ -116,6 +116,8 @@
   // semua kode gambar disiapkan sebelum Rona tampil, supaya tidak ada yang tersendat waktu pertama kali dipakai
   const siapkanKode = () => { for (const k of KODE) { const q = k.split('/'); r.E.program(q[0], q[1], q[2] || ''); } };
 
+  // Rona muncul duluan, lalu huskynya, lalu kucingnya. Pekerjaan pertama kartu grafis jadi terbagi, tidak menumpuk di satu gambar
+  const masuk = [], hadir = () => { while (masuk.length) b[masuk.shift()[0]](true); };
   globalThis.mulai = function (txt) {
     const o = JSON.parse(txt); if (o.en) R.LANG = 'en'; namai(o.nama); letak(o); waktu(); R.QUAL.forEach((q, i) => { if (i <= R.HD) q.ss = o.ss[i]; });
     r = new R.Rona(gl, 640, 640); fc = N.c2new(R.Face.W, R.Face.H); gov = new R.Gov(!!N.soft()); globalThis.penjaga = gov; if (o.uji) { gov.lv = 0; gov.lite = 0; gov.soft = false; gov.push = () => false; } b = new R.Brain(r, host); globalThis.brain = b; b.baseH = o.dasar; b.papanMin = o.papan; b.cur.x = (st.l + st.r) / 2; b.cur.y = st.floor / 2;
@@ -124,6 +126,7 @@
     b.expression = function (dt, q) { const lv = uc.m ? (uc.siapa === 0 ? uc.lv : 0) : tj.lv; if ((lv > 0.02 || uc.m && uc.siapa >= 0) && q.mouth !== 'chew' && this.act.n !== 'tidur') { q.mo = uc.m ? lv : max(q.mo * 0.3, lv); if (q.mouth === 'cat' || q.mouth === 'smirk') q.mouth = 'smile'; } return otak.expression.call(this, dt, q); };
     if (o.x >= 0 && o.x <= 1) b.x = b.px = M.clamp(st.l + o.x * (st.r - st.l), st.l + b.u, st.r - b.u); const f = o.f || 0; if (f & 1) b.mask = 1; if (f & 2) b.noDoll = true; if (f & 4) b.pinSleep = true; if (f & 8) st.quiet = true; if (f & 64) b.dog.on = false; if (f & 256 && b.cat) b.cat.on = false; if (f & 128) mute = true;
     globalThis.batas(o.batas || 0, 0); b.kostumAtur(o.kostum || 'auto', o.ultah || 0); { const id = b.kosCara === 'auto' ? R.kostumHari(N.wall(), b.kosUltah) : b.kosCara === 'biasa' ? '' : b.kosCara; if (id) { while (!r.kosSiap(id)); b.kostum(id, true); } } // kostumnya sudah dipakai sejak muncul
+    masuk.length = 0; if (b.dog.on) { b.dog.on = false; masuk.push(['dogToggle', 0.7]); } if (b.cat && b.cat.on) { b.cat.on = false; masuk.push(['catToggle', 1.4]); }
     if (o.ok) for (const k of o.ok) R.Ingat.ok[k] = 1; if (o.lihat) Object.assign(R.Ingat.seen, o.lihat); if (o.kabar) b.kabar(o.kabar); if (o.lagi) { b.bubble = null; b.fx = []; b.setAct('regang', { react: 1 }); }
     siapkanKode(); return 'ok';
   };
@@ -154,6 +157,7 @@
   // Kalau jarang digambar, waktunya dilangkahi beberapa kali dengan langkah fisika yang sama rapatnya, jadi bentuk rambut dan kainnya tidak berubah. Begitu ada gerakan baru, kedipan, atau yang mulai bergerak cepat, langsung digambar
   const maju = (dt) => { if (dt < 0.034 || laju < 3) { b.step(dt); return dt; } const n = Math.ceil(dt / 0.05 - 0.01), h = dt / n, s = b.sub, a = b.act, d = b.dog.act, e = b.da, C = b.cat && b.cat.on ? b.cat : null, f = C && C.act, k = b.blink > 0, k2 = b.dog.blk > 0, H = b.dog.on && b.dog.sp && b.dog.sp.hd1 ? b.dog.sp : null; let i = 0; b.half = true; b.sub = Math.ceil(h * 60 * s - 0.05); try { while (i < n) { i++; b.step(h); if (b.act !== a || b.dog.act !== d || b.da !== e || C && (C.act !== f || C.sp && C.sp.hd1 && abs(C.sp.hd1.v) + abs(C.sp.hd0.v) > 0.45) || N.cepat(b.r.ph.V) * b.u > 18 || H && abs(H.hd1.v) + abs(H.hd0.v) > 0.45) { cepatT = 30 * D; break; } if (b.blink > 0 && !k || b.dog.blk > 0 && !k2) break; } } finally { b.half = false; b.sub = s; } return h * i; };
   globalThis.frame = function (dt, cpu, real, step) {
+    if (masuk.length && b.act.n !== 'ingat' && (masuk[0][1] -= min(dt, 0.1)) <= 0) b[masuk.shift()[0]](true);
     waktu(); st.floor = lantai(b.u); if (laju <= (gov.slow ? 2 : 1)) gov.push(cpu, NaN, real * 1000, step * 1000); b.sub = gov.sub; r.E.shSize(gov.sh);
     jariTick(dt); tjStep(dt * rem); ucStep(dt); muStep(dt); const t0 = N.now(); if (rem < 1) catat.lambat++; b.sibuk = menuBuka > 0 || !!b.item || mu.n === 'joget' && !(b.bt && b.bt.tk > 2); if (jari.on && jari.w) b.touch = b.t; const dtS = maju(dt * rem); rem = 1; W0.vT = B0.v; W1.vT = B1.v; const t1 = N.now(); for (let i = 0; i < NJ; i++) if (J[i] === 2 && N.siap(i) === 0) J[i] = 0;
     const u = b.u * D, X = b.x * D, Y = b.y * D, ax = Math.round(X), ay = Math.round(Y); r.spu = u; r.prep();
@@ -307,10 +311,10 @@
   Object.assign(R.SAY, { batas0: ['Yeay, bebas gerak!'], batas1: ['Gerak secukupnya ya'], batas2: ['Oke, aku hemat tenaga'], batas10: ['Baterainya tinggal {p}%, aku tidur dulu ya. Cas HP-nya!'], batas20: ['Baterainya tinggal {p}%, aku hemat tenaga ya'], batasCas: ['Makasih sudah dicas!'] });
   Object.assign(R.EN.EN, { batas0: ['Yay, free to move!'], batas1: ['Just enough moving, then'], batas2: ['Okay, saving energy'], batas10: ['Only {p}% battery left, I will nap. Please charge!'], batas20: ['Only {p}% battery left, saving energy'], batasCas: ['Thanks for charging!'] });
   globalThis.batas = function (tk, sebab, p) { b.batas(tk); gov.eco = tk >= 2 ? 1 : 0; gov.cool = 1; const k = sebab === 1 ? 'batas' + min(tk, 2) : sebab === 2 ? 'batasCas' : sebab === 10 || sebab === 20 ? 'batas' + sebab : ''; if (k && !tj.m && !uc.m && !b.card) { if (sebab === 1) b.touch = b.t; if (!st.quiet) { const s = R.isi(H.pick(R.SAYS(k)).replace('{p}', Math.round(p || 0))), besar = min(L.w, L.h) / D >= 600; b.bubble = s.length < 25 ? { s, t: 0, d: 4 } : Object.assign(balonB(s, besar ? 16 : 14, min(besar ? 260 : 200, (st.r - st.l) * 0.7)), { d: 6.5 }); } } if (tk === 3 && sebab && !tj.m && !uc.m) b.order('menguap'); /* turun dari dinding atau langit-langit, menguap, lalu tidur */ laju = 1; return 0; };
-  globalThis.perintah = function (c) { b.touch = b.t; if (CMD[c]) CMD[c](); kabarkan(); return 0; };
+  globalThis.perintah = function (c) { hadir(); b.touch = b.t; if (CMD[c]) CMD[c](); kabarkan(); return 0; };
   globalThis.nama = function (t) { const l = R.NAMAR + '|' + R.NAMA; namai(JSON.parse(t)); if (l !== R.NAMAR + '|' + R.NAMA && !tj.m && !b.card) b.say('halo', 3); return ''; };
   // kostum: cara = 'auto' (menurut tanggal), 'biasa' (jas lab), atau nama kostum. ultah = bulan * 100 + hari
-  globalThis.kostum = function (t) { const o = JSON.parse(t); b.kostumAtur(o.cara, o.ultah || 0); if (o.lihat) { b.pinSleep = false; b.touch = b.t; } laju = 1; return ''; };
+  globalThis.kostum = function (t) { const o = JSON.parse(t); b.kostumAtur(o.cara, o.ultah || 0); if (o.lihat) b.kostumSegera(); laju = 1; return ''; };
   const BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'], MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   // kalimat untuk halamannya: kostum hari ini dan yang berikutnya
   globalThis.kostumKini = function () { const w = N.wall(), u = b.kosUltah || 0, a = R.kostumHari(w, u), nm = (k) => R.tr(...R.KOSTUM[k].nama); for (let d = 1; d < 400; d++) { const k = R.kostumHari(w + d * 864e5, u); if (k && k !== a) { const t = new Date(w + d * 864e5); return (a ? R.tr('Hari ini ', 'Today: ') + nm(a) + '. ' : '') + R.tr('Berikutnya ', 'Next: ') + nm(k) + ', ' + t.getUTCDate() + ' ' + (R.LANG === 'en' ? MONTH : BULAN)[t.getUTCMonth()] + '.'; } } return ''; };
@@ -325,7 +329,7 @@
   globalThis.siapMenu = function () { return W0.kini && W0.kini.besar && !W0.nanti && !W1.kini && !W1.nanti ? 1 : 0; };
   globalThis.menunya = function (v) { menuBuka = v ? 1 : 0; if (v && free() && !tj.m && b.act.n !== 'ingat' && b.act.n !== 'tidur') { const q = b.bubble; b.queue = []; b.setAct('diam', { react: 1 }); b.act.dur = 60; b.act.s = 0; if (b.bubble !== q) b.bubble = null; diamMenu = 1; } else if (!v && diamMenu) { diamMenu = 0; if (b.act.n === 'diam') b.act.dur = min(b.act.dur, b.act.t + 0.4); } return 0; };
   globalThis.minggir = function (px) { if (!free() || b.act.n === 'ingat' || b.press || tj.m) { W0.longgar = W1.longgar = 9; return 0; } /* tidak bisa minggir: jendelanya dirapatkan dulu, supaya ketukan berikutnya sampai ke aplikasi */ const x = px / D, k = b.x >= x ? 1 : -1, u = b.u, to = b.x + k * u * 2.4, s = to < st.r - u && to > st.l + u ? to : b.x - k * u * 3.4; b.pinSleep = false; b.queue = []; b.setAct('jalan', { to: M.clamp(s, st.l + u, st.r - u), run: 1, react: 1 }); return 1; };
-  const flags = () => (b.mask > 0.5 ? 1 : 0) | (b.noDoll ? 2 : 0) | (b.pinSleep ? 4 : 0) | (st.quiet ? 8 : 0) | (R.LANG === 'en' ? 16 : 0) | (b.dog.on ? 0 : 64) | (b.cat && !b.cat.on ? 256 : 0) | (mute ? 128 : 0);
+  const flags = () => (b.mask > 0.5 ? 1 : 0) | (b.noDoll ? 2 : 0) | (b.pinSleep ? 4 : 0) | (st.quiet ? 8 : 0) | (R.LANG === 'en' ? 16 : 0) | (b.dog.on || masuk.some((m) => m[0] === 'dogToggle') ? 0 : 64) | (b.cat && !b.cat.on && !masuk.some((m) => m[0] === 'catToggle') ? 256 : 0) | (mute ? 128 : 0);
   let dulu = ''; const kabarkan = () => { const sc = b.act.n === 'ingat' && b.act.o !== null && b.act.o !== undefined ? b.act.o : b.scale, s = JSON.stringify({ f: flags(), h: Math.round(sc * b.baseH), x: Math.round((b.x - st.l) / max(st.r - st.l, 1) * 50) / 50, lihat: R.Ingat.seen }); if (s !== dulu) { dulu = s; N.kabari('keadaan', s); } };
 
   // ------------------------------------------------------------ pengingat

@@ -1,7 +1,6 @@
 package io.github.bimohadi.rona;
 
 import android.app.Activity;
-import android.app.AlertDialog;
 import android.content.Context;
 import android.content.res.Configuration;
 import android.os.Build;
@@ -74,5 +73,5 @@ public final class HalamanIngatan extends Activity implements Layanan.Perubahan 
         }
         k.addView(r, g.lp(-1, -2, 2)); daftar.addView(k, g.lp(-1, -2, 10));
     }
-    private void hapusSemua() { new AlertDialog.Builder(this).setTitle(t("Hapus semua ingatan?", "Delete all memories?")).setMessage(t("Rona akan lupa semua yang ada di daftar ini, dan tidak bisa dikembalikan. Obrolan dan pengingatmu tidak ikut terhapus.", "Rona will forget everything on this list, and it cannot be restored. Your chats and reminders are not affected.")).setNegativeButton(t("Batal", "Cancel"), null).setPositiveButton(t("Hapus semua", "Delete all"), (d, w) -> { diubah = 0; Obrolan.jalan(() -> { Ingatan.hapusSemua(this); runOnUiThread(Layanan::ingatanBaru); }); }).show(); }
+    private void hapusSemua() { g.tanya(t("Hapus semua ingatan?", "Delete all memories?"), g.teks(t("Rona akan lupa semua yang ada di daftar ini, dan tidak bisa dikembalikan. Obrolan dan pengingatmu tidak ikut terhapus.", "Rona will forget everything on this list, and it cannot be restored. Your chats and reminders are not affected."), 15, Gaya.TINTA2), t("Batal", "Cancel"), t("Hapus semua", "Delete all"), () -> { diubah = 0; Obrolan.jalan(() -> { Ingatan.hapusSemua(this); runOnUiThread(Layanan::ingatanBaru); }); }, null, null); }
 }

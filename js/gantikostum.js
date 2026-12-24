@@ -20,8 +20,10 @@
   B.kostum = function (id, langsung) { id = T[id] ? id : ''; this.kosMau = id; if (id === (this.kosId || '')) return; if (langsung) { this.r.kosPakai(id); this.r.kosBersih(id); this.kosId = id; } };
   // dipanggil tiap langkah: berganti begitu Rona sedang santai di lantai, dan memilih sendiri menurut tanggal kalau disuruh otomatis
   B.kostumStep = function (dt) {
-    if (this.kosCara === undefined) return; this.kosCd = (this.kosCd === undefined ? 0 : this.kosCd) - dt; if (this.kosCd < 0) { this.kosCd = 20; const w = this.h.wall ? this.h.wall() : Date.now() - new Date().getTimezoneOffset() * 6e4, id = this.kosCara === 'auto' ? R.kostumHari(w, this.kosUltah || 0) : this.kosCara === 'biasa' ? '' : this.kosCara; if (id !== this.kosMau) this.kostum(id, this.t < 0.5); }
-    if ((this.kosMau || '') !== (this.kosId || '') && this.act.n !== 'gantiKostum' && this.mode === 'floor' && !this.drag && !this.pull && !this.maskHeld && !this.card && !['ingat', 'tidur', 'dengar', 'pikir', 'jawab'].includes(this.act.n) && !this.act.react) this.interrupt('gantiKostum', { id: this.kosMau || '', diam: 0 }); };
+    if (this.kosCara === undefined) return; this.kosCd = (this.kosCd === undefined ? 0 : this.kosCd) - dt; if (this.kosCd < 0) { this.kosCd = 20; const w = this.h.wall ? this.h.wall() : Date.now() - new Date().getTimezoneOffset() * 6e4, id = this.kosCara === 'auto' ? R.kostumHari(w, this.kosUltah || 0) : this.kosCara === 'biasa' ? '' : this.kosCara; if (id !== this.kosMau) this.kostum(id, this.t < 0.5); if (id === (this.kosId || '')) this.kosSegera = 0; }
+    if ((this.kosMau || '') !== (this.kosId || '') && this.act.n !== 'gantiKostum' && this.mode === 'floor' && !this.drag && !this.pull && !this.maskHeld && !this.card && !['ingat', 'dengar', 'pikir', 'jawab'].includes(this.act.n) && (this.kosSegera || !this.act.react && this.act.n !== 'tidur')) { this.interrupt('gantiKostum', { id: this.kosMau || '', diam: 0 }); this.kosSegera = 0; } };
+  // dipilih sendiri oleh Bimo: dipakai sekarang juga, walaupun Rona sedang tidur, bergaya, atau memanjat
+  B.kostumSegera = function () { this.pinSleep = false; this.touch = this.t; this.kosCd = -1; this.kosSegera = 1; if (this.mode !== 'floor' && this.mode !== 'air' && !this.drag && this.lepas) this.lepas(); };
   // cara: 'auto', 'biasa', atau nama kostum; ultah: bulan * 100 + hari, 0 kalau belum diisi
   B.kostumAtur = function (cara, ultah) { this.kosCara = cara === 'biasa' || T[cara] ? cara : 'auto'; if (ultah !== undefined) this.kosUltah = ultah; this.kosCd = -1; };
 })();

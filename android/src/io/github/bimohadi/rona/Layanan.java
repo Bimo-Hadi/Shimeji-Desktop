@@ -188,8 +188,8 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
 
     private final Runnable rutin = new Runnable() { @Override public void run() {
         h.postDelayed(this, 60000); zona(); bacaBaterai(); if (!izin(Layanan.this)) { stopSelf(); return; } cekLayar(); Pengingat.segarBilaLama(Layanan.this, 15);
-        // benang gambar macet lama: mulai ulang prosesnya, layanan ini dihidupkan lagi oleh Android
-        if (tampil && p != null && siap && System.nanoTime() - p.detak > 25e9) { android.util.Log.e("Rona", "benang gambar macet"); android.os.Process.killProcess(android.os.Process.myPid()); }
+        // benang gambar macet lama: mulai ulang prosesnya, layanan ini dihidupkan lagi oleh Android. Di awal, HP yang pelan diberi waktu lebih untuk menyiapkan kartu grafisnya
+        if (tampil && p != null && siap && System.nanoTime() - p.detak > (p.gambar < 120 ? 120e9 : 25e9)) { android.util.Log.e("Rona", "benang gambar macet"); android.os.Process.killProcess(android.os.Process.myPid()); }
     } };
 
     // ------------------------------------------------------------------ ukuran layar
