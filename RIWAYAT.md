@@ -1,5 +1,9 @@
 # Riwayat
 
+## Versi 4 (24 Desember 2026)
+
+- Windows: Rona tidak lagi tiba-tiba lompat ke bawah saat mengintip dari balik jendela lain.
+
 ## Versi 3 (24 Desember 2026)
 
 - Husky kecil dengan 10.000 gerakannya sendiri dan 11 adegan bareng Rona.
