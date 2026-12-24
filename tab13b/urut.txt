@@ -1,0 +1,60 @@
+Success
+Success
+[19:07:15] ketuk 'Tampilkan Rona' di 207 422
+[19:07:36] 12-24 19:07:34.423  4311  4311 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[19:07:53] foto 030_dipilih
+[19:07:54] pilihan 30: 0,aktif,diam,datang,diam,eco0
+[19:09:10] pilihan 30, 75 detik pertama: prosesor 54.5% satu inti, 3.8 gambar per detik (37 catatan), ngobrol diam h_pawai v_membal 
+[19:09:11] sesudahnya: 0,aktif,v_membal,lihatRona,tiruRona,eco0
+[19:09:14] foto 032_dipilih
+[19:09:15] pilihan 32: 1,aktif,v_membal,lihatRona,tiruRona,eco0
+[19:10:31] pilihan 32, 75 detik pertama: prosesor 73.5% satu inti, 5.6 gambar per detik (37 catatan), sapa boneka diam viral 
+[19:10:32] sesudahnya: 1,aktif,viral,joget,tiruRona,eco0
+[19:10:38] disuruh istirahat: 1,istirahat,rehat,rehat,tepuk,eco0
+[19:11:08] pilihan 32, istirahat: prosesor 75.3% satu inti, 6.8 gambar per detik (15 catatan), 
+[19:11:10] foto 132_istirahat
+[19:11:11] sesudahnya: 1,istirahat,rehat,rehat,duduk,eco0
+[19:11:19] disuruh tidur: 1,istirahat,tidur,rehat,duduk,eco0
+[19:11:49] pilihan 32, tertidur: prosesor 75.3% satu inti, 6.5 gambar per detik (15 catatan), 
+[19:11:51] foto 232_tidur
+[19:11:53] disentuh waktu tidur: bereaksi 440 ms (termasuk adb), 1,aktif,kaget,tidur,duduk,eco0
+[19:11:54] foto 332_disentuh
+[19:12:01] 6 detik kemudian: 1,aktif,campur,tulang,gerak,eco0
+[19:12:04] foto 031_dipilih
+[19:12:05] pilihan 31: 2,aktif,campur,gerak,gerak,eco1
+[19:13:20] pilihan 31, 75 detik pertama: prosesor 75.8% satu inti, 6.5 gambar per detik (38 catatan), v_shuffle boneka rehat 
+[19:13:21] sesudahnya: 2,istirahat,rehat,rehat,diam,eco1
+[19:13:27] disuruh istirahat: 2,istirahat,rehat,rehat,diam,eco1
+[19:13:58] pilihan 31, istirahat: prosesor 75.2% satu inti, 6.7 gambar per detik (15 catatan), 
+[19:13:59] foto 131_istirahat
+[19:14:00] sesudahnya: 2,istirahat,rehat,rehat,diam,eco1
+[19:14:09] disuruh tidur: 2,istirahat,tidur,rehat,diam,eco1
+[19:14:40] pilihan 31, tertidur: prosesor 73.7% satu inti, 6.4 gambar per detik (15 catatan), 
+[19:14:41] foto 231_tidur
+[19:14:44] disentuh waktu tidur: bereaksi 460 ms (termasuk adb), 2,aktif,kaget,tidur,hormat,eco1
+[19:14:45] foto 331_disentuh
+[19:14:52] 6 detik kemudian: 2,aktif,h_lolong,duduk,tiruRona,eco1
+[19:15:04] foto 40_baterai19
+[19:15:06] baterai 19%: 2,aktif,h_lolong,duduk,tiruRona,eco1, balon Baterainya tinggal 19%, aku hemat tenaga ya
+[19:15:19] foto 41_baterai9
+[19:15:21] baterai 9%: 3,aktif,mendarat,mendarat,malu,eco1, balon Baterainya tinggal 9%, aku tidur dulu ya. Cas HP-nya!
+[19:15:45] foto 42_tidur
+[19:15:46] 22 detik kemudian: 3,istirahat,tidur,tidur,tidur,eco1
+[19:15:50] disentuh: 3,aktif,kaget,gerak,gerak,eco1
+[19:16:16] 25 detik kemudian: 3,aktif,h_pawai,duduk,jalan,eco1
+[19:16:21] foto 43_dicas
+[19:16:23] dicas: 1,aktif,h_pawai,duduk,jalan,eco0, balon Makasih sudah dicas!
+[19:17:26] HP panas 44 derajat: 2,istirahat,rehat,tidur,diam,eco1
+[19:18:29] sudah dingin: 1,istirahat,rehat,rehat,diam,eco0
+[19:18:34] mode hemat HP: 2,istirahat,mendarat,mendarat,diam,eco1
+[19:18:39] mode hemat HP dimatikan: 1,istirahat,mendarat,tidur,diam,eco0
+[19:18:46] ditulis 'jangan kebanyakan gerak ya': 2,aktif,diam,guling,gerak,eco1, balon Oke, aku hemat tenaga
+[19:18:53] ditulis 'bebas gerak': 0,aktif,gerak,baring,tiruRona,eco0, balon Yeay, bebas gerak!
+[19:19:00] ditulis 'mode sedang': 1,aktif,diam,baring,tiruRona,eco0, balon Gerak secukupnya ya
+[19:19:22] foto 50_kartu
+[19:19:24] ketuk 'Hemat' di 480 594
+[19:19:26] foto 51_hemat
+[19:19:28] ketuk 'Bebas' di 703 594
+[19:19:30] foto 52_bebas
+[19:19:42] sesudah aplikasinya dimatikan: Gerak secukupnya ya
+[19:19:46] selesai, galat: 14, tersangka: 
