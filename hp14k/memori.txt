@@ -1,0 +1,57 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 879503 Realtime: 879503
+
+** MEMINFO in pid 9341 [io.github.bimohadi.rona] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    47551    47504       12       50    48824    59832    51385     4719
+  Dalvik Heap     8992     4224     4724       47    10036     8636     4334     4302
+ Dalvik Other     1144     1040       48        6     1420                           
+        Stack     1292     1292        0        0     1300                           
+       Ashmem      340        0        0        0     1236                           
+    Other dev       36        4       28        0      368                           
+     .so mmap     6193      360     1752       20    46604                           
+    .jar mmap     3247        0      216        0    40548                           
+    .apk mmap      153        0        0        0     1864                           
+    .ttf mmap      106        0       24        0      504                           
+    .dex mmap       15        0        0        0      732                           
+    .oat mmap       53        0        0        0     1860                           
+    .art mmap     9339     5968     2668       72    24552                           
+   Other mmap      555        8      380        0     2600                           
+      Unknown      963      956        0        0     1320                           
+        TOTAL    80174    61356     9852      195   183768    68468    55719     9021
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    12860                          34588
+         Native Heap:    47504                          48824
+                Code:     2352                          92224
+               Stack:     1292                           1300
+            Graphics:        0                              0
+       Private Other:     7200
+              System:     8966
+             Unknown:                                    6832
+ 
+           TOTAL PSS:    80174            TOTAL RSS:   183768       TOTAL SWAP PSS:      195
+ 
+ Objects
+               Views:      336         ViewRootImpl:        8
+         AppContexts:        8           Activities:        1
+              Assets:       18        AssetManagers:        0
+       Local Binders:       50        Proxy Binders:       44
+       Parcel memory:        8         Parcel count:       33
+    Death Recipients:        0             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:       80
+  PAGECACHE_OVERFLOW:       21          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4       28             33     6    20     3  /data/user/0/io.github.bimohadi.rona/databases/obrolan.db
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+              6            21            27  /data/user/0/io.github.bimohadi.rona/databases/obrolan.db
