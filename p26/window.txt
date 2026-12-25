@@ -1,0 +1,474 @@
+WINDOW MANAGER WINDOWS (dumpsys window windows)
+  Window #0 Window{2520d6a u0 InputMethod}:
+    mDisplayId=0 stackId=0 mSession=Session{3b8c13f 1799:u0a10055} mClient=android.os.BinderProxy@6c13f55
+    mOwnerUid=10055 mShowToOwnerOnly=true package=com.google.android.inputmethod.latin appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#50 sim=#20 ty=2011 fl=#800108 fmt=-2 wanim=0x1030056 vsysui=0x300 needsMenuKey=2 colorMode=0}
+    Requested w=540 h=1110 mLayoutSeq=382
+    mIsImWindow=true mIsWallpaper=false mIsFloatingLayer=true mWallpaperVisible=false
+    mBaseLayer=141000 mSubLayer=0 mAnimLayer=141000+0=141000 mLastLayer=21020
+    mToken=WindowToken{9b02801 android.os.Binder@af1d0b5}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x300
+    mGivenContentInsets=[0,645][0,0] mGivenVisibleInsets=[0,645][0,0]
+    mTouchableInsets=3 mGivenInsetsPending=false
+    touchable region=SkRegion((0,677,540,1047))
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=false mShownPosition=[0,32] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,32][540,1110] last=[0,32][540,1110]
+    Frames: containing=[0,32][540,1110] parent=[0,32][540,1110]
+        display=[0,32][540,1110] overscan=[0,32][540,1110]
+        content=[0,32][540,1047] visible=[0,32][540,1047]
+        decor=[0,0][0,0]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,63] visible=[0,0][0,63] stable=[0,0][0,63] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,63] visible=[0,0][0,63] stable=[0,0][0,63] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{df786a6 InputMethod}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mSystemDecorRect=[0,0][540,1078] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][540,1078]
+      mShownAlpha=1.0 mAlpha=1.0 mLastAlpha=0.0
+  Window #1 Window{2c0bc7e u0 NavigationBar}:
+    mDisplayId=0 stackId=0 mSession=Session{8b16ad1 1822:u0a10028} mClient=android.os.BinderProxy@b377483
+    mOwnerUid=10028 mShowToOwnerOnly=false package=com.android.systemui appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(fillxfill) sim=#20 ty=2019 fl=#21840068 fmt=-3 colorMode=0}
+    Requested w=540 h=63 mLayoutSeq=462
+    mBaseLayer=231000 mSubLayer=0 mAnimLayer=231000+0=231000 mLastLayer=231000
+    mToken=WindowToken{9e4f9bf android.os.BinderProxy@c6eb600}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[0,1047] isReadyForDisplay()=true hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,1047][540,1110] last=[0,1047][540,1110]
+    Frames: containing=[0,1047][540,1110] parent=[0,1047][540,1110]
+        display=[0,1047][540,1110] overscan=[0,1047][540,1110]
+        content=[0,1047][540,1110] visible=[0,1047][540,1110]
+        decor=[0,0][0,0]
+        outset=[0,1047][540,1110]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{350b88c NavigationBar}:
+      mSurface=Surface(name=NavigationBar)
+      Surface: shown=true layer=231000 alpha=1.0 rect=(0.0,1047.0) 540.0 x 63.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mSystemDecorRect=[0,0][540,63] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][540,63]
+    mLastFreezeDuration=+1s528ms
+  Window #2 Window{1a1e791 u0 StatusBar}:
+    mDisplayId=0 stackId=0 mSession=Session{8b16ad1 1822:u0a10028} mClient=android.os.BinderProxy@58efaff
+    mOwnerUid=10028 mShowToOwnerOnly=false package=com.android.systemui appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(fillx32) gr=#30 sim=#10 ty=2000 fl=#81840048 fmt=-3 vsysui=0x600 colorMode=0}
+    Requested w=540 h=32 mLayoutSeq=462
+    mBaseLayer=181000 mSubLayer=0 mAnimLayer=181000+0=181000 mLastLayer=181000
+    mToken=WindowToken{9e16bd5 android.os.BinderProxy@e94c0cc}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x600
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][540,32] last=[0,0][540,32]
+    Frames: containing=[0,0][540,1110] parent=[0,0][540,1110]
+        display=[0,0][540,1110] overscan=[0,0][540,1047]
+        content=[0,0][540,32] visible=[0,0][540,32]
+        decor=[0,0][0,0]
+        outset=[0,0][540,1047]
+    Cur insets: overscan=[0,0][0,63] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,63] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{f93ffea StatusBar}:
+      mSurface=Surface(name=StatusBar)
+      Surface: shown=true layer=181000 alpha=1.0 rect=(0.0,0.0) 540.0 x 32.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mSystemDecorRect=[0,0][540,32] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][540,32]
+    mLastFreezeDuration=+1s306ms
+  Window #3 Window{3aab78 u0 Rona intip}:
+    mDisplayId=0 stackId=0 mSession=Session{8d9e0ec 4793:u0a10077} mClient=android.os.BinderProxy@8bc74db
+    mOwnerUid=10077 mShowToOwnerOnly=true package=io.github.bimohadi.rona appop=SYSTEM_ALERT_WINDOW
+    mAttrs=WM.LayoutParams{(0,0)(1xfill) gr=#33 sim=#20 ty=2038 fl=#1000138 fmt=-3 alpha=0.0 sysuil=true colorMode=0}
+    Requested w=1 h=1015 mLayoutSeq=462
+    mBaseLayer=121000 mSubLayer=0 mAnimLayer=121030+0=121030 mLastLayer=121030
+    mToken=WindowToken{2f972db android.os.BinderProxy@8bc74db}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][1,1047] last=[0,0][1,1047]
+    Frames: containing=[0,0][540,1047] parent=[0,0][540,1047]
+        display=[0,0][540,1047] overscan=[0,0][540,1047]
+        content=[0,0][1,1047] visible=[0,32][1,1047]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,32][0,0] stable=[0,32][0,0] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,32][0,0] stable=[0,32][0,0] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{596d178 Rona intip}:
+      mSurface=Surface(name=Rona intip)
+      Surface: shown=true layer=121030 alpha=0.0 rect=(0.0,0.0) 1.0 x 1047.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mSystemDecorRect=[0,0][1,1047] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][1,1047]
+      mShownAlpha=0.0 mAlpha=0.0 mLastAlpha=0.0
+  Window #4 Window{a59c9ea u0 Rona 5}:
+    mDisplayId=0 stackId=0 mSession=Session{8d9e0ec 4793:u0a10077} mClient=android.os.BinderProxy@4581dd5
+    mOwnerUid=10077 mShowToOwnerOnly=true package=io.github.bimohadi.rona appop=SYSTEM_ALERT_WINDOW
+    mAttrs=WM.LayoutParams{(0,0)(1x1) gr=#33 sim=#20 ty=2038 fl=#1040328 fmt=-3 vsysui=0x2000 colorMode=0}
+    Requested w=0 h=0 mLayoutSeq=197
+    mBaseLayer=121000 mSubLayer=0 mAnimLayer=121025+0=121025 mLastLayer=0
+    mToken=WindowToken{fd9f051 android.os.BinderProxy@4581dd5}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x2000
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/?}
+    mHasSurface=false mShownPosition=[0,0] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][0,0] last=[0,0][0,0]
+    Frames: containing=[0,0][540,1047] parent=[0,0][540,1047]
+        display=[-10000,-10000][10000,10000] overscan=[-10000,-10000][10000,10000]
+        content=[0,0][0,0] visible=[0,0][0,0]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,32][0,0] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,32][0,0] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{6aa30b6 Rona 5}:
+      mDrawState=NO_SURFACE       mLastHidden=false
+      mSystemDecorRect=[0,0][0,0] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+  Window #5 Window{b8af28c u0 Rona 4}:
+    mDisplayId=0 stackId=0 mSession=Session{8d9e0ec 4793:u0a10077} mClient=android.os.BinderProxy@61bdbbf
+    mOwnerUid=10077 mShowToOwnerOnly=true package=io.github.bimohadi.rona appop=SYSTEM_ALERT_WINDOW
+    mAttrs=WM.LayoutParams{(0,0)(1x1) gr=#33 sim=#20 ty=2038 fl=#1040328 fmt=-3 vsysui=0x2000 colorMode=0}
+    Requested w=0 h=0 mLayoutSeq=197
+    mBaseLayer=121000 mSubLayer=0 mAnimLayer=121020+0=121020 mLastLayer=0
+    mToken=WindowToken{41261b7 android.os.BinderProxy@61bdbbf}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x2000
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/?}
+    mHasSurface=false mShownPosition=[0,0] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][0,0] last=[0,0][0,0]
+    Frames: containing=[0,0][540,1047] parent=[0,0][540,1047]
+        display=[-10000,-10000][10000,10000] overscan=[-10000,-10000][10000,10000]
+        content=[0,0][0,0] visible=[0,0][0,0]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,32][0,0] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,32][0,0] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{238d24 Rona 4}:
+      mDrawState=NO_SURFACE       mLastHidden=false
+      mSystemDecorRect=[0,0][0,0] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+  Window #6 Window{734adde u0 Rona 3}:
+    mDisplayId=0 stackId=0 mSession=Session{8d9e0ec 4793:u0a10077} mClient=android.os.BinderProxy@9490919
+    mOwnerUid=10077 mShowToOwnerOnly=true package=io.github.bimohadi.rona appop=SYSTEM_ALERT_WINDOW
+    mAttrs=WM.LayoutParams{(49,795)(491x301) gr=#33 sim=#20 ty=2038 fl=#1040328 fmt=-3 vsysui=0x2000 colorMode=0}
+    Requested w=491 h=301 mLayoutSeq=353
+    mBaseLayer=121000 mSubLayer=0 mAnimLayer=121015+0=121015 mLastLayer=121015
+    mToken=WindowToken{1fc408d android.os.BinderProxy@9490919}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x2000
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[49,795] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[49,795][540,1096] last=[49,795][540,1096]
+    Frames: containing=[0,0][540,1047] parent=[0,0][540,1047]
+        display=[-10000,-10000][10000,10000] overscan=[-10000,-10000][10000,10000]
+        content=[49,795][540,1096] visible=[49,795][540,1096]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,49] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,49] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{e20a242 Rona 3}:
+      mSurface=Surface(name=Rona 3)
+      Surface: shown=false layer=121015 alpha=1.0 rect=(49.0,795.0) 491.0 x 301.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=true
+      mSystemDecorRect=[0,0][491,301] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][491,301]
+    mAnimatingExit=false mRemoveOnExit=false mDestroying=true mRemoved=false
+  Window #7 Window{2b33060 u0 Rona 2}:
+    mDisplayId=0 stackId=0 mSession=Session{8d9e0ec 4793:u0a10077} mClient=android.os.BinderProxy@ff1dc63
+    mOwnerUid=10077 mShowToOwnerOnly=true package=io.github.bimohadi.rona appop=SYSTEM_ALERT_WINDOW
+    mAttrs=WM.LayoutParams{(181,811)(313x299) gr=#33 sim=#20 ty=2038 fl=#1040328 fmt=-3 vsysui=0x2000 colorMode=0}
+    Requested w=313 h=299 mLayoutSeq=458
+    mBaseLayer=121000 mSubLayer=0 mAnimLayer=121010+0=121010 mLastLayer=121010
+    mToken=WindowToken{6616253 android.os.BinderProxy@ff1dc63}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x2000
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[181,811] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[181,811][494,1110] last=[181,811][494,1110]
+    Frames: containing=[0,0][540,1047] parent=[0,0][540,1047]
+        display=[-10000,-10000][10000,10000] overscan=[-10000,-10000][10000,10000]
+        content=[181,811][494,1110] visible=[181,811][494,1110]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,63] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,63] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{29e5790 Rona 2}:
+      mSurface=Surface(name=Rona 2)
+      Surface: shown=false layer=121010 alpha=1.0 rect=(181.0,811.0) 313.0 x 299.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=true
+      mSystemDecorRect=[0,0][313,299] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][313,299]
+    mAnimatingExit=false mRemoveOnExit=false mDestroying=true mRemoved=false
+  Window #8 Window{9bd7a92 u0 Rona 1}:
+    mDisplayId=0 stackId=0 mSession=Session{8d9e0ec 4793:u0a10077} mClient=android.os.BinderProxy@33f081d
+    mOwnerUid=10077 mShowToOwnerOnly=true package=io.github.bimohadi.rona appop=SYSTEM_ALERT_WINDOW
+    mAttrs=WM.LayoutParams{(79,811)(421x261) gr=#33 sim=#20 ty=2038 fl=#1040328 fmt=-3 vsysui=0x2000 colorMode=0}
+    Requested w=421 h=261 mLayoutSeq=462
+    mBaseLayer=121000 mSubLayer=0 mAnimLayer=121005+0=121005 mLastLayer=121005
+    mToken=WindowToken{5795889 android.os.BinderProxy@33f081d}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x2000
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[79,811] isReadyForDisplay()=true hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[79,811][500,1072] last=[79,811][500,1072]
+    Frames: containing=[0,0][540,1047] parent=[0,0][540,1047]
+        display=[-10000,-10000][10000,10000] overscan=[-10000,-10000][10000,10000]
+        content=[79,811][500,1072] visible=[79,811][500,1072]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,25] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,25] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{9aa08e Rona 1}:
+      mSurface=Surface(name=Rona 1)
+      Surface: shown=true layer=121005 alpha=1.0 rect=(79.0,811.0) 421.0 x 261.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mSystemDecorRect=[0,0][421,261] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][421,261]
+  Window #9 Window{3bd78f4 u0 Rona 0}:
+    mDisplayId=0 stackId=0 mSession=Session{8d9e0ec 4793:u0a10077} mClient=android.os.BinderProxy@4945ac7
+    mOwnerUid=10077 mShowToOwnerOnly=true package=io.github.bimohadi.rona appop=SYSTEM_ALERT_WINDOW
+    mAttrs=WM.LayoutParams{(149,811)(358x263) gr=#33 sim=#20 ty=2038 fl=#1040328 fmt=-3 vsysui=0x2000 colorMode=0}
+    Requested w=358 h=263 mLayoutSeq=461
+    mBaseLayer=121000 mSubLayer=0 mAnimLayer=121000+0=121000 mLastLayer=121000
+    mToken=WindowToken{a95d0af android.os.BinderProxy@4945ac7}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x2000
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[149,811] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[149,811][507,1074] last=[149,811][507,1074]
+    Frames: containing=[0,0][540,1047] parent=[0,0][540,1047]
+        display=[-10000,-10000][10000,10000] overscan=[-10000,-10000][10000,10000]
+        content=[149,811][507,1074] visible=[149,811][507,1074]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,27] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,27] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{db95cbc Rona 0}:
+      mSurface=Surface(name=Rona 0)
+      Surface: shown=false layer=121000 alpha=1.0 rect=(149.0,811.0) 358.0 x 263.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=true
+      mSystemDecorRect=[0,0][358,263] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][358,263]
+    mAnimatingExit=false mRemoveOnExit=false mDestroying=true mRemoved=false
+  Window #10 Window{fa36827 u0 AssistPreviewPanel}:
+    mDisplayId=0 stackId=0 mSession=Session{8b16ad1 1822:u0a10028} mClient=android.os.BinderProxy@dc79541
+    mOwnerUid=10028 mShowToOwnerOnly=true package=com.android.systemui appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(fillx328) gr=#800053 sim=#31 ty=2033 fl=#1000118 fmt=-3 vsysui=0x700 colorMode=0}
+    Requested w=0 h=0 mLayoutSeq=133
+    mBaseLayer=41000 mSubLayer=0 mAnimLayer=41000+0=41000 mLastLayer=0
+    mToken=WindowToken{795f445 android.os.BinderProxy@eba8ae6}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x700
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/?}
+    mHasSurface=false mShownPosition=[0,0] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,1047][540,1047] last=[0,0][0,0]
+    Frames: containing=[0,0][540,1047] parent=[0,0][540,1047]
+        display=[0,0][540,1047] overscan=[0,0][540,1047]
+        content=[0,1047][540,1047] visible=[0,1047][540,1047]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{da4379a AssistPreviewPanel}:
+      mDrawState=NO_SURFACE       mLastHidden=false
+      mSystemDecorRect=[0,0][0,0] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+  Window #11 Window{8746ed u0 DockedStackDivider}:
+    mDisplayId=0 stackId=0 mSession=Session{8b16ad1 1822:u0a10028} mClient=android.os.BinderProxy@320a917
+    mOwnerUid=10028 mShowToOwnerOnly=false package=com.android.systemui appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(fillx63) sim=#20 ty=2034 fl=#21840028 pfl=0x40 fmt=-3 vsysui=0x700 colorMode=0}
+    Requested w=539 h=63 mLayoutSeq=462
+    mBaseLayer=21000 mSubLayer=0 mAnimLayer=21015+0=21015 mLastLayer=0
+    mToken=WindowToken{2f8c8cb android.os.BinderProxy@7373104}
+    mViewVisibility=0x4 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x700
+    mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=true parentHidden=false mForceHideNonSystemOverlayWindow=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mTouchableInsets=3 mGivenInsetsPending=false
+    touchable region=SkRegion((-63,0,63,63))
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/?}
+    mHasSurface=false mShownPosition=[0,0] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][0,0] last=[0,0][0,0]
+    Frames: containing=[0,0][540,1110] parent=[0,0][540,1110]
+        display=[0,0][540,1110] overscan=[0,0][540,1110]
+        content=[0,0][0,0] visible=[0,32][540,1047]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,32][0,63] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{91d88a8 DockedStackDivider}:
+      mDrawState=NO_SURFACE       mLastHidden=false
+      mSystemDecorRect=[0,0][0,0] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+  Window #12 Window{b791b85 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
+    mDisplayId=0 stackId=0 mSession=Session{32fbdd9 2652:u0a10030} mClient=android.os.BinderProxy@89f98fc
+    mOwnerUid=10030 mShowToOwnerOnly=true package=com.google.android.apps.nexuslauncher appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#3 sim=#20 ty=4 fl=#81850118 pfl=0x20000 fmt=-2 wanim=0x10302f6 alpha=0.0 vsysui=0x700 needsMenuKey=2 colorMode=0}
+    Requested w=540 h=1110 mLayoutSeq=462
+    mBaseLayer=21000 mSubLayer=0 mAnimLayer=21010+0=21010 mLastLayer=21010
+    mToken=AppWindowToken{c64dde8 token=Token{49f2b0b ActivityRecord{b9bada u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}}
+    mAppToken=AppWindowToken{c64dde8 token=Token{49f2b0b ActivityRecord{b9bada u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}}
+     isAnimatingWithSavedSurface()=false mAppDied=false
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x700
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][540,1110] last=[0,0][540,1110]
+    Frames: containing=[0,0][540,1110] parent=[0,0][540,1110]
+        display=[0,0][540,1110] overscan=[0,0][540,1110]
+        content=[0,32][540,1047] visible=[0,32][540,1047]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,32][0,63] visible=[0,32][0,63] stable=[0,32][0,63] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,32][0,63] visible=[0,32][0,63] stable=[0,32][0,63] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{b268fc1 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
+      mSurface=Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)
+      Surface: shown=true layer=21010 alpha=0.0 rect=(0.0,0.0) 540.0 x 1110.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mSystemDecorRect=[0,0][540,1110] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][540,1110]
+      mShownAlpha=0.0 mAlpha=0.0 mLastAlpha=0.0
+    mLastFreezeDuration=+1s633ms
+  Window #13 Window{51364cc u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
+    mDisplayId=0 stackId=0 mSession=Session{79d5a59 4344:u0a10023} mClient=android.os.BinderProxy@a11aeff
+    mOwnerUid=10023 mShowToOwnerOnly=true package=com.google.android.apps.nexuslauncher appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(fillxfill) sim=#120 ty=1 fl=#81910100 pfl=0x20000 fmt=-2 wanim=0x10302f6 vsysui=0x700 needsMenuKey=2 colorMode=0}
+    Requested w=540 h=1110 mLayoutSeq=462
+    mBaseLayer=21000 mSubLayer=0 mAnimLayer=21005+0=21005 mLastLayer=21005
+    mToken=AppWindowToken{c64dde8 token=Token{49f2b0b ActivityRecord{b9bada u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}}
+    mAppToken=AppWindowToken{c64dde8 token=Token{49f2b0b ActivityRecord{b9bada u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}}
+     isAnimatingWithSavedSurface()=false mAppDied=false
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x700
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][540,1110] last=[0,0][540,1110]
+    Frames: containing=[0,0][540,1110] parent=[0,0][540,1110]
+        display=[0,0][540,1110] overscan=[0,0][540,1110]
+        content=[0,32][540,1047] visible=[0,32][540,1047]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,32][0,63] visible=[0,32][0,63] stable=[0,32][0,63] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,32][0,63] visible=[0,32][0,63] stable=[0,32][0,63] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{f7e3366 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
+      mSurface=Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)
+      Surface: shown=true layer=21005 alpha=1.0 rect=(0.0,0.0) 540.0 x 1110.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mSystemDecorRect=[0,0][540,1110] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][540,1110]
+    mLastFreezeDuration=+1s468ms
+    mWallpaperX=0.0 mWallpaperY=0.5
+  Window #14 Window{110ed6d u0 io.github.bimohadi.rona/io.github.bimohadi.rona.Utama}:
+    mDisplayId=0 stackId=1 mSession=Session{8d9e0ec 4793:u0a10077} mClient=android.os.BinderProxy@bdd6184
+    mOwnerUid=10077 mShowToOwnerOnly=true package=io.github.bimohadi.rona appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(fillxfill) sim=#110 ty=1 fl=#81810100 pfl=0x20000 wanim=0x10302f6 vsysui=0x2600 needsMenuKey=2 colorMode=0}
+    Requested w=540 h=1110 mLayoutSeq=415
+    mBaseLayer=21000 mSubLayer=0 mAnimLayer=21000+0=21000 mLastLayer=22000
+    mToken=AppWindowToken{d2a282c token=Token{cde44a6 ActivityRecord{9231e01 u0 io.github.bimohadi.rona/.Utama t6}}}
+    mAppToken=AppWindowToken{d2a282c token=Token{cde44a6 ActivityRecord{9231e01 u0 io.github.bimohadi.rona/.Utama t6}}}
+     isAnimatingWithSavedSurface()=false mAppDied=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x2600
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=false mShownPosition=[0,1221] isReadyForDisplay()=false hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][540,1110] last=[0,0][540,1110]
+    Frames: containing=[0,0][540,1110] parent=[0,0][540,1110]
+        display=[0,0][540,1110] overscan=[0,0][540,1110]
+        content=[0,32][540,1047] visible=[0,32][540,1047]
+        decor=[0,0][540,1110]
+        outset=[0,0][0,0]
+    Cur insets: overscan=[0,0][0,0] content=[0,32][0,63] visible=[0,32][0,63] stable=[0,32][0,63] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,32][0,63] visible=[0,32][0,63] stable=[0,32][0,63] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{34926a7 io.github.bimohadi.rona/io.github.bimohadi.rona.Utama}:
+      mAnimating=true mLocalAnimating=false mAnimationIsEntrance=false mAnimation=null mStackClip=1
+      XForm: has=true hasLocal=false {alpha=1.0 matrix=[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mSystemDecorRect=[0,0][540,1110] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][540,1110] mLastFinalClipRect=[0,0][540,1110]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+      mGlobalScale=1.0 mDsDx=1.0 mDtDx=0.0 mDtDy=0.0 mDsDy=1.0
+  Window #15 Window{96172b2 u0 com.android.systemui.ImageWallpaper}:
+    mDisplayId=0 stackId=0 mSession=Session{8b16ad1 1822:u0a10028} mClient=android.os.BinderProxy@2d54cbd
+    mOwnerUid=10028 mShowToOwnerOnly=true package=com.android.systemui appop=NONE
+    mAttrs=WM.LayoutParams{(0,0)(1243x2340) gr=#800033 ty=2013 fl=#10318 fmt=2 wanim=0x1030306 colorMode=0}
+    Requested w=1243 h=2340 mLayoutSeq=462
+    mIsImWindow=false mIsWallpaper=true mIsFloatingLayer=true mWallpaperVisible=true
+    mBaseLayer=11000 mSubLayer=0 mAnimLayer=11000+0=11000 mLastLayer=11000
+    mToken=WallpaperWindowToken{c168754 token=android.os.Binder@4bcfacc}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x0
+    Offsets x=0 y=-615
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+    mHasSurface=true mShownPosition=[0,-615] isReadyForDisplay()=true hasSavedSurface()=false mWindowRemovalAllowed=false
+    mFrame=[0,0][1243,2340] last=[0,0][1243,2340]
+    Frames: containing=[0,0][540,1110] parent=[0,0][540,1110]
+        display=[-10000,-10000][10000,10000] overscan=[0,0][540,1110]
+        content=[0,0][540,1110] visible=[0,32][540,1047]
+        decor=[0,0][0,0]
+        outset=[0,0][540,1110]
+    Cur insets: overscan=[0,0][0,0] content=[0,0][703,1230] visible=[0,32][703,1293] stable=[0,32][703,1293] surface=[0,0][0,0] outsets=[0,0][0,0]
+    Lst insets: overscan=[0,0][0,0] content=[0,0][703,1230] visible=[0,32][703,1293] stable=[0,32][703,1293] physical=[0,0][0,0] outset=[0,0][0,0]
+    WindowStateAnimator{1cb66fd com.android.systemui.ImageWallpaper}:
+      mSurface=Surface(name=com.android.systemui.ImageWallpaper)
+      Surface: shown=true layer=11000 alpha=1.0 rect=(0.0,-615.0) 1243.0 x 2340.0 transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mSystemDecorRect=[0,0][0,0] last=[0,0][0,0] mHasClipRect=false mLastClipRect=[0,0][0,0]
+    mWallpaperX=0.0 mWallpaperY=0.5
+
+  mGlobalConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h773dp 210dpi nrml long port finger -keyb/v/h -nav/h appBounds=Rect(0, 0 - 540, 1047) s.10}
+  mHasPermanentDpad=false
+  mCurrentFocus=Window{51364cc u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=AppWindowToken{c64dde8 token=Token{49f2b0b ActivityRecord{b9bada u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}}
+  mInTouchMode=true mLayoutSeq=462
+  mLastDisplayFreezeDuration=+1s649ms due to Window{b791b85 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mLastWakeLockHoldingWindow=null mLastWakeLockObscuringWindow=Window{110ed6d u0 io.github.bimohadi.rona/io.github.bimohadi.rona.Utama}
+  InputConsumers:
+    name=pip_input_consumer
+  SnapshotCache
+    Entry taskId=6
+      topApp=AppWindowToken{d2a282c token=Token{cde44a6 ActivityRecord{9231e01 u0 io.github.bimohadi.rona/.Utama t6}}}
+      snapshot=TaskSnapshot{mSnapshot=android.graphics.GraphicBuffer@7cf18e7 mOrientation=1 mContentInsets=[0,32][0,63] mReducedResolution=false mScale=1.0
+  mSystemDecorLayer=181000 mScreenRect=[0,0][540,1110]
+  mLastStatusBarVisibility=0x8708
+  mTraversalScheduled=false
+  mHoldScreenWindow=null
+  mObscuringWindow=Window{96172b2 u0 com.android.systemui.ImageWallpaper}
+  mWallpaperTarget=Window{51364cc u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mLastWallpaperX=0.0 mLastWallpaperY=0.5
+  mSystemBooted=true mDisplayEnabled=true
+  mTransactionSequence=615
+  mDisplayFrozen=false windows=0 client=false apps=0 waitingForConfig=false
+  mRotation=0 mAltOrientation=false
+  mLastWindowForcedOrientation=-1 mLastOrientation=5
+  mDeferredRotationPauseCount=0
+  Animation settings: disabled=false window=1.0 transition=1.0 animator=1.0
+  mSkipAppTransitionAnimation=false
+  mLayoutToAnim:
+    mNextAppTransition=TRANSIT_UNSET
+    mAppTransitionState=APP_STATE_IDLE
+    mLastUsedAppTransition=TRANSIT_WALLPAPER_OPEN
+    mLastOpeningApp=AppWindowToken{c64dde8 token=Token{49f2b0b ActivityRecord{b9bada u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}}}
+    mLastClosingApp=AppWindowToken{d2a282c token=Token{cde44a6 ActivityRecord{9231e01 u0 io.github.bimohadi.rona/.Utama t6}}}

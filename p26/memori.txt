@@ -1,0 +1,55 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 268364 Realtime: 268364
+
+** MEMINFO in pid 4793 [io.github.bimohadi.rona] **
+                   Pss  Private  Private  SwapPss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------
+  Native Heap    39563    39296        0        0    61440    50958    10481
+  Dalvik Heap     6048     6024        0        0     4527     2264     2263
+ Dalvik Other      800      800        0        0                           
+        Stack      420      420        0        0                           
+       Ashmem       13        0        0        0                           
+    Other dev       88        0       88        0                           
+     .so mmap     3744      296     1132        0                           
+    .apk mmap      414        0       20        0                           
+    .ttf mmap       72        0        0        0                           
+    .dex mmap     2197        4      644        0                           
+    .oat mmap     2902        0       76        0                           
+    .art mmap     1314      848        0        0                           
+   Other mmap      307        4       52        0                           
+      Unknown      422      392        0        0                           
+        TOTAL    58304    48084     2012        0    65967    53222    12744
+ 
+ App Summary
+                       Pss(KB)
+                        ------
+           Java Heap:     6872
+         Native Heap:    39296
+                Code:     2172
+               Stack:      420
+            Graphics:        0
+       Private Other:     1336
+              System:     8208
+ 
+               TOTAL:    58304       TOTAL SWAP PSS:        0
+ 
+ Objects
+               Views:      341         ViewRootImpl:       16
+         AppContexts:        4           Activities:        1
+              Assets:        3        AssetManagers:        3
+       Local Binders:       26        Proxy Binders:       32
+       Parcel memory:       13         Parcel count:       42
+    Death Recipients:        1      OpenSSL Sockets:        1
+            WebViews:        0
+ 
+ SQL
+         MEMORY_USED:      184
+  PAGECACHE_OVERFLOW:       43          MALLOC_SIZE:      117
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b)          cache  Dbname
+         4       28             42        18/32/5  /data/user/0/io.github.bimohadi.rona/databases/obrolan.db
+ 
+ Asset Allocations
+    zip:/data/app/io.github.bimohadi.rona-Qo59yaBKNH3xd_o2QK_-2g==/base.apk:/assets/huruf.ttf: 35K

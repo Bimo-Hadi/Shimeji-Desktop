@@ -1,0 +1,274 @@
+12-25 00:06:49.775  1440  1440 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-25 00:06:49.778  1440  1440 E libEGL  : load_driver(/vendor/lib64/egl/libGLES_emulation.so): unknown
+12-25 00:06:49.781  1440  1440 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:06:49.782  1440  1440 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:06:49.786  1440  1440 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:06:55.677  1533  1533 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-25 00:06:55.803  1534  1534 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-25 00:06:56.368  1533  1533 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-25 00:06:56.368  1533  1533 E libEGL  : load_driver(/vendor/lib64/egl/libGLES_emulation.so): unknown
+12-25 00:06:56.370  1533  1533 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:06:56.370  1533  1533 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:06:56.374  1533  1533 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:06:59.957  1534  1534 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-25 00:06:59.958  1534  1534 E libEGL  : load_driver(/vendor/lib/egl/libGLES_emulation.so): unknown
+12-25 00:06:59.964  1534  1534 D libEGL  : loaded /vendor/lib/egl/libEGL_emulation.so
+12-25 00:06:59.966  1534  1534 D libEGL  : loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+12-25 00:06:59.977  1534  1534 D libEGL  : loaded /vendor/lib/egl/libGLESv2_emulation.so
+12-25 00:07:00.591  1854  1854 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:07:00.593  1867  1867 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:07:00.708  1885  1885 D AndroidRuntime: >>>>>> START com.android.internal.os.WebViewZygoteInit uid 1053 <<<<<<
+12-25 00:07:12.745  4262  4262 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:07:12.780  4262  4262 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:07:12.786  4262  4262 D AndroidRuntime: Shutting down VM
+12-25 00:07:12.958  4272  4272 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:07:13.018  4272  4272 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-25 00:07:13.026  4272  4272 D AndroidRuntime: Shutting down VM
+12-25 00:07:13.267  4282  4282 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:07:13.327  4282  4282 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-25 00:07:13.470  4282  4282 D AndroidRuntime: Shutting down VM
+12-25 00:07:13.748  4300  4300 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:07:13.819  4300  4300 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-25 00:07:13.827  4300  4300 D AndroidRuntime: Shutting down VM
+12-25 00:07:14.309  4339  4339 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:07:14.414  4339  4339 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-25 00:07:14.425  4339  4339 D AndroidRuntime: Shutting down VM
+12-25 00:07:36.734  4897  4897 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:07:36.903  4897  4897 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:07:37.934  4897  4897 D AndroidRuntime: Shutting down VM
+12-25 00:07:38.090  4920  4920 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:07:38.125  4920  4920 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:07:38.133  4920  4920 D AndroidRuntime: Shutting down VM
+12-25 00:08:04.466  5020  5020 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:04.552  5020  5020 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:08:05.387  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:06.121  5020  5020 D AndroidRuntime: Shutting down VM
+12-25 00:08:22.602  5082  5082 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:22.647  5082  5082 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:08:28.561  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 10 lines
+12-25 00:08:29.284  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:29.295  5082  5082 D AndroidRuntime: Shutting down VM
+12-25 00:08:29.554  5096  5096 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:29.621  5096  5096 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:08:29.895  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:08:30.065  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:08:30.678  5096  5096 D AndroidRuntime: Shutting down VM
+12-25 00:08:30.912  5110  5110 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:30.970  5110  5110 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:08:36.988  5110  5110 D AndroidRuntime: Shutting down VM
+12-25 00:08:38.786  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:39.327  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:08:41.504  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:42.035  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:08:42.722  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:42.883  5139  5139 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:42.944  5139  5139 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:08:43.370  5139  5139 D AndroidRuntime: Shutting down VM
+12-25 00:08:43.851  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:44.868  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 10 lines
+12-25 00:08:45.455  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:08:45.771  5156  5156 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:45.835  5156  5156 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:08:46.253  5156  5156 D AndroidRuntime: Shutting down VM
+12-25 00:08:47.814  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 22 lines
+12-25 00:08:48.064  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:08:48.636  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:08:48.689  5172  5172 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:48.745  5172  5172 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:08:48.763  5172  5172 D AndroidRuntime: Shutting down VM
+12-25 00:08:50.500  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:08:51.309  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 11 lines
+12-25 00:08:51.793  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:52.221  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:52.609  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:08:57.779  5215  5215 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:57.849  5215  5215 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:08:59.005  5215  5215 D AndroidRuntime: Shutting down VM
+12-25 00:08:59.118  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:08:59.741  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:09:00.505  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:00.997  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:01.517  5238  5238 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:01.573  5238  5238 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:02.591  5238  5238 D AndroidRuntime: Shutting down VM
+12-25 00:09:03.564  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:09:05.849  5266  5266 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:05.909  5266  5266 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:06.076  5266  5266 D AndroidRuntime: Shutting down VM
+12-25 00:09:07.054  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:07.710  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:07.829  5282  5282 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:07.900  5282  5282 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:07.909  5282  5282 D AndroidRuntime: Shutting down VM
+12-25 00:09:07.960  5284  5284 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:08.014  5284  5284 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:08.032  5284  5284 D AndroidRuntime: Shutting down VM
+12-25 00:09:09.999  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:09:10.367  5316  5316 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:10.423  5316  5316 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:10.491  5316  5316 D AndroidRuntime: Shutting down VM
+12-25 00:09:10.541  5318  5318 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:10.585  5318  5318 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:10.606  5318  5318 D AndroidRuntime: Shutting down VM
+12-25 00:09:11.122  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:11.552  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:11.888  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:09:12.361  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:12.501  5341  5341 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:12.551  5341  5341 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:12.563  5341  5341 D AndroidRuntime: Shutting down VM
+12-25 00:09:12.607  5343  5343 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:12.665  5343  5343 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:12.673  5343  5343 D AndroidRuntime: Shutting down VM
+12-25 00:09:12.940  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:13.292  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:09:14.554  5368  5368 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:14.668  5368  5368 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:14.679  5374  5374 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:14.708  5368  5368 D AndroidRuntime: Shutting down VM
+12-25 00:09:14.735  5374  5374 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:14.753  5374  5374 D AndroidRuntime: Shutting down VM
+12-25 00:09:16.620  5395  5395 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:16.688  5395  5395 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:17.051  5395  5395 D AndroidRuntime: Shutting down VM
+12-25 00:09:17.291  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:18.203  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:18.993  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:19.828  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:09:28.178  5430  5430 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:28.280  5430  5430 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:28.749  5430  5430 D AndroidRuntime: Shutting down VM
+12-25 00:09:28.960  5440  5440 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:29.050  5440  5440 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:29.517  5440  5440 D AndroidRuntime: Shutting down VM
+12-25 00:09:29.716  5450  5450 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:29.780  5450  5450 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:30.669  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 6 lines
+12-25 00:09:30.948  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:31.080  5450  5450 D AndroidRuntime: Shutting down VM
+12-25 00:09:31.103  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:09:31.332  5463  5463 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:31.379  5463  5463 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:32.020  5463  5463 D AndroidRuntime: Shutting down VM
+12-25 00:09:33.485  5480  5480 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:33.567  5480  5480 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:34.171  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:09:34.352  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:09:34.708  5480  5480 D AndroidRuntime: Shutting down VM
+12-25 00:09:34.936  5495  5495 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:35.007  5495  5495 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:35.579  5495  5495 D AndroidRuntime: Shutting down VM
+12-25 00:09:37.005  5505  5505 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:37.079  5505  5505 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:38.160  5505  5505 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7897; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, 15); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:09:38.191  5505  5505 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@b4a7; boundsInParent: Rect(0, 0 - 449, 183); boundsInScreen: Rect(45, 1048 - 494, 1047); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Ketuk Rona dua kali, lalu ngomong atau ketik. Google Gemini yang menjawab, langsung dengan suara, dan tulisannya muncul di balon Rona. Bisa juga membuat pengingat, misalnya: ingatkan aku besok jam 9 ada seminar, atau menyetel musik. Tanpa internet, pengingat, musik, jam, dan jadwal tetap bisa.; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:09:38.226  5505  5505 D AndroidRuntime: Shutting down VM
+12-25 00:09:38.516  5519  5519 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:38.618  5519  5519 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:39.260  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 5 lines
+12-25 00:09:39.652  5519  5519 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@78ab; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, 15); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:09:39.675  5519  5519 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@b4bb; boundsInParent: Rect(0, 0 - 449, 183); boundsInScreen: Rect(45, 1048 - 494, 1047); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Ketuk Rona dua kali, lalu ngomong atau ketik. Google Gemini yang menjawab, langsung dengan suara, dan tulisannya muncul di balon Rona. Bisa juga membuat pengingat, misalnya: ingatkan aku besok jam 9 ada seminar, atau menyetel musik. Tanpa internet, pengingat, musik, jam, dan jadwal tetap bisa.; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:09:39.690  5519  5519 D AndroidRuntime: Shutting down VM
+12-25 00:09:39.965  5532  5532 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:40.030  5532  5532 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:40.051  5532  5532 D AndroidRuntime: Shutting down VM
+12-25 00:09:41.753  5543  5543 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:41.849  5543  5543 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:42.126  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:09:42.422  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:43.163  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:09:43.311  5543  5543 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@78bd; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, 15); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:09:43.527  5543  5543 D AndroidRuntime: Shutting down VM
+12-25 00:09:44.190  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:44.243  5563  5563 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:44.335  5563  5563 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:44.524  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:09:44.916  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:45.489  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:09:45.666  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:09:45.823  5563  5563 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@78d6; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, 15); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:09:45.838  5563  5563 D AndroidRuntime: Shutting down VM
+12-25 00:09:46.100  5577  5577 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:46.144  5577  5577 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:46.196  5577  5577 D AndroidRuntime: Shutting down VM
+12-25 00:09:47.915  5597  5597 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:47.963  5597  5597 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:48.677  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:49.445  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:09:52.549  5597  5597 D AndroidRuntime: Shutting down VM
+12-25 00:09:52.887  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:09:53.520  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:54.068  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:54.371  5630  5630 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:54.452  5630  5630 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:54.568  5630  5630 D AndroidRuntime: Shutting down VM
+12-25 00:09:54.989  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:55.679  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:09:55.785  5643  5643 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:55.834  5643  5643 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:56.319  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:09:56.518  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:09:56.925  5643  5643 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@78ee; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, 15); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:09:56.937  5643  5643 D AndroidRuntime: Shutting down VM
+12-25 00:09:57.201  5656  5656 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:57.260  5656  5656 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:09:57.982  5656  5656 D AndroidRuntime: Shutting down VM
+12-25 00:09:59.407  5666  5666 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:59.489  5666  5666 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:00.545  5666  5666 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@78fd; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, -125); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:00.545  5666  5666 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7cbe; boundsInParent: Rect(0, 0 - 111, 80); boundsInScreen: Rect(21, 32 - 132, -24); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:00.619  5666  5666 D AndroidRuntime: Shutting down VM
+12-25 00:10:00.894  5682  5682 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:00.944  5682  5682 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:10:01.536  5682  5682 D AndroidRuntime: Shutting down VM
+12-25 00:10:02.697  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:10:02.983  5692  5692 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:03.056  5692  5692 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:03.213  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:10:03.508  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:10:04.130  5692  5692 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7918; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, -254); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:04.130  5692  5692 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7cd9; boundsInParent: Rect(0, 0 - 111, 80); boundsInScreen: Rect(21, 32 - 132, -153); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:04.130  5692  5692 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@845b; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 32 - 518, -2); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:04.202  5692  5692 D AndroidRuntime: Shutting down VM
+12-25 00:10:04.457  5708  5708 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:04.522  5708  5708 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:10:05.248  5708  5708 D AndroidRuntime: Shutting down VM
+12-25 00:10:06.695  5718  5718 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:06.775  5718  5718 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:07.854  5718  5718 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@792d; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, -463); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:07.854  5718  5718 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7cee; boundsInParent: Rect(0, 0 - 111, 80); boundsInScreen: Rect(21, 32 - 132, -362); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:07.854  5718  5718 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8470; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 32 - 518, -211); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:07.858  5718  5718 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9374; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 32 - 494, -73); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Belum ada pengingat. Isi yang pertama, nanti Rona yang mengingatkan.; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:07.909  5718  5718 D AndroidRuntime: Shutting down VM
+12-25 00:10:08.192  5732  5732 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:08.262  5732  5732 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:09.321  5732  5732 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7944; boundsInParent: Rect(0, 0 - 497, 248); boundsInScreen: Rect(21, 32 - 518, -463); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:09.321  5732  5732 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7d05; boundsInParent: Rect(0, 0 - 111, 80); boundsInScreen: Rect(21, 32 - 132, -362); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:09.321  5732  5732 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8487; boundsInParent: Rect(0, 0 - 497, 74); boundsInScreen: Rect(21, 32 - 518, -211); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:09.325  5732  5732 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@938b; boundsInParent: Rect(0, 0 - 449, 49); boundsInScreen: Rect(45, 32 - 494, -73); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Belum ada pengingat. Isi yang pertama, nanti Rona yang mengingatkan.; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:10:09.348  5732  5732 D AndroidRuntime: Shutting down VM
+12-25 00:10:09.587  5745  5745 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:09.669  5745  5745 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:10:09.684  5745  5745 D AndroidRuntime: Shutting down VM
+12-25 00:10:12.977  5800  5800 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:13.070  5800  5800 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:10:13.660  5800  5800 D AndroidRuntime: Shutting down VM
+12-25 00:10:15.863  5831  5831 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:15.926  5831  5831 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 00:10:15.940  5831  5831 D AndroidRuntime: Shutting down VM
+12-25 00:10:21.409  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:10:22.148  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 7 lines
+12-25 00:10:30.763  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:10:31.148  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:10:31.622  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:10:31.935  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:10:37.452  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines
+12-25 00:10:37.619  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:10:44.269  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:10:44.879  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:10:45.302  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 3 lines
+12-25 00:11:14.119  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:11:14.594  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:11:14.824  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 1 line
+12-25 00:11:16.024  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 2 lines
+12-25 00:11:16.659  4793  4984 I chatty  : uid=10077(u0_a77) Rona identical 4 lines

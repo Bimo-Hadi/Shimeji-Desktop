@@ -1,0 +1,30 @@
+[00:07:29] Android 8.0.0 API 26
+Success
+[00:07:36] foto 01_buka
+[00:07:37] ketuk 'Buka pengaturan izin' di 269 487
+[00:07:42] foto 02_izin_sistem
+[00:08:04] foto 03_kembali
+[00:08:22] foto 04_tampil
+[00:08:42] foto 05_halaman
+[00:08:45] foto 06_gulir
+[00:08:48] foto 07_gulir
+[00:08:57] foto 08_layar_depan
+[00:08:57] jendela: 2 0 808 518 1069;
+[00:09:05] foto 09_menu
+[00:09:05] menu: menu 5 82 535 823
+[00:09:10] foto 10_ketuk_dua
+[00:09:18] foto 11_dilempar
+[00:09:24] foto 12_sesudah
+[00:09:39] ketuk 'Tambah pengingat' di 188 462
+[00:09:44] foto 13_isian
+[00:09:45] ketuk 'Misalnya' di 269 581
+[00:09:54] foto 14_ketik
+[00:10:09] ketuk 'Simpan di HP ini saja' di 269 556
+[00:10:15] foto 15_tersimpan
+[00:10:30] foto 16_miring
+[00:10:43] foto 17_tegak
+[00:10:46] foto 18_notifikasi
+[00:11:12] foto 19_akhir
+[00:11:12] layanan: 1
+[00:11:17] pulih sendiri: 
+[00:11:17] selesai, galat: 0, tersangka: 
