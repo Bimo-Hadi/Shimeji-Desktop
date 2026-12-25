@@ -1,0 +1,84 @@
+build-tools /usr/local/lib/android/sdk/build-tools/37.0.0, platform /usr/local/lib/android/sdk/platforms/android-35, ndk /usr/local/lib/android/sdk/ndk/27.3.13750724
+Note: switching to 'bbd91f0d06a71491691b36330f29dffa4af87ccf'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Note: switching to 'd7215b0ad3fc2c562e8317fd9bca058fd4863804'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+bangunan/isi/lib/arm64-v8a/:
+total 1124
+drwxr-xr-x 2 runner runner    4096 Dec 25 00:03 .
+drwxr-xr-x 5 runner runner    4096 Dec 25 00:02 ..
+-rwxr-xr-x 1 runner runner 1138744 Dec 25 00:03 librona.so
+
+bangunan/isi/lib/armeabi-v7a/:
+total 1108
+drwxr-xr-x 2 runner runner    4096 Dec 25 00:03 .
+drwxr-xr-x 5 runner runner    4096 Dec 25 00:02 ..
+-rwxr-xr-x 1 runner runner 1122748 Dec 25 00:03 librona.so
+
+bangunan/isi/lib/x86_64/:
+total 1220
+drwxr-xr-x 2 runner runner    4096 Dec 25 00:03 .
+drwxr-xr-x 5 runner runner    4096 Dec 25 00:02 ..
+-rwxr-xr-x 1 runner runner 1240296 Dec 25 00:03 librona.so
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+V3.0 Signer: certificate DN: CN=Rona uji
+V3.0 Signer: certificate SHA-256 digest: dd86233df0dca942cb7c6db92a149301aae89a4d395ad2dcc174fe0b4cbfb428
+total 21600
+drwxr-xr-x  2 runner runner     4096 Dec 25 00:03 .
+drwxr-xr-x 12 runner runner     4096 Dec 25 00:02 ..
+-rw-r--r--  1 runner runner 10996631 Dec 25 00:03 rona-polos.apk
+-rw-r--r--  1 runner runner 11012674 Dec 25 00:03 rona-uji.apk
+-rw-r--r--  1 runner runner    95592 Dec 25 00:03 rona-uji.apk.idsig
+kode 0
+Note: Layar.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+-rw-r--r-- 1 runner runner 12681 Dec 25 00:03 ../keluar/uji-lain.apk
+kode aplikasi lain 0
