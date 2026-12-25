@@ -1,9 +1,9 @@
-name: Android tiga
+name: Android uji-tiga
 on:
   push: {branches: [uji-tiga]}
   workflow_dispatch:
 permissions: {contents: write}
-concurrency: {group: tiga, cancel-in-progress: true}
+concurrency: {group: uji-tiga, cancel-in-progress: true}
 jobs:
   bangun:
     runs-on: ubuntu-latest

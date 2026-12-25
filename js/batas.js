@@ -22,6 +22,8 @@
     if (bt.rehat > 0) { const D = this.dog; if (this.blinkT > 0) this.blinkT += dt * 0.45; if (D && D.bl > 0) D.bl += dt * 0.55; if (this.cat && this.cat.bl > 0) this.cat.bl += dt * 0.55; if (this.dbT > 0.2) this.dbT += dt * 0.55; /* berkedip lebih jarang */ bt.rehat -= dt; if (bt.rehat <= 0) { bt.sisa = antara(K.gerak); this.bangunkan(); } } else bt.sisa -= dt;
   };
   Object.defineProperty(B, 'rehat', { get() { return !!(this.bt && this.bt.rehat > 0); } });
+  // semuanya sedang istirahat atau tidur dan tidak ada balon atau benda yang bergerak, jadi gambarnya cukup sesekali dihitung
+  Object.defineProperty(B, 'tenang', { get() { const c = (a) => !!(a && a.diam), D = this.dog, K = this.cat; return this.rehat && c(this.act) && (this.noDoll || c(this.da)) && (!D || !D.on || c(D.act)) && (!K || !K.on || c(K.act)) && !this.bubble && !this.card && !this.press && !this.drag && (this.act.n === 'tidur' || !this.fx.length); } });
 
   const next0 = B.next; B.next = function () {
     const bt = this.bt, q0 = this.queue[0]; if (!bt || this.mode !== 'floor' || this.card || this.pinSleep || q0 && q0[0] === 'jam') return next0.call(this);

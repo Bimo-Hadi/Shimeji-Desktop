@@ -40,6 +40,13 @@ final class Gaya {
         TextView v = teks(t, 16, utama ? PUTIH : BIRU_TUA); v.setTypeface(tebal); v.setGravity(Gravity.CENTER); v.setIncludeFontPadding(false); v.setMinHeight(dp(48)); v.setPadding(dp(18), dp(8), dp(18), dp(8));
         v.setBackground(utama ? tekan(kotak(BIRU, 24), 24, 0x44ffffff) : tekan(kotak(MUDA, 24), 24, 0x331f62d8)); v.setClickable(true); v.setFocusable(true); v.setOnClickListener(k); return v;
     }
+    /** kotak tanya yang sama gayanya dengan halamannya. lain boleh null, misalnya tombol Hapus */
+    android.app.Dialog tanya(String tentang, View isi, String batal, String ya, final Runnable jika, String lain, final Runnable jikaLain) {
+        final android.app.Dialog q = new android.app.Dialog(c); q.requestWindowFeature(android.view.Window.FEATURE_NO_TITLE); LinearLayout k = tegak(); k.setBackground(kotak(PUTIH, 26)); k.setPadding(dp(22), dp(24), dp(22), dp(18)); k.addView(judul(tentang, 20)); k.addView(isi, lp(-1, -2, 12));
+        LinearLayout b = datar(); b.addView(tombol(batal, false, v -> q.dismiss()), bagi(1)); LinearLayout.LayoutParams p = bagi(1); p.leftMargin = dp(10); b.addView(tombol(ya, true, v -> { q.dismiss(); jika.run(); }), p); k.addView(b, lp(-1, -2, 20));
+        if (lain != null) { TextView t = teks(lain, 15, BIRU_TUA); t.setTypeface(tebal); t.setGravity(Gravity.CENTER); t.setMinHeight(dp(44)); t.setBackground(tekan(null, 22, 0x331f62d8)); t.setClickable(true); t.setFocusable(true); t.setOnClickListener(v -> { q.dismiss(); jikaLain.run(); }); k.addView(t, lp(-1, -2, 6)); }
+        q.setContentView(k); android.view.Window w = q.getWindow(); if (w != null) { w.setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(Color.TRANSPARENT)); w.setLayout(Math.min(dp(360), c.getResources().getDisplayMetrics().widthPixels - dp(40)), ViewGroup.LayoutParams.WRAP_CONTENT); } q.show(); return q;
+    }
     LinearLayout tegak() { LinearLayout l = new LinearLayout(c); l.setOrientation(LinearLayout.VERTICAL); return l; }
     LinearLayout datar() { LinearLayout l = new LinearLayout(c); l.setOrientation(LinearLayout.HORIZONTAL); l.setGravity(Gravity.CENTER_VERTICAL); return l; }
     static LinearLayout.LayoutParams lp(int w, int h) { return new LinearLayout.LayoutParams(w, h); }
