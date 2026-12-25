@@ -1,0 +1,40 @@
+Success
+Success
+[00:05:38] ketuk 'Tampilkan Rona' di 269 600
+[00:06:38] 12-25 00:06:36.508  3773  3773 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[00:06:40] volume notifikasi streamVolume:5
+[00:07:21] 12-25 00:07:18.780  3773  3773 I RonaUji : simpanan ok=[] lihat={} alarm=-1798157238 aktif=true layanan=true
+[00:07:34] rekaman disiapkan: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 
+POST gemini-3.8-flash-lite-tts generateContent 752 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam dua belas lewat sembilan malam ada seminar proposal skripsi. Yuk, siap-siap!' / 'Guk! Ayo, aku temani!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 759 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Besok jam setengah sepuluh pagi ada bimbingan Pak Rizal. Jangan lupa ya!' / 'Guk! Tidurnya jangan malam-malam ya!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 749 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam setengah sepuluh pagi ada bimbingan Pak Rizal. Yuk, siap-siap!' / 'Guk guk! Jangan sampai telat ya!', bentuk BENAR
+[00:09:22] foto 01_rona_bicara
+[00:09:23] Rona: balon Halo Bimo! Jam 00.09 ada seminar proposal skripsi. Yuk, siap-siap!
+[00:09:25] foto 02_husky_bicara
+[00:09:27] husky: Guk! Ayo, aku temani! rahang 0
+[00:09:37] foto 03_sesudah
+[00:09:38] sesudah diucapkan: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 
+[00:10:04] 12-25 00:10:01.856  3773  3773 I RonaUji : simpanan ok=["1@1798157340000"] lihat={} alarm=24598 aktif=true layanan=true
+[00:10:14] rekaman kedua: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 
+[00:12:04] layar mWakefulness=Asleep, pemain suara: 4
+[00:12:10] layar mati: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 
+  12-25 00:12:00.017 - 10145 - ACQ rona:ucapan (partial)
+  12-25 00:12:07.946 - 10145 - REL rona:ucapan
+[00:12:19] layar mati, selesai: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 
+[00:12:35] ketuk 'Sembunyikan Rona' di 269 627
+[00:13:03] 12-25 00:13:00.436  3773  3773 I RonaUji : simpanan ok=["1@1798157340000","1@1798157520000"] lihat={"1@1798157520000":{"n":1,"at":1798157820008}} alarm=86339 aktif=false layanan=false
+[00:13:12] tersembunyi, direkam: nama=Rona/Salju/Pip/Bimo/Awan lagu=- obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 2ee6-g-3870.wav:280844 
+[00:15:10] tersembunyi, layar mati: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 2ee6-g-3870.wav:280844 
+[00:15:56] foto 04_keluar
+[00:17:09] tidak ketemu: Dengarkan contohnya
+[00:17:09] foto 05_halaman
+[00:17:19] ketuk 'Dengarkan contohnya' di 
+[00:17:23] foto 06_contoh
+[00:17:25] contoh: nama=Rona/Salju/Pip/Bimo/Awan lagu=- obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 2ee6-g-3870.wav:280844 
+POST gemini-3.8-flash-lite-tts generateContent 752 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam dua belas lewat sembilan malam ada seminar proposal skripsi. Yuk, siap-siap!' / 'Guk! Ayo, aku temani!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 759 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Besok jam setengah sepuluh pagi ada bimbingan Pak Rizal. Jangan lupa ya!' / 'Guk! Tidurnya jangan malam-malam ya!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 749 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam setengah sepuluh pagi ada bimbingan Pak Rizal. Yuk, siap-siap!' / 'Guk guk! Jangan sampai telat ya!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 745 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Jam dua belas lewat dua belas malam ada ganti medium sel. Yuk, siap-siap!' / 'Guk! Kamu pasti bisa!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 741 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Bimo, waktunya kirim laporan QC! Jadwalnya jam dua belas lewat lima belas malam.' / 'Guk! Ayo, aku temani!', bentuk BENAR
+[00:17:29] pulih sendiri: pulih 0
+[00:17:29] selesai, galat: 1, tersangka: 

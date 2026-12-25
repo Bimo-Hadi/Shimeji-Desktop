@@ -1,0 +1,217 @@
+12-25 00:05:31.032   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10092 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:05:32.015  3773  3812 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:05:32.016  3773  3812 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:05:32.018  3773  3812 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:05:32.096   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10145 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:05:32.992  3791  3831 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:05:33.028  3791  3831 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:05:33.054  3791  3831 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:05:33.368   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=78, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10110 RequestorUid: 10110 RequestorPkg: com.google.android.apps.maps] ]
+12-25 00:05:35.859  3906  3906 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:05:35.865  3906  3906 I AndroidRuntime: Using default boot image
+12-25 00:05:35.865  3906  3906 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:05:36.052  3906  3906 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:05:36.566   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=81, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-25 00:05:37.138  3906  3906 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b39; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1069 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:05:37.138  3906  3906 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13efa; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1085 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:05:37.142  3906  3906 D AndroidRuntime: Shutting down VM
+12-25 00:05:38.672   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10110 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:05:39.454   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=86, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:05:40.531   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=88, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-25 00:05:40.642   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=90, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:05:40.988  3773  3970 I RonaUji : GERAK datang
+12-25 00:05:45.061   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=92, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox] ]
+12-25 00:05:48.208   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=95, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:05:48.229   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=97, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.apps.photos] ]
+12-25 00:05:49.726   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=99, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-25 00:05:49.783   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-25 00:05:50.118   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=104, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-25 00:05:50.135   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-25 00:05:51.320   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10114 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:05:54.898   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=110, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10101 RequestorUid: 10101 RequestorPkg: com.google.android.apps.messaging] ]
+12-25 00:06:00.316   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-25 00:06:00.649   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-25 00:06:00.900   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-25 00:06:01.097   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-25 00:06:01.804  5187  5215 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:06:01.805  5187  5215 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:06:01.847  5187  5215 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:06:02.198   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10110 RequestorUid: 10110 RequestorPkg: com.google.android.apps.maps] ]
+12-25 00:06:02.295  5237  5260 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:06:05.025  5329  5348 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:06:22.196   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=125, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-25 00:06:22.362   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-25 00:06:22.816   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=130, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10109 RequestorUid: 10109 RequestorPkg: com.google.android.apps.youtube.music] ]
+12-25 00:06:36.508  3773  3773 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+12-25 00:07:09.551   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=134, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10108 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:07:11.698   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=136, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-25 00:07:11.909   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=138, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-25 00:07:11.922   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=140, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 10124 RequestorPkg: com.google.android.youtube] ]
+12-25 00:07:14.327  3773  3970 I RonaUji : GERAK duduk
+12-25 00:07:15.584   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10096 RequestorUid: 1000 RequestorPkg: android] ]
+12-25 00:07:16.283   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=145, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-25 00:07:18.780  3773  3773 I RonaUji : simpanan ok=[] lihat={} alarm=-1798157238 aktif=true layanan=true
+12-25 00:07:23.605   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=147, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10100 RequestorUid: 10100 RequestorPkg: com.google.android.gms] ]
+12-25 00:07:32.063  3773  3827 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 
+12-25 00:07:33.559  3773  3970 I RonaUji : hasil 0
+12-25 00:07:33.559  3773  3970 I RonaUji : GERAK diam
+12-25 00:09:00.497  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:02.006  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:03.512  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:04.784  3773  3970 I RonaUji : GERAK ingat
+12-25 00:09:05.012  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:06.732  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:08.081  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:09.599  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:10.982  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:12.528  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:14.087  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:15.940  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:17.565  3773  3970 I RonaUji : hasil TANYA false
+12-25 00:09:19.110  3773  3970 I RonaUji : hasil TANYA true
+12-25 00:09:21.523  3773  3970 I RonaUji : hasil TANYA Halo Bimo! Jam 00.09 ada seminar proposal skripsi. Yuk, siap-siap!
+12-25 00:09:22.686  3773  3970 I RonaUji : hasil TANYA true
+12-25 00:09:24.930  3773  3970 I RonaUji : hasil TANYA Guk! Ayo, aku temani!
+12-25 00:09:25.931  3773  3970 I RonaUji : hasil TANYA 0
+12-25 00:09:36.386   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=151, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.apps.photos] ]
+12-25 00:09:36.610  3773  3827 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 
+12-25 00:09:38.127  3773  3970 I RonaUji : hasil undefined
+12-25 00:09:42.957  3773  3970 I RonaUji : GERAK diam
+12-25 00:10:00.502  3773  3970 I RonaUji : GERAK asistenB
+12-25 00:10:01.856  3773  3773 I RonaUji : simpanan ok=["1@1798157340000"] lihat={} alarm=24598 aktif=true layanan=true
+12-25 00:10:12.055  3773  3827 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 
+12-25 00:10:15.701   547   611 E libEGL  : call to OpenGL ES API with no current context (logged once per thread)
+12-25 00:10:36.376   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.apps.photos] ]
+12-25 00:12:07.948  3773  3827 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 
+12-25 00:12:17.292  3773  3827 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 
+12-25 00:12:18.892  3773  3970 I RonaUji : GERAK datang
+12-25 00:12:21.531  3773  3970 I RonaUji : GERAK ingat
+12-25 00:12:24.812  3773  3970 I RonaUji : hasil undefined
+12-25 00:12:32.342  8517  8517 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:32.358  8517  8517 I AndroidRuntime: Using default boot image
+12-25 00:12:32.358  8517  8517 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:32.503  8517  8517 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:32.711  3773  3970 I RonaUji : GERAK diam
+12-25 00:12:34.033  8517  8517 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13b46; boundsInParent: Rect(0, 0 - 369, 97); boundsInScreen: Rect(45, 1096 - 414, 1068); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sesudah loncengnya, Rona menyebut kegiatannya lalu Salju menyahut. Juga waktu layar mati. Volumenya ikut volume notifikasi, dan diam kalau HP-mu dibisukan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:12:34.035  8517  8517 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@13f07; boundsInParent: Rect(0, 0 - 64, 36); boundsInScreen: Rect(430, 1112 - 494, 1068); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-25 00:12:34.079  8517  8517 D AndroidRuntime: Shutting down VM
+12-25 00:12:35.383   547  2198 W InputManager-JNI: Input channel object 'a480023 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-25 00:12:35.389   547   644 W InputManager-JNI: Input channel object '7df774c Rona 1 (client)' was disposed without first being removed with the input manager!
+12-25 00:12:35.396   547   794 W InputManager-JNI: Input channel object '2436411 Rona 2 (client)' was disposed without first being removed with the input manager!
+12-25 00:12:35.398   547   871 W InputManager-JNI: Input channel object '5f4da50 Rona 3 (client)' was disposed without first being removed with the input manager!
+12-25 00:12:35.399   547   794 W InputManager-JNI: Input channel object '1d54b7c Rona 4 (client)' was disposed without first being removed with the input manager!
+12-25 00:12:35.400   547   644 W InputManager-JNI: Input channel object '2e9a368 Rona 5 (client)' was disposed without first being removed with the input manager!
+12-25 00:12:35.439   547  2198 W InputManager-JNI: Input channel object '9c04c03 Rona intip (client)' was disposed without first being removed with the input manager!
+12-25 00:13:00.436  3773  3773 I RonaUji : simpanan ok=["1@1798157340000","1@1798157520000"] lihat={"1@1798157520000":{"n":1,"at":1798157820008}} alarm=86339 aktif=false layanan=false
+12-25 00:13:10.532  3773  3827 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu=- obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 2ee6-g-3870.wav:280844 
+12-25 00:15:00.608  3773  9056 I RonaUji : GERAK datang
+12-25 00:15:07.951  3773  3827 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 2ee6-g-3870.wav:280844 
+12-25 00:15:55.351  3773  9056 I RonaUji : hasil undefined
+12-25 00:15:56.446  3773  9056 I RonaUji : GERAK ingat
+12-25 00:16:03.067  3773  3827 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 2ee6-g-3870.wav:280844 
+12-25 00:16:08.264  9262  9262 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:08.267  9262  9262 I AndroidRuntime: Using default boot image
+12-25 00:16:08.267  9262  9262 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:08.359  9262  9262 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:09.404  9262  9262 D AndroidRuntime: Shutting down VM
+12-25 00:16:17.185   547   659 I WindowManager: ANR in NavigationBar0. Reason:286374b NavigationBar0 (server) is not responding. Waited 5003ms for MotionEvent(deviceId=-1, eventTime=698760000000, source=0x00001002, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 864.0)]), policyFlags=0x6b000000
+12-25 00:16:17.221   547   659 W InputDispatcher: Window 2bfa127 Rona 1 (server) is unresponsive: 2bfa127 Rona 1 (server) is not responding. Waited 5055ms for MotionEvent(deviceId=-1, eventTime=698760000000, source=0x00001002, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 864.0)]), policyFlags=0x6b000000
+12-25 00:16:17.221   547   659 W InputDispatcher: Canceling events for 2bfa127 Rona 1 (server) because it is unresponsive
+12-25 00:16:17.269   547   659 I WindowManager: ANR in Rona 1. Reason:2bfa127 Rona 1 (server) is not responding. Waited 5055ms for MotionEvent(deviceId=-1, eventTime=698760000000, source=0x00001002, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 864.0)]), policyFlags=0x6b000000
+12-25 00:16:28.895   547   659 I InputDispatcher: 2bfa127 Rona 1 (server) spent 16729ms processing MotionEvent(deviceId=-1, eventTime=698760000000, source=0x00001002, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 864.0)]), policyFlags=0x6b000000
+12-25 00:16:28.898   547   659 I InputDispatcher: 2bfa127 Rona 1 (server) spent 11673ms processing MotionEvent(deviceId=-1, eventTime=703817003698, source=0x00001002, displayId=0, action=CANCEL, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 864.0)]), policyFlags=0x6b000000
+12-25 00:16:30.378  9351  9351 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:30.381  9351  9351 I AndroidRuntime: Using default boot image
+12-25 00:16:30.381  9351  9351 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:30.509  9351  9351 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:31.493   547  9288 E ActivityManager: ANR in com.android.systemui
+12-25 00:16:31.493   547  9288 E ActivityManager:     97% 9056/Rona: 0% user + 97% kernel
+12-25 00:16:31.799  9351  9351 D AndroidRuntime: Shutting down VM
+12-25 00:16:32.269   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=160, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.android.systemui] ]
+12-25 00:16:32.276   547   743 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=162, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.android.systemui] ]
+12-25 00:16:33.225  9377  9403 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:16:33.230  9377  9403 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:16:33.238  9377  9403 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:16:34.954  9524  9524 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:34.957  9524  9524 I AndroidRuntime: Using default boot image
+12-25 00:16:34.957  9524  9524 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:35.070  9524  9524 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:36.197   547  9288 E ActivityManager: ANR in io.github.bimohadi.rona
+12-25 00:16:36.197   547  9288 E ActivityManager: Reason: Input dispatching timed out (2bfa127 Rona 1 (server) is not responding. Waited 5055ms for MotionEvent(deviceId=-1, eventTime=698760000000, source=0x00001002, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (21.0, 864.0)]), policyFlags=0x6b000000)
+12-25 00:16:36.197   547  9288 E ActivityManager:     73% 9056/Rona: 4.3% user + 68% kernel
+12-25 00:16:36.500   547  2481 I WindowManager: WIN DEATH: Window{2bfa127 u0 Rona 1}
+12-25 00:16:36.501   547  2481 W InputManager-JNI: Input channel object '2bfa127 Rona 1 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:36.503   547  1751 I WindowManager: WIN DEATH: Window{156ed3b u0 Rona 4}
+12-25 00:16:36.503   547  1751 W InputManager-JNI: Input channel object '156ed3b Rona 4 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:36.504   547  1304 I WindowManager: WIN DEATH: Window{1449b4b u0 Rona 0}
+12-25 00:16:36.505   547  1304 W InputManager-JNI: Input channel object '1449b4b Rona 0 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:36.507   547  1152 I WindowManager: WIN DEATH: Window{efb28c3 u0 Rona 2}
+12-25 00:16:36.507   547  1152 W InputManager-JNI: Input channel object 'efb28c3 Rona 2 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:36.508   547  1150 I WindowManager: WIN DEATH: Window{baf826e u0 Rona intip}
+12-25 00:16:36.508   547  1150 W InputManager-JNI: Input channel object 'baf826e Rona intip (client)' was disposed without first being removed with the input manager!
+12-25 00:16:36.509   547  1094 I WindowManager: WIN DEATH: Window{63d2217 u0 Rona 5}
+12-25 00:16:36.509   547  1094 W InputManager-JNI: Input channel object '63d2217 Rona 5 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:36.510   547   794 I WindowManager: WIN DEATH: Window{cdd8e1f u0 Rona 3}
+12-25 00:16:36.510   547   794 W InputManager-JNI: Input channel object 'cdd8e1f Rona 3 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:37.900  9557  9575 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:16:37.901  9557  9575 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:16:37.904  9557  9575 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:16:39.048  9524  9524 D AndroidRuntime: Shutting down VM
+12-25 00:16:39.821   547   581 W InputManager-JNI: Input channel object 'ae38d81 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:39.824   547   987 W InputManager-JNI: Input channel object '1ba80bd Rona 1 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:39.827   547   987 W InputManager-JNI: Input channel object '4136bb9 Rona 2 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:39.830   547   987 W InputManager-JNI: Input channel object '2760a75 Rona 3 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:39.833   547   987 W InputManager-JNI: Input channel object '429d8f1 Rona 4 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:39.834   547   987 W InputManager-JNI: Input channel object '372132d Rona 5 (client)' was disposed without first being removed with the input manager!
+12-25 00:16:39.956   547   581 W InputManager-JNI: Input channel object 'e5f7ae5 Rona intip (client)' was disposed without first being removed with the input manager!
+12-25 00:16:41.961  9607  9607 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:41.963  9607  9607 I AndroidRuntime: Using default boot image
+12-25 00:16:41.963  9607  9607 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:42.022  9607  9607 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:43.044  9607  9607 D AndroidRuntime: Shutting down VM
+12-25 00:16:45.946  9634  9634 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:45.948  9634  9634 I AndroidRuntime: Using default boot image
+12-25 00:16:45.948  9634  9634 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:46.009  9634  9634 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:47.024  9634  9634 D AndroidRuntime: Shutting down VM
+12-25 00:16:49.663  9661  9661 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:49.665  9661  9661 I AndroidRuntime: Using default boot image
+12-25 00:16:49.665  9661  9661 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:49.722  9661  9661 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:50.738  9661  9661 D AndroidRuntime: Shutting down VM
+12-25 00:16:53.363  9686  9686 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:53.365  9686  9686 I AndroidRuntime: Using default boot image
+12-25 00:16:53.365  9686  9686 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:53.428  9686  9686 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:54.441  9686  9686 D AndroidRuntime: Shutting down VM
+12-25 00:16:57.048  9711  9711 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:57.051  9711  9711 I AndroidRuntime: Using default boot image
+12-25 00:16:57.051  9711  9711 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:57.107  9711  9711 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:58.121  9711  9711 D AndroidRuntime: Shutting down VM
+12-25 00:17:00.895  9738  9738 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:17:00.897  9738  9738 I AndroidRuntime: Using default boot image
+12-25 00:17:00.897  9738  9738 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:17:00.954  9738  9738 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:17:01.979  9738  9738 D AndroidRuntime: Shutting down VM
+12-25 00:17:04.645  9765  9765 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:17:04.647  9765  9765 I AndroidRuntime: Using default boot image
+12-25 00:17:04.647  9765  9765 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:17:04.706  9765  9765 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:17:05.729  9765  9765 D AndroidRuntime: Shutting down VM
+12-25 00:17:08.441  9794  9794 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:17:08.443  9794  9794 I AndroidRuntime: Using default boot image
+12-25 00:17:08.443  9794  9794 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:17:08.501  9794  9794 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:17:09.524  9794  9794 D AndroidRuntime: Shutting down VM
+12-25 00:17:11.924  9814  9814 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:17:11.926  9814  9814 I AndroidRuntime: Using default boot image
+12-25 00:17:11.926  9814  9814 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:17:11.986  9814  9814 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:17:13.006  9814  9814 D AndroidRuntime: Shutting down VM
+12-25 00:17:15.408  9837  9837 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:17:15.410  9837  9837 I AndroidRuntime: Using default boot image
+12-25 00:17:15.410  9837  9837 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:17:15.466  9837  9837 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:17:16.486  9837  9837 D AndroidRuntime: Shutting down VM
+12-25 00:17:23.016  9557  9866 I RonaUji : keadaan nama=Rona/Salju/Pip/Bimo/Awan lagu=- obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=f8e6-g-3870.wav:280844 808d-g-3870.wav:280844 b10a-g-3870.wav:280844 26a0-g-3870.wav:280844 2ee6-g-3870.wav:280844 
