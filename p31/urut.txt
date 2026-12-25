@@ -1,0 +1,30 @@
+[00:07:37] Android 12 API 31
+Success
+[00:07:45] foto 01_buka
+[00:07:47] ketuk 'Buka pengaturan izin' di 269 600
+[00:07:51] foto 02_izin_sistem
+[00:08:32] foto 03_kembali
+[00:09:06] foto 04_tampil
+[00:09:20] foto 05_halaman
+[00:09:34] foto 06_gulir
+[00:09:37] foto 07_gulir
+[00:09:46] foto 08_layar_depan
+[00:09:46] jendela: 1 0 797 540 1096;0 110 796 540 1114;
+[00:09:50] foto 09_menu
+[00:09:50] menu: menu 5 155 535 844
+[00:09:54] foto 10_ketuk_dua
+[00:10:01] foto 11_dilempar
+[00:10:08] foto 12_sesudah
+[00:10:21] ketuk 'Tambah pengingat' di 187 677
+[00:10:29] foto 13_isian
+[00:10:31] ketuk 'Misalnya' di 269 796
+[00:10:41] foto 14_ketik
+[00:10:54] ketuk 'Simpan di HP ini saja' di 269 761
+[00:11:00] foto 15_tersimpan
+[00:11:14] foto 16_miring
+[00:11:27] foto 17_tegak
+[00:11:31] foto 18_notifikasi
+[00:11:56] foto 19_akhir
+[00:11:56] layanan: 1
+[00:12:01] pulih sendiri: 
+[00:12:01] selesai, galat: 0, tersangka: 
