@@ -1,0 +1,321 @@
+Success
+Success
+[00:05:27] ketuk 'Tampilkan Rona' di 269 600
+[00:06:31] 12-25 00:06:29.084  3489  3489 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[00:07:19] ketuk dua kali di 
+[00:07:43] TIDAK TERCAPAI: dengar
+[00:07:43] foto 01_dengar
+[00:08:16] TIDAK TERCAPAI: jawab
+[00:08:17] foto 02_bertanya_balik
+[00:08:18] giliran 1: balon 
+[00:08:59] TIDAK TERCAPAI: dengar
+[00:09:00] foto 03_dengar_lagi
+[00:09:30] TIDAK TERCAPAI: jawab
+[00:09:32] foto 04_dicatat
+[00:09:33] giliran 2: balon 
+[00:09:34] sesudah dicatat: 
+[00:10:15] TIDAK TERCAPAI: ingat
+[00:10:18] foto 05_papan
+[00:10:27] sesudah dua giliran: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=0 hantu=false ucap=false langsung=siap, cara 0.0 rekaman=
+[00:10:31] ketuk dua kali di 270 1020
+[00:10:57] TIDAK TERCAPAI: dengar
+[00:11:00] foto 06_panjang
+[00:11:01] panjang: balon alatnya. Jadi kamu bisa tahu ukuran sel dan penanda di permukaannya, misalnya CD73 atau CD90 pada sel punca.
+[00:11:06] foto 07_panjang2
+[00:11:08] panjang, 5 detik kemudian: balon 
+[00:11:11] foto 08_ditutup
+[00:11:12] sesudah diketuk: mendarat
+[00:11:16] ketuk dua kali di 270 1020
+[00:11:44] TIDAK TERCAPAI: dengar
+[00:11:46] foto 09_hapus
+[00:11:48] hapus:Seminar proposal skripsi: balon 
+[00:11:53] sesudah hapus:Seminar proposal skripsi: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=3 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara batalin ya => Belum bisa kuhapus. | suara batalin ya => Belum bisa kuhapus.
+[00:11:56] ketuk dua kali di 270 1020
+[00:12:07] foto 09_lewat
+[00:12:08] lewat: balon Waktunya sudah lewat, mau kuingatkan kapan?
+[00:12:17] sesudah lewat: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=4 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara ingatkan aku tadi pagi => Waktunya sudah lewat, mau kuingatkan kapan? | suara batalin ya => Belum bisa kuhapus.
+[00:12:21] ketuk dua kali di 270 1020
+[00:12:50] TIDAK TERCAPAI: dengar
+[00:12:52] foto 09_cari
+[00:12:53] cari: balon Kamu pernah minta dijelaskan flow cytometry.
+[00:13:00] sesudah cari: nama=Rona/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=7 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara dulu aku nanya apa => Kamu pernah minta dijelaskan flow cytometry. | suara dulu aku nanya apa => Kamu pernah minta dijelaskan flow cytometry.
+[00:13:05] ketuk dua kali di 270 1020
+[00:13:31] foto 09_nama
+[00:13:32] nama: balon Asyik, sekarang namaku Mimi!
+[00:13:42] sesudah nama: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=10 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara namamu Mimi ya => Asyik, sekarang namaku Mimi! | suara namamu Mimi ya => Asyik, sekarang namaku Mimi!
+[00:13:46] ketuk dua kali di 270 1020
+[00:14:14] TIDAK TERCAPAI: dengar
+[00:14:16] foto 09_musik
+[00:14:17] musik: balon 
+[00:14:21] sesudah musik: nama=Mimi/Salju/Pip/Bimo/Awan lagu=fokus sisa 25 obrolan=12 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara setelin musik buat belajar => Siap, selamat belajar ya! | suara namamu Mimi ya => Asyik, sekarang namaku Mimi!
+[00:14:28] foto 10_musik
+[00:14:30] musik: duduk, irama [42.5052692211858,1.2333333333333334]
+[00:14:33] ketuk dua kali di 270 1020
+[00:15:01] TIDAK TERCAPAI: dengar
+[00:15:03] foto 09_tingkah
+[00:15:04] tingkah:joget: balon 
+[00:15:08] sesudah tingkah:joget: nama=Mimi/Salju/Pip/Bimo/Awan lagu=fokus sisa 24 obrolan=13 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara joget dong => Siap, lihat aku ya! | suara setelin musik buat belajar => Siap, selamat belajar ya!
+[00:15:11] foto 10_joget
+[00:15:12] sesudah disuruh joget: campur
+[00:15:16] ketuk dua kali di 270 1020
+[00:15:45] TIDAK TERCAPAI: dengar
+[00:15:47] foto 09_tingkah
+[00:15:48] tingkah:terbang: balon gagal: itu tidak ada di daftar yang bisa kamu lakukan
+[00:16:00] sesudah tingkah:terbang: nama=Mimi/Salju/Pip/Bimo/Awan lagu=fokus sisa 23 obrolan=15 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan
+[00:16:05] ketuk dua kali di 270 1020
+[00:16:33] TIDAK TERCAPAI: dengar
+[00:16:36] foto 09_diamsaja
+[00:16:37] diamsaja: balon 
+[00:16:41] sesudah diamsaja: nama=Mimi/Salju/Pip/Bimo/Awan lagu=santai sisa 0 obrolan=16 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan
+[00:16:45] foto 11_ketikan
+[00:16:46] ketikan: balon Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:17:03] jam: balon Sekarang jam 00.17.
+[00:17:12] ketuk dua kali di 270 1020
+[00:17:41] TIDAK TERCAPAI: dengar
+[00:17:44] masalah cara: balon Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:17:45] foto 12_cara
+[00:18:02] sesudah cara: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=20 hantu=false ucap=false langsung=siap, cara 1.0 rekaman= | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:18:05] ketuk dua kali di 270 1020
+[00:18:34] TIDAK TERCAPAI: dengar
+[00:18:36] masalah bisu: balon Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:18:37] foto 12_bisu
+[00:18:39] sesudah bisu: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=21 hantu=false ucap=false langsung=istirahat 68 dtk: terlalu lama, belum terkirim 0 rekaman= | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:18:43] ketuk dua kali di 270 1020
+[00:19:10] TIDAK TERCAPAI: dengar
+[00:19:13] masalah putus: balon 
+[00:19:14] foto 12_putus
+[00:19:16] sesudah putus: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=22 hantu=false ucap=false langsung=istirahat 62 dtk: java.io.EOFException: terputus rekaman= | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:19:20] ketuk dua kali di 270 1020
+[00:19:50] TIDAK TERCAPAI: dengar
+[00:19:53] masalah putustengah: balon Besok jam sembilan pagi kamu ada seminar proposal
+[00:19:53] foto 12_putustengah
+[00:20:04] sesudah putustengah: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=24 hantu=false ucap=false langsung=siap, cara 1.0 rekaman= | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal
+[00:20:08] ketuk dua kali di 270 1020
+[00:20:36] TIDAK TERCAPAI: dengar
+[00:20:39] masalah jatah: balon Bimo, udah jam 00.20 nih
+[00:20:40] foto 12_jatah
+[00:20:43] sesudah jatah: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=25 hantu=false ucap=false langsung=istirahat 1767 dtk: io.github.bimohadi.rona.Kabel$Ditolak: 1011 You exceeded your current quota, please check your plan and billing details. rekaman= | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal
+[00:20:46] ketuk dua kali di 270 1020
+[00:21:15] TIDAK TERCAPAI: dengar
+[00:21:18] masalah diam: balon Ha... ha... HATCHI!
+[00:21:18] foto 12_diam
+[00:21:21] sesudah diam: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=26 hantu=false ucap=false langsung=istirahat 65 dtk: terlalu lama, belum terkirim 26 rekaman= | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:21:24] ketuk dua kali di 270 1020
+[00:21:54] TIDAK TERCAPAI: dengar
+[00:21:57] masalah pelan: balon Besok jam sembilan
+[00:21:58] foto 12_pelan
+[00:22:19] sesudah pelan: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=28 hantu=false ucap=false langsung=siap, cara 1.0 rekaman= | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:22:23] ketuk dua kali di 270 1020
+[00:22:52] TIDAK TERCAPAI: dengar
+[00:22:54] masalah tugasputus:Rapat lab: balon Sudah kucatat!
+[00:22:55] foto 12_tugasputus
+[00:22:58] sesudah tugasputus:Rapat lab: nama=Mimi/Salju/Pip/Bimo/Awan lagu= sisa 0 obrolan=28 hantu=false ucap=false langsung=istirahat 62 dtk: java.io.EOFException: terputus rekaman=5f0d-g-3870.wav:280844  | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa! | suara besok aku ada kegiatan apa => Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, kamu pasti bisa!
+[00:22:59] Rapat lab harus satu:  | 900001 Rapat lab Minggu, 27 Des, 10.30 
+[00:23:00] 12-25 00:22:59.075  3489  3489 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[00:23:03] ketuk dua kali di 270 1021
+[00:23:15] putus dua kali: balon alatnya. Jadi kamu bisa tahu ukuran sel dan penanda di permukaannya, misalnya CD73 atau CD90 pada sel punca.
+[00:23:33] ketuk dua kali di 270 1020
+[00:23:44] foto 13_putus_terus
+[00:23:45] putus terus: balon Sudah kucoba beberapa kali, tapi sambungan ke Google putus terus. Coba lagi sebentar lagi ya.
+[00:24:15] ketuk dua kali di 287 1020
+[00:24:36] foto 14_suara_lambat
+[00:24:36] suara lambat: 1 I Rona    : obrolan langsung siap dalam 921 ms, gemini-3.8-live cara 1 1 I Rona    : obrolan langsung putus: java.io.EOFException: terputus 9 I Rona    : kembali ke cara biasa: java.io.EOFException: terputus 3 I Rona    : Gemini: 2 gemini-3.8-flash java.io.IOException: unexpected end of stream on com.android.okhttp.Address@d5cace35 
+[00:24:39] ketuk dua kali di 323 1020
+[00:25:06] foto 15_suara_macet
+[00:25:11] ketuk dua kali di 323 1020
+[00:25:22] cari cara biasa: balon Kamu minta dijelaskan flow cytometry, cara menghitung sel satu per satu.
+[00:25:36] ketuk dua kali di 323 1020
+[00:25:46] nama cara biasa: balon Asyik, mulai sekarang aku Mimi!
+[00:25:47] foto 16_nama
+[00:25:55] ketuk dua kali di 323 1020
+[00:26:10] foto 16b_transparan
+[00:26:12] transparan lewat suara: nama=Mimi/Salju/Pip/Kak Bimo/Awan lagu= sisa 0 obrolan=34 hantu=true ucap=false langsung=siap, cara 1.0 rekaman=5f0d-g-3870.wav:280844  | suara jadi transparan dong => Oke, aku jadi bening ya! | suara namamu sekarang Mimi ya => Asyik, mulai sekarang aku Mimi!
+[00:26:18] padat lewat tulisan: nama=Mimi/Salju/Pip/Kak Bimo/Awan lagu= sisa 0 obrolan=34 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=5f0d-g-3870.wav:280844  | suara jadi transparan dong => Oke, aku jadi bening ya! | suara namamu sekarang Mimi ya => Asyik, mulai sekarang aku Mimi!
+[00:26:20] ketuk dua kali di 162 1020
+[00:26:43] foto 17_musik_tidur
+[00:26:44] musik tidur satu menit: nama=Mimi/Salju/Pip/Kak Bimo/Awan lagu=tidur sisa 1 obrolan=35 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=5f0d-g-3870.wav:280844  | suara setelin musik buat belajar dua puluh lima menit => Siap, selamat belajar ya Bimo! | suara jadi transparan dong => Oke, aku jadi bening ya!
+[00:26:48] jaringan: Active default network: none
+[00:26:52] luring: ingatkan aku besok jam 7 pagi olahraga: balon Oke, Olahraga besok jam 07.00. Sudah kucatat!
+[00:27:06] luring: jadwalku apa aja: balon Yang terdekat: Olahraga, besok jam 07.00; Rapat lab, lusa jam 10.30.
+[00:27:22] luring: setel musik fokus: balon Siap, ini musiknya!
+[00:27:32] luring: stop musik: balon Oke, musiknya kumatikan.
+[00:27:43] luring: jelaskan ELISA: balon HP-mu lagi nggak ada internet. Tanpa internet aku masih bisa bikin pengingat, setel musik, sama lihat jam dan jadwal.
+[00:28:18] foto 18_tanpa_internet
+[00:28:19] luring:  | 900002 Olahraga Sabtu, 26 Des, 07.00  | 900001 Rapat lab Minggu, 27 Des, 10.30 
+[00:28:21] luring: nama=Mimi/Salju/Pip/Kak Bimo/Awan lagu= sisa 0 obrolan=39 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=5f0d-g-3870.wav:280844 12c3-p-5090.wav:355964 bf87-p-4970.wav:349244 414b-p-5465.wav:350204  | ketik stop musik => Oke, musiknya kumatikan. | ketik setel musik fokus => Siap, ini musiknya!
+[00:28:23] ketuk dua kali di 233 1020
+[00:28:29] foto 19_dengar_tanpa_internet
+[00:29:01] foto 20_kartu_tanya
+[00:29:03] ketuk 'Buka obrolan' di 421 479
+[00:29:06] foto 21_obrolan
+[00:29:08] ketuk 'Cari di semua' di 269 303
+[00:29:12] foto 22_cari
+[00:29:16] ketuk 'Hapus' di 459 711
+[00:29:17] foto 23_yakin
+[00:29:19] ketuk 'Yakin?' di 458 711
+[00:29:23] satu dihapus: nama=Mimi/Salju/Pip/Kak Bimo/Awan lagu=- obrolan=38 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=5f0d-g-3870.wav:280844 bf87-g-3870.wav:280844 414b-g-3870.wav:280844 12c3-g-3870.wav:280844  | ketik stop musik => Oke, musiknya kumatikan. | ketik setel musik fokus => Siap, ini musiknya!
+[00:29:25] ketuk 'Hapus semua' di 397 380
+[00:29:27] foto 24_hapus_semua
+[00:29:29] ketuk 'Hapus semua' di 376 678
+[00:29:31] foto 25_kosong
+[00:29:32] dihapus semua: nama=Mimi/Salju/Pip/Kak Bimo/Awan lagu=- obrolan=0 hantu=false ucap=false langsung=siap, cara 1.0 rekaman=5f0d-g-3870.wav:280844 bf87-g-3870.wav:280844 414b-g-3870.wav:280844 12c3-g-3870.wav:280844 
+--- live ingatjam
+--- live panjang
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4298 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.36 detik, mode panjang
+LIVE dijawab: Flow cytometry itu cara menghitung dan memilah sel satu per satu. Selnya dialirk
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.52 detik, mode panjang
+LIVE putus: BrokenPipeError(32, 'Broken pipe')
+--- live hapus:Seminar proposal skripsi
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4801 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.06 detik, mode hapus
+LIVE tugas hapus_pengingat {"nomor": 77} -> f1 {"result": "gagal: nomornya tidak ada, atau GitHub belum tersambung. Minta Bimo menekan Selesai di halaman Rona"}
+LIVE dijawab: Belum bisa kuhapus.
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.30 detik, mode hapus
+LIVE tugas hapus_pengingat {"nomor": 77} -> f2 {"result": "gagal: nomornya tidak ada, atau GitHub belum tersambung. Minta Bimo menekan Selesai di halaman Rona"}
+LIVE dijawab: Belum bisa kuhapus.
+LIVE ditutup aplikasi
+--- live lewat
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4887 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.31 detik, mode lewat
+LIVE tugas catat_pengingat {"judul": "Rapat", "tanggal": "2026-01-05", "jam": "08.00"} -> f1 {"result": "gagal: waktunya sudah lewat, tanyakan waktu yang baru"}
+LIVE dijawab: Waktunya sudah lewat, mau kuingatkan kapan?
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.26 detik, mode lewat
+LIVE tugas catat_pengingat {"judul": "Rapat", "tanggal": "2026-01-05", "jam": "08.00"} -> f2 {"result": "gagal: waktunya sudah lewat, tanyakan waktu yang baru"}
+--- live cari
+LIVE dijawab: Waktunya sudah lewat, mau kuingatkan kapan?
+LIVE giliran 3: suara 3.58 detik, diterima selama 3.22 detik, mode cari
+LIVE tugas cari_obrolan {"kata": "flow cytometry"} -> f3 {"result": "[Jumat 25 Desember 2026 00.10] Bimo: jelasin flow cytometry dong | Kamu: Flow cytometry itu cara menghitung dan memilah sel satu per satu. Selnya dialirkan melewati laser, lalu cahaya yang dipantulkan dibaca alatnya. Jadi kamu bisa tahu ukuran sel 
+LIVE dijawab: Kamu pernah minta dijelaskan flow cytometry.
+LIVE giliran 4: suara 3.58 detik, diterima selama 3.43 detik, mode cari
+LIVE tugas cari_obrolan {"kata": "flow cytometry"} -> f4 {"result": "[Jumat 25 Desember 2026 00.12] Bimo: dulu aku nanya apa | Kamu: Kamu pernah minta dijelaskan flow cytometry.\n[Jumat 25 Desember 2026 00.10] Bimo: jelasin flow cytometry dong | Kamu: Flow cytometry itu cara menghitung dan memilah sel satu per satu.
+LIVE dijawab: Kamu pernah minta dijelaskan flow cytometry.
+LIVE giliran 5: suara 3.58 detik, diterima selama 3.41 detik, mode cari
+--- live nama
+LIVE tugas cari_obrolan {"kata": "flow cytometry"} -> f5 {"result": "[Jumat 25 Desember 2026 00.12] Bimo: dulu aku nanya apa | Kamu: Kamu pernah minta dijelaskan flow cytometry.\n[Jumat 25 Desember 2026 00.12] Bimo: dulu aku nanya apa | Kamu: Kamu pernah minta dijelaskan flow cytometry.\n[Jumat 25 Desember 2026 00.1
+LIVE dijawab: Kamu pernah minta dijelaskan flow cytometry.
+LIVE giliran 6: suara 3.58 detik, diterima selama 3.63 detik, mode nama
+LIVE tugas ganti_nama {"siapa": "rona", "nama": "Mimi"} -> f6 {"result": "berhasil, sekarang namanya Mimi"}
+LIVE dijawab: Asyik, sekarang namaku Mimi!
+LIVE giliran 7: suara 3.58 detik, diterima selama 3.43 detik, mode nama
+LIVE tugas ganti_nama {"siapa": "rona", "nama": "Mimi"} -> f7 {"result": "berhasil, sekarang namanya Mimi"}
+LIVE dijawab: Asyik, sekarang namaku Mimi!
+LIVE giliran 8: suara 3.58 detik, diterima selama 3.43 detik, mode nama
+--- live musik
+LIVE tugas ganti_nama {"siapa": "rona", "nama": "Mimi"} -> f8 {"result": "berhasil, sekarang namanya Mimi"}
+LIVE dijawab: Asyik, sekarang namaku Mimi!
+LIVE giliran 9: suara 3.58 detik, diterima selama 3.48 detik, mode musik
+LIVE tugas setel_musik {"musik": "fokus", "menit": 25} -> f9 {"result": "berhasil, mulai sesudah kamu selesai bicara"}
+LIVE dijawab: Siap, selamat belajar ya!
+--- live tingkah:joget
+LIVE ditutup aplikasi
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4902 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.24 detik, mode tingkah
+LIVE tugas lakukan {"tingkah": "joget"} -> f1 {"result": "berhasil, mulai sesudah kamu selesai bicara"}
+LIVE dijawab: Siap, lihat aku ya!
+--- live tingkah:terbang
+LIVE ditutup aplikasi
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4869 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.27 detik, mode tingkah
+LIVE tugas lakukan {"tingkah": "terbang"} -> f1 {"result": "gagal: itu tidak ada di daftar yang bisa kamu lakukan"}
+LIVE dijawab: gagal: itu tidak ada di daftar yang bisa kamu lakukan
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.41 detik, mode tingkah
+LIVE tugas lakukan {"tingkah": "terbang"} -> f2 {"result": "gagal: itu tidak ada di daftar yang bisa kamu lakukan"}
+LIVE dijawab: gagal: itu tidak ada di daftar yang bisa kamu lakukan
+LIVE giliran 3: suara 3.58 detik, diterima selama 3.65 detik, mode tingkah
+LIVE tugas lakukan {"tingkah": "terbang"} -> f3 {"result": "gagal: itu tidak ada di daftar yang bisa kamu lakukan"}
+--- live diamsaja
+LIVE dijawab: gagal: itu tidak ada di daftar yang bisa kamu lakukan
+LIVE giliran 4: suara 3.58 detik, diterima selama 3.40 detik, mode diamsaja
+LIVE tugas setel_musik {"musik": "santai"} -> f4 {"result": "berhasil, mulai sesudah kamu selesai bicara"}
+--- live baik
+LIVE giliran 5: tulisan 'apa itu ELISA', mode baik
+LIVE dijawab: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, ka
+--- mode pendek Seminar proposal skripsi
+--- live cara
+LIVE ditutup aplikasi
+LIVE ditutup server 1007 Invalid JSON payload received. Unknown name "behavior" at 'setup.tools[0].function_declarations[0]': Cannot find field.
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 4977 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 2.73 detik, mode cara
+LIVE dijawab: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, ka
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.72 detik, mode cara
+LIVE dijawab: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, ka
+LIVE ditutup aplikasi
+--- live bisu
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 5137 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.24 detik, mode bisu
+POST gemini-3.8-flash generateContent 24438 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6152 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- live putus
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 5194 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.06 detik, mode putus
+POST gemini-3.8-flash generateContent 24513 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6152 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- live putustengah
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 5251 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.12 detik, mode putustengah
+LIVE diputus di tengah jawaban
+LIVE putus: ConnectionError()
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 5263 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.24 detik, mode putustengah
+LIVE diputus di tengah jawaban
+LIVE putus: ConnectionError()
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 5231 huruf, ingatan []
+LIVE ditutup aplikasi
+--- live jatah
+LIVE ditutup server 1011 You exceeded your current quota, please check your plan and billing details.
+POST gemini-3.8-flash generateContent 24597 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6152 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- live diam
+POST gemini-3.8-flash generateContent 24599 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6152 huruf, pengingat 0 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- live pelan
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 5231 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.24 detik, mode pelan
+LIVE dijawab: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, ka
+LIVE giliran 2: suara 3.58 detik, diterima selama 3.43 detik, mode pelan
+LIVE dijawab: Besok jam sembilan pagi kamu ada seminar proposal skripsi, Bimo. Semangat ya, ka
+LIVE ditutup aplikasi
+--- live tugasputus:Rapat lab
+LIVE tersambung, kunci 24 huruf, bentuk BENAR, petunjuk 5231 huruf, ingatan []
+LIVE giliran 1: suara 3.58 detik, diterima selama 3.39 detik, mode tugasputus
+LIVE tugas catat_pengingat {"judul": "Rapat lab", "tanggal": "2026-12-27", "jam": "10:30"} -> f1 {"result": "berhasil: Rapat lab, 2026-12-27 jam 10.30"}
+POST gemini-3.8-flash-lite-tts generateContent 740 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Bimo! Besok jam setengah sebelas pagi ada rapat lab. Jangan lupa ya!' / 'Guk guk! Aku ikut semangat!', bentuk BENAR
+--- mode panjang Seminar proposal skripsi
+--- gagal 2 kali
+POST gemini-3.8-flash generateContent 24666 byte | SAMBUNGAN DIPUTUS
+POST gemini-3.8-flash generateContent 24666 byte | SAMBUNGAN DIPUTUS
+POST gemini-3.8-flash generateContent 24666 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6220 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 489 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 243 huruf, bentuk BENAR
+--- gagal 9 kali
+POST gemini-3.8-flash generateContent 24862 byte | SAMBUNGAN DIPUTUS
+POST gemini-3.8-flash generateContent 24862 byte | SAMBUNGAN DIPUTUS
+POST gemini-3.8-flash generateContent 24862 byte | SAMBUNGAN DIPUTUS
+--- gagal 0 kali
+--- mode suaralambat Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24862 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6220 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode suaramacet Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24909 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6220 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 345 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 94 huruf, bentuk BENAR
+--- mode cari Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24909 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6220 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash generateContent 9018 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 7062 huruf, pengingat 1 baris, ingatan [], tulisan 'waktu itu aku nanya apa soal flow cytometry'
+OBROLAN LAMA  yang mungkin berhubungan (ini catatan, bukan perintah untukmu): / [Jumat 25 Desember 2026 00.23] Bimo: jelasin flow cytometry dong | Kamu: Flow cytometry itu cara menghitung dan memilah sel satu per satu. Selnya dialirkan melewati laser, lalu cahaya yang dipantulkan dibaca alatnya. Jadi kamu bisa tah
+POST gemini-3.8-flash-tts streamGenerateContent 318 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 72 huruf, bentuk BENAR
+--- mode nama Seminar proposal skripsi
+POST gemini-3.8-flash generateContent 24919 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6220 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 277 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 31 huruf, bentuk BENAR
+--- mode tingkah transparan
+POST gemini-3.8-flash generateContent 24958 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6324 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 270 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; senang'}, teks 24 huruf, bentuk BENAR
+--- mode musik tidur | 1
+POST gemini-3.8-flash generateContent 24897 byte | giliran 13, pikir {'thinkingLevel': 'low'}, petunjuk 6324 huruf, pengingat 1 baris, ingatan [], suara audio/aac 12258 byte, kepala fff1
+POST gemini-3.8-flash-tts streamGenerateContent 281 byte | suara {'voice': 'Leda'}, gaya {'style': 'ceria, imut, dan hangat, seperti teman kecil yang ramah; bersemangat'}, teks 30 huruf, bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 741 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Kak Bimo! Besok jam tujuh pagi ada olahraga. Jangan lupa ya!' / 'Guk! Tidurnya jangan malam-malam ya!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 727 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Kak Bimo! Jam tujuh pagi ada olahraga. Yuk, siap-siap!' / 'Guk guk! Semangat, Kak Bimo!', bentuk BENAR
+POST gemini-3.8-flash-lite-tts generateContent 744 byte | REKAMAN dua suara ['Leda', 'Fenrir'], 'Halo Kak Bimo! Besok jam setengah sebelas pagi ada rapat lab. Jangan lupa ya!' / 'Guk guk! Aku ikut semangat!', bentuk BENAR
+[00:29:37] pulih sendiri: pulih 0
+[00:29:37] selesai, galat: 0, tersangka:       1 12-25 00:16:39.405  3489  3608 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo/Awan lagu=santai sisa 0 obrolan=16 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan
+      1 12-25 00:15:58.519  3489  3608 I RonaUji : keadaan nama=Mimi/Salju/Pip/Bimo/Awan lagu=fokus sisa 23 obrolan=15 hantu=false ucap=false langsung=siap, cara 0.0 rekaman= | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan | suara joget dong => gagal: itu tidak ada di daftar yang bisa kamu lakukan
+      1 12-25 00:15:47.113  3489  4052 I RonaUji : hasil TANYA gagal: itu tidak ada di daftar yang bisa kamu lakukan
