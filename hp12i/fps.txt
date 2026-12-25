@@ -1,0 +1,1 @@
+12-25 00:13:24.694  2795  3866 I RonaUji : 0.0 fps | detail 4r 640x640 datang boneka:diam husky:datang floor x=123 y=805 tinggi=124 pulih 0 pisah 0 jendela 000000 ganti 0 keluar 0 gagal 0 lambat 0 otak 0.00 gambar 0.00 ms laju 1 batas 1
