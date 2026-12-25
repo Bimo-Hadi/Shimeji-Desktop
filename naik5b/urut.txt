@@ -1,0 +1,34 @@
+[00:07:39] terpasang: versionName=5
+[00:07:48] foto 01_lama
+[00:07:53] ketuk 'Tambah pengingat' di 187 755
+[00:08:04] ketuk 'Misalnya' di 269 580
+[00:08:22] ketuk 'Simpan di HP ini saja' di 269 741
+[00:08:28] pengingat di versi 5: tombol Selesai 448 163
+[00:08:28] foto 02_pengingat
+[00:09:07] ketuk 'Salju' di 385 342
+[00:09:16] ketuk 'Simpan nama' di 154 534
+[00:09:18] foto 03_nama
+[00:09:30] ketuk 'Hemat' di 116 661
+[00:09:32] foto 04_hemat
+[00:09:34] nama: 
+[00:09:39] ketuk 'Tampilkan Rona' di 269 523
+[00:09:56] foto 05_versi5
+Success
+[00:09:57] sekarang: versionName=6
+[00:10:33] layanan sesudah dipasang: 1
+[00:10:45] foto 06_sesudah_dipasang
+[00:11:29] foto 07_beberapa_saat
+[00:11:50] foto 08_halaman
+[00:12:33] pengingatnya masih ada: tombol Selesai 
+[00:14:30] tidak ketemu: Simpan nama
+[00:14:31] foto 09_nama
+[00:14:36] nama huskynya:  | nama kucingnya: 
+[00:15:18] tidak ketemu: Kostum
+[00:15:21] foto 10_kostum
+[00:16:21] tidak ketemu: Gerakan dan baterai
+[00:16:22] foto 11_batas
+[00:16:25] pilihan: []
+[00:16:41] foto 12_akhir
+[00:16:41] layanan: 1
+[00:16:47] pulih sendiri: 
+[00:16:48] selesai, galat: 30, tersangka: 
