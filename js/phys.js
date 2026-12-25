@@ -26,7 +26,7 @@
       this.cr[c] = rest !== undefined && rest !== null ? rest : Math.hypot(this.P[i] - this.P[j], this.P[i + 1] - this.P[j + 1], this.P[i + 2] - this.P[j + 2]); return c;
     }
     // Rantai dari pangkal ke ujung (helai rambut, ekor, lipatan kain): tiap ruas paling panjang mx kali ukuran aslinya, secepat apa pun dia bergerak.
-    chain(ids, mx) { for (let n = 1; n < ids.length; n++) { const a = ids[n - 1], b = ids[n], i = a * 3, j = b * 3, c = this.nL++; if (c >= this.La.length) throw new Error('rantai penuh'); this.La[c] = a; this.Lb[c] = b; this.Lr[c] = Math.hypot(this.P[i] - this.P[j], this.P[i + 1] - this.P[j + 1], this.P[i + 2] - this.P[j + 2]) * mx; } }
+    chain(ids, mx, len) { for (let n = 1; n < ids.length; n++) { const a = ids[n - 1], b = ids[n], i = a * 3, j = b * 3, c = this.nL++; if (c >= this.La.length) throw new Error('rantai penuh'); this.La[c] = a; this.Lb[c] = b; this.Lr[c] = (len ? len(n) : Math.hypot(this.P[i] - this.P[j], this.P[i + 1] - this.P[j + 1], this.P[i + 2] - this.P[j + 2])) * mx; } }
     clearCol() { this.ncol = 0; }
     capsule(a, b, r, bit) { const c = this.ncol++, k = c * 8, f = this.col; f[k] = a[0]; f[k + 1] = a[1]; f[k + 2] = a[2]; f[k + 3] = b[0]; f[k + 4] = b[1]; f[k + 5] = b[2]; f[k + 6] = r; this.cbit[c] = bit; }
     // Geser seluruh titik saat badan pindah di layar, supaya rambut dan kain tertinggal lalu menyusul.

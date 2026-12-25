@@ -2,8 +2,8 @@
 1 ICON "rona.ico"
 1 RT_MANIFEST "rona.manifest"
 VS_VERSION_INFO VERSIONINFO
- FILEVERSION 3,0,0,0
- PRODUCTVERSION 3,0,0,0
+ FILEVERSION 6,0,0,0
+ PRODUCTVERSION 6,0,0,0
  FILEFLAGSMASK 0x3fL
  FILEFLAGS 0x0L
  FILEOS 0x40004L
@@ -14,9 +14,9 @@ BEGIN
   BLOCK "042104B0"
   BEGIN
    VALUE "FileDescription", L"Rona, teman desktop"
-   VALUE "FileVersion", L"3.0"
+   VALUE "FileVersion", L"6.0"
    VALUE "ProductName", L"Rona"
-   VALUE "ProductVersion", L"3.0"
+   VALUE "ProductVersion", L"6.0"
    VALUE "InternalName", L"Rona"
    VALUE "OriginalFilename", L"Rona.exe"
   END

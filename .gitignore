@@ -2,6 +2,7 @@ windows/obj/
 windows/third/
 windows/*.res
 windows/mesh.*
+windows/kos-*.bin
 windows/app.js
 windows/*.exe
 windows/*.pdb

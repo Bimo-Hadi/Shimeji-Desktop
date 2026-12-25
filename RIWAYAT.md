@@ -1,5 +1,17 @@
 # Riwayat
 
+## Versi 6 (25 Desember 2026)
+
+- Kucing putih, dengan kelakuannya sendiri. Dia main dengan Rona, husky, dan bonekanya.
+- Sepuluh kostum hari spesial untuk mereka berempat, berganti sendiri menurut tanggal atau dipilih sendiri.
+- 1.000.000.000 gerakan acak masing-masing untuk Rona, husky, kucing, dan boneka.
+- Nama Rona, husky, boneka, kucing, dan panggilanmu bisa diganti.
+- Banyaknya gerakan bisa diatur: bebas, sedang, atau hemat. Di Windows, otomatis menurut baterai laptop.
+- Ekor Rona tidak lagi bergetar, dan bonekanya tidak lagi tersentak waktu bangun dari duduk.
+- Pemulihan sendiri sesudah ada kesalahan sekarang benar-benar tuntas.
+
+Tidak ada versi 5 untuk web dan Windows. Nomornya disamakan dengan versi Android.
+
 ## Versi 4 (24 Desember 2026)
 
 - Windows: Rona tidak lagi tiba-tiba lompat ke bawah saat mengintip dari balik jendela lain.

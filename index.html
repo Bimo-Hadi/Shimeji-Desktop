@@ -49,6 +49,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #ffb02e;outline-offse
 <div><dt data-t="a4">Mainkan bonekaku</dt><dd data-t="b4">Klik, elus, angkat tinggi-tinggi, atau tarik sampai aku ikut keseret.</dd></div>
 <div><dt data-t="a7">Lempar bola ke husky</dt><dd data-t="b7">Tekan Lempar bola, lalu tarik dan lempar bolanya. Dia yang mengejar.</dd></div>
 <div><dt data-t="a5">Scroll di atasku</dt><dd data-t="b5">Aku mengecil sampai seukuran huruf, atau membesar setinggi layar.</dd></div>
+<div><dt data-t="a8">Usap kucingnya</dt><dd data-t="b8">Dia mendengkur. Kadang dia naik ke kepalaku.</dd></div>
 <div><dt data-t="a6">Klik kanan</dt><dd data-t="b6">Semua menu ada di sana.</dd></div></dl></div></section>
 
 <style>
@@ -58,6 +59,9 @@ input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px
 input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:var(--garis)}input[type=range]::-moz-range-track{height:10px;border-radius:9px;background:var(--garis)}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-8px;border-radius:50%;background:var(--biru2);border:4px solid #fff;box-shadow:0 2px 6px #17306b66}input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--biru2);border:4px solid #fff;box-shadow:0 2px 6px #17306b66}
 .win h2{margin:12px 0 0;font-size:15px;line-height:1.2;font-weight:700;color:var(--tinta)}.tombol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:5px}.tombol button{min-height:44px;padding:4px 6px;border-radius:12px;background:var(--es);font-weight:700;font-size:15px;line-height:1.12;color:var(--biru)}
+#w1 .isi{max-height:calc(93vh - 108px)}#w2 .isi{max-height:calc(91vh - 108px)}@media(max-height:820px) and (min-width:761px){#w2 .isi{max-height:calc(100vh - 118px)}}@media(max-height:700px) and (min-width:761px){#w1 .isi{max-height:calc(100vh - 118px)}}@media(max-height:640px) and (min-width:761px){#w1 .isi,#w2 .isi{max-height:calc(100vh - 110px)}}
+#lagi{margin-top:12px}#lagi summary{display:flex;align-items:center;min-height:44px;padding:4px 14px;border-radius:12px;background:var(--es);color:var(--biru);font-weight:700;cursor:pointer;list-style:none}#lagi summary::-webkit-details-marker{display:none}#lagi summary::after{content:"";margin-left:auto;width:9px;height:9px;border:solid currentColor;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}#lagi[open] summary::after{transform:translateY(2px) rotate(-135deg)}#lagi summary:focus-visible{outline:3px solid #ffb02e;outline-offset:2px}
+#w2 .baris{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:8px;margin-top:6px}#w2 .baris label{display:block;font-size:15px;line-height:1.15}#w2 .baris input,#w2 .baris select{width:100%;height:42px;padding:0 10px;border:2px solid var(--garis);border-radius:12px;background:#fff;color:var(--tinta);font:inherit;font-weight:600}#w2 .baris input:focus,#w2 .baris select:focus{border-color:var(--biru2);outline:3px solid #ffb02e;outline-offset:1px}#kosket{margin:8px 0 0;font-size:14px;line-height:1.3}
 #w3{left:4vw;top:9vh}#w3 form{display:grid;gap:4px;margin:0}#w3 label{font-weight:700;color:var(--biru);font-size:15px;line-height:1.25}#w3 input,#w3 select{width:100%;height:44px;padding:0 12px;border:2px solid var(--garis);border-radius:12px;background:#fff;color:var(--tinta);font:inherit;font-weight:600}#w3 input:focus,#w3 select:focus{border-color:var(--biru2);outline:3px solid #ffb02e;outline-offset:1px}#w3 .dua{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}#w3 .ul{grid-column:1/-1}#w3 .aksi{display:flex;gap:8px;margin-top:8px}#w3 .aksi button{flex:1;min-height:46px;padding:4px 10px;border-radius:13px;background:var(--es);font-weight:700;line-height:1.12;color:var(--biru)}#w3 .aksi .utama{flex:1.25;background:var(--biru2);color:#fff}#w3 .aksi .utama:hover{background:var(--biru)}#w3 .aksi button:hover:not(.utama){background:#d3e8ff}#fnote,#kosong{margin:6px 0 0;font-size:14px;line-height:1.3}#kosong[hidden]{display:none}
 #daftar{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px;max-height:31vh;overflow:auto}#daftar li{display:flex;align-items:center;gap:10px;padding:7px 8px 7px 12px;border-radius:12px;background:var(--es)}#daftar div{flex:1}#daftar b{display:block;font-weight:700;line-height:1.2;overflow-wrap:anywhere}#daftar span{font-size:14px;line-height:1.25}#daftar a{flex:none;display:grid;place-items:center;min-height:40px;padding:0 12px;border-radius:10px;background:#fff;color:var(--biru);font-weight:700;font-size:15px;text-decoration:none}#daftar a:hover{background:var(--biru2);color:#fff}#daftar .lewat span{opacity:.8}.tombol button:hover{background:#d3e8ff}.tombol button[aria-pressed=true]{background:var(--biru2);color:#fff}
 </style>
@@ -67,10 +71,15 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;heigh
 <div class="aksi"><button type="submit" class="utama" data-t="r5">Simpan ke GitHub</button><button type="button" id="coba" data-t="r6">Lihat papannya</button></div><p id="fnote"></p></form>
 <h2 data-t="r7">Berikutnya</h2><ul id="daftar"></ul><p id="kosong"></p></div></section>
 <section class="win" id="w2" aria-label="Kontrol"><header><span data-t="kontrol">Kontrol</span><i></i><i></i></header><div class="isi">
-<p class="angka"><span data-t="g1">Gerakan</span><b id="no">0</b><span data-t="g2">dari 10.000</span></p>
+<p class="angka"><span data-t="g1">Gerakan</span><b id="no">0</b><span data-t="g2">dari 1.000.000.000</span></p>
 <p class="mimik"><span data-t="mimik">Mimik</span> <b id="wajah">senang</b></p>
 <label for="size"><span data-t="ukuran">Ukuran</span><input id="size" type="range" min="0" max="1000" step="1" value="600"><output id="sz" for="size">270 px</output></label>
-<div id="btn"></div></div></section>
+<div id="btn"></div>
+<details id="lagi"><summary data-t="k0">Kostum, gerakan, dan nama</summary>
+<div class="baris"><label for="kos" data-t="k1">Kostum</label><select id="kos"></select></div>
+<div class="baris"><label for="ult" data-t="k2">Ulang tahunmu</label><input id="ult" type="date"></div>
+<div class="baris"><label for="btr" data-t="k3">Gerakan</label><select id="btr"></select></div>
+<div id="nama"></div><p id="kosket"></p></details></div></section>
 
 <style>
 #bar{position:absolute;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:12px;padding:0 14px;background:#ffffffd9;box-shadow:0 -1px 0 #ffffff}
@@ -92,18 +101,18 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;heigh
 <footer id="bar"><b>Rona</b><button id="pasang" hidden></button><span id="info"></span><span id="bahasa" role="group" aria-label="Bahasa, language"><button type="button" data-l="id" lang="id" aria-label="Bahasa Indonesia">ID</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></span><time id="jam"></time></footer>
 </div>
 
-<script src="js/m.js?v=d01ba8ad"></script>
-<script src="js/mesh.js?v=d01ba8ad"></script>
-<script src="js/gl.js?v=d01ba8ad"></script>
-<script src="js/face.js?v=d01ba8ad"></script>
-<script src="js/phys.js?v=d01ba8ad"></script>
-<script src="js/model.js?v=d01ba8ad"></script>
-<script src="js/rona.js?v=d01ba8ad"></script><script src="js/husky3d.js?v=d01ba8ad"></script><script src="js/papan3d.js?v=d01ba8ad"></script>
-<script src="js/expr.js?v=d01ba8ad"></script>
-<script src="js/moves.js?v=d01ba8ad"></script>
-<script src="js/brain.js?v=d01ba8ad"></script><script src="js/boneka.js?v=d01ba8ad"></script><script src="js/viral.js?v=d01ba8ad"></script><script src="js/husky.js?v=d01ba8ad"></script><script src="js/adegan.js?v=d01ba8ad"></script><script src="js/jelajah.js?v=d01ba8ad"></script><script src="js/ingat.js?v=d01ba8ad"></script><script src="js/bahasa.js?v=d01ba8ad"></script>
-<script src="js/overlay.js?v=d01ba8ad"></script>
-<script src="js/gov.js?v=d01ba8ad"></script><script src="js/stage.js?v=d01ba8ad"></script><script src="js/webingat.js?v=d01ba8ad"></script>
-<script src="js/app.js?v=d01ba8ad"></script>
+<script src="js/m.js?v=e39cf842"></script>
+<script src="js/mesh.js?v=e39cf842"></script>
+<script src="js/gl.js?v=e39cf842"></script>
+<script src="js/face.js?v=e39cf842"></script>
+<script src="js/phys.js?v=e39cf842"></script>
+<script src="js/model.js?v=e39cf842"></script>
+<script src="js/rona.js?v=e39cf842"></script><script src="js/husky3d.js?v=e39cf842"></script><script src="js/kucing3d.js?v=e39cf842"></script><script src="js/papan3d.js?v=e39cf842"></script><script src="js/kostum3d.js?v=e39cf842"></script><script src="js/kostum.js?v=e39cf842"></script>
+<script src="js/expr.js?v=e39cf842"></script>
+<script src="js/moves.js?v=e39cf842"></script>
+<script src="js/brain.js?v=e39cf842"></script><script src="js/boneka.js?v=e39cf842"></script><script src="js/viral.js?v=e39cf842"></script><script src="js/husky.js?v=e39cf842"></script><script src="js/adegan.js?v=e39cf842"></script><script src="js/kucing.js?v=e39cf842"></script><script src="js/gantikostum.js?v=e39cf842"></script><script src="js/jelajah.js?v=e39cf842"></script><script src="js/ingat.js?v=e39cf842"></script><script src="js/bahasa.js?v=e39cf842"></script><script src="js/batas.js?v=e39cf842"></script>
+<script src="js/overlay.js?v=e39cf842"></script>
+<script src="js/gov.js?v=e39cf842"></script><script src="js/stage.js?v=e39cf842"></script><script src="js/webingat.js?v=e39cf842"></script>
+<script src="js/app.js?v=e39cf842"></script>
 </body>
 </html>

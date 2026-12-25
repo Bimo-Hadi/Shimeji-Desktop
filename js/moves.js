@@ -1,8 +1,11 @@
-// 10.000 gerakan Rona. Tiap nomor (0-9999) adalah satu racikan tetap: urutan pose tangan, kuda-kuda, irama badan,
+// 1.000.000.000 gerakan Rona. Tiap nomor (0-999.999.999) adalah satu racikan tetap: urutan pose tangan, kuda-kuda, irama badan,
 // gerak kepala, ekspresi, ekor, dan tempo. Dikocok seperti tumpukan kartu, jadi tidak terulang sebelum habis.
 (function () {
   'use strict';
-  const M = R.M, PI = Math.PI, W = R.Moves = { COUNT: 10000 };
+  const M = R.M, PI = Math.PI, W = R.Moves = { COUNT: 1e9 };
+  // Nomor diacak dulu supaya nomor yang berdekatan tidak mirip. Tiap langkahnya bolak-balik satu-satu, jadi tidak ada nomor yang hilang atau kembar.
+  // Semua hasil kali di bawah 2^53, jadi tepat.
+  W.acak = (id) => { let x = (id * 7654321 + 271828183) % 1e9; x = Math.floor(x / 1e4) + (x % 1e4) * 1e5; x = (x * 8675309 + 577215667) % 1e9; x = Math.floor(x / 1e5) + (x % 1e5) * 1e4; return (x * 6180339 + 141421357) % 1e9; };
   // Pose satu tangan untuk sisi kanan: [x, y, z, telapak terbuka, arah jempol]. Sisi kiri dicerminkan.
   const HAND = {
     turun: [0.57, 1.05, 0.17, 0], pinggang: [0.47, 1.06, 0.24, 0], lambai: [0.95, 1.97, 0.66, 1, [-1, 0, 0.3]], atas: [0.80, 2.24, 0.52, 1, [-1, 0, 0.4]], samping: [1.06, 1.58, 0.28, 1], pipi: [0.58, 1.76, 0.96, 1, [-0.6, 0.6, 0.4]], dagu: [0.24, 1.66, 0.98, 0], dada: [0.14, 1.36, 0.62, 0], punggung: [0.14, 1.02, -0.44, 0],
@@ -29,19 +32,21 @@
   const TAIL = [[1, 0.6, 1], [-1, 0.6, 1], [1, 1.3, 1.2], [-1, 1.3, 1.2], [1, 0.1, 0.4], [-1, 0.1, 0.4], [1, 0.9, 1.4], [-1, 0.9, 1.4]];
   const FX = [null, null, null, 'note', 'spark', 'heart', 'star2'];
 
-  // Resep gerakan nomor id. Kunci (tangan x fase, kuda-kuda, badan, kepala, wajah) selalu berbeda antar nomor.
+  // Resep gerakan nomor id. Kunci (tangan kanan x tangan kiri x kuda-kuda x irama badan x kepala x mimik awal x mimik akhir) selalu berbeda antar nomor.
+  W.POKOK = [HN.length, HN.length, SN.length, BN.length, DN.length, R.Expr.COUNT, R.Expr.COUNT];
+  W.pokok = (id) => { let x = W.acak(id); const o = W.POKOK.map((n, i) => { if (i === 6) return x; const d = x % n; x = Math.floor(x / n); return d; }); o[6] = (o[6] * 11 + o[5] + o[0]) % W.POKOK[6]; return o; };
   W.make = (id) => {
-    const r = M.rng(0x51F15E + id * 7919), pk = (a) => a[Math.floor(r() * a.length)]; const n = 2 + Math.floor(r() * 3), ph = []; let sym = r() < 0.45;
-    // nomor dipecah jadi pilihan pokok, jadi tiap nomor pasti punya kombinasi pokok sendiri
-    const NH = HN.length, i0 = id % NH, i1 = Math.floor(id / NH) % NH, b0 = Math.floor(id / (NH * NH)) % BN.length; let hR = HN[i0], hL = HN[i1];
-    ph.push([hL, hR, SN[Math.floor(r() * SN.length)]]); for (let i = 1; i < n; i++) { const a = pk(HN); ph.push([r() < 0.5 && sym ? a : pk(HN), a, pk(SN)]); } let pr = r() * PSUM, prop = PROP[0]; for (const e of PROP) { pr -= e[2]; if (pr <= 0) { prop = e; break; } } // tangan yang memegang alat memakai pose nge-lab setelah pose pembuka
+    id = ((Math.floor(id) % W.COUNT) + W.COUNT) % W.COUNT; const r = M.rng(0x51F15E + id * 7919), pk = (a) => a[Math.floor(r() * a.length)]; const n = 2 + Math.floor(r() * 3), ph = []; let sym = r() < 0.45;
+    // nomor dipecah jadi pilihan pokok, jadi tiap nomor pasti punya kombinasi pokok sendiri; sisanya (pose lanjutan, alat, tempo, ekor) ikut benih nomornya
+    const [i0, i1, s0, b0, d0, e1, e2] = W.pokok(id), hR = HN[i0], hL = HN[i1];
+    ph.push([hL, hR, SN[s0]]); for (let i = 1; i < n; i++) { const a = pk(HN); ph.push([r() < 0.5 && sym ? a : pk(HN), a, pk(SN)]); } let pr = r() * PSUM, prop = PROP[0]; for (const e of PROP) { pr -= e[2]; if (pr <= 0) { prop = e; break; } } // tangan yang memegang alat memakai pose nge-lab setelah pose pembuka
     for (let i = 1; i < n; i++) { if (prop[0]) ph[i][1] = pk(LAB); if (prop[1]) ph[i][0] = prop[1] === 'clip' ? 'catat' : pk(LAB); }
-    return { id, ph, body: BN[b0], body2: r() < 0.45 ? pk(BN) : null, head: pk(DN), e1: Math.floor(r() * R.Expr.COUNT), e2: Math.floor(r() * R.Expr.COUNT), ek: 0.72 + r() * 0.42, es: r() < 0.5 ? -1 : 1, tail: Math.floor(r() * TAIL.length), f: 1.1 + r() * 2.1, k: 0.6 + r() * 0.7, beat: 0.50 + r() * 0.55, yaw: (r() - 0.5) * 0.9, wig: r() < 0.6 ? 0.03 + r() * 0.10 : 0, fx: pk(FX), spin: r() < 0.14 ? (r() < 0.5 ? -1 : 1) : 0, doll: Math.floor(r() * 4), prop: [prop[0], prop[1]], liq: Math.floor(r() * W.LIQ.length), shake: r() < 0.5 ? 0.05 + r() * 0.08 : 0, tilt: (r() - 0.5) * 0.8 };
+    return { id, ph, body: BN[b0], body2: r() < 0.45 ? pk(BN) : null, head: DN[d0], e1, e2, ek: 0.72 + r() * 0.42, es: r() < 0.5 ? -1 : 1, tail: Math.floor(r() * TAIL.length), f: 1.1 + r() * 2.1, k: 0.6 + r() * 0.7, beat: 0.50 + r() * 0.55, yaw: (r() - 0.5) * 0.9, wig: r() < 0.6 ? 0.03 + r() * 0.10 : 0, fx: pk(FX), spin: r() < 0.14 ? (r() < 0.5 ? -1 : 1) : 0, doll: r() < 0.4 ? 1 + Math.floor(r() * 3) : 0, prop: [prop[0], prop[1]], liq: Math.floor(r() * W.LIQ.length), shake: r() < 0.5 ? 0.05 + r() * 0.08 : 0, tilt: (r() - 0.5) * 0.8 };
   };
   W.key = (m) => m.ph.map((p) => p.join('-')).join('|') + '/' + m.body + '/' + m.body2 + '/' + m.head + '/' + m.e1 + '/' + m.e2 + '/' + m.ek.toFixed(2) + '/' + m.es + '/' + m.tail + '/' + m.f.toFixed(2) + '/' + m.spin + '/' + m.prop.join('+');
   W.name = (m) => 'Gerakan ' + (m.id + 1).toLocaleString('id-ID');
-  // Kocokan tanpa ulang: langkah tetap yang prima terhadap 10.000, mulai dari titik acak
-  W.deck = () => { const steps = [7, 1237, 3089, 4391, 6151, 7673, 8419, 9013]; let i = Math.floor(Math.random() * W.COUNT), left = W.COUNT, st = steps[Math.floor(Math.random() * steps.length)]; return { next: () => { if (left-- <= 0) { left = W.COUNT - 1; st = steps[Math.floor(Math.random() * steps.length)]; } i = (i + st) % W.COUNT; return i; }, sisa: () => left }; };
+  // Kocokan tanpa ulang: langkah tetap yang prima terhadap satu miliar, mulai dari titik acak
+  W.deck = () => { const steps = [618033989, 381966011, 271828183, 577215667, 161803399, 754877669, 569840291, 314159263]; let i = Math.floor(Math.random() * W.COUNT), left = W.COUNT, st = steps[Math.floor(Math.random() * steps.length)]; return { next: () => { if (left-- <= 0) { left = W.COUNT - 1; st = steps[Math.floor(Math.random() * steps.length)]; } i = (i + st) % W.COUNT; return i; }, sisa: () => left }; };
   W.length = (m) => m.ph.length * m.beat + 0.55 + (m.spin ? 0.5 : 0);
   // Terapkan gerakan m pada detik t ke pose q
   W.apply = (m, t, q, z) => {

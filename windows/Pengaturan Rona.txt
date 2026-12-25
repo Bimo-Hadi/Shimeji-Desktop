@@ -1,0 +1,21 @@
+# Pengaturan Rona
+# Ganti isi di sebelah kanan titik dua, lalu simpan. Rona membacanya sendiri dalam beberapa detik.
+# Rona hanya membaca berkas ini, tidak pernah mengubahnya. Yang dikosongkan memakai bawaannya.
+
+Nama karakter    : Rona
+Nama husky       : Salju
+Nama boneka      : Pip
+Nama kucing      : Awan
+Panggilanku      : Bimo
+
+# Contoh: 14 Maret
+Ulang tahunku    :
+
+# otomatis, jas lab, Natal, Tahun Baru, Imlek, Valentine, Lebaran, Kartini, 17 Agustus, Batik, Halloween, atau ulang tahun
+Kostum           : otomatis
+
+# otomatis, bebas, sedang, atau hemat
+Gerakan          : otomatis
+
+# ya atau tidak
+Tampilkan kucing : ya
