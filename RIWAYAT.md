@@ -1,5 +1,10 @@
 # Riwayat
 
+## Versi 6.1 (25 Desember 2026)
+
+- Topi Natal Rona dan kucingnya dibuat ulang: ujungnya terkulai, dan bola bulunya menempel di ujung itu.
+- Kostum lain dirapikan: rumbai Imlek berwarna merah, sanggul dan melati Kartini lebih halus, dan topi Tahun Baru, bando Valentine, serta ikat kepala 17 Agustus tidak lagi tertembus rambut.
+
 ## Versi 6 (25 Desember 2026)
 
 - Kucing putih, dengan kelakuannya sendiri. Dia main dengan Rona, husky, dan bonekanya.

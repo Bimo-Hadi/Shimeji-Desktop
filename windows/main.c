@@ -110,7 +110,7 @@ static void report(const char *where) { JSValue e = JS_GetException(cx); const c
 
 // Nomor pengaturan dari kartu grafis dimulai dari 0, dan di JavaScript 0 dianggap "tidak ada". Digeser satu supaya tidak ada yang terlewat.
 #ifndef GESER
-#define VERSI 6 // naikkan setiap kali Rona.exe dibagikan ulang
+#define VERSI 61 // versi 6.1. Naikkan setiap kali Rona.exe dibagikan ulang, supaya yang lama digantikan
 #define GESER 1
 #endif
 // ------------------------------------------------------------------ pengikat GL (bagian WebGL2 yang dipakai)
@@ -480,7 +480,7 @@ void fault(void) { static int fr = 0; if (tepiMode) { static int k = -1, n = 0; 
   if (!strcmp(faultN, "terus")) ev("brain.step=function(d){throw new Error('uji galat terus')}"); if (!strcmp(faultN, "gl")) glLost = 1; if (!strcmp(faultN, "jatuh")) *(volatile int*)0 = 7; if (!strcmp(faultN, "macet")) Sleep(120000); }
 #endif
 
-static void teknis(void) { JSValue g = JS_GetGlobalObject(cx), f = JS_GetPropertyStr(cx, g, "teknis"), v = JS_Call(cx, f, g, 0, NULL); const char *q = JS_IsException(v) ? NULL : JS_ToCString(cx, v); static char a[1600]; static wchar_t w[1700]; snprintf(a, sizeof a, "Rona %d\n%s: %s\nOpenGL: %s\n%s\n%s: %.1f ms, %s: %.1f ms\n%s: %d x %d, %.0f%%, %.0f Hz\n%s: %d", VERSI, en ? "Graphics card" : "Kartu grafis", (const char*)glGetString(GL_RENDERER), (const char*)glGetString(GL_VERSION), q ? q : "", en ? "Work per frame, processor" : "Kerja per gambar, prosesor", costNow * 1000, en ? "graphics" : "kartu grafis", gpuMs, en ? "Screen" : "Layar", (int)(area.right - area.left), (int)(area.bottom - area.top), DPI * 100, 1 / step60, en ? "Restarts" : "Mulai ulang", bornN); if (q) JS_FreeCString(cx, q); JS_FreeValue(cx, v); JS_FreeValue(cx, f); JS_FreeValue(cx, g); MultiByteToWideChar(CP_UTF8, 0, a, -1, w, 1700); menuOn = 1; SetTimer(wCtl, 1, 16, NULL); MessageBoxW(wCtl, w, en ? L"Rona, technical info" : L"Rona, info teknis", MB_OK | MB_TOPMOST | MB_SETFOREGROUND); KillTimer(wCtl, 1); menuOn = 0; }
+static void teknis(void) { JSValue g = JS_GetGlobalObject(cx), f = JS_GetPropertyStr(cx, g, "teknis"), v = JS_Call(cx, f, g, 0, NULL); const char *q = JS_IsException(v) ? NULL : JS_ToCString(cx, v); static char a[1600]; static wchar_t w[1700]; snprintf(a, sizeof a, "Rona %d.%d\n%s: %s\nOpenGL: %s\n%s\n%s: %.1f ms, %s: %.1f ms\n%s: %d x %d, %.0f%%, %.0f Hz\n%s: %d", VERSI / 10, VERSI % 10, en ? "Graphics card" : "Kartu grafis", (const char*)glGetString(GL_RENDERER), (const char*)glGetString(GL_VERSION), q ? q : "", en ? "Work per frame, processor" : "Kerja per gambar, prosesor", costNow * 1000, en ? "graphics" : "kartu grafis", gpuMs, en ? "Screen" : "Layar", (int)(area.right - area.left), (int)(area.bottom - area.top), DPI * 100, 1 / step60, en ? "Restarts" : "Mulai ulang", bornN); if (q) JS_FreeCString(cx, q); JS_FreeValue(cx, v); JS_FreeValue(cx, f); JS_FreeValue(cx, g); MultiByteToWideChar(CP_UTF8, 0, a, -1, w, 1700); menuOn = 1; SetTimer(wCtl, 1, 16, NULL); MessageBoxW(wCtl, w, en ? L"Rona, technical info" : L"Rona, info teknis", MB_OK | MB_TOPMOST | MB_SETFOREGROUND); KillTimer(wCtl, 1); menuOn = 0; }
 static void item(HMENU m, int on, int id, const wchar_t *t) { AppendMenuW(m, on ? MF_CHECKED : 0, id, t); }
 static void menu(void) {
   int f = (int)call("flags", 0, NULL); en = f & 16 ? 1 : 0; HMENU m = CreatePopupMenu(), z = CreatePopupMenu(), b = CreatePopupMenu(), h = CreatePopupMenu(), r = CreatePopupMenu(), g = CreatePopupMenu(), k = CreatePopupMenu();
