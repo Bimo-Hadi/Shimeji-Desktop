@@ -117,7 +117,7 @@
   const siapkanKode = () => { for (const k of KODE) { const q = k.split('/'); r.E.program(q[0], q[1], q[2] || ''); } };
 
   // Rona muncul duluan, lalu huskynya, lalu kucingnya. Pekerjaan pertama kartu grafis jadi terbagi, tidak menumpuk di satu gambar
-  const masuk = [], hadir = () => { while (masuk.length) b[masuk.shift()[0]](true); };
+  let adaPapan = false; const masuk = [], hadir = () => { while (masuk.length) b[masuk.shift()[0]](true); };
   globalThis.mulai = function (txt) {
     const o = JSON.parse(txt); if (o.en) R.LANG = 'en'; namai(o.nama); letak(o); waktu(); R.QUAL.forEach((q, i) => { if (i <= R.HD) q.ss = o.ss[i]; });
     r = new R.Rona(gl, 640, 640); fc = N.c2new(R.Face.W, R.Face.H); gov = new R.Gov(!!N.soft()); globalThis.penjaga = gov; if (o.uji) { gov.lv = 0; gov.lite = 0; gov.soft = false; gov.push = () => false; } b = new R.Brain(r, host); globalThis.brain = b; b.baseH = o.dasar; b.papanMin = o.papan; b.cur.x = (st.l + st.r) / 2; b.cur.y = st.floor / 2;
@@ -157,6 +157,7 @@
   // Kalau jarang digambar, waktunya dilangkahi beberapa kali dengan langkah fisika yang sama rapatnya, jadi bentuk rambut dan kainnya tidak berubah. Begitu ada gerakan baru, kedipan, atau yang mulai bergerak cepat, langsung digambar
   const maju = (dt) => { if (dt < 0.034 || laju < 3) { b.step(dt); return dt; } const n = Math.ceil(dt / 0.05 - 0.01), h = dt / n, s = b.sub, a = b.act, d = b.dog.act, e = b.da, C = b.cat && b.cat.on ? b.cat : null, f = C && C.act, k = b.blink > 0, k2 = b.dog.blk > 0, H = b.dog.on && b.dog.sp && b.dog.sp.hd1 ? b.dog.sp : null; let i = 0; b.half = true; b.sub = Math.ceil(h * 60 * s - 0.05); try { while (i < n) { i++; b.step(h); if (b.act !== a || b.dog.act !== d || b.da !== e || C && (C.act !== f || C.sp && C.sp.hd1 && abs(C.sp.hd1.v) + abs(C.sp.hd0.v) > 0.45) || N.cepat(b.r.ph.V) * b.u > 18 || H && abs(H.hd1.v) + abs(H.hd0.v) > 0.45) { cepatT = 30 * D; break; } if (b.blink > 0 && !k || b.dog.blk > 0 && !k2) break; } } finally { b.half = false; b.sub = s; } return h * i; };
   globalThis.frame = function (dt, cpu, real, step) {
+    if (!!b.card !== adaPapan) { adaPapan = !!b.card; if (adaPapan) N.kabari('papan', ''); } // menunya ditutup supaya papannya kelihatan
     if (masuk.length && b.act.n !== 'ingat' && (masuk[0][1] -= min(dt, 0.1)) <= 0) b[masuk.shift()[0]](true);
     waktu(); st.floor = lantai(b.u); if (laju <= (gov.slow ? 2 : 1)) gov.push(cpu, NaN, real * 1000, step * 1000); b.sub = gov.sub; r.E.shSize(gov.sh);
     jariTick(dt); tjStep(dt * rem); ucStep(dt); muStep(dt); const t0 = N.now(); if (rem < 1) catat.lambat++; b.sibuk = menuBuka > 0 || !!b.item || mu.n === 'joget' && !(b.bt && b.bt.tk > 2); if (jari.on && jari.w) b.touch = b.t; const dtS = maju(dt * rem); rem = 1; W0.vT = B0.v; W1.vT = B1.v; const t1 = N.now(); for (let i = 0; i < NJ; i++) if (J[i] === 2 && N.siap(i) === 0) J[i] = 0;

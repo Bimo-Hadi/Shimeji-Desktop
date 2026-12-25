@@ -259,6 +259,7 @@ public final class Layanan extends Service implements Panggung.Pendengar, Jendel
         case "tanya": if (isi.equals("kirim")) { if (Tanya.ini != null) Tanya.ini.cukup(); } else if (isi.equals("lanjut")) tanya(diketik, true); else diamkan(); break;
         case "ucap": if (s.pilih("bacaBalon") && suara == null && Tanya.ini == null && !Ucapan.sedang()) bacaBiasa(isi); break;
         case "ucapkan": ucapkan(isi); break;
+        case "papan": if (menu != null) menu.tutup(); break;
         case "ulang": s.tulis("galat", isi); if (menu != null) menu.tutup(); for (Jendela q : j) if (q != null) q.buang(); for (int i = 0; i < j.length; i++) j[i] = null; siap = tampil = false; siapkanJendela(); h.postDelayed(this::kirimMusik, 1500); break;
         default: } }); }
 

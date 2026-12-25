@@ -1,5 +1,5 @@
-[{"nama": "hp12k", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "kostum"},
-{"nama": "tab13k", "api": 33, "w": 800, "h": 1280, "d": 170, "sk": "kostum"},
-{"nama": "hp12h", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "halaman"},
-{"nama": "hp12d", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "dasar"},
-{"nama": "tab13d", "api": 33, "w": 800, "h": 1280, "d": 170, "sk": "dasar"}]
+[{"nama": "tab13r", "api": 33, "w": 800, "h": 1280, "d": 170, "sk": "bening"},
+{"nama": "hp12l", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "langsung"},
+{"nama": "hp12c", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "ucap"},
+{"nama": "hp12i", "api": 31, "w": 540, "h": 1200, "d": 210, "sk": "ingat"},
+{"nama": "tab13m", "api": 33, "w": 800, "h": 1280, "d": 170, "sk": "musik"}]

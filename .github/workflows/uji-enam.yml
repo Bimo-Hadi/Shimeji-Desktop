@@ -1,9 +1,9 @@
-name: Android enam
+name: Android uji-enam
 on:
   push: {branches: [uji-enam]}
   workflow_dispatch:
 permissions: {contents: write}
-concurrency: {group: enam, cancel-in-progress: true}
+concurrency: {group: uji-enam, cancel-in-progress: true}
 jobs:
   bangun:
     runs-on: ubuntu-latest
