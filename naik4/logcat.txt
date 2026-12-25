@@ -1,0 +1,846 @@
+12-25 00:07:34.323   947   947 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:07:34.932  1061  1119 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:34.933  1061  1119 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:34.935  1061  1119 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:07:35.330  1198  1260 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:35.331  1198  1260 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:35.336  1198  1260 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:07:36.356   811   881 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:36.359   811   881 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:36.360   811   881 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:07:36.692   508  1476 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:36.694   508  1476 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:36.701   508  1476 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:07:40.977   508   745 D UntrustedWifiNetworkFactory: Registering NetworkFactory
+12-25 00:07:40.978   508   752 D ConnectivityService: Got NetworkProvider Messenger for UntrustedWifiNetworkFactory
+12-25 00:07:41.171   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=7, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:41.172   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:41.172   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=24, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10157 RequestorUid: 10157 RequestorPkg: com.android.systemui UnderlyingNetworks: Null] ]
+12-25 00:07:41.173   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10157 RequestorUid: 10157 RequestorPkg: com.android.systemui UnderlyingNetworks: Null] ]
+12-25 00:07:41.174   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=15, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:41.174   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=29, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1001 RequestorUid: 1001 RequestorPkg: com.android.phone UnderlyingNetworks: Null] ]
+12-25 00:07:41.174   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1073 RequestorUid: 1073 RequestorPkg: com.google.android.networkstack UnderlyingNetworks: Null] ]
+12-25 00:07:42.353  1913  2015 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:42.354  1913  2015 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:42.355  1913  2015 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:07:42.437   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=31, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 1000 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:42.461  1091  2023 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:42.462  1091  2023 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:42.464  1091  2023 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:07:42.845   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=33, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10135 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:43.117   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=35, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-25 00:07:43.737   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:43.737   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-25 00:07:43.802   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10118 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:43.974   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-25 00:07:44.042   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:44.046   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=49, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10114 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:44.650   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=51, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:44.882   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=53, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-25 00:07:45.030   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=55, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-25 00:07:45.238   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=58, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-25 00:07:45.450   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=60, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:45.488  1868  2676 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:45.490  1868  2676 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:45.492  1868  2676 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:07:45.644   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10116 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:45.918   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10121 RequestorUid: 10121 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-25 00:07:46.604   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=66, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10121 RequestorUid: 10121 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-25 00:07:50.753   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=69, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 10113 RequestorPkg: com.google.android.ims UnderlyingNetworks: Null] ]
+12-25 00:07:50.929   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=71, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10121 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:50.929   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=73, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10113 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:50.954   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=75, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-25 00:07:51.078   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=77, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-25 00:07:51.307   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=79, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-25 00:07:51.404   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=82, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10121 RequestorUid: 10121 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-25 00:07:53.309   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10145 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:53.980   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=86, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+12-25 00:07:54.754   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=89, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:07:55.544   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=91, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10119 RequestorUid: 10119 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-25 00:07:55.549  3641  3641 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:07:55.554  3641  3641 I AndroidRuntime: Using default boot image
+12-25 00:07:55.554  3641  3641 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:07:55.796  3641  3641 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-25 00:07:55.800  3641  3641 D AndroidRuntime: Shutting down VM
+12-25 00:07:55.804  3641  3716 I AndroidRuntime: NOTE: attach of thread 'binder:3641_1' failed
+12-25 00:07:58.047  1384  2873 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:58.116  1384  2873 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:58.303  1384  2873 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:07:58.691  2887  2926 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:07:58.692  2887  2926 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:07:58.694  2887  2926 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:08:00.829   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=98, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10143 RequestorUid: 10143 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-25 00:08:01.422  4048  4076 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:08:01.423  4048  4076 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:08:01.428  4048  4076 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:08:01.556   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=100, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:08:06.874   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=102, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10126 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:08:07.245  4432  4432 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:07.261  4432  4432 I AndroidRuntime: Using default boot image
+12-25 00:08:07.261  4432  4432 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:08:07.452  4432  4432 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:08:07.725   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=104, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-25 00:08:08.163   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10123 RequestorUid: 10123 RequestorPkg: com.google.android.calendar UnderlyingNetworks: Null] ]
+12-25 00:08:08.593  4432  4432 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@18a13; boundsInParent: Rect(0, 0 - 325, 41); boundsInScreen: Rect(45, 1496 - 370, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Jatah suara Gemini gratis terbatas tiap hari. Kalau habis, Rona memakai suara HP.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:08:08.673  4432  4432 D AndroidRuntime: Shutting down VM
+12-25 00:08:08.999   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=109, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10106 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:08:09.336   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10150 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:08:09.340   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10150 RequestorUid: 10150 RequestorPkg: com.android.remoteprovisioner UnderlyingNetworks: Null] ]
+12-25 00:08:10.242   508  1270 D CoreBackPreview: Window{e7d5972 u0 Rona 0}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ffe1d79, mPriority=0}
+12-25 00:08:10.276   508  1270 D CoreBackPreview: Window{5ba1835 u0 Rona 1}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2264396, mPriority=0}
+12-25 00:08:10.306   508  2273 D CoreBackPreview: Window{5f218ed u0 Rona 2}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@720e1b3, mPriority=0}
+12-25 00:08:10.366   508  2273 D CoreBackPreview: Window{b6a2f6e u0 Rona 3}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@28db69c, mPriority=0}
+12-25 00:08:10.374   508  2297 D CoreBackPreview: Window{17cd42b u0 Rona 4}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ff28807, mPriority=0}
+12-25 00:08:10.389   508  2297 D CoreBackPreview: Window{4ce78d2 u0 Rona 5}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a1df8a0, mPriority=0}
+12-25 00:08:10.494   508  1270 D CoreBackPreview: Window{21500a2 u0 Rona intip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b5eccf0, mPriority=0}
+12-25 00:08:11.344  4718  4770 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:08:11.345  4718  4770 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:08:11.347  4718  4770 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:08:11.466   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 10138 RequestorPkg: com.google.android.apps.maps UnderlyingNetworks: Null] ]
+12-25 00:08:11.778   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:08:13.267   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10143 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:08:13.271   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=121, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10143 RequestorUid: 10143 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-25 00:08:14.266   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10121 RequestorUid: 10121 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-25 00:08:14.517   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=125, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10123 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:08:15.183   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-25 00:08:21.623   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=129, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-25 00:08:31.925   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10119 RequestorUid: 10119 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-25 00:08:36.288   508   612 W InputDispatcher: Window 5ba1835 Rona 1 (server) is unresponsive: 5ba1835 Rona 1 (server) is not responding. Waited 5007ms for MotionEvent(deviceId=-1, eventTime=89219000000, source=TOUCHSCREEN, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (43.2, 651.6)]), policyFlags=0x6b000000
+12-25 00:08:36.288   508   612 W InputDispatcher: Canceling events for 5ba1835 Rona 1 (server) because it is unresponsive
+12-25 00:08:36.293   508   612 I WindowManager: ANR in Window{5ba1835 u0 Rona 1}. Reason:5ba1835 Rona 1 (server) is not responding. Waited 5007ms for MotionEvent(deviceId=-1, eventTime=89219000000, source=TOUCHSCREEN, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (43.2, 651.6)]), policyFlags=0x6b000000
+12-25 00:08:36.372   508   612 I WindowManager: ANR in Window{3762829 u0 io.github.bimohadi.rona/io.github.bimohadi.rona.Utama}. Reason:3762829 io.github.bimohadi.rona/io.github.bimohadi.rona.Utama (server) is not responding. Waited 5090ms for MotionEvent(deviceId=-1, eventTime=89219000000, source=TOUCHSCREEN, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (43.2, 651.6)]), policyFlags=0x6b000000
+12-25 00:08:40.091   508  5546 E ActivityManager: ANR in io.github.bimohadi.rona
+12-25 00:08:40.091   508  5546 E ActivityManager: Reason: Input dispatching timed out (5ba1835 Rona 1 (server) is not responding. Waited 5007ms for MotionEvent(deviceId=-1, eventTime=89219000000, source=TOUCHSCREEN, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (43.2, 651.6)]), policyFlags=0x6b000000)
+12-25 00:08:40.094   508  5546 E ActivityManager:     74% 4739/Rona: 0% user + 74% kernel
+12-25 00:08:43.269   508   612 I InputDispatcher: 5ba1835 Rona 1 (server) spent 12001ms processing MotionEvent(deviceId=-1, eventTime=89219000000, source=TOUCHSCREEN, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (43.2, 651.6)]), policyFlags=0x6b000000
+12-25 00:08:43.639   508  1447 I WindowManager: WIN DEATH: Window{b6a2f6e u0 Rona 3}
+12-25 00:08:43.643   508  1447 W InputManager-JNI: Input channel object 'b6a2f6e Rona 3 (client)' was disposed without first being removed with the input manager!
+12-25 00:08:43.644   508  2266 I WindowManager: WIN DEATH: Window{21500a2 u0 Rona intip}
+12-25 00:08:43.645   508  2266 W InputManager-JNI: Input channel object '21500a2 Rona intip (client)' was disposed without first being removed with the input manager!
+12-25 00:08:43.645   508  2121 I WindowManager: WIN DEATH: Window{17cd42b u0 Rona 4}
+12-25 00:08:43.648   508  2121 W InputManager-JNI: Input channel object '17cd42b Rona 4 (client)' was disposed without first being removed with the input manager!
+12-25 00:08:43.655   508  1837 I WindowManager: WIN DEATH: Window{5f218ed u0 Rona 2}
+12-25 00:08:43.655   508  1837 W InputManager-JNI: Input channel object '5f218ed Rona 2 (client)' was disposed without first being removed with the input manager!
+12-25 00:08:43.656   508  1598 I WindowManager: WIN DEATH: Window{e7d5972 u0 Rona 0}
+12-25 00:08:43.656   508  1598 W InputManager-JNI: Input channel object 'e7d5972 Rona 0 (client)' was disposed without first being removed with the input manager!
+12-25 00:08:43.657   508  1161 I WindowManager: WIN DEATH: Window{4ce78d2 u0 Rona 5}
+12-25 00:08:43.657   508  1161 W InputManager-JNI: Input channel object '4ce78d2 Rona 5 (client)' was disposed without first being removed with the input manager!
+12-25 00:08:43.659   508  1157 I WindowManager: WIN DEATH: Window{5ba1835 u0 Rona 1}
+12-25 00:08:43.660   508  1157 W InputManager-JNI: Input channel object '5ba1835 Rona 1 (client)' was disposed without first being removed with the input manager!
+12-25 00:08:44.558   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=135, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]
+12-25 00:08:44.825  5634  5634 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:44.838  5634  5634 I AndroidRuntime: Using default boot image
+12-25 00:08:44.838  5634  5634 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:08:45.056  5634  5634 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:08:45.168   508  2296 D CoreBackPreview: Window{bdd4be u0 Rona 0}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@feea46c, mPriority=0}
+12-25 00:08:45.272   508  1270 D CoreBackPreview: Window{1571504 u0 Rona 1}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@366e96e, mPriority=0}
+12-25 00:08:45.272   508  1270 D CoreBackPreview: Window{6b27d70 u0 Rona 2}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@705180f, mPriority=0}
+12-25 00:08:45.274   508  1270 D CoreBackPreview: Window{a9c2e7a u0 Rona 3}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f148a88, mPriority=0}
+12-25 00:08:45.290   508  1270 D CoreBackPreview: Window{aadfa07 u0 Rona 4}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@40dd95d, mPriority=0}
+12-25 00:08:45.302   508  2304 D CoreBackPreview: Window{2d822a0 u0 Rona 5}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b9d2a2a, mPriority=0}
+12-25 00:08:45.379   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=137, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-25 00:08:45.390  5637  5689 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:08:45.391  5637  5689 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:08:45.407  5637  5689 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:08:45.431   508  2304 D CoreBackPreview: Window{82fdfc9 u0 Rona intip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b4fc9ef, mPriority=0}
+12-25 00:08:46.505  5634  5634 D AndroidRuntime: Shutting down VM
+12-25 00:08:49.066  5743  5743 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:49.070  5743  5743 I AndroidRuntime: Using default boot image
+12-25 00:08:49.070  5743  5743 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:08:49.191  5743  5743 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:08:50.245  5743  5743 D AndroidRuntime: Shutting down VM
+12-25 00:08:51.313   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10121 RequestorUid: 10121 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-25 00:08:52.927  5781  5781 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:52.933  5781  5781 I AndroidRuntime: Using default boot image
+12-25 00:08:52.934  5781  5781 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:08:53.067  5781  5781 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:08:54.161  5781  5781 D AndroidRuntime: Shutting down VM
+12-25 00:08:56.488  5637  5689 I Rona    : frame: InternalError: interrupted
+12-25 00:08:56.488  5637  5689 I Rona    :     at lukis (rona.js:2673:132)
+12-25 00:08:56.488  5637  5689 I Rona    :     at <anonymous> (rona.js:2714:97)
+12-25 00:08:58.843  4823  4823 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:08:59.048  5905  5905 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:08:59.744  5948  5948 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:08:59.748  5948  5948 I AndroidRuntime: Using default boot image
+12-25 00:08:59.748  5948  5948 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:08:59.873  5948  5948 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:01.111  5948  5948 D AndroidRuntime: Shutting down VM
+12-25 00:09:02.280  5986  5986 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:02.292  5986  5986 I AndroidRuntime: Using default boot image
+12-25 00:09:02.292  5986  5986 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:02.400  5986  5986 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:02.865  5925  5925 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:03.148  6010  6010 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:04.458  5986  5986 D AndroidRuntime: Shutting down VM
+12-25 00:09:05.553  6086  6086 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:06.441  6112  6112 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:06.637  6132  6132 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:06.818  6151  6151 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:06.985  6211  6211 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:07.251  6248  6248 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:07.255  6248  6248 I AndroidRuntime: Using default boot image
+12-25 00:09:07.255  6248  6248 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:07.381  6235  6235 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:07.401  6248  6248 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:07.545  6288  6288 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:07.749  6308  6308 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:07.975  6328  6328 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:08.249  6347  6347 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:08.346  6365  6365 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:08.437  6248  6248 D AndroidRuntime: Shutting down VM
+12-25 00:09:08.525  6384  6384 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:08.661  6406  6406 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:09.033  6425  6425 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:11.032  6452  6452 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:11.049  6452  6452 I AndroidRuntime: Using default boot image
+12-25 00:09:11.049  6452  6452 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:11.299  6452  6452 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:12.394  6452  6452 D AndroidRuntime: Shutting down VM
+12-25 00:09:16.967  6516  6516 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:16.976  6516  6516 I AndroidRuntime: Using default boot image
+12-25 00:09:16.976  6516  6516 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:17.107  6516  6516 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:18.283  6516  6516 D AndroidRuntime: Shutting down VM
+12-25 00:09:23.656  6638  6638 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:23.658  6638  6638 I AndroidRuntime: Using default boot image
+12-25 00:09:23.658  6638  6638 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:23.844  6638  6638 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:24.934  6638  6638 D AndroidRuntime: Shutting down VM
+12-25 00:09:29.999  6694  6694 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:30.007  6694  6694 I AndroidRuntime: Using default boot image
+12-25 00:09:30.008  6694  6694 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:30.211  6694  6694 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:31.286  6694  6694 D AndroidRuntime: Shutting down VM
+12-25 00:09:33.782  6721  6721 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:33.904  6740  6740 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:34.057  6759  6759 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:34.151  6778  6778 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:34.452  6802  6802 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:34.456  6802  6802 I AndroidRuntime: Using default boot image
+12-25 00:09:34.456  6802  6802 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:34.647  6802  6802 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:35.773  6802  6802 D AndroidRuntime: Shutting down VM
+12-25 00:09:36.861  6836  6836 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:36.866  6836  6836 I AndroidRuntime: Using default boot image
+12-25 00:09:36.866  6836  6836 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:36.968  6836  6836 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:37.139   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10104 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-25 00:09:37.613  6864  6864 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:37.861  6886  6886 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:09:38.536  6836  6836 D AndroidRuntime: Shutting down VM
+12-25 00:09:39.220   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-25 00:09:40.301   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-25 00:09:41.959  6957  6957 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:41.963  6957  6957 I AndroidRuntime: Using default boot image
+12-25 00:09:41.963  6957  6957 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:42.112  6957  6957 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:43.217  6957  6957 D AndroidRuntime: Shutting down VM
+12-25 00:09:44.698   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10119 RequestorUid: 10119 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-25 00:09:45.557   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-25 00:09:46.579  7245  7245 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:46.583  7245  7245 I AndroidRuntime: Using default boot image
+12-25 00:09:46.583  7245  7245 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:46.855  7245  7245 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:47.355   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10119 RequestorUid: 10119 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-25 00:09:47.980  7245  7245 D AndroidRuntime: Shutting down VM
+12-25 00:09:50.852  7357  7357 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:50.871  7357  7357 I AndroidRuntime: Using default boot image
+12-25 00:09:50.871  7357  7357 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:51.006  7357  7357 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:52.069  7357  7357 D AndroidRuntime: Shutting down VM
+12-25 00:09:55.316  7383  7383 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:55.320  7383  7383 I AndroidRuntime: Using default boot image
+12-25 00:09:55.320  7383  7383 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:55.435  7383  7383 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:09:56.548  7383  7383 D AndroidRuntime: Shutting down VM
+12-25 00:09:59.341  7409  7409 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:09:59.346  7409  7409 I AndroidRuntime: Using default boot image
+12-25 00:09:59.346  7409  7409 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:09:59.481  7409  7409 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:00.526  7409  7409 D AndroidRuntime: Shutting down VM
+12-25 00:10:04.012  7456  7456 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:04.017  7456  7456 I AndroidRuntime: Using default boot image
+12-25 00:10:04.017  7456  7456 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:04.139  7456  7456 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:05.209  7456  7456 D AndroidRuntime: Shutting down VM
+12-25 00:10:05.785  7165  7450 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:10:05.786  7165  7450 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:10:05.793  7165  7450 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:10:07.950  7640  7640 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:07.953  7640  7640 I AndroidRuntime: Using default boot image
+12-25 00:10:07.953  7640  7640 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:08.053  7640  7640 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:09.124  7640  7640 D AndroidRuntime: Shutting down VM
+12-25 00:10:11.794  7675  7675 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:11.800  7675  7675 I AndroidRuntime: Using default boot image
+12-25 00:10:11.800  7675  7675 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:11.930  7675  7675 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:12.978  7675  7675 D AndroidRuntime: Shutting down VM
+12-25 00:10:13.723  7698  7698 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:10:13.877  7723  7723 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:10:18.591  7758  7758 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:18.598  7758  7758 I AndroidRuntime: Using default boot image
+12-25 00:10:18.598  7758  7758 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:18.736  7758  7758 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:19.792  7758  7758 D AndroidRuntime: Shutting down VM
+12-25 00:10:23.117  7803  7803 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:23.121  7803  7803 I AndroidRuntime: Using default boot image
+12-25 00:10:23.121  7803  7803 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:23.440  7803  7803 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:26.707  7803  7803 D AndroidRuntime: Shutting down VM
+12-25 00:10:30.173  7832  7832 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:10:31.152  7885  7885 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:31.159  7885  7885 I AndroidRuntime: Using default boot image
+12-25 00:10:31.160  7885  7885 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:31.337  7885  7885 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:32.630  7885  7885 D AndroidRuntime: Shutting down VM
+12-25 00:10:34.942  7927  7927 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:10:35.121  7947  7947 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:10:35.513  7974  7974 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:35.523  7974  7974 I AndroidRuntime: Using default boot image
+12-25 00:10:35.523  7974  7974 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:35.649  7974  7974 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:36.955  7974  7974 D AndroidRuntime: Shutting down VM
+12-25 00:10:38.004  8001  8001 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:38.007  8001  8001 I AndroidRuntime: Using default boot image
+12-25 00:10:38.007  8001  8001 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:38.122  8001  8001 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:39.402  8001  8001 D AndroidRuntime: Shutting down VM
+12-25 00:10:41.950  8022  8022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:41.953  8022  8022 I AndroidRuntime: Using default boot image
+12-25 00:10:41.953  8022  8022 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:42.059  8022  8022 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:43.373  8022  8022 D AndroidRuntime: Shutting down VM
+12-25 00:10:45.941  8043  8043 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:45.953  8043  8043 I AndroidRuntime: Using default boot image
+12-25 00:10:45.953  8043  8043 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:46.078  8043  8043 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:47.419  8043  8043 D AndroidRuntime: Shutting down VM
+12-25 00:10:52.026  8117  8117 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:52.030  8117  8117 I AndroidRuntime: Using default boot image
+12-25 00:10:52.030  8117  8117 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:52.140  8117  8117 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:53.362  8117  8117 D AndroidRuntime: Shutting down VM
+12-25 00:10:56.973  8197  8197 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:10:56.978  8197  8197 I AndroidRuntime: Using default boot image
+12-25 00:10:56.978  8197  8197 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:10:57.167  8197  8197 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:10:58.288  8197  8197 D AndroidRuntime: Shutting down VM
+12-25 00:11:01.447  8224  8224 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:01.463  8224  8224 I AndroidRuntime: Using default boot image
+12-25 00:11:01.463  8224  8224 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:01.574  8224  8224 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:07.233  8224  8224 D AndroidRuntime: Shutting down VM
+12-25 00:11:09.918  8254  8254 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:09.922  8254  8254 I AndroidRuntime: Using default boot image
+12-25 00:11:09.922  8254  8254 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:10.046  8254  8254 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:12.680  8254  8254 D AndroidRuntime: Shutting down VM
+12-25 00:11:13.758  8274  8274 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:13.763  8274  8274 I AndroidRuntime: Using default boot image
+12-25 00:11:13.765  8274  8274 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:13.884  8274  8274 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:14.923  8274  8274 D AndroidRuntime: Shutting down VM
+12-25 00:11:17.917  8299  8299 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:17.921  8299  8299 I AndroidRuntime: Using default boot image
+12-25 00:11:17.921  8299  8299 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:18.070  8299  8299 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:19.231  8299  8299 D AndroidRuntime: Shutting down VM
+12-25 00:11:21.879  8324  8324 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:21.883  8324  8324 I AndroidRuntime: Using default boot image
+12-25 00:11:21.883  8324  8324 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:22.002  8324  8324 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:23.046  8324  8324 D AndroidRuntime: Shutting down VM
+12-25 00:11:26.098  8349  8349 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:26.102  8349  8349 I AndroidRuntime: Using default boot image
+12-25 00:11:26.102  8349  8349 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:26.217  8349  8349 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:27.334  8349  8349 D AndroidRuntime: Shutting down VM
+12-25 00:11:30.109  8374  8374 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:30.113  8374  8374 I AndroidRuntime: Using default boot image
+12-25 00:11:30.113  8374  8374 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:30.213  8374  8374 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:31.320  8374  8374 D AndroidRuntime: Shutting down VM
+12-25 00:11:34.343  8408  8408 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:34.347  8408  8408 I AndroidRuntime: Using default boot image
+12-25 00:11:34.347  8408  8408 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:34.466  8408  8408 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:35.903  8408  8408 D AndroidRuntime: Shutting down VM
+12-25 00:11:39.305  8433  8433 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:39.314  8433  8433 I AndroidRuntime: Using default boot image
+12-25 00:11:39.314  8433  8433 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:39.459  8433  8433 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:47.181   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-25 00:11:47.642  8433  8433 D AndroidRuntime: Shutting down VM
+12-25 00:11:50.512  8455  8455 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:50.517  8455  8455 I AndroidRuntime: Using default boot image
+12-25 00:11:50.517  8455  8455 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:50.631  8455  8455 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:51.764  8455  8455 D AndroidRuntime: Shutting down VM
+12-25 00:11:54.396  8475  8475 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:11:54.399  8475  8475 I AndroidRuntime: Using default boot image
+12-25 00:11:54.399  8475  8475 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:11:54.515  8475  8475 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:11:56.186  8475  8475 D AndroidRuntime: Shutting down VM
+12-25 00:12:01.781  8496  8496 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:01.785  8496  8496 I AndroidRuntime: Using default boot image
+12-25 00:12:01.787  8496  8496 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:01.904  8496  8496 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:02.970  8496  8496 D AndroidRuntime: Shutting down VM
+12-25 00:12:06.018  8522  8522 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:06.022  8522  8522 I AndroidRuntime: Using default boot image
+12-25 00:12:06.022  8522  8522 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:06.152  8522  8522 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:07.213  8522  8522 D AndroidRuntime: Shutting down VM
+12-25 00:12:10.081  8553  8553 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:10.085  8553  8553 I AndroidRuntime: Using default boot image
+12-25 00:12:10.085  8553  8553 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:10.187  8553  8553 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:11.480  8553  8553 D AndroidRuntime: Shutting down VM
+12-25 00:12:14.389  8580  8580 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:14.392  8580  8580 I AndroidRuntime: Using default boot image
+12-25 00:12:14.392  8580  8580 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:14.493  8580  8580 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:15.822  8580  8580 D AndroidRuntime: Shutting down VM
+12-25 00:12:16.906  8601  8601 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:16.910  8601  8601 I AndroidRuntime: Using default boot image
+12-25 00:12:16.910  8601  8601 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:17.010  8601  8601 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:18.264  8601  8601 D AndroidRuntime: Shutting down VM
+12-25 00:12:20.801  8653  8653 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:20.805  8653  8653 I AndroidRuntime: Using default boot image
+12-25 00:12:20.805  8653  8653 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:20.961  8653  8653 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:26.914  8653  8653 D AndroidRuntime: Shutting down VM
+12-25 00:12:29.433  8689  8689 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:29.436  8689  8689 I AndroidRuntime: Using default boot image
+12-25 00:12:29.436  8689  8689 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:29.576  8689  8689 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:33.041  8689  8689 D AndroidRuntime: Shutting down VM
+12-25 00:12:37.581  8715  8715 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:37.584  8715  8715 I AndroidRuntime: Using default boot image
+12-25 00:12:37.584  8715  8715 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:37.707  8715  8715 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:39.635  8715  8715 D AndroidRuntime: Shutting down VM
+12-25 00:12:43.024  8740  8740 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:43.028  8740  8740 I AndroidRuntime: Using default boot image
+12-25 00:12:43.029  8740  8740 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:43.189  8740  8740 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:44.465  8740  8740 D AndroidRuntime: Shutting down VM
+12-25 00:12:47.239  8768  8768 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:47.242  8768  8768 I AndroidRuntime: Using default boot image
+12-25 00:12:47.242  8768  8768 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:47.412  8768  8768 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:49.384  8768  8768 D AndroidRuntime: Shutting down VM
+12-25 00:12:52.918  8798  8798 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:52.921  8798  8798 I AndroidRuntime: Using default boot image
+12-25 00:12:52.922  8798  8798 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:53.035  8798  8798 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:54.087  8798  8798 D AndroidRuntime: Shutting down VM
+12-25 00:12:55.068  8818  8818 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:55.078  8818  8818 I AndroidRuntime: Using default boot image
+12-25 00:12:55.078  8818  8818 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:55.206  8818  8818 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:12:56.238  8818  8818 D AndroidRuntime: Shutting down VM
+12-25 00:12:59.174  8844  8844 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:12:59.178  8844  8844 I AndroidRuntime: Using default boot image
+12-25 00:12:59.178  8844  8844 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:12:59.320  8844  8844 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:00.364  8844  8844 D AndroidRuntime: Shutting down VM
+12-25 00:13:03.292  8871  8871 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:03.296  8871  8871 I AndroidRuntime: Using default boot image
+12-25 00:13:03.296  8871  8871 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:03.422  8871  8871 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:04.522  8871  8871 D AndroidRuntime: Shutting down VM
+12-25 00:13:07.450  8896  8896 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:07.455  8896  8896 I AndroidRuntime: Using default boot image
+12-25 00:13:07.455  8896  8896 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:07.673  8896  8896 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:08.709  8896  8896 D AndroidRuntime: Shutting down VM
+12-25 00:13:11.876  8921  8921 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:11.883  8921  8921 I AndroidRuntime: Using default boot image
+12-25 00:13:11.883  8921  8921 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:12.007  8921  8921 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:13.076  8921  8921 D AndroidRuntime: Shutting down VM
+12-25 00:13:15.741  8952  8952 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:15.745  8952  8952 I AndroidRuntime: Using default boot image
+12-25 00:13:15.745  8952  8952 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:15.860  8952  8952 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:16.922  8952  8952 D AndroidRuntime: Shutting down VM
+12-25 00:13:20.044  8979  8979 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:20.048  8979  8979 I AndroidRuntime: Using default boot image
+12-25 00:13:20.049  8979  8979 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:20.156  8979  8979 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:21.273  8979  8979 D AndroidRuntime: Shutting down VM
+12-25 00:13:23.781  9001  9001 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:23.786  9001  9001 I AndroidRuntime: Using default boot image
+12-25 00:13:23.786  9001  9001 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:23.914  9001  9001 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:25.113  9001  9001 D AndroidRuntime: Shutting down VM
+12-25 00:13:27.630  9022  9022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:27.634  9022  9022 I AndroidRuntime: Using default boot image
+12-25 00:13:27.634  9022  9022 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:27.736  9022  9022 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:28.955  9022  9022 D AndroidRuntime: Shutting down VM
+12-25 00:13:34.649  9042  9042 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:34.654  9042  9042 I AndroidRuntime: Using default boot image
+12-25 00:13:34.654  9042  9042 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:34.804  9042  9042 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:35.914  9042  9042 D AndroidRuntime: Shutting down VM
+12-25 00:13:38.986  9068  9068 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:38.989  9068  9068 I AndroidRuntime: Using default boot image
+12-25 00:13:38.989  9068  9068 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:39.088  9068  9068 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:40.143  9068  9068 D AndroidRuntime: Shutting down VM
+12-25 00:13:43.037  9099  9099 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:43.041  9099  9099 I AndroidRuntime: Using default boot image
+12-25 00:13:43.041  9099  9099 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:43.149  9099  9099 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:44.396  9099  9099 D AndroidRuntime: Shutting down VM
+12-25 00:13:47.218  9125  9125 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:47.221  9125  9125 I AndroidRuntime: Using default boot image
+12-25 00:13:47.221  9125  9125 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:47.325  9125  9125 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:48.521  9125  9125 D AndroidRuntime: Shutting down VM
+12-25 00:13:49.547  9149  9149 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:49.550  9149  9149 I AndroidRuntime: Using default boot image
+12-25 00:13:49.550  9149  9149 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:49.657  9149  9149 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:51.823  9149  9149 D AndroidRuntime: Shutting down VM
+12-25 00:13:54.397  9170  9170 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:54.403  9170  9170 I AndroidRuntime: Using default boot image
+12-25 00:13:54.406  9170  9170 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:54.506  9170  9170 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:13:56.464  9170  9170 D AndroidRuntime: Shutting down VM
+12-25 00:13:58.995  9191  9191 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:13:59.000  9191  9191 I AndroidRuntime: Using default boot image
+12-25 00:13:59.002  9191  9191 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:13:59.135  9191  9191 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:02.954  9191  9191 D AndroidRuntime: Shutting down VM
+12-25 00:14:07.581  9214  9214 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:07.585  9214  9214 I AndroidRuntime: Using default boot image
+12-25 00:14:07.585  9214  9214 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:07.685  9214  9214 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:08.817  9214  9214 D AndroidRuntime: Shutting down VM
+12-25 00:14:11.986  9240  9240 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:11.998  9240  9240 I AndroidRuntime: Using default boot image
+12-25 00:14:12.005  9240  9240 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:12.134  9240  9240 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:13.292  9240  9240 D AndroidRuntime: Shutting down VM
+12-25 00:14:16.571  9267  9267 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:16.574  9267  9267 I AndroidRuntime: Using default boot image
+12-25 00:14:16.578  9267  9267 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:16.685  9267  9267 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:17.774  9267  9267 D AndroidRuntime: Shutting down VM
+12-25 00:14:20.574  9292  9292 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:20.577  9292  9292 I AndroidRuntime: Using default boot image
+12-25 00:14:20.577  9292  9292 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:20.678  9292  9292 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:22.755  9292  9292 D AndroidRuntime: Shutting down VM
+12-25 00:14:23.779  9312  9312 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:23.782  9312  9312 I AndroidRuntime: Using default boot image
+12-25 00:14:23.782  9312  9312 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:23.915  9312  9312 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:24.962  9312  9312 D AndroidRuntime: Shutting down VM
+12-25 00:14:25.567  9330  9358 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:14:27.882  9385  9385 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:14:28.111  9412  9412 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:14:28.172  9430  9430 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:28.180  9430  9430 I AndroidRuntime: Using default boot image
+12-25 00:14:28.180  9430  9430 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:28.272  9436  9436 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:14:28.400  9430  9430 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:28.427  9459  9459 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 00:14:29.456  9430  9430 D AndroidRuntime: Shutting down VM
+12-25 00:14:32.668  9557  9557 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:32.671  9557  9557 I AndroidRuntime: Using default boot image
+12-25 00:14:32.671  9557  9557 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:32.783  9557  9557 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:33.852  9557  9557 D AndroidRuntime: Shutting down VM
+12-25 00:14:37.247  9582  9582 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:37.250  9582  9582 I AndroidRuntime: Using default boot image
+12-25 00:14:37.251  9582  9582 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:37.366  9582  9582 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:38.454  9582  9582 D AndroidRuntime: Shutting down VM
+12-25 00:14:41.361  9632  9632 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:41.365  9632  9632 I AndroidRuntime: Using default boot image
+12-25 00:14:41.365  9632  9632 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:41.494  9632  9632 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:42.647  9632  9632 D AndroidRuntime: Shutting down VM
+12-25 00:14:45.562  9662  9662 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:45.566  9662  9662 I AndroidRuntime: Using default boot image
+12-25 00:14:45.566  9662  9662 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:45.693  9662  9662 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:47.314  9662  9662 D AndroidRuntime: Shutting down VM
+12-25 00:14:50.072  9689  9689 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:50.075  9689  9689 I AndroidRuntime: Using default boot image
+12-25 00:14:50.075  9689  9689 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:50.174  9689  9689 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:51.241  9689  9689 D AndroidRuntime: Shutting down VM
+12-25 00:14:53.757  9708  9708 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:53.766  9708  9708 I AndroidRuntime: Using default boot image
+12-25 00:14:53.766  9708  9708 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:53.940  9708  9708 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:55.021  9708  9708 D AndroidRuntime: Shutting down VM
+12-25 00:14:57.643  9727  9727 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:14:57.647  9727  9727 I AndroidRuntime: Using default boot image
+12-25 00:14:57.647  9727  9727 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:14:57.824  9727  9727 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:14:58.875  9727  9727 D AndroidRuntime: Shutting down VM
+12-25 00:15:04.546  9746  9746 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:04.553  9746  9746 I AndroidRuntime: Using default boot image
+12-25 00:15:04.553  9746  9746 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:04.664  9746  9746 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:05.757  9746  9746 D AndroidRuntime: Shutting down VM
+12-25 00:15:09.041  9779  9779 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:09.044  9779  9779 I AndroidRuntime: Using default boot image
+12-25 00:15:09.044  9779  9779 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:09.147  9779  9779 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:11.588  9779  9779 D AndroidRuntime: Shutting down VM
+12-25 00:15:14.667  9806  9806 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:14.671  9806  9806 I AndroidRuntime: Using default boot image
+12-25 00:15:14.671  9806  9806 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:14.783  9806  9806 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:16.104  9806  9806 D AndroidRuntime: Shutting down VM
+12-25 00:15:18.829  9837  9837 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:18.838  9837  9837 I AndroidRuntime: Using default boot image
+12-25 00:15:18.838  9837  9837 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:18.969  9837  9837 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:23.416  9837  9837 D AndroidRuntime: Shutting down VM
+12-25 00:15:24.951  9863  9863 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:24.956  9863  9863 I AndroidRuntime: Using default boot image
+12-25 00:15:24.956  9863  9863 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:25.120  9863  9863 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:26.305  9863  9863 D AndroidRuntime: Shutting down VM
+12-25 00:15:29.014  9889  9889 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:29.024  9889  9889 I AndroidRuntime: Using default boot image
+12-25 00:15:29.024  9889  9889 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:29.197  9889  9889 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:30.367  9889  9889 D AndroidRuntime: Shutting down VM
+12-25 00:15:33.336  9915  9915 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:33.340  9915  9915 I AndroidRuntime: Using default boot image
+12-25 00:15:33.340  9915  9915 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:33.448  9915  9915 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:34.484  9915  9915 D AndroidRuntime: Shutting down VM
+12-25 00:15:37.536  9940  9940 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:37.544  9940  9940 I AndroidRuntime: Using default boot image
+12-25 00:15:37.547  9940  9940 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:37.656  9940  9940 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:39.219  9940  9940 D AndroidRuntime: Shutting down VM
+12-25 00:15:41.858  9965  9965 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:41.862  9965  9965 I AndroidRuntime: Using default boot image
+12-25 00:15:41.862  9965  9965 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:42.102  9965  9965 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:43.234  9965  9965 D AndroidRuntime: Shutting down VM
+12-25 00:15:46.455  9990  9990 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:46.461  9990  9990 I AndroidRuntime: Using default boot image
+12-25 00:15:46.461  9990  9990 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:46.579  9990  9990 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:47.239   508   745 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=159, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10112 RequestorUid: 10112 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-25 00:15:47.783  9990  9990 D AndroidRuntime: Shutting down VM
+12-25 00:15:50.763 10022 10022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:50.767 10022 10022 I AndroidRuntime: Using default boot image
+12-25 00:15:50.767 10022 10022 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:50.883 10022 10022 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:51.935 10022 10022 D AndroidRuntime: Shutting down VM
+12-25 00:15:55.553 10047 10047 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:15:55.560 10047 10047 I AndroidRuntime: Using default boot image
+12-25 00:15:55.561 10047 10047 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:15:55.668 10047 10047 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:15:57.429 10047 10047 D AndroidRuntime: Shutting down VM
+12-25 00:16:00.557 10074 10074 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:00.565 10074 10074 I AndroidRuntime: Using default boot image
+12-25 00:16:00.565 10074 10074 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:00.689 10074 10074 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:02.070 10074 10074 D AndroidRuntime: Shutting down VM
+12-25 00:16:04.996 10099 10099 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:05.000 10099 10099 I AndroidRuntime: Using default boot image
+12-25 00:16:05.000 10099 10099 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:05.100 10099 10099 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:06.224 10099 10099 D AndroidRuntime: Shutting down VM
+12-25 00:16:08.932 10124 10124 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:08.935 10124 10124 I AndroidRuntime: Using default boot image
+12-25 00:16:08.935 10124 10124 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:09.061 10124 10124 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:11.623 10124 10124 D AndroidRuntime: Shutting down VM
+12-25 00:16:14.662 10151 10151 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:14.666 10151 10151 I AndroidRuntime: Using default boot image
+12-25 00:16:14.666 10151 10151 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:14.786 10151 10151 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:15.907 10151 10151 D AndroidRuntime: Shutting down VM
+12-25 00:16:18.727 10176 10176 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:18.731 10176 10176 I AndroidRuntime: Using default boot image
+12-25 00:16:18.734 10176 10176 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:18.836 10176 10176 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:19.879 10176 10176 D AndroidRuntime: Shutting down VM
+12-25 00:16:22.856 10202 10202 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:22.861 10202 10202 I AndroidRuntime: Using default boot image
+12-25 00:16:22.861 10202 10202 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:22.963 10202 10202 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:24.603 10202 10202 D AndroidRuntime: Shutting down VM
+12-25 00:16:27.343 10233 10233 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:27.347 10233 10233 I AndroidRuntime: Using default boot image
+12-25 00:16:27.347 10233 10233 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:27.498 10233 10233 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:28.958 10233 10233 D AndroidRuntime: Shutting down VM
+12-25 00:16:31.512 10268 10268 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:31.516 10268 10268 I AndroidRuntime: Using default boot image
+12-25 00:16:31.516 10268 10268 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:31.618 10268 10268 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:32.897 10268 10268 D AndroidRuntime: Shutting down VM
+12-25 00:16:35.571 10287 10287 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:35.576 10287 10287 I AndroidRuntime: Using default boot image
+12-25 00:16:35.576 10287 10287 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:35.698 10287 10287 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:36.767 10287 10287 D AndroidRuntime: Shutting down VM
+12-25 00:16:46.216 10334 10334 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:46.220 10334 10334 I AndroidRuntime: Using default boot image
+12-25 00:16:46.220 10334 10334 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:46.394 10334 10334 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:47.466 10334 10334 D AndroidRuntime: Shutting down VM
+12-25 00:16:50.047 10354 10354 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:50.054 10354 10354 I AndroidRuntime: Using default boot image
+12-25 00:16:50.054 10354 10354 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:50.180 10354 10354 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:52.186 10354 10354 D AndroidRuntime: Shutting down VM
+12-25 00:16:54.709 10374 10374 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:16:54.713 10374 10374 I AndroidRuntime: Using default boot image
+12-25 00:16:54.713 10374 10374 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:16:54.835 10374 10374 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:16:55.872 10374 10374 D AndroidRuntime: Shutting down VM
+12-25 00:17:09.853   508  2304 I WindowManager: WIN DEATH: Window{bdd4be u0 Rona 0}
+12-25 00:17:09.857   508  2304 W InputManager-JNI: Input channel object 'bdd4be Rona 0 (client)' was disposed without first being removed with the input manager!
+12-25 00:17:09.925   508  2282 I WindowManager: WIN DEATH: Window{1571504 u0 Rona 1}
+12-25 00:17:09.925   508  2282 W InputManager-JNI: Input channel object '1571504 Rona 1 (client)' was disposed without first being removed with the input manager!
+12-25 00:17:09.927   508   585 I WindowManager: WIN DEATH: Window{a9c2e7a u0 Rona 3}
+12-25 00:17:09.927   508   585 W InputManager-JNI: Input channel object 'a9c2e7a Rona 3 (client)' was disposed without first being removed with the input manager!
+12-25 00:17:09.928   508  1837 I WindowManager: WIN DEATH: Window{6b27d70 u0 Rona 2}
+12-25 00:17:09.928   508  1837 W InputManager-JNI: Input channel object '6b27d70 Rona 2 (client)' was disposed without first being removed with the input manager!
+12-25 00:17:09.929   508  2121 I WindowManager: WIN DEATH: Window{aadfa07 u0 Rona 4}
+12-25 00:17:09.929   508  2121 W InputManager-JNI: Input channel object 'aadfa07 Rona 4 (client)' was disposed without first being removed with the input manager!
+12-25 00:17:09.929   508  1161 I WindowManager: WIN DEATH: Window{82fdfc9 u0 Rona intip}
+12-25 00:17:09.929   508  1161 W InputManager-JNI: Input channel object '82fdfc9 Rona intip (client)' was disposed without first being removed with the input manager!
+12-25 00:17:09.930   508   875 I WindowManager: WIN DEATH: Window{2d822a0 u0 Rona 5}
+12-25 00:17:09.930   508   875 W InputManager-JNI: Input channel object '2d822a0 Rona 5 (client)' was disposed without first being removed with the input manager!
+12-25 00:17:10.437   508  1161 D CoreBackPreview: Window{a1035b1 u0 Rona 0}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e33a59c, mPriority=0}
+12-25 00:17:10.440   508   529 D CoreBackPreview: Window{5b33546 u0 Rona 1}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ef11f59, mPriority=0}
+12-25 00:17:10.446   508  2274 D CoreBackPreview: Window{7e9172a u0 Rona 2}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@cdea64, mPriority=0}
+12-25 00:17:10.450   508   585 D CoreBackPreview: Window{1b148d0 u0 Rona 3}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f0013ce, mPriority=0}
+12-25 00:17:10.472   508  2296 D CoreBackPreview: Window{a0d9eda u0 Rona 4}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f4b7b71, mPriority=0}
+12-25 00:17:10.472   508  2296 D CoreBackPreview: Window{97f0c7e u0 Rona 5}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d262d56, mPriority=0}
+12-25 00:17:10.528 10419 10488 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-25 00:17:10.530 10419 10488 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-25 00:17:10.532 10419 10488 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-25 00:17:10.591   508   872 D CoreBackPreview: Window{505a5c1 u0 Rona intip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f052ca7, mPriority=0}
+12-25 00:18:32.916 10546 10546 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:18:32.919 10546 10546 I AndroidRuntime: Using default boot image
+12-25 00:18:32.919 10546 10546 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:18:33.043 10546 10546 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:18:35.575 10546 10546 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3a9db; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 1276 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:18:35.576 10546 10546 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bca0; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1414 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:35.621 10546 10546 D AndroidRuntime: Shutting down VM
+12-25 00:18:36.696 10619 10619 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:18:36.706 10619 10619 I AndroidRuntime: Using default boot image
+12-25 00:18:36.706 10619 10619 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:18:36.840 10619 10619 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:18:38.015 10619 10619 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3a9ed; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 1276 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:18:38.015 10619 10619 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bcb2; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1414 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:38.039 10619 10619 D AndroidRuntime: Shutting down VM
+12-25 00:18:41.054 10641 10641 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:18:41.057 10641 10641 I AndroidRuntime: Using default boot image
+12-25 00:18:41.057 10641 10641 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:18:41.156 10641 10641 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:18:42.242 10641 10641 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3a9ff; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 1276 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:18:42.242 10641 10641 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bcc4; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1414 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:42.262 10641 10641 D AndroidRuntime: Shutting down VM
+12-25 00:18:45.262 10661 10661 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:18:45.266 10661 10661 I AndroidRuntime: Using default boot image
+12-25 00:18:45.266 10661 10661 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:18:45.374 10661 10661 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:18:46.426 10661 10661 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3aa11; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 1276 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:18:46.427 10661 10661 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bcd6; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1414 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:46.451 10661 10661 D AndroidRuntime: Shutting down VM
+12-25 00:18:49.414 10681 10681 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:18:49.436 10681 10681 I AndroidRuntime: Using default boot image
+12-25 00:18:49.437 10681 10681 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:18:49.573 10681 10681 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:18:50.640 10681 10681 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3aa23; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 1276 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:18:50.640 10681 10681 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bce8; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1414 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:50.657 10681 10681 D AndroidRuntime: Shutting down VM
+12-25 00:18:52.180 10707 10707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:18:52.185 10707 10707 I AndroidRuntime: Using default boot image
+12-25 00:18:52.185 10707 10707 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:18:52.306 10707 10707 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:18:53.391 10707 10707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3aa35; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 1276 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:18:53.391 10707 10707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bcfa; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 1414 - 755, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:53.411 10707 10707 D AndroidRuntime: Shutting down VM
+12-25 00:18:56.185 10733 10733 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:18:56.191 10733 10733 I AndroidRuntime: Using default boot image
+12-25 00:18:56.193 10733 10733 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:18:56.322 10733 10733 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:18:57.376 10733 10733 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fb4f; boundsInParent: Rect(0, 0 - 363, 181); boundsInScreen: Rect(26, 74 - 389, 9); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:57.378 10733 10733 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2189b; boundsInParent: Rect(0, 0 - 325, 61); boundsInScreen: Rect(45, 1566 - 370, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Jatah suara Gemini gratis terbatas tiap hari. Kalau habis atau internetnya terlalu pelan, Rona memakai suara HP.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:57.382 10733 10733 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@26ef2; boundsInParent: Rect(0, 0 - 325, 41); boundsInScreen: Rect(45, 2116 - 370, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Pilih Rona sebagai asisten digital, lalu tahan tombol home untuk langsung bicara dengan Rona.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:57.383 10733 10733 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@27674; boundsInParent: Rect(0, 0 - 325, 181); boundsInScreen: Rect(45, 2182 - 370, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Yang dikirim ke Google: pertanyaanmu, jam sekarang, daftar pengingatmu, yang Rona ingat tentang kamu, dan potongan obrolan lama yang berhubungan dengan pertanyaannya. Judul pengingat yang pribadi tidak ikut. Di paket gratis, Google boleh memakainya untuk memperbaiki produknya dan bisa dibaca petugasnya, jadi jangan tanyakan hal rahasia. Kuncinya disimpan di HP ini saja.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:57.385 10733 10733 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2cccb; boundsInParent: Rect(0, 0 - 326, 86); boundsInScreen: Rect(429, 74 - 755, -18); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Empat musik buatan sendiri, bisa disetel di sini, dari menu Rona, atau lewat suara: setel musik fokus 25 menit. Musiknya tetap jalan waktu layar mati.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:18:57.533 10733 10733 D AndroidRuntime: Shutting down VM
+12-25 00:19:00.635 10759 10759 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:19:00.643 10759 10759 I AndroidRuntime: Using default boot image
+12-25 00:19:00.645 10759 10759 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:19:00.794 10759 10759 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:19:02.117 10759 10759 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fb62; boundsInParent: Rect(0, 0 - 363, 181); boundsInScreen: Rect(26, 74 - 389, -582); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:02.117 10759 10759 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ff23; boundsInParent: Rect(0, 0 - 91, 65); boundsInScreen: Rect(26, 74 - 117, -500); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:02.117 10759 10759 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@106a5; boundsInParent: Rect(0, 0 - 363, 60); boundsInScreen: Rect(26, 74 - 389, -377); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:02.117 10759 10759 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@11d2b; boundsInParent: Rect(0, 0 - 325, 41); boundsInScreen: Rect(45, 74 - 370, -264); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Belum ada pengingat. Isi yang pertama, nanti Rona yang mengingatkan.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:02.117 10759 10759 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1a44f; boundsInParent: Rect(0, 0 - 262, 23); boundsInScreen: Rect(45, 74 - 307, -25); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona dan Salju mengucapkannya; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:02.117 10759 10759 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1abd1; boundsInParent: Rect(0, 0 - 50, 29); boundsInScreen: Rect(320, 74 - 370, 28); packageName: io.github.bimohadi.rona; className: android.widget.Switch; text: null; error: null; maxTextLength: -1; stateDescription: ON; contentDescription: Rona dan Salju mengucapkannya; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: true; checked: true; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:02.155 10759 10759 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@26f05; boundsInParent: Rect(0, 0 - 325, 41); boundsInScreen: Rect(45, 1525 - 370, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Pilih Rona sebagai asisten digital, lalu tahan tombol home untuk langsung bicara dengan Rona.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:02.158 10759 10759 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@27687; boundsInParent: Rect(0, 0 - 325, 181); boundsInScreen: Rect(45, 1591 - 370, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Yang dikirim ke Google: pertanyaanmu, jam sekarang, daftar pengingatmu, yang Rona ingat tentang kamu, dan potongan obrolan lama yang berhubungan dengan pertanyaannya. Judul pengingat yang pribadi tidak ikut. Di paket gratis, Google boleh memakainya untuk memperbaiki produknya dan bisa dibaca petugasnya, jadi jangan tanyakan hal rahasia. Kuncinya disimpan di HP ini saja.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:02.233 10759 10759 D AndroidRuntime: Shutting down VM
+12-25 00:19:05.272 10785 10785 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:19:05.276 10785 10785 I AndroidRuntime: Using default boot image
+12-25 00:19:05.276 10785 10785 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:19:05.375 10785 10785 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:19:06.429 10785 10785 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fb72; boundsInParent: Rect(0, 0 - 363, 181); boundsInScreen: Rect(26, 74 - 389, -848); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:06.429 10785 10785 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ff33; boundsInParent: Rect(0, 0 - 91, 65); boundsInScreen: Rect(26, 74 - 117, -766); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:06.429 10785 10785 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@106b5; boundsInParent: Rect(0, 0 - 363, 60); boundsInScreen: Rect(26, 74 - 389, -643); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:06.429 10785 10785 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1bae5; boundsInParent: Rect(0, 0 - 325, 34); boundsInScreen: Rect(45, 74 - 370, 8); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tanya Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:06.507 10785 10785 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@26f15; boundsInParent: Rect(0, 0 - 325, 41); boundsInScreen: Rect(45, 1259 - 370, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Pilih Rona sebagai asisten digital, lalu tahan tombol home untuk langsung bicara dengan Rona.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:06.508 10785 10785 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@27697; boundsInParent: Rect(0, 0 - 325, 181); boundsInScreen: Rect(45, 1325 - 370, 1216); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Yang dikirim ke Google: pertanyaanmu, jam sekarang, daftar pengingatmu, yang Rona ingat tentang kamu, dan potongan obrolan lama yang berhubungan dengan pertanyaannya. Judul pengingat yang pribadi tidak ikut. Di paket gratis, Google boleh memakainya untuk memperbaiki produknya dan bisa dibaca petugasnya, jadi jangan tanyakan hal rahasia. Kuncinya disimpan di HP ini saja.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:06.559 10785 10785 D AndroidRuntime: Shutting down VM
+12-25 00:19:09.282 10810 10810 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:19:09.287 10810 10810 I AndroidRuntime: Using default boot image
+12-25 00:19:09.287 10810 10810 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:19:09.451 10810 10810 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:19:10.811 10810 10810 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fb86; boundsInParent: Rect(0, 0 - 363, 181); boundsInScreen: Rect(26, 74 - 389, -1316); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:10.811 10810 10810 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ff47; boundsInParent: Rect(0, 0 - 91, 65); boundsInScreen: Rect(26, 74 - 117, -1234); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:10.812 10810 10810 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@106c9; boundsInParent: Rect(0, 0 - 363, 60); boundsInScreen: Rect(26, 74 - 389, -1111); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:10.812 10810 10810 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1baf9; boundsInParent: Rect(0, 0 - 325, 34); boundsInScreen: Rect(45, 74 - 370, -460); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tanya Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:10.812 10810 10810 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1beba; boundsInParent: Rect(0, 0 - 325, 149); boundsInScreen: Rect(45, 74 - 370, -305); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Ketuk Rona dua kali, lalu ngomong atau ketik. Google Gemini yang menjawab, langsung dengan suara, dan tulisannya muncul di balon Rona. Bisa juga membuat pengingat, misalnya: ingatkan aku besok jam 9 ada seminar, atau menyetel musik. Tanpa internet, pengingat, musik, jam, dan jadwal tetap bisa.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:10.957 10810 10810 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3aa7d; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 74 - 755, -260); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:19:10.962 10810 10810 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bd42; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 74 - 755, -131); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:11.157 10810 10810 D AndroidRuntime: Shutting down VM
+12-25 00:19:14.163 10836 10836 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:19:14.172 10836 10836 I AndroidRuntime: Using default boot image
+12-25 00:19:14.172 10836 10836 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:19:14.275 10836 10836 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:19:15.320 10836 10836 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fb95; boundsInParent: Rect(0, 0 - 363, 181); boundsInScreen: Rect(26, 74 - 389, -1503); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:15.320 10836 10836 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ff56; boundsInParent: Rect(0, 0 - 91, 65); boundsInScreen: Rect(26, 74 - 117, -1421); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:15.321 10836 10836 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@106d8; boundsInParent: Rect(0, 0 - 363, 60); boundsInScreen: Rect(26, 74 - 389, -1298); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:15.333 10836 10836 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1bb08; boundsInParent: Rect(0, 0 - 325, 34); boundsInScreen: Rect(45, 74 - 370, -647); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tanya Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:15.339 10836 10836 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1bec9; boundsInParent: Rect(0, 0 - 325, 149); boundsInScreen: Rect(45, 74 - 370, -492); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Ketuk Rona dua kali, lalu ngomong atau ketik. Google Gemini yang menjawab, langsung dengan suara, dan tulisannya muncul di balon Rona. Bisa juga membuat pengingat, misalnya: ingatkan aku besok jam 9 ada seminar, atau menyetel musik. Tanpa internet, pengingat, musik, jam, dan jadwal tetap bisa.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:15.479 10836 10836 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3aa8c; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 74 - 755, -447); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:19:15.479 10836 10836 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bd51; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 74 - 755, -318); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:15.512 10836 10836 D AndroidRuntime: Shutting down VM
+12-25 00:19:17.213 10861 10861 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:19:17.222 10861 10861 I AndroidRuntime: Using default boot image
+12-25 00:19:17.224 10861 10861 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:19:17.348 10861 10861 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:19:18.402 10861 10861 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fbaa; boundsInParent: Rect(0, 0 - 363, 181); boundsInScreen: Rect(26, 74 - 389, -1503); packageName: io.github.bimohadi.rona; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Rona melambaikan tangan, ditemani boneka dan husky; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:18.402 10861 10861 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ff6b; boundsInParent: Rect(0, 0 - 91, 65); boundsInScreen: Rect(26, 74 - 117, -1421); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:18.402 10861 10861 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@106ed; boundsInParent: Rect(0, 0 - 363, 60); boundsInScreen: Rect(26, 74 - 389, -1298); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Sembunyikan Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:18.402 10861 10861 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1bb1d; boundsInParent: Rect(0, 0 - 325, 34); boundsInScreen: Rect(45, 74 - 370, -647); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Tanya Rona; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:18.402 10861 10861 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1bede; boundsInParent: Rect(0, 0 - 325, 149); boundsInScreen: Rect(45, 74 - 370, -492); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Ketuk Rona dua kali, lalu ngomong atau ketik. Google Gemini yang menjawab, langsung dengan suara, dan tulisannya muncul di balon Rona. Bisa juga membuat pengingat, misalnya: ingatkan aku besok jam 9 ada seminar, atau menyetel musik. Tanpa internet, pengingat, musik, jam, dan jadwal tetap bisa.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:18.487 10861 10861 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3aaa1; boundsInParent: Rect(0, 0 - 326, 50); boundsInScreen: Rect(429, 74 - 755, -447); packageName: io.github.bimohadi.rona; className: android.widget.SeekBar; text: null; error: null; maxTextLength: -1; stateDescription: 57%; contentDescription: Ukuran Rona; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SCROLL_FORWARD - null, AccessibilityAction: ACTION_SCROLL_BACKWARD - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_SET_PROGRESS - null]; isTextSelectable: false
+12-25 00:19:18.487 10861 10861 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3bd66; boundsInParent: Rect(0, 0 - 326, 41); boundsInScreen: Rect(429, 74 - 755, -318); packageName: io.github.bimohadi.rona; className: android.widget.TextView; text: Naikkan kalau Rona menutupi tombol di bawah layar.; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-25 00:19:18.539 10861 10861 D AndroidRuntime: Shutting down VM

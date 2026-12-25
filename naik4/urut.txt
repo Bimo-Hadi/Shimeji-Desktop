@@ -1,0 +1,43 @@
+[00:08:01] terpasang: versionName=4
+[00:08:09] ketuk 'Tampilkan Rona' di 207 422
+[00:08:26] foto 01_lama
+[00:08:56] ketuk 'Sembunyikan Rona' di 
+[00:09:15] ketuk 'Tambah pengingat' di 
+[00:09:34] tidak ketemu: Misalnya
+[00:10:04] tidak ketemu: Simpan di HP ini saja
+[00:10:15] ketuk 'Simpan di HP ini saja' di 
+[00:10:35] belum tersimpan
+[00:10:50] ketuk 'Tambah pengingat' di 
+[00:11:10] tidak ketemu: Misalnya
+[00:11:39] tidak ketemu: Simpan di HP ini saja
+[00:11:58] ketuk 'Simpan di HP ini saja' di 
+[00:12:14] belum tersimpan
+[00:12:35] ketuk 'Tambah pengingat' di 
+[00:12:52] tidak ketemu: Misalnya
+[00:13:20] tidak ketemu: Simpan di HP ini saja
+[00:13:31] ketuk 'Simpan di HP ini saja' di 
+[00:13:47] belum tersimpan
+[00:14:05] ketuk 'Tambah pengingat' di 
+[00:14:20] tidak ketemu: Misalnya
+[00:14:50] tidak ketemu: Simpan di HP ini saja
+[00:15:01] ketuk 'Simpan di HP ini saja' di 
+[00:15:18] belum tersimpan
+[00:15:24] pengingat di versi lama:  | tombol Selesai 
+[00:15:25] foto 02_lama_pengingat
+[00:16:27] tidak ketemu: Hemat baterai
+[00:16:39] ketuk 'Hemat baterai' di 
+[00:16:43] foto 03_lama_hemat
+[00:16:58] ketuk 'Tampilkan Rona' di 
+Success
+[00:17:10] sekarang: versionName=6
+[00:17:22] layanan sesudah dipasang: 1
+[00:17:47] foto 04_sesudah_dipasang
+[00:18:31] foto 05_halaman
+[00:18:51] pengingatnya masih ada:  | tombol Selesai 
+[00:18:52] foto 06_pengingat
+[00:19:17] foto 07_batas
+[00:19:19] pilihan: ['Bergerak sebentar']
+[00:19:27] foto 08_akhir
+[00:19:27] layanan: 1
+[00:19:32] pulih sendiri: 
+[00:19:32] selesai, galat: 1, tersangka: 
