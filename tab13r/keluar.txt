@@ -1,0 +1,8 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+  package: io.github.bimohadi.rona
+    Historical Process Exit for uid=10174
+        ApplicationExitInfo #0:
+          timestamp=2026-12-25 00:22:17.916 pid=4383 realUid=10174 packageUid=10174 definingUid=10174 user=0
+          process=io.github.bimohadi.rona reason=6 (ANR) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=84MB rss=179MB description=user request after error: Input dispatching timed out (eb49ef2 Rona 1 (server) is not responding. Waited 5107ms for MotionEvent(deviceId=-1, eventTime=1043756000000, source=TOUCHSCREEN, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (43.2, 1549.3)]), policyFlags=0x6b000000) state=empty trace=/data/system/procexitstore/anr_2026-12-25-00-22-16-346.gz

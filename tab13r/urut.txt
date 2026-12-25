@@ -1,0 +1,58 @@
+Success
+Success
+[00:05:52] ketuk 'Tampilkan Rona' di 207 422
+[00:06:41] padat (harusnya 0): sampai ke aplikasi lain 0 dari 3, ditahan Android 0 | 1 alpha=1.0; 0 alpha=1.0
+[00:07:09] foto 01_notifikasi
+[00:07:09] notifikasi 'Transparan' di 
+[00:08:05] foto 03_transparan
+[00:08:25] transparan, diam: sampai ke aplikasi lain 0 dari 6, ditahan Android 0 | 2 alpha=1.0
+[00:09:01] transparan, bergerak: sampai ke aplikasi lain 0 dari 24, ditahan Android 0 | 2 alpha=1.0; 1 alpha=1.0; 0 alpha=1.0
+[00:09:02] foto 04_bergerak
+[00:09:19] ditarik: dari 376,1132 ke 311,943 (harusnya tetap)
+[00:09:23] ditekan lama: menu 0 (harusnya 0)
+[00:09:36] notifikasi 'Menu' di 200 624
+[00:09:41] foto 05_menu
+[00:09:41] menu: menu alpha=1.0; 2 alpha=1.0; 1 alpha=1.0
+[00:09:43] tekan 'Perbesar': letak 551 912 Perbesar
+[00:09:46] tekan 'Perbesar': letak 551 912 Perbesar
+[00:09:49] ukuran 100% -> 139%
+[00:09:50] tekan 'Gerakan acak': letak 93 508 Gerakan acak
+[00:09:53] sesudah menu: 3 alpha=1.0; 0 alpha=1.0
+[00:10:02] sesudah menu: sampai ke aplikasi lain 0 dari 5, ditahan Android 0 | 3 alpha=1.0; 2 alpha=1.0
+[00:10:05] 12-25 00:10:02.679  4383  4383 I RonaUji : simpanan ok=[] lihat={} alarm=-1798157402 aktif=true layanan=true
+[00:11:09] foto 06_pengingat
+[00:11:10] papan: ingat,1, notifikasi pengingat 0
+[00:11:19] waktu papan pengingat: sampai ke aplikasi lain 0 dari 5, ditahan Android 0 | 3 alpha=1.0; 0 alpha=1.0
+[00:11:32] foto 07_sesudah_pengingat
+[00:14:03] tidak ketemu: Seberapa kelihatan
+[00:14:04] foto 08_halaman
+[00:14:09] foto 09_paling_jelas
+[00:14:54] paling jelas, bergerak: sampai ke aplikasi lain 0 dari 24, ditahan Android 0 | 3 alpha=1.0; 1 alpha=1.0
+[00:14:55] foto 10_jelas
+[00:17:29] tidak ketemu: Seberapa kelihatan
+[00:17:41] foto 11_samar
+[00:17:52] paling samar: sampai ke aplikasi lain 0 dari 5, ditahan Android 0 | 3 alpha=1.0; 0 alpha=1.0
+[00:18:02] foto 12_miring
+[00:18:02] miring: 1 alpha=1.0
+[00:18:32] sesudah layar mati: sampai ke aplikasi lain 0 dari 5, ditahan Android 0 | 2 alpha=1.0; 0 alpha=1.0
+[00:18:35] 12-25 00:18:34.342  4383  4383 I RonaUji : gemini http://10.0.2.2:8321/v1beta/ kunci 24
+[00:18:41] foto 13_menjawab
+[00:18:49] waktu menjawab: sampai ke aplikasi lain 0 dari 4, ditahan Android 0 | 1 alpha=1.0; 0 alpha=1.0
+[00:19:24] foto 14_notifikasi
+[00:19:24] notifikasi 'Bisa disentuh' di 
+[00:19:31] foto 15_padat
+[00:19:38] padat lagi (harusnya 0): sampai ke aplikasi lain 0 dari 3, ditahan Android 0 | 2 alpha=1.0; 1 alpha=1.0; 0 alpha=1.0
+[00:19:45] foto 16_menu_lagi
+[00:19:45] ditekan lama: menu 1 (harusnya 1)
+[00:19:51] asisten: io.github.bimohadi.rona/.Panggil peran: Unknown command: get-role-holders
+[00:20:17] TIDAK TERCAPAI: dengar
+[00:20:18] foto 17_asisten
+[00:20:21] foto 18_asisten_jawab
+[00:20:22] asisten: balon Dikit aja kok...
+[00:21:05] TIDAK TERCAPAI: dengar
+[00:21:08] foto 19_asisten_waktu_sembunyi
+[00:21:59] foto 20_jawab
+[00:23:24] tidak ketemu: asisten HP ini
+[00:23:37] foto 21_halaman_asisten
+[00:23:49] pulih sendiri: pulih 0
+[00:23:49] selesai, galat: 1, tersangka: 
